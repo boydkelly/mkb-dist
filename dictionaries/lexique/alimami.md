@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "alimami — alimami, àlimami"
+description: "Forme écrite alimami : alimami, àlimami (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "alimami"
+x-surfaces:
+  - "alimami"
+  - "àlimami"
+x-dicts: [sante, bamadaba]
+---
+
+## alimami
+
+*sante (bm)*
+
+- imam.
+
+## àlimami
+
+*bamadaba (bm)*
+
+- (n) imam
+

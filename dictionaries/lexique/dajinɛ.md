@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dájinɛ"
+description: "Entrée du lexique (bamadaba) : dájinɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dajinɛ"
+x-form-loose: "dajine"
+x-surfaces: ["dájinɛ"]
+x-dicts: [bamadaba]
+---
+
+## dájinɛ
+
+*bamadaba (bm)*
+
+- (n) ange 'gardien'
+    - *ex.* à dájinɛ ká júgu : — (p.ex : son "jinɛ" provoque la stérilité)
+

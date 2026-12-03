@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dàngatɔya"
+description: "Entrée du lexique (bamadaba) : dàngatɔya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dangatɔya"
+x-form-loose: "dangatoya"
+x-surfaces: ["dàngatɔya"]
+x-dicts: [bamadaba]
+---
+
+## dàngatɔya
+
+*bamadaba (bm)*
+
+- (n) souillure
+    - *ex.* kàrisa ká dángatɔya dlánko
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kàramɔgɔmuso"
+description: "Entrée du lexique (bamadaba) : kàramɔgɔmuso, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "karamɔgɔmuso"
+x-form-loose: "karamogomuso"
+x-surfaces: ["kàramɔgɔmuso"]
+x-dicts: [bamadaba]
+---
+
+## kàramɔgɔmuso
+
+*bamadaba (bm)*
+
+- (n) enseignante
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "díden"
+description: "Entrée du lexique (bamadaba) : díden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "diden"
+x-surfaces: ["díden"]
+x-dicts: [bamadaba]
+---
+
+## díden
+
+*bamadaba (bm)*
+
+- (n) abeille
+    - *cf. syn.* díkisɛ
+  - couvain
+

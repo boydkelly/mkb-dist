@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́gɛnɛkɛdimi"
+description: "Entrée du lexique (bamadaba) : ɲɛ́gɛnɛkɛdimi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛgɛnɛkɛdimi"
+x-form-loose: "nyegenekedimi"
+x-surfaces: ["ɲɛ́gɛnɛkɛdimi"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́gɛnɛkɛdimi
+
+*bamadaba (bm)*
+
+- (n) douleur à la miction
+

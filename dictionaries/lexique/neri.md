@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nèri"
+description: "Entrée du lexique (bamadaba) : nèri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "neri"
+x-surfaces: ["nèri"]
+x-dicts: [bamadaba]
+---
+
+## nèri
+
+*bamadaba (bm)*
+
+- (n) malchance
+    - *ex.* ní  nèri bɛ́  mín fɛ̀, cɛ̀ndala b'ó díla — le devin a des remèdes contre la malchance
+

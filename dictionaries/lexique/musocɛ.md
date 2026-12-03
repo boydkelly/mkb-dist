@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "mùsocɛ"
+description: "Entrée du lexique (bamadaba) : mùsocɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "musocɛ"
+x-form-loose: "musoce"
+x-surfaces: ["mùsocɛ"]
+x-dicts: [bamadaba]
+---
+
+## mùsocɛ
+
+*bamadaba (bm)*
+
+- (n) époux
+    - *ex.* mùsocɛ mìnɛcogo bɛ́  mùso kɛ́  bára yé — (dicton)c'est la manière de traiter son mari qui fait d'une épouse la préférée
+

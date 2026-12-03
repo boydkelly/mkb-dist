@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fàsani"
+description: "Entrée du lexique (bamadaba) : fàsani, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fasani"
+x-surfaces: ["fàsani"]
+x-dicts: [bamadaba]
+---
+
+## fàsani
+
+*bamadaba (bm)*
+
+- (v vt) réciter une formule
+    - *ex.* fátiya fàsani — réciter la "fatiya"
+    - *ex.* wára fàsani — réciter une formule pour se protéger contre les fauves
+

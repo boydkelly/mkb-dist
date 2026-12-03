@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tiyɛnnikɛla — cɛ́n ni kɛ la, tíyɛnnikɛla, tíɲɛn ni kɛ la"
+description: "Forme écrite tiyɛnnikɛla : cɛ́n ni kɛ la, tíyɛnnikɛla, tíɲɛn ni kɛ la (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiyɛnnikɛla"
+x-form-loose: "tiyennikela"
+x-surfaces:
+  - "cɛ́n ni kɛ la"
+  - "tíyɛnnikɛla"
+  - "tíɲɛn ni kɛ la"
+x-dicts: [bamadaba]
+---
+
+## tíyɛnnikɛla
+
+*bamadaba (bm)*
+
+- (n) bousilleur
+

@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "ɲɔnminɛ — ɲɔnminɛ, ɲɔ́ minɛ, ɲɔ́nminɛ"
+description: "Forme écrite ɲɔnminɛ : ɲɔnminɛ, ɲɔ́ minɛ, ɲɔ́nminɛ (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔnminɛ"
+x-form-loose: "nyonmine"
+x-surfaces:
+  - "ɲɔnminɛ"
+  - "ɲɔ́ minɛ"
+  - "ɲɔ́nminɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## ɲɔnminɛ
+
+*sante (bm)*
+
+- dyspnée
+- asthme
+
+## ɲɔ́nminɛ
+
+*bamadaba (bm)*
+
+- (n) asphyxie
+

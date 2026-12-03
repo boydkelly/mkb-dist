@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "jàramànkaana"
+description: "Entrée du lexique (bamadaba) : jàramànkaana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jaramankaana"
+x-surfaces: ["jàramànkaana"]
+x-dicts: [bamadaba]
+---
+
+## jàramànkaana
+
+*bamadaba (bm)*
+
+- (n) fauve mythique
+

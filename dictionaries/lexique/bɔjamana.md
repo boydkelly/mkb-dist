@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bɔ́jamana"
+description: "Entrée du lexique (bamadaba) : bɔ́jamana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔjamana"
+x-form-loose: "bojamana"
+x-surfaces: ["bɔ́jamana"]
+x-dicts: [bamadaba]
+---
+
+## bɔ́jamana
+
+*bamadaba (bm)*
+
+- (n) patrie
+

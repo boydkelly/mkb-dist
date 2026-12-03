@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "rɔ́fàlen"
+description: "Entrée du lexique (bamadaba) : rɔ́fàlen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "rɔfalen"
+x-form-loose: "rofalen"
+x-surfaces: ["rɔ́fàlen"]
+x-dicts: [bamadaba]
+---
+
+## rɔ́fàlen
+
+*bamadaba (bm)*
+
+- (v vt) déplier
+

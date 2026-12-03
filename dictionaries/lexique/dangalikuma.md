@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dángalikuma"
+description: "Entrée du lexique (bamadaba) : dángalikuma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dangalikuma"
+x-surfaces: ["dángalikuma"]
+x-dicts: [bamadaba]
+---
+
+## dángalikuma
+
+*bamadaba (bm)*
+
+- (n) malédiction
+    - *ex.* dángalikuma fɔ́ — proférer une parole de malédiction
+    - *cf. syn.* dángalikan
+

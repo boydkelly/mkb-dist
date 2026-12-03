@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "wolofilan — wólofilan, wólon flan"
+description: "Forme écrite wolofilan : wólofilan, wólon flan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wolofilan"
+x-surfaces:
+  - "wólofilan"
+  - "wólon flan"
+x-dicts: [bamadaba]
+---
+
+## wólofilan
+
+*bamadaba (bm)*
+
+- (n) de même âge
+

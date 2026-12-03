@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "jùlawuli"
+description: "Entrée du lexique (bamadaba) : jùlawuli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "julawuli"
+x-surfaces: ["jùlawuli"]
+x-dicts: [bamadaba]
+---
+
+## jùlawuli
+
+*bamadaba (bm)*
+
+- (n) benne basculante
+

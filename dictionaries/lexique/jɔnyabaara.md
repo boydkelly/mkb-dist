@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "jɔ̀nyabaara"
+description: "Entrée du lexique (bamadaba) : jɔ̀nyabaara, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔnyabaara"
+x-form-loose: "jonyabaara"
+x-surfaces: ["jɔ̀nyabaara"]
+x-dicts: [bamadaba]
+---
+
+## jɔ̀nyabaara
+
+*bamadaba (bm)*
+
+- (n) travail d'esclave
+

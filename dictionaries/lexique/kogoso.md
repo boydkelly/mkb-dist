@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kogoso — kógoso, kógosogo"
+description: "Forme écrite kogoso : kógoso, kógosogo (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kogoso"
+x-surfaces:
+  - "kógoso"
+  - "kógosogo"
+x-dicts: [bamadaba]
+---
+
+## kógoso
+
+*bamadaba (bm)*
+
+- (onomat) très dur
+  - lentement
+    - *ex.* à wúlila kógoso
+

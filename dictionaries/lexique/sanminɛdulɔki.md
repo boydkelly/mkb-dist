@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sanminɛdulɔki — sán minɛ dlɔki, sánminɛdulɔki"
+description: "Forme écrite sanminɛdulɔki : sán minɛ dlɔki, sánminɛdulɔki (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sanminɛdulɔki"
+x-form-loose: "sanmineduloki"
+x-surfaces:
+  - "sán minɛ dlɔki"
+  - "sánminɛdulɔki"
+x-dicts: [bamadaba]
+---
+
+## sánminɛdulɔki
+
+*bamadaba (bm)*
+
+- (n) imperméable
+

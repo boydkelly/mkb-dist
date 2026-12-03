@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bɔ̀jan"
+description: "Entrée du lexique (bamadaba) : bɔ̀jan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔjan"
+x-form-loose: "bojan"
+x-surfaces: ["bɔ̀jan"]
+x-dicts: [bamadaba]
+---
+
+## bɔ̀jan
+
+*bamadaba (bm)*
+
+- (n) perche de bambou
+    - *cf. syn.* bɔ̀kala
+

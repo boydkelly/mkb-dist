@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gwiliya"
+description: "Entrée du lexique (personal) : gwiliya, 2 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "gwiliya"
+x-surfaces: ["gwiliya"]
+x-dicts: [personal]
+---
+
+## gwiliya
+
+*personal (dyu)*
+
+- (v) s'alourdir
+    - *ex.* a gwiliyala sisan. — Il a pris du poids maintenant.
+    - *cf.* gwíli
+- (n) lourdeur
+

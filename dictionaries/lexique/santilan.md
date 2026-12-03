@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "santilan — sáni nan, sántilan"
+description: "Forme écrite santilan : sáni nan, sántilan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "santilan"
+x-surfaces:
+  - "sáni nan"
+  - "sántilan"
+x-dicts: [bamadaba]
+---
+
+## sántilan
+
+*bamadaba (bm)*
+
+- (n) étrille
+

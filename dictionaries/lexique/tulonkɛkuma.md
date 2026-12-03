@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tulonkɛkuma — tlón kɛ kuma, túlonkɛkuma"
+description: "Forme écrite tulonkɛkuma : tlón kɛ kuma, túlonkɛkuma (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tulonkɛkuma"
+x-form-loose: "tulonkekuma"
+x-surfaces:
+  - "tlón kɛ kuma"
+  - "túlonkɛkuma"
+x-dicts: [bamadaba]
+---
+
+## túlonkɛkuma
+
+*bamadaba (bm)*
+
+- (n) plaisanterie
+    - *cf. syn.* túlonkuma
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "yɛ́lɛli"
+description: "Entrée du lexique (bamadaba) : yɛ́lɛli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛlɛli"
+x-form-loose: "yeleli"
+x-surfaces: ["yɛ́lɛli"]
+x-dicts: [bamadaba]
+---
+
+## yɛ́lɛli
+
+*bamadaba (bm)*
+
+- (n) rire
+    - *ex.* bɛ́ɛ hákili bɛ́ láfoni ní  mùsokɔrɔ ká làada dɔ́ yé, ò yé  yɛ́lɛli yé — tout le monde est libéré de son anxiété grâce à une coutume des vieilles il s'agit de l'éclat de rire (quand l'accouchement s'est bien passé, une vieille femme rit par trois fois s'il s'agit d'un garçon, quatre fois s'il s'agit d'une fille)
+

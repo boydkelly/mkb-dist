@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "báron"
+description: "Entrée du lexique (bamadaba) : báron, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "baron"
+x-surfaces: ["báron"]
+x-dicts: [bamadaba]
+---
+
+## báron
+
+*bamadaba (bm)*
+
+- (v vt) piler
+  - battre
+    - *ex.* dònso bɛ́  sògo báron — le chasseur abat beaucoup de gibier
+

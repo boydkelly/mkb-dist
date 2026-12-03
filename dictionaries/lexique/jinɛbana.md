@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "jinɛbana — jinɛbana, jínɛbana"
+description: "Forme écrite jinɛbana : jinɛbana, jínɛbana (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jinɛbana"
+x-form-loose: "jinebana"
+x-surfaces:
+  - "jinɛbana"
+  - "jínɛbana"
+x-dicts: [sante, bamadaba]
+---
+
+## jinɛbana
+
+*sante (bm)*
+
+- toute maladie mystérieuse, inguérissable, attribuée aux mauvais esprits (variole...
+- épidémie...)
+
+## jínɛbana
+
+*bamadaba (bm)*
+
+- (n) maladie mystérieuse
+    - *cf. syn.* kúngobana
+

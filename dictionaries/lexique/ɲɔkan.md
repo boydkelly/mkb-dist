@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲɔkan — ɲɔ́kan, ɲɔ́n kan"
+description: "Forme écrite ɲɔkan : ɲɔ́kan, ɲɔ́n kan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔkan"
+x-form-loose: "nyokan"
+x-surfaces:
+  - "ɲɔ́kan"
+  - "ɲɔ́n kan"
+x-dicts: [bamadaba]
+---
+
+## ɲɔ́kan
+
+*bamadaba (bm)*
+
+- (n) bruit de respiration
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲàmatutu"
+description: "Entrée du lexique (bamadaba) : ɲàmatutu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲamatutu"
+x-form-loose: "nyamatutu"
+x-surfaces: ["ɲàmatutu"]
+x-dicts: [bamadaba]
+---
+
+## ɲàmatutu
+
+*bamadaba (bm)*
+
+- (n) coucal du Sénégal
+

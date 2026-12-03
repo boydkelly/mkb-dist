@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "dawolo — dawolo, dáwolo"
+description: "Forme écrite dawolo : dawolo, dáwolo (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dawolo"
+x-surfaces:
+  - "dawolo"
+  - "dáwolo"
+x-dicts: [sante, bamadaba]
+---
+
+## dawolo
+
+*sante (bm)*
+
+- lèvre
+
+## dáwolo
+
+*bamadaba (bm)*
+
+- (n) lèvre
+  - (re)bord
+  - frontière
+

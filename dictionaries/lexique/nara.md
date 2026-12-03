@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "nàra"
+description: "Entrée du lexique (bamadaba) : nàra, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nara"
+x-surfaces: ["nàra"]
+x-dicts: [bamadaba]
+---
+
+## nàra
+
+*bamadaba (bm)*
+
+- (n) terre sableuse
+

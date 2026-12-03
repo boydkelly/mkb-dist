@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "fasaja — fasaja, fàsaja"
+description: "Forme écrite fasaja : fasaja, fàsaja (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fasaja"
+x-surfaces:
+  - "fasaja"
+  - "fàsaja"
+x-dicts: [sante, bamadaba]
+---
+
+## fasaja
+
+*sante (bm)*
+
+- paralysie
+
+## fàsaja
+
+*bamadaba (bm)*
+
+- (n) paralysie
+

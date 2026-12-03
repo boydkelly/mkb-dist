@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yɔ́kɔyi"
+description: "Entrée du lexique (bamadaba) : yɔ́kɔyi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɔkɔyi"
+x-form-loose: "yokoyi"
+x-surfaces: ["yɔ́kɔyi"]
+x-dicts: [bamadaba]
+---
+
+## yɔ́kɔyi
+
+*bamadaba (bm)*
+
+- (onomat) départ furtif
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sɔ̀gɔmafo"
+description: "Entrée du lexique (bamadaba) : sɔ̀gɔmafo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔgɔmafo"
+x-form-loose: "sogomafo"
+x-surfaces: ["sɔ̀gɔmafo"]
+x-dicts: [bamadaba]
+---
+
+## sɔ̀gɔmafo
+
+*bamadaba (bm)*
+
+- (v vt) saluer le matin
+

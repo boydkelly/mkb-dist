@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "yoba — yoba, yòba"
+description: "Forme écrite yoba : yoba, yòba (sante, bamadaba ; 2 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yoba"
+x-surfaces:
+  - "yoba"
+  - "yòba"
+x-dicts: [sante, bamadaba]
+---
+
+## yoba
+
+*sante (bm)*
+
+- amaigrir
+- détendre
+- relâcher la tension de..
+- desserrer
+
+## yòba
+
+*bamadaba (bm)*
+
+- (v vt) desserrer
+  - amaigrir
+

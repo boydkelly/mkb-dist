@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kúngojan"
+description: "Entrée du lexique (bamadaba) : kúngojan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kungojan"
+x-surfaces: ["kúngojan"]
+x-dicts: [bamadaba]
+---
+
+## kúngojan
+
+*bamadaba (bm)*
+
+- (n) brousse éloignée
+

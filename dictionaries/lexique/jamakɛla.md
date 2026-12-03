@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "jàmakɛla"
+description: "Entrée du lexique (bamadaba) : jàmakɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jamakɛla"
+x-form-loose: "jamakela"
+x-surfaces: ["jàmakɛla"]
+x-dicts: [bamadaba]
+---
+
+## jàmakɛla
+
+*bamadaba (bm)*
+
+- (n) participant de fête
+  - animateur de fête
+

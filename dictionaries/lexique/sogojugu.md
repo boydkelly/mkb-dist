@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "sògojugu"
+description: "Entrée du lexique (bamadaba) : sògojugu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sogojugu"
+x-surfaces: ["sògojugu"]
+x-dicts: [bamadaba]
+---
+
+## sògojugu
+
+*bamadaba (bm)*
+
+- (n) viande sacrifiée au fétiche
+

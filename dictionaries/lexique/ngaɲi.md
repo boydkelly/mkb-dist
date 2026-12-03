@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ngaɲi — ngáɲi, ŋáɲi"
+description: "Forme écrite ngaɲi : ngáɲi, ŋáɲi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ngaɲi"
+x-form-loose: "nganyi"
+x-surfaces:
+  - "ngáɲi"
+  - "ŋáɲi"
+x-dicts: [bamadaba]
+---
+
+## ngáɲi
+
+*bamadaba (bm)*
+
+- (onomat) solidité d'une attache
+

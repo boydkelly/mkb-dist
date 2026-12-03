@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "jaŋoyi — jàŋoyi, jàŋɔyi"
+description: "Forme écrite jaŋoyi : jàŋoyi, jàŋɔyi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jaŋoyi"
+x-form-loose: "jangoyi"
+x-surfaces:
+  - "jàŋoyi"
+  - "jàŋɔyi"
+x-dicts: [bamadaba]
+---
+
+## jàŋoyi
+
+*bamadaba (bm)*
+
+- (n) accès pernicieux
+  - coléoptère
+

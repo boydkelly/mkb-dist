@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "wón"
+description: "Entrée du lexique (bamadaba) : wón, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "won"
+x-surfaces: ["wón"]
+x-dicts: [bamadaba]
+---
+
+## wón
+
+*bamadaba (bm)*
+
+- (n) arbre fagara jaune
+

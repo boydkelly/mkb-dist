@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɛ̀lɛmaboli"
+description: "Entrée du lexique (bamadaba) : kɛ̀lɛmaboli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛlɛmaboli"
+x-form-loose: "kelemaboli"
+x-surfaces: ["kɛ̀lɛmaboli"]
+x-dicts: [bamadaba]
+---
+
+## kɛ̀lɛmaboli
+
+*bamadaba (bm)*
+
+- (n) évacuation
+  - désertion
+

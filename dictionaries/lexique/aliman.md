@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "áliman"
+description: "Entrée du lexique (bamadaba) : áliman, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "aliman"
+x-surfaces: ["áliman"]
+x-dicts: [bamadaba]
+---
+
+## áliman
+
+*bamadaba (bm)*
+
+- (n) allemand
+

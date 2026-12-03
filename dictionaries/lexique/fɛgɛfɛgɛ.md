@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fɛ́gɛfɛgɛ"
+description: "Entrée du lexique (bamadaba) : fɛ́gɛfɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛgɛfɛgɛ"
+x-form-loose: "fegefege"
+x-surfaces: ["fɛ́gɛfɛgɛ"]
+x-dicts: [bamadaba]
+---
+
+## fɛ́gɛfɛgɛ
+
+*bamadaba (bm)*
+
+- (onomat) très léger
+

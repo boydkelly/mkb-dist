@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kabafiɲɛ — kàba fiyɛn, kàbafiɲɛ"
+description: "Forme écrite kabafiɲɛ : kàba fiyɛn, kàbafiɲɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kabafiɲɛ"
+x-form-loose: "kabafinye"
+x-surfaces:
+  - "kàba fiyɛn"
+  - "kàbafiɲɛ"
+x-dicts: [bamadaba]
+---
+
+## kàbafiɲɛ
+
+*bamadaba (bm)*
+
+- (n) bourrasque
+

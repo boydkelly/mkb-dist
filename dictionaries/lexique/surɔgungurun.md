@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "súrɔgungurun"
+description: "Entrée du lexique (bamadaba) : súrɔgungurun, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "surɔgungurun"
+x-form-loose: "surogungurun"
+x-surfaces: ["súrɔgungurun"]
+x-dicts: [bamadaba]
+---
+
+## súrɔgungurun
+
+*bamadaba (bm)*
+
+- (adj/n) hypocrite
+

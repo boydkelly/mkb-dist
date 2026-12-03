@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kungokami — kúngo kimi, kúngokami"
+description: "Forme écrite kungokami : kúngo kimi, kúngokami (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kungokami"
+x-surfaces:
+  - "kúngo kimi"
+  - "kúngokami"
+x-dicts: [bamadaba]
+---
+
+## kúngokami
+
+*bamadaba (bm)*
+
+- (n) pintade sauvage
+

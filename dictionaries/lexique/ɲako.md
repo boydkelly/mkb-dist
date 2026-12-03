@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲàko"
+description: "Entrée du lexique (bamadaba) : ɲàko, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲako"
+x-form-loose: "nyako"
+x-surfaces: ["ɲàko"]
+x-dicts: [bamadaba]
+---
+
+## ɲàko
+
+*bamadaba (bm)*
+
+- (v vt) happer
+  - avaler
+    - *ex.* à bɛ́  kúma ɲàko-ɲàko — il avale les mots
+

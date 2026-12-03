@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tinbiriki — tìnbiriki, tínbrikikìribi"
+description: "Forme écrite tinbiriki : tìnbiriki, tínbrikikìribi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tinbiriki"
+x-surfaces:
+  - "tìnbiriki"
+  - "tínbrikikìribi"
+x-dicts: [bamadaba]
+---
+
+## tìnbiriki
+
+*bamadaba (bm)*
+
+- (n) soufre
+

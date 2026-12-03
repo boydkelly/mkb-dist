@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mùnan"
+description: "Entrée du lexique (bamadaba) : mùnan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "munan"
+x-surfaces: ["mùnan"]
+x-dicts: [bamadaba]
+---
+
+## mùnan
+
+*bamadaba (bm)*
+
+- (n) onguent
+    - *ex.* ù bɛ́  túlu dí  nùmukɛ mà  k'ó yé  í tɛ́gɛ mùnan yé — ils donnent de l'huile au forgeron en disant :" c'est pour t'oindre les mains"
+

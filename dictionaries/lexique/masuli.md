@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "màsùli"
+description: "Entrée du lexique (bamadaba) : màsùli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "masuli"
+x-surfaces: ["màsùli"]
+x-dicts: [bamadaba]
+---
+
+## màsùli
+
+*bamadaba (bm)*
+
+- (v vt) incliner
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "hàkɛtigi"
+description: "Entrée du lexique (bamadaba) : hàkɛtigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hakɛtigi"
+x-form-loose: "haketigi"
+x-surfaces: ["hàkɛtigi"]
+x-dicts: [bamadaba]
+---
+
+## hàkɛtigi
+
+*bamadaba (bm)*
+
+- (n) pécheur
+

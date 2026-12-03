@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dɔ́kɛbali"
+description: "Entrée du lexique (bamadaba) : dɔ́kɛbali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔkɛbali"
+x-form-loose: "dokebali"
+x-surfaces: ["dɔ́kɛbali"]
+x-dicts: [bamadaba]
+---
+
+## dɔ́kɛbali
+
+*bamadaba (bm)*
+
+- (ptcp) fainéant
+    - *cf. syn.* fɛ́nkɛbali
+

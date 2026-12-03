@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "mɛ̀sɛkɛ"
+description: "Entrée du lexique (bamadaba) : mɛ̀sɛkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɛsɛkɛ"
+x-form-loose: "meseke"
+x-surfaces: ["mɛ̀sɛkɛ"]
+x-dicts: [bamadaba]
+---
+
+## mɛ̀sɛkɛ
+
+*bamadaba (bm)*
+
+- (n) mesquinerie
+  - affectation
+

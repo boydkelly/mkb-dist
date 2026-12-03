@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tɛɛtɛɛ — tɛ̀rɛntɛrɛn, tɛ̀ɛtɛɛ"
+description: "Forme écrite tɛɛtɛɛ : tɛ̀rɛntɛrɛn, tɛ̀ɛtɛɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɛɛtɛɛ"
+x-form-loose: "teetee"
+x-surfaces:
+  - "tɛ̀rɛntɛrɛn"
+  - "tɛ̀ɛtɛɛ"
+x-dicts: [bamadaba]
+---
+
+## tɛ̀ɛtɛɛ
+
+*bamadaba (bm)*
+
+- (v) soutenir
+  - se traîner
+

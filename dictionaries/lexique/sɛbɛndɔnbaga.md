@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sɛ́bɛndɔnbaga"
+description: "Entrée du lexique (bamadaba) : sɛ́bɛndɔnbaga, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛbɛndɔnbaga"
+x-form-loose: "sebendonbaga"
+x-surfaces: ["sɛ́bɛndɔnbaga"]
+x-dicts: [bamadaba]
+---
+
+## sɛ́bɛndɔnbaga
+
+*bamadaba (bm)*
+
+- (n) scribe
+

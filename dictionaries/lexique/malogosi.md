@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "malogosi — màlo gɔsi, màlogosi"
+description: "Forme écrite malogosi : màlo gɔsi, màlogosi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "malogosi"
+x-surfaces:
+  - "màlo gɔsi"
+  - "màlogosi"
+x-dicts: [bamadaba]
+---
+
+## màlogosi
+
+*bamadaba (bm)*
+
+- (n) battage du riz
+

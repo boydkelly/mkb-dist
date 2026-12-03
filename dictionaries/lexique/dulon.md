@@ -1,0 +1,40 @@
+---
+type: Lexeme
+title: "dulon — búlon, dulon, dúlon, gúlon"
+description: "Forme écrite dulon : búlon, dulon, dúlon, gúlon (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "dulon"
+x-surfaces:
+  - "búlon"
+  - "dulon"
+  - "dúlon"
+  - "gúlon"
+x-dicts: [personal, sante, bamadaba]
+---
+
+## dulon
+
+*personal (dyu)*
+
+- pendre
+    - *ex.* donsocɛ ka marfa dulon a kaman na. — le chasseur a pendu le fusil sur son épaule.
+
+## dulon
+
+*sante (bm)*
+
+- provoquer des ampoules
+    - *ex.* ji goni y’a bolo dulon — l’eau chaude a provoqué des ampoules sur son bras
+
+## dúlon
+
+*bamadaba (bm)*
+
+- (v vt) suspendre
+    - *ex.* npálan dúlon  bɔ̀lɔ lá — suspendre la sacoche au piquet
+    - *ex.* díkisɛ bɛ́ dúlon  jíri lá  kà ɲùguba kɛ́ — les abeilles se suspendent à l'arbre et forment un essaim
+

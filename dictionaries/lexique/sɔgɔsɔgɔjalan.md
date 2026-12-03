@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "sɔgɔsɔgɔjalan — sɔgɔsɔgɔjalan, sɔ̀gɔsɔgɔjalan"
+description: "Forme écrite sɔgɔsɔgɔjalan : sɔgɔsɔgɔjalan, sɔ̀gɔsɔgɔjalan (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔgɔsɔgɔjalan"
+x-form-loose: "sogosogojalan"
+x-surfaces:
+  - "sɔgɔsɔgɔjalan"
+  - "sɔ̀gɔsɔgɔjalan"
+x-dicts: [sante, bamadaba]
+---
+
+## sɔgɔsɔgɔjalan
+
+*sante (bm)*
+
+- toux sèche
+
+## sɔ̀gɔsɔgɔjalan
+
+*bamadaba (bm)*
+
+- (n) toux sèche
+

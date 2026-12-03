@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "ngɔ — ngɔ̀, nkɔ̀"
+description: "Forme écrite ngɔ : ngɔ̀, nkɔ̀ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ngɔ"
+x-form-loose: "ngo"
+x-surfaces:
+  - "ngɔ̀"
+  - "nkɔ̀"
+x-dicts: [bamadaba]
+---
+
+## ngɔ̀
+
+*bamadaba (bm)*
+
+- (n) fève
+    - *cf. syn.* ngɔ̀bilen, ngɔ̀jɛ
+
+## ngɔ̀
+
+*bamadaba (bm)*
+
+- (n) planche de labour
+

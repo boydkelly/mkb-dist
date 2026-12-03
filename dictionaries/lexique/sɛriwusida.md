@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sɛriwusida — sɛ̀riwusida, sɛ̀rɛwusida"
+description: "Forme écrite sɛriwusida : sɛ̀riwusida, sɛ̀rɛwusida (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛriwusida"
+x-form-loose: "seriwusida"
+x-surfaces:
+  - "sɛ̀riwusida"
+  - "sɛ̀rɛwusida"
+x-dicts: [bamadaba]
+---
+
+## sɛ̀riwusida
+
+*bamadaba (bm)*
+
+- (n) service
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gadaya — gwà da ya, gàdaya"
+description: "Forme écrite gadaya : gwà da ya, gàdaya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gadaya"
+x-surfaces:
+  - "gwà da ya"
+  - "gàdaya"
+x-dicts: [bamadaba]
+---
+
+## gàdaya
+
+*bamadaba (bm)*
+
+- (n) situation de dépendance
+

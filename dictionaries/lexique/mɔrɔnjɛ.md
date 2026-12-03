@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "mɔrɔnjɛ — bɔ́rɔn jɛ, mɔ́rɔnjɛ"
+description: "Forme écrite mɔrɔnjɛ : bɔ́rɔn jɛ, mɔ́rɔnjɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔrɔnjɛ"
+x-form-loose: "moronje"
+x-surfaces:
+  - "bɔ́rɔn jɛ"
+  - "mɔ́rɔnjɛ"
+x-dicts: [bamadaba]
+---
+
+## mɔ́rɔnjɛ
+
+*bamadaba (bm)*
+
+- (n) terre blanche
+

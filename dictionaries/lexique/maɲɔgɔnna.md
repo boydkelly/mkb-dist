@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màɲɔgɔnna"
+description: "Entrée du lexique (bamadaba) : màɲɔgɔnna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maɲɔgɔnna"
+x-form-loose: "manyogonna"
+x-surfaces: ["màɲɔgɔnna"]
+x-dicts: [bamadaba]
+---
+
+## màɲɔgɔnna
+
+*bamadaba (bm)*
+
+- (n) semblable
+    - *ex.* kà jùru kùnkanfɛn ní màɲɔgɔnna fàralen ɲɔ́gɔn kàn... — mais les ajouts de la dette et autres frais semblables ajoutés les uns sur les autres ... (kb 12/04 p.7)
+

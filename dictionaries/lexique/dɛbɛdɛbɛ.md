@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dɛ́bɛdɛbɛ"
+description: "Entrée du lexique (bamadaba) : dɛ́bɛdɛbɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɛbɛdɛbɛ"
+x-form-loose: "debedebe"
+x-surfaces: ["dɛ́bɛdɛbɛ"]
+x-dicts: [bamadaba]
+---
+
+## dɛ́bɛdɛbɛ
+
+*bamadaba (bm)*
+
+- (onomat) gros et gras
+

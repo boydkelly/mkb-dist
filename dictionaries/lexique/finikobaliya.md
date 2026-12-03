@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "finikobaliya — finikobaliya, fìnikobaliya"
+description: "Forme écrite finikobaliya : finikobaliya, fìnikobaliya (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "finikobaliya"
+x-surfaces:
+  - "finikobaliya"
+  - "fìnikobaliya"
+x-dicts: [sante, bamadaba]
+---
+
+## finikobaliya
+
+*sante (bm)*
+
+- aménorrhée
+
+## fìnikobaliya
+
+*bamadaba (bm)*
+
+- (n) aménorrhée
+

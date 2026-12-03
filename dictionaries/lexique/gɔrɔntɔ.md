@@ -1,0 +1,51 @@
+---
+type: Lexeme
+title: "gɔrɔntɔ — gɔrɔntɔ, gɔ̀rɔndɔ, gɔ̀rɔntɔ, kɔ̀rɔntɔ"
+description: "Forme écrite gɔrɔntɔ : gɔrɔntɔ, gɔ̀rɔndɔ, gɔ̀rɔntɔ, kɔ̀rɔntɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "gɔrɔntɔ"
+x-form-loose: "goronto"
+x-surfaces:
+  - "gɔrɔntɔ"
+  - "gɔ̀rɔndɔ"
+  - "gɔ̀rɔntɔ"
+  - "kɔ̀rɔntɔ"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## gɔ̀rɔntɔ
+
+*personal (dyu)*
+
+- ronfler
+
+## gɔ̀rɔntɔ
+
+*youssouf (dyu)*
+
+- ronfler
+
+## gɔ̀rɔntɔ
+
+*coulibaly (dyu)*
+
+- ronfler
+
+## gɔrɔntɔ
+
+*sante (bm)*
+
+- ronfler
+
+## gɔ̀rɔntɔ
+
+*bamadaba (bm)*
+
+- (v vi) ronfler
+  - rugir
+  - gronder
+

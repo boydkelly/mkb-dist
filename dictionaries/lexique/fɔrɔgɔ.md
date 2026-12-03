@@ -1,0 +1,41 @@
+---
+type: Lexeme
+title: "fɔrɔgɔ — fɔrɔgɔ, fɔ̀rɔgɔ"
+description: "Forme écrite fɔrɔgɔ : fɔrɔgɔ, fɔ̀rɔgɔ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "fɔrɔgɔ"
+x-form-loose: "forogo"
+x-surfaces:
+  - "fɔrɔgɔ"
+  - "fɔ̀rɔgɔ"
+x-dicts: [personal, youssouf, coulibaly]
+---
+
+## fɔrɔgɔ
+
+*personal (dyu)*
+
+- couverture
+    - *ex.* lɛtɛrɛ fɔrɔgɔ feerela butiki la. — Les enveloppes se vendent dans la boutique.
+  - poussière
+    - *ex.* fɔɲɔ bɛ fɔrɔgɔ lawili. — Le vent souleve la poussière.
+    - *cf. syn.* buguri
+
+## fɔ̀rɔgɔ
+
+*youssouf (dyu)*
+
+- poussière
+    - *ex.* fɔnyɔ bɛ fɔrɔgɔ lawili — Le vent fait soulever la poussière.
+
+## fɔ̀rɔgɔ
+
+*coulibaly (dyu)*
+
+- poussière
+    - *ex.* fɔnyɔ be fɔrɔgɔ lawili — Le vent fait soulever la poussière
+

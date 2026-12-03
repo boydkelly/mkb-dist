@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "fiyɛnbilabaliya — fyɛ́n bla bali ya, fíyɛnbilabaliya, fíɲɛ bila bali ya, fíɲɛ bla bali ya"
+description: "Forme écrite fiyɛnbilabaliya : fyɛ́n bla bali ya, fíyɛnbilabaliya, fíɲɛ bila bali ya, fíɲɛ bla bali ya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fiyɛnbilabaliya"
+x-form-loose: "fiyenbilabaliya"
+x-surfaces:
+  - "fyɛ́n bla bali ya"
+  - "fíyɛnbilabaliya"
+  - "fíɲɛ bila bali ya"
+  - "fíɲɛ bla bali ya"
+x-dicts: [bamadaba]
+---
+
+## fíyɛnbilabaliya
+
+*bamadaba (bm)*
+
+- (n) blocage pulmonaire
+  - occlusion
+

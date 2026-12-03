@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kwɛrɛ — kwɛrɛ, kwɛ́rɛ"
+description: "Forme écrite kwɛrɛ : kwɛrɛ, kwɛ́rɛ (youssouf ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "kwɛrɛ"
+x-form-loose: "kwere"
+x-surfaces:
+  - "kwɛrɛ"
+  - "kwɛ́rɛ"
+x-dicts: [youssouf]
+---
+
+## kwɛ́rɛ
+
+*youssouf (dyu)*
+
+- grénier
+

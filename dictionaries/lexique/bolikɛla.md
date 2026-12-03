@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bòlikɛla"
+description: "Entrée du lexique (bamadaba) : bòlikɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bolikɛla"
+x-form-loose: "bolikela"
+x-surfaces: ["bòlikɛla"]
+x-dicts: [bamadaba]
+---
+
+## bòlikɛla
+
+*bamadaba (bm)*
+
+- (n) coureur
+

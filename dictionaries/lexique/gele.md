@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gele — gwéle, géle"
+description: "Forme écrite gele : gwéle, géle (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gele"
+x-surfaces:
+  - "gwéle"
+  - "géle"
+x-dicts: [bamadaba]
+---
+
+## géle
+
+*bamadaba (bm)*
+
+- (n) arbre Prosopis africana
+

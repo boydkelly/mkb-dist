@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "camancɛdimi"
+description: "Entrée du lexique (sante) : camancɛdimi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "camancɛdimi"
+x-form-loose: "camancedimi"
+x-surfaces: ["camancɛdimi"]
+x-dicts: [sante]
+---
+
+## camancɛdimi
+
+*sante (bm)*
+
+- douleurs thoraciques
+

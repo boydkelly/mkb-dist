@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yɛ̀rɛbɔ"
+description: "Entrée du lexique (bamadaba) : yɛ̀rɛbɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛbɔ"
+x-form-loose: "yerebo"
+x-surfaces: ["yɛ̀rɛbɔ"]
+x-dicts: [bamadaba]
+---
+
+## yɛ̀rɛbɔ
+
+*bamadaba (bm)*
+
+- (n) auto-suffisance
+

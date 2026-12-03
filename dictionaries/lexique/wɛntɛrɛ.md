@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "wɛ́ntɛrɛ"
+description: "Entrée du lexique (bamadaba) : wɛ́ntɛrɛ, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɛntɛrɛ"
+x-form-loose: "wentere"
+x-surfaces: ["wɛ́ntɛrɛ"]
+x-dicts: [bamadaba]
+---
+
+## wɛ́ntɛrɛ
+
+*bamadaba (bm)*
+
+- (v vt) vendre à bas prix
+  - distribuer
+
+## wɛ́ntɛrɛ
+
+*bamadaba (bm)*
+
+- (n) soldes
+

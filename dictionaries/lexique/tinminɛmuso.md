@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "tinminɛmuso — tinminɛmuso, tìnminɛmuso"
+description: "Forme écrite tinminɛmuso : tinminɛmuso, tìnminɛmuso (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tinminɛmuso"
+x-form-loose: "tinminemuso"
+x-surfaces:
+  - "tinminɛmuso"
+  - "tìnminɛmuso"
+x-dicts: [sante, bamadaba]
+---
+
+## tinminɛmuso
+
+*sante (bm)*
+
+- sage-femme
+
+## tìnminɛmuso
+
+*bamadaba (bm)*
+
+- (n) sage-femme
+    - *cf. syn.* tìnminɛna, mùsojiginna
+

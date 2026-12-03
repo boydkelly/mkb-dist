@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "syɛɲimi — shyɛ̀ ɲimi, syɛ̀ɲimi"
+description: "Forme écrite syɛɲimi : shyɛ̀ ɲimi, syɛ̀ɲimi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "syɛɲimi"
+x-form-loose: "syenyimi"
+x-surfaces:
+  - "shyɛ̀ ɲimi"
+  - "syɛ̀ɲimi"
+x-dicts: [bamadaba]
+---
+
+## syɛ̀ɲimi
+
+*bamadaba (bm)*
+
+- (n) pou de poule
+

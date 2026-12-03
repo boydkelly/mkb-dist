@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "básiman"
+description: "Entrée du lexique (bamadaba) : básiman, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basiman"
+x-surfaces: ["básiman"]
+x-dicts: [bamadaba]
+---
+
+## básiman
+
+*bamadaba (bm)*
+
+- (adj) âpre
+    - *cf. syn.* bási
+

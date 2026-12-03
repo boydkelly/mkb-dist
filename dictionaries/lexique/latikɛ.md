@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "latikɛ — latigɛ, latikɛ"
+description: "Forme écrite latikɛ : latigɛ, latikɛ (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "latikɛ"
+x-form-loose: "latike"
+x-surfaces:
+  - "latigɛ"
+  - "latikɛ"
+x-dicts: [sante]
+---
+
+## latikɛ
+
+*sante (bm)*
+
+- volonté divine
+

@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "kasara — kasara, kàsara"
+description: "Forme écrite kasara : kasara, kàsara (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "kasara"
+x-surfaces:
+  - "kasara"
+  - "kàsara"
+x-dicts: [personal, youssouf, coulibaly]
+---
+
+## kàsara
+
+*personal (dyu)*
+
+- accident
+    - *ex.* mobili kasara tun lo. — C'était un accident de voiture.
+
+## kàsara
+
+*youssouf (dyu)*
+
+- accident
+    - *ex.* mobili kasara tun le — C’était un accident de voiture.
+
+## kàsara
+
+*coulibaly (dyu)*
+
+- accident
+    - *ex.* mobili kasara tun lo — C'était un accident de voiture
+

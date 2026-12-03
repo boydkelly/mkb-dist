@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔraɲɔn — kɔ́ rɔ ɲɔ́n, kɔ́raɲɔ́n"
+description: "Forme écrite kɔraɲɔn : kɔ́ rɔ ɲɔ́n, kɔ́raɲɔ́n (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔraɲɔn"
+x-form-loose: "koranyon"
+x-surfaces:
+  - "kɔ́ rɔ ɲɔ́n"
+  - "kɔ́raɲɔ́n"
+x-dicts: [bamadaba]
+---
+
+## kɔ́raɲɔ́n
+
+*bamadaba (bm)*
+
+- (v vr) se reposer
+

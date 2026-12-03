@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀jalan"
+description: "Entrée du lexique (bamadaba) : kɔ̀jalan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔjalan"
+x-form-loose: "kojalan"
+x-surfaces: ["kɔ̀jalan"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀jalan
+
+*bamadaba (bm)*
+
+- (n) lit asséché
+

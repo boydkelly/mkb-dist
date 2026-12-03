@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "tùrudà"
+description: "Entrée du lexique (bamadaba) : tùrudà, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "turuda"
+x-surfaces: ["tùrudà"]
+x-dicts: [bamadaba]
+---
+
+## tùrudà
+
+*bamadaba (bm)*
+
+- (v vt) prétexter
+

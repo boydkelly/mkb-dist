@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tɛ̀rɛnkunkolo"
+description: "Entrée du lexique (bamadaba) : tɛ̀rɛnkunkolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɛrɛnkunkolo"
+x-form-loose: "terenkunkolo"
+x-surfaces: ["tɛ̀rɛnkunkolo"]
+x-dicts: [bamadaba]
+---
+
+## tɛ̀rɛnkunkolo
+
+*bamadaba (bm)*
+
+- (n) locomotive
+

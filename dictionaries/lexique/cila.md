@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "cíla"
+description: "Entrée du lexique (bamadaba) : cíla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cila"
+x-surfaces: ["cíla"]
+x-dicts: [bamadaba]
+---
+
+## cíla
+
+*bamadaba (bm)*
+
+- (n) celui qui envoie
+  - travailleur agricole
+    - *ex.* w kà  á jíja  kà nà  cíla fò
+    - *ex.* fáite vótre póssible póu véni sálue lé trávailleur
+

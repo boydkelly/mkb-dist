@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀mɔna"
+description: "Entrée du lexique (bamadaba) : kɔ̀mɔna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔmɔna"
+x-form-loose: "komona"
+x-surfaces: ["kɔ̀mɔna"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀mɔna
+
+*bamadaba (bm)*
+
+- (n) affilié à la société initiatique
+

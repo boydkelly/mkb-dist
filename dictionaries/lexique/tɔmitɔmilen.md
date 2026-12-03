@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tɔmitɔmilen"
+description: "Entrée du lexique (personal) : tɔmitɔmilen, 1 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "tɔmitɔmilen"
+x-form-loose: "tomitomilen"
+x-surfaces: ["tɔmitɔmilen"]
+x-dicts: [personal]
+---
+
+## tɔmitɔmilen
+
+*personal (dyu)*
+
+- tacheté
+    - *ex.* misiw ɲa ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen. — Il y a plusieurs couleurs de bovins: les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi.
+

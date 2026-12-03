@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "koorokaara — kòorokaara, kòrokara"
+description: "Forme écrite koorokaara : kòorokaara, kòrokara (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "koorokaara"
+x-surfaces:
+  - "kòorokaara"
+  - "kòrokara"
+x-dicts: [bamadaba]
+---
+
+## kòorokaara
+
+*bamadaba (bm)*
+
+- (n) grosse tortue
+
+## kòorokaara
+
+*bamadaba (bm)*
+
+- (v vr) se traîner
+

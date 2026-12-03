@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "alaɲɔ — ngála ɲɔ, álaɲɔ"
+description: "Forme écrite alaɲɔ : ngála ɲɔ, álaɲɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "alaɲɔ"
+x-form-loose: "alanyo"
+x-surfaces:
+  - "ngála ɲɔ"
+  - "álaɲɔ"
+x-dicts: [bamadaba]
+---
+
+## álaɲɔ
+
+*bamadaba (bm)*
+
+- (n) mil de Dieu
+    - *cf. syn.* álalaɲɔ
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nkankoronin — nkànkoronin, nkàntoronin"
+description: "Forme écrite nkankoronin : nkànkoronin, nkàntoronin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkankoronin"
+x-surfaces:
+  - "nkànkoronin"
+  - "nkàntoronin"
+x-dicts: [bamadaba]
+---
+
+## nkànkoronin
+
+*bamadaba (bm)*
+
+- (n) arbre Strychnos innocua
+

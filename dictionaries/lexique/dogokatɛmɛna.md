@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dògokatɛmɛna"
+description: "Entrée du lexique (bamadaba) : dògokatɛmɛna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dogokatɛmɛna"
+x-form-loose: "dogokatemena"
+x-surfaces: ["dògokatɛmɛna"]
+x-dicts: [bamadaba]
+---
+
+## dògokatɛmɛna
+
+*bamadaba (bm)*
+
+- (n) passager clandestin
+    - *ex.* álizeri yé màliden dògokatɛmɛna 273 lásegin Màli kɔ́nɔ pánkurun fɛ̀... — L'Algérie a rappatrié au Mali par avion 273 clandestins (12/05 p.3)
+

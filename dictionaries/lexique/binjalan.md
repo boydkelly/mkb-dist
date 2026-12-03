@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bínjalan"
+description: "Entrée du lexique (bamadaba) : bínjalan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "binjalan"
+x-surfaces: ["bínjalan"]
+x-dicts: [bamadaba]
+---
+
+## bínjalan
+
+*bamadaba (bm)*
+
+- (adj) jaunâtre
+

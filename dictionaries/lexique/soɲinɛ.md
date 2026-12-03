@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sóɲinɛ"
+description: "Entrée du lexique (bamadaba) : sóɲinɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "soɲinɛ"
+x-form-loose: "sonyine"
+x-surfaces: ["sóɲinɛ"]
+x-dicts: [bamadaba]
+---
+
+## sóɲinɛ
+
+*bamadaba (bm)*
+
+- (n) souris
+

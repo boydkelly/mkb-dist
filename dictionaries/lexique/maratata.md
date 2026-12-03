@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "maratata — máratata, mɛ́rɛtɛtɛ"
+description: "Forme écrite maratata : máratata, mɛ́rɛtɛtɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maratata"
+x-surfaces:
+  - "máratata"
+  - "mɛ́rɛtɛtɛ"
+x-dicts: [bamadaba]
+---
+
+## máratata
+
+*bamadaba (bm)*
+
+- (onomat) sans discontinuer
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nkɛ́ɛrɛnnín"
+description: "Entrée du lexique (bamadaba) : nkɛ́ɛrɛnnín, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkɛɛrɛnnin"
+x-form-loose: "nkeerennin"
+x-surfaces: ["nkɛ́ɛrɛnnín"]
+x-dicts: [bamadaba]
+---
+
+## nkɛ́ɛrɛnnín
+
+*bamadaba (bm)*
+
+- (n) grillon
+

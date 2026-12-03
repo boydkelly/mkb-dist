@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔ́dòn"
+description: "Entrée du lexique (bamadaba) : kɔ́dòn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔdon"
+x-form-loose: "kodon"
+x-surfaces: ["kɔ́dòn"]
+x-dicts: [bamadaba]
+---
+
+## kɔ́dòn
+
+*bamadaba (bm)*
+
+- (v vr) tourner le dos
+    - *cf. syn.* kɔ́di
+  - laisser tomber
+

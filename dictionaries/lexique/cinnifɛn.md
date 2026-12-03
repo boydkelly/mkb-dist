@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "cínnifɛn"
+description: "Entrée du lexique (bamadaba) : cínnifɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cinnifɛn"
+x-form-loose: "cinnifen"
+x-surfaces: ["cínnifɛn"]
+x-dicts: [bamadaba]
+---
+
+## cínnifɛn
+
+*bamadaba (bm)*
+
+- (n) punaise de lit
+  - insecte piqueur
+

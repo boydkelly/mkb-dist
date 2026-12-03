@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "bɛɛrɛbɛɛrɛ — bèrebere, bɛɛrɛbɛɛrɛ, bɛ̀ɛrɛbɛɛrɛ"
+description: "Forme écrite bɛɛrɛbɛɛrɛ : bèrebere, bɛɛrɛbɛɛrɛ, bɛ̀ɛrɛbɛɛrɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɛɛrɛbɛɛrɛ"
+x-form-loose: "beerebeere"
+x-surfaces:
+  - "bèrebere"
+  - "bɛɛrɛbɛɛrɛ"
+  - "bɛ̀ɛrɛbɛɛrɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## bɛɛrɛbɛɛrɛ
+
+*sante (bm)*
+
+- cajoler, amadouer
+
+## bɛ̀ɛrɛbɛɛrɛ
+
+*bamadaba (bm)*
+
+- (v vt) cajoler
+

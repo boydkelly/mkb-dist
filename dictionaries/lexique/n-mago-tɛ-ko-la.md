@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ń-màgo-tɛ́-kó-lá"
+description: "Entrée du lexique (bamadaba) : ń-màgo-tɛ́-kó-lá, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "n-mago-tɛ-ko-la"
+x-form-loose: "n-mago-te-ko-la"
+x-surfaces: ["ń-màgo-tɛ́-kó-lá"]
+x-dicts: [bamadaba]
+---
+
+## ń-màgo-tɛ́-kó-lá
+
+*bamadaba (bm)*
+
+- (n) je-m'en-fichisme
+

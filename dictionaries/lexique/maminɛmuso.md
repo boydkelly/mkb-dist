@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "maminɛmuso — maminɛmuso, màminɛmuso"
+description: "Forme écrite maminɛmuso : maminɛmuso, màminɛmuso (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maminɛmuso"
+x-form-loose: "maminemuso"
+x-surfaces:
+  - "maminɛmuso"
+  - "màminɛmuso"
+x-dicts: [sante, bamadaba]
+---
+
+## maminɛmuso
+
+*sante (bm)*
+
+- fiancée
+
+## màminɛmuso
+
+*bamadaba (bm)*
+
+- (n) fiancée
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "wàyiya"
+description: "Entrée du lexique (bamadaba) : wàyiya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wayiya"
+x-surfaces: ["wàyiya"]
+x-dicts: [bamadaba]
+---
+
+## wàyiya
+
+*bamadaba (bm)*
+
+- (n) métier de boucher
+

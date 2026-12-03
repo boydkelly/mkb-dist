@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tilesekuncɛ — tlè se kun cɛ, tìlesekuncɛ"
+description: "Forme écrite tilesekuncɛ : tlè se kun cɛ, tìlesekuncɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tilesekuncɛ"
+x-form-loose: "tilesekunce"
+x-surfaces:
+  - "tlè se kun cɛ"
+  - "tìlesekuncɛ"
+x-dicts: [bamadaba]
+---
+
+## tìlesekuncɛ
+
+*bamadaba (bm)*
+
+- (n) midi
+

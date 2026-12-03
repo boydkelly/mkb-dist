@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "maranka — máranka, múranga"
+description: "Forme écrite maranka : máranka, múranga (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maranka"
+x-surfaces:
+  - "máranka"
+  - "múranga"
+x-dicts: [bamadaba]
+---
+
+## máranka
+
+*bamadaba (bm)*
+
+- (n) nuage
+    - *ex.* tìle dògora  máranka lá — le soleil est caché dans les nuages
+

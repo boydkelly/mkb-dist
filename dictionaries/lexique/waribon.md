@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wáribon"
+description: "Entrée du lexique (bamadaba) : wáribon, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "waribon"
+x-surfaces: ["wáribon"]
+x-dicts: [bamadaba]
+---
+
+## wáribon
+
+*bamadaba (bm)*
+
+- (n) trésor public
+    - *cf. syn.* wáriso
+

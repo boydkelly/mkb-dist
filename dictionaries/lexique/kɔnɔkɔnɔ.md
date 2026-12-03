@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔnɔkɔnɔ — kɔ̀nɔkɔnɔ, kɔ̀nɔkɔnɔnin"
+description: "Forme écrite kɔnɔkɔnɔ : kɔ̀nɔkɔnɔ, kɔ̀nɔkɔnɔnin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔkɔnɔ"
+x-form-loose: "konokono"
+x-surfaces:
+  - "kɔ̀nɔkɔnɔ"
+  - "kɔ̀nɔkɔnɔnin"
+x-dicts: [bamadaba]
+---
+
+## kɔ̀nɔkɔnɔ
+
+*bamadaba (bm)*
+
+- (n) poisson-chat
+

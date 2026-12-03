@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "nɔgɔnɔgɔbilen — nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, nɔ́gɔnɔgɔbilen"
+description: "Forme écrite nɔgɔnɔgɔbilen : nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, nɔ́gɔnɔgɔbilen (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔgɔnɔgɔbilen"
+x-form-loose: "nogonogobilen"
+x-surfaces:
+  - "nwánaa bilen"
+  - "nwánaa blen"
+  - "nɔ́gɔnɔgɔ blen"
+  - "nɔ́gɔnɔgɔbilen"
+x-dicts: [bamadaba]
+---
+
+## nɔ́gɔnɔgɔbilen
+
+*bamadaba (bm)*
+
+- (n) arbuste Grewia bicolor
+

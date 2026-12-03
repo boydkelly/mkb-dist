@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "kungobon — kungobon, kungoboon, kúngobon"
+description: "Forme écrite kungobon : kungobon, kungoboon, kúngobon (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kungobon"
+x-surfaces:
+  - "kungobon"
+  - "kungoboon"
+  - "kúngobon"
+x-dicts: [sante, bamadaba]
+---
+
+## kungobon
+
+*sante (bm)*
+
+- charbon
+- dermatoses chroniques
+    - *cf. syn.* bon
+
+## kúngobon
+
+*bamadaba (bm)*
+
+- (n) charbon
+    - *cf. syn.* bón
+

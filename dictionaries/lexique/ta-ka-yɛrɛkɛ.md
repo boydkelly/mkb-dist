@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tà-kà-yɛ́rɛkɛ"
+description: "Entrée du lexique (bamadaba) : tà-kà-yɛ́rɛkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ta-ka-yɛrɛkɛ"
+x-form-loose: "ta-ka-yereke"
+x-surfaces: ["tà-kà-yɛ́rɛkɛ"]
+x-dicts: [bamadaba]
+---
+
+## tà-kà-yɛ́rɛkɛ
+
+*bamadaba (bm)*
+
+- (n) sexe
+

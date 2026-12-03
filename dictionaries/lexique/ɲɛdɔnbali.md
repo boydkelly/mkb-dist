@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́dɔnbali"
+description: "Entrée du lexique (bamadaba) : ɲɛ́dɔnbali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛdɔnbali"
+x-form-loose: "nyedonbali"
+x-surfaces: ["ɲɛ́dɔnbali"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́dɔnbali
+
+*bamadaba (bm)*
+
+- (ptcp) mystérieux
+  - ignorant
+

@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "binnibana — binnibana, bìnnibana"
+description: "Forme écrite binnibana : binnibana, bìnnibana (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "binnibana"
+x-surfaces:
+  - "binnibana"
+  - "bìnnibana"
+x-dicts: [sante, bamadaba]
+---
+
+## binnibana
+
+*sante (bm)*
+
+- épilepsie
+- crise convulsive
+
+## bìnnibana
+
+*bamadaba (bm)*
+
+- (n) épilepsie
+    - *cf. syn.* kìrikirimasyɛn
+

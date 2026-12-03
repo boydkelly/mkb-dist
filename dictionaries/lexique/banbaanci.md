@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "banbaanci — banbaanci, bàn baga nci, bànbaanci"
+description: "Forme écrite banbaanci : banbaanci, bàn baga nci, bànbaanci (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "banbaanci"
+x-surfaces:
+  - "banbaanci"
+  - "bàn baga nci"
+  - "bànbaanci"
+x-dicts: [sante, bamadaba]
+---
+
+## banbaanci
+
+*sante (bm)*
+
+- entêté, désobéissant, de mauvaise volonté.
+
+## bànbaanci
+
+*bamadaba (bm)*
+
+- (n) désobéissant
+

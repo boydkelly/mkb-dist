@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "fyeji — fyeji, fyéji"
+description: "Forme écrite fyeji : fyeji, fyéji (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fyeji"
+x-surfaces:
+  - "fyeji"
+  - "fyéji"
+x-dicts: [sante, bamadaba]
+---
+
+## fyeji
+
+*sante (bm)*
+
+- le fiel
+
+## fyéji
+
+*bamadaba (bm)*
+
+- (n) bile
+

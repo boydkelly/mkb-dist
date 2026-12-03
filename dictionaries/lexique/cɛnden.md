@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀nden"
+description: "Entrée du lexique (bamadaba) : cɛ̀nden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛnden"
+x-form-loose: "cenden"
+x-surfaces: ["cɛ̀nden"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀nden
+
+*bamadaba (bm)*
+
+- (n) signe
+

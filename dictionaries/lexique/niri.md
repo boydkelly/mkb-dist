@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nìri"
+description: "Entrée du lexique (bamadaba) : nìri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "niri"
+x-surfaces: ["nìri"]
+x-dicts: [bamadaba]
+---
+
+## nìri
+
+*bamadaba (bm)*
+
+- (v vi) épaissir
+    - *cf. syn.* sìmi, nàto
+

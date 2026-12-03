@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dumaŋere — dùmáŋèré, tùmawule"
+description: "Forme écrite dumaŋere : dùmáŋèré, tùmawule (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dumaŋere"
+x-form-loose: "dumangere"
+x-surfaces:
+  - "dùmáŋèré"
+  - "tùmawule"
+x-dicts: [bamadaba]
+---
+
+## dùmáŋèré
+
+*bamadaba (bm)*
+
+- (n) patate douce
+

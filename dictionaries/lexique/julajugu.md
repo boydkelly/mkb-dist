@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "julajugu — julajugu, jùlajugu"
+description: "Forme écrite julajugu : julajugu, jùlajugu (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "julajugu"
+x-surfaces:
+  - "julajugu"
+  - "jùlajugu"
+x-dicts: [sante, bamadaba]
+---
+
+## julajugu
+
+*sante (bm)*
+
+- enfant malpropre qui fait pipe, caca partout
+- impudique
+
+## jùlajugu
+
+*bamadaba (bm)*
+
+- (adj/n) impudique
+  - enfant malpropre
+

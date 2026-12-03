@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "degere — dégere, dégre"
+description: "Forme écrite degere : dégere, dégre (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "degere"
+x-surfaces:
+  - "dégere"
+  - "dégre"
+x-dicts: [bamadaba]
+---
+
+## dégere
+
+*bamadaba (bm)*
+
+- (n) degré
+

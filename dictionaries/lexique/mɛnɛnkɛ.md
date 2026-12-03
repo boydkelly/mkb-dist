@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mɛ̀nɛnkɛ"
+description: "Entrée du lexique (bamadaba) : mɛ̀nɛnkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɛnɛnkɛ"
+x-form-loose: "menenke"
+x-surfaces: ["mɛ̀nɛnkɛ"]
+x-dicts: [bamadaba]
+---
+
+## mɛ̀nɛnkɛ
+
+*bamadaba (bm)*
+
+- (n) gousse de haricot
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "farama — fàrama, fárama"
+description: "Forme écrite farama : fàrama, fárama (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farama"
+x-surfaces:
+  - "fàrama"
+  - "fárama"
+x-dicts: [bamadaba]
+---
+
+## fàrama
+
+*bamadaba (bm)*
+
+- (adj) de cuirasse
+    - *ex.* tìga fàrama — arachides non décortiquées
+
+## fárama
+
+*bamadaba (bm)*
+
+- (adj) rocailleux
+

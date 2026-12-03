@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "furabɔla — furabɔla, fúrabɔla"
+description: "Forme écrite furabɔla : furabɔla, fúrabɔla (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "furabɔla"
+x-form-loose: "furabola"
+x-surfaces:
+  - "furabɔla"
+  - "fúrabɔla"
+x-dicts: [sante, bamadaba]
+---
+
+## furabɔla
+
+*sante (bm)*
+
+- guérisseur
+
+## fúrabɔla
+
+*bamadaba (bm)*
+
+- (n) guérisseur
+    - *cf. syn.* básibɔla
+

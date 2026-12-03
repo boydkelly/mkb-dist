@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "jɔnkɔmi — jànkamu, jɔ̀ngɔmɔ, jɔ̀nkɔ̀mí"
+description: "Forme écrite jɔnkɔmi : jànkamu, jɔ̀ngɔmɔ, jɔ̀nkɔ̀mí (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔnkɔmi"
+x-form-loose: "jonkomi"
+x-surfaces:
+  - "jànkamu"
+  - "jɔ̀ngɔmɔ"
+  - "jɔ̀nkɔ̀mí"
+x-dicts: [bamadaba]
+---
+
+## jɔ̀nkɔ̀mí
+
+*bamadaba (bm)*
+
+- (n) scorpion noir
+

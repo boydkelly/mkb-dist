@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "farilafen"
+description: "Entrée du lexique (sante) : farilafen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farilafen"
+x-surfaces: ["farilafen"]
+x-dicts: [sante]
+---
+
+## farilafen
+
+*sante (bm)*
+
+- nom discret d’une lésion cutanée
+

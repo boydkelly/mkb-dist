@@ -1,0 +1,38 @@
+---
+type: Lexeme
+title: "yebali — yebali, yébali"
+description: "Forme écrite yebali : yebali, yébali (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "yebali"
+x-surfaces:
+  - "yebali"
+  - "yébali"
+x-dicts: [personal, sante, bamadaba]
+---
+
+## yebali
+
+*personal (dyu)*
+
+- invisible
+    - *cf.* bali, yé
+
+## yebali
+
+*sante (bm)*
+
+- Invisible
+    - *ex.* yebaliya — invisibilité ;
+    - *ex.* n’wan yebaliya — qualité de ce qui est incomparable, inouï
+
+## yébali
+
+*bamadaba (bm)*
+
+- (ptcp) disparu
+    - *ex.* kàrisa tùn bɛ́  mɔ̀gɔ yébali lá — un tel manquait à l'appel
+

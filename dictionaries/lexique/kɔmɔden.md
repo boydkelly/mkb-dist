@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔ̀mɔden"
+description: "Entrée du lexique (bamadaba) : kɔ̀mɔden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔmɔden"
+x-form-loose: "komoden"
+x-surfaces: ["kɔ̀mɔden"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀mɔden
+
+*bamadaba (bm)*
+
+- (n) affilié au société initiatique
+    - *ex.* kɔ̀mɔden bɛ́ dùgukolo syɛ́n ní sɔ̀nin yé
+    - *cf. syn.* kɔ̀mɔna
+

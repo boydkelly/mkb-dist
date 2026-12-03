@@ -1,0 +1,51 @@
+---
+type: Lexeme
+title: "fɔrɔ — fɔrɔ, fɔ́rɔ"
+description: "Forme écrite fɔrɔ : fɔrɔ, fɔ́rɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "fɔrɔ"
+x-form-loose: "foro"
+x-surfaces:
+  - "fɔrɔ"
+  - "fɔ́rɔ"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## fɔ́rɔ
+
+*personal (dyu)*
+
+- pénis
+    - *ex.* Cɛ n'i ma to, o b'i fɔrɔ tige. — Si tu n'arrêtes pas homme, on te coupe le pénis.
+    - *cf. syn.* sɔgɔni
+
+## fɔ́rɔ
+
+*youssouf (dyu)*
+
+- pénis
+
+## fɔ́rɔ
+
+*coulibaly (dyu)*
+
+- pénis
+
+## fɔrɔ
+
+*sante (bm)*
+
+- membre viril, verge
+
+## fɔ́rɔ
+
+*bamadaba (bm)*
+
+- (n) membre viril
+    - *cf. syn.* wúlu
+  - gachette de fusil
+

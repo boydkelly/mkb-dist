@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "jakɔngɔ — jakɔngɔ, jàkɔngɔ"
+description: "Forme écrite jakɔngɔ : jakɔngɔ, jàkɔngɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jakɔngɔ"
+x-form-loose: "jakongo"
+x-surfaces:
+  - "jakɔngɔ"
+  - "jàkɔngɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## jakɔngɔ
+
+*sante (bm)*
+
+- famine causée par sécheresse
+
+## jàkɔngɔ
+
+*bamadaba (bm)*
+
+- (n) famine consécutive à la sécheresse
+

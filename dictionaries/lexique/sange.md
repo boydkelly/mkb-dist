@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "sange"
+description: "Entrée du lexique (sante) : sange, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sange"
+x-surfaces: ["sange"]
+x-dicts: [sante]
+---
+
+## sange
+
+*sante (bm)*
+
+- moustiquaire
+

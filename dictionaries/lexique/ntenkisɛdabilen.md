@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ntenkisɛdabilen — ntèn kìsɛ dá blén, ntènkìsɛdábílen"
+description: "Forme écrite ntenkisɛdabilen : ntèn kìsɛ dá blén, ntènkìsɛdábílen (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntenkisɛdabilen"
+x-form-loose: "ntenkisedabilen"
+x-surfaces:
+  - "ntèn kìsɛ dá blén"
+  - "ntènkìsɛdábílen"
+x-dicts: [bamadaba]
+---
+
+## ntènkìsɛdábílen
+
+*bamadaba (bm)*
+
+- (n) érythrine
+    - *cf. syn.* ntènbilen
+

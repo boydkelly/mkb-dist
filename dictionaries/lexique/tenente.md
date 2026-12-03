@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tenente — ténente, ténenten"
+description: "Forme écrite tenente : ténente, ténenten (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tenente"
+x-surfaces:
+  - "ténente"
+  - "ténenten"
+x-dicts: [bamadaba]
+---
+
+## ténente
+
+*bamadaba (bm)*
+
+- (adv) constamment
+

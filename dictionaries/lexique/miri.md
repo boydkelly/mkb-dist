@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "miri — miri, mìri"
+description: "Forme écrite miri : miri, mìri (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "miri"
+x-surfaces:
+  - "miri"
+  - "mìri"
+x-dicts: [sante, bamadaba]
+---
+
+## miri
+
+*sante (bm)*
+
+- pensée, réflexion ; penser, réfléchir FORME(S)
+- USUELLE(S). : • i bè mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
+
+## mìri
+
+*bamadaba (bm)*
+
+- (n) poisson Microthrissa miri
+  - poisson Micralestes acutidens
+

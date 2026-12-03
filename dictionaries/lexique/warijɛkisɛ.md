@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "wárijɛkisɛ"
+description: "Entrée du lexique (bamadaba) : wárijɛkisɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "warijɛkisɛ"
+x-form-loose: "warijekise"
+x-surfaces: ["wárijɛkisɛ"]
+x-dicts: [bamadaba]
+---
+
+## wárijɛkisɛ
+
+*bamadaba (bm)*
+
+- (n) pièce d'argent
+    - *ex.* 'Né fílɛ kà wárijɛkisɛ bà kélen dí í bálemakɛ mà (gn 20, 16) — voici que je donne mille pièces d'argent à ton frère
+

@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "tiganingɛlɛn — tìga nin gwɛlɛn, tìganingɛlɛn, tìgɛ nin gwɛlɛn, tìgɛ nin gɛlɛn"
+description: "Forme écrite tiganingɛlɛn : tìga nin gwɛlɛn, tìganingɛlɛn, tìgɛ nin gwɛlɛn, tìgɛ nin gɛlɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiganingɛlɛn"
+x-form-loose: "tiganingelen"
+x-surfaces:
+  - "tìga nin gwɛlɛn"
+  - "tìganingɛlɛn"
+  - "tìgɛ nin gwɛlɛn"
+  - "tìgɛ nin gɛlɛn"
+x-dicts: [bamadaba]
+---
+
+## tìganingɛlɛn
+
+*bamadaba (bm)*
+
+- (n) pois de terre
+    - *cf. syn.* tìgagɛlɛn, tìganinkuru
+

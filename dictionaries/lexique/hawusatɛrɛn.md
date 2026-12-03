@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "hawusatɛrɛn — háwusa trɛn, háwusatɛrɛn"
+description: "Forme écrite hawusatɛrɛn : háwusa trɛn, háwusatɛrɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hawusatɛrɛn"
+x-form-loose: "hawusateren"
+x-surfaces:
+  - "háwusa trɛn"
+  - "háwusatɛrɛn"
+x-dicts: [bamadaba]
+---
+
+## háwusatɛrɛn
+
+*bamadaba (bm)*
+
+- (n) à pied
+

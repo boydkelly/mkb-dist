@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "kùnbɔ"
+description: "Entrée du lexique (bamadaba) : kùnbɔ, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunbɔ"
+x-form-loose: "kunbo"
+x-surfaces: ["kùnbɔ"]
+x-dicts: [bamadaba]
+---
+
+## kùnbɔ
+
+*bamadaba (bm)*
+
+- (n) apparition
+  - commencement
+
+## kùnbɔ
+
+*bamadaba (bm)*
+
+- (v) apparaître
+  - dévier
+    - *ex.* à kùnbɔ ń kàn — ne t'adresse pas à moi (ça ne me regarde pas)
+

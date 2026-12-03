@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "kánntanya"
+description: "Entrée du lexique (bamadaba) : kánntanya, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kanntanya"
+x-surfaces: ["kánntanya"]
+x-dicts: [bamadaba]
+---
+
+## kánntanya
+
+*bamadaba (bm)*
+
+- (n) infidélité
+    - *ex.* kánntanyako — une infidélité
+
+## kánntanya
+
+*bamadaba (bm)*
+
+- (v vi) être infidèle à sa parole
+  - perdre la voix
+

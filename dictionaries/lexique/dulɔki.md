@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "dulɔki — dlòki, dlɔ̀ki, dùloki, dùlɔki, dɔ̀lɔki"
+description: "Forme écrite dulɔki : dlòki, dlɔ̀ki, dùloki, dùlɔki, dɔ̀lɔki (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dulɔki"
+x-form-loose: "duloki"
+x-surfaces:
+  - "dlòki"
+  - "dlɔ̀ki"
+  - "dùloki"
+  - "dùlɔki"
+  - "dɔ̀lɔki"
+x-dicts: [bamadaba]
+---
+
+## dùlɔki
+
+*bamadaba (bm)*
+
+- (n) chemise
+

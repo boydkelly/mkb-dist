@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kɛ̀lɛbolo"
+description: "Entrée du lexique (bamadaba) : kɛ̀lɛbolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛlɛbolo"
+x-form-loose: "kelebolo"
+x-surfaces: ["kɛ̀lɛbolo"]
+x-dicts: [bamadaba]
+x-attestations:
+  - {source: verses, anchor: "v-ce0ceff0", file: "sources/verses/verses-22.md", line: 400, dyu: "U ka kɛlɛbolo bɛɛ . . . lajɛnnin tun lo. U k’u be taga sotigi n’a ka kɛlɛbolo kama.—Yir. 19:19.", fr: "Leurs armées [se sont rassemblées] pour faire la guerre à celui qui est assis sur le cheval et à son armée (Rév. 19:19)."}
+---
+
+## kɛ̀lɛbolo
+
+*bamadaba (bm)*
+
+- (n) colonne de militaires
+
+## Attestations
+
+### 📜 Versets
+
+- U ka kɛlɛbolo bɛɛ . . . lajɛnnin tun lo. U k’u be taga sotigi n’a ka kɛlɛbolo kama.—Yir. 19:19.
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tɛ̀ɛ"
+description: "Entrée du lexique (bamadaba) : tɛ̀ɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɛɛ"
+x-form-loose: "tee"
+x-surfaces: ["tɛ̀ɛ"]
+x-dicts: [bamadaba]
+---
+
+## tɛ̀ɛ
+
+*bamadaba (bm)*
+
+- (n) poteau à fourche triple
+

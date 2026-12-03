@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "fiyɛnmayɔrɔ — fyɛ̀n ma yɔrɔ, fìyɛnmayɔrɔ, fìɲɛ ma yɔrɔ"
+description: "Forme écrite fiyɛnmayɔrɔ : fyɛ̀n ma yɔrɔ, fìyɛnmayɔrɔ, fìɲɛ ma yɔrɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fiyɛnmayɔrɔ"
+x-form-loose: "fiyenmayoro"
+x-surfaces:
+  - "fyɛ̀n ma yɔrɔ"
+  - "fìyɛnmayɔrɔ"
+  - "fìɲɛ ma yɔrɔ"
+x-dicts: [bamadaba]
+---
+
+## fìyɛnmayɔrɔ
+
+*bamadaba (bm)*
+
+- (n) endroit défectueux
+

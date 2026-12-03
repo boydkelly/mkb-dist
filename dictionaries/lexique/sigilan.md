@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "sigilan — sigilan, sìgilan"
+description: "Forme écrite sigilan : sigilan, sìgilan (personal, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "sigilan"
+x-surfaces:
+  - "sigilan"
+  - "sìgilan"
+x-dicts: [personal, bamadaba]
+---
+
+## sigilan
+
+*personal (dyu)*
+
+- (n.) chaise
+    - *ex.* Madu siginin bɛ sigilan kan. — Madou est assis sur la chaise.
+    - *cf.* sìgi
+
+## sìgilan
+
+*bamadaba (bm)*
+
+- (n) siège
+  - derrière
+

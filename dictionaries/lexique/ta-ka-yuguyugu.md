@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "tà-kà-yúguyugu"
+description: "Entrée du lexique (bamadaba) : tà-kà-yúguyugu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ta-ka-yuguyugu"
+x-surfaces: ["tà-kà-yúguyugu"]
+x-dicts: [bamadaba]
+---
+
+## tà-kà-yúguyugu
+
+*bamadaba (bm)*
+
+- (n) friperie
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "múgɛde"
+description: "Entrée du lexique (bamadaba) : múgɛde, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mugɛde"
+x-form-loose: "mugede"
+x-surfaces: ["múgɛde"]
+x-dicts: [bamadaba]
+---
+
+## múgɛde
+
+*bamadaba (bm)*
+
+- (intj) ma foi
+

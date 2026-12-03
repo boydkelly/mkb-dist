@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "kùnnabiri"
+description: "Entrée du lexique (bamadaba) : kùnnabiri, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnabiri"
+x-surfaces: ["kùnnabiri"]
+x-dicts: [bamadaba]
+---
+
+## kùnnabiri
+
+*bamadaba (bm)*
+
+- (n) voile de tête
+    - *cf. syn.* kùnnabirilan, kùnnabirifini
+
+## kùnnabiri
+
+*bamadaba (bm)*
+
+- (v vt) voiler la tête
+

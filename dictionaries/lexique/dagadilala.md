@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dagadilala — dàga dla la, dàgadilala"
+description: "Forme écrite dagadilala : dàga dla la, dàgadilala (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dagadilala"
+x-surfaces:
+  - "dàga dla la"
+  - "dàgadilala"
+x-dicts: [bamadaba]
+---
+
+## dàgadilala
+
+*bamadaba (bm)*
+
+- (n) forgeronne
+    - *cf. syn.* dàadala
+

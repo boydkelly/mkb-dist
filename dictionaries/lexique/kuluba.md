@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùluba"
+description: "Entrée du lexique (bamadaba) : kùluba, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kuluba"
+x-surfaces: ["kùluba"]
+x-dicts: [bamadaba]
+---
+
+## kùluba
+
+*bamadaba (bm)*
+
+- (n) grande colline
+  - palais de la Présidence
+

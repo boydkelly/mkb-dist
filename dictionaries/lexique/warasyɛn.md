@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wárasyɛn"
+description: "Entrée du lexique (bamadaba) : wárasyɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "warasyɛn"
+x-form-loose: "warasyen"
+x-surfaces: ["wárasyɛn"]
+x-dicts: [bamadaba]
+---
+
+## wárasyɛn
+
+*bamadaba (bm)*
+
+- (n) aigle brun
+

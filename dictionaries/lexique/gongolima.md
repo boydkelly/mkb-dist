@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gongolima — gòngolima, kònkolima"
+description: "Forme écrite gongolima : gòngolima, kònkolima (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gongolima"
+x-surfaces:
+  - "gòngolima"
+  - "kònkolima"
+x-dicts: [bamadaba]
+---
+
+## gòngolima
+
+*bamadaba (bm)*
+
+- (v vt) surélever
+

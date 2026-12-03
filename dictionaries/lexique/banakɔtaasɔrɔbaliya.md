@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "banakɔtaasɔrɔbaliya — banakɔtaasɔrɔbaliya, bánakɔtaasɔrɔbaliya"
+description: "Forme écrite banakɔtaasɔrɔbaliya : banakɔtaasɔrɔbaliya, bánakɔtaasɔrɔbaliya (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "banakɔtaasɔrɔbaliya"
+x-form-loose: "banakotaasorobaliya"
+x-surfaces:
+  - "banakɔtaasɔrɔbaliya"
+  - "bánakɔtaasɔrɔbaliya"
+x-dicts: [sante, bamadaba]
+---
+
+## banakɔtaasɔrɔbaliya
+
+*sante (bm)*
+
+- Constipation, impossibilité ou difficulté d’avoir des selles
+
+## bánakɔtaasɔrɔbaliya
+
+*bamadaba (bm)*
+
+- (n) occlusion intestinale
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "tíntin"
+description: "Entrée du lexique (bamadaba) : tíntin, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tintin"
+x-surfaces: ["tíntin"]
+x-dicts: [bamadaba]
+---
+
+## tíntin
+
+*bamadaba (bm)*
+
+- (n) terre-plein
+
+## tíntin
+
+*bamadaba (bm)*
+
+- (v vt) appuyer fortement
+    - *ex.* k'í tíntin  bɔ̀ kàn  kà kúrun súma — s'appuyer sur la perche de bambou pour faire avancer la pirogue
+  - forcer
+    - *ex.* à yé ń tíntin — il m'a forcé
+

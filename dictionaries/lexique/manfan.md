@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "mànfan"
+description: "Entrée du lexique (bamadaba) : mànfan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "manfan"
+x-surfaces: ["mànfan"]
+x-dicts: [bamadaba]
+---
+
+## mànfan
+
+*bamadaba (bm)*
+
+- (n) sorte
+    - *ex.* à tɛ́ sɔ̀n kà sɛ̀gɛbaatɔ mànfan sí dɛ̀mɛ / à tɛ́ sɔ̀n báara mànfan sí mà
+    - *cf. syn.* súgu...
+

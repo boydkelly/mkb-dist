@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tápɛrɛn"
+description: "Entrée du lexique (bamadaba) : tápɛrɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tapɛrɛn"
+x-form-loose: "taperen"
+x-surfaces: ["tápɛrɛn"]
+x-dicts: [bamadaba]
+---
+
+## tápɛrɛn
+
+*bamadaba (bm)*
+
+- (n) étincelle
+  - crépitement
+

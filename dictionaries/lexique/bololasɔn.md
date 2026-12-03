@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bólolasɔ̀n"
+description: "Entrée du lexique (bamadaba) : bólolasɔ̀n, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bololasɔn"
+x-form-loose: "bololason"
+x-surfaces: ["bólolasɔ̀n"]
+x-dicts: [bamadaba]
+---
+
+## bólolasɔ̀n
+
+*bamadaba (bm)*
+
+- (v vt) rogner la part de
+    - *ex.* ù yé  kàramɔgɔ sɛ̀bɛsɔn  kà kàlanden bólolasɔn — ils ont fait beaucoup de cadeaux au maître et peu aux élèves
+

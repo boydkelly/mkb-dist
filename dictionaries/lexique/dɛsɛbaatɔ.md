@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "dɛsɛbaatɔ — dɛ́sɛ baga tɔ, dɛ́sɛbaatɔ"
+description: "Forme écrite dɛsɛbaatɔ : dɛ́sɛ baga tɔ, dɛ́sɛbaatɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɛsɛbaatɔ"
+x-form-loose: "desebaato"
+x-surfaces:
+  - "dɛ́sɛ baga tɔ"
+  - "dɛ́sɛbaatɔ"
+x-dicts: [bamadaba]
+---
+
+## dɛ́sɛbaatɔ
+
+*bamadaba (bm)*
+
+- (adj/n) indigent
+    - *cf. syn.* fàantan, bólontan
+  - infirme
+  - incapable
+

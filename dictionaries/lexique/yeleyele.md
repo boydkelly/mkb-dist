@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "yéleyele"
+description: "Entrée du lexique (bamadaba) : yéleyele, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yeleyele"
+x-surfaces: ["yéleyele"]
+x-dicts: [bamadaba]
+---
+
+## yéleyele
+
+*bamadaba (bm)*
+
+- (v) briller
+
+## yéleyele
+
+*bamadaba (bm)*
+
+- (adv) limpide
+

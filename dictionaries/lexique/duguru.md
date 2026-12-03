@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "duguru — dúguru, dúguu"
+description: "Forme écrite duguru : dúguru, dúguu (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "duguru"
+x-surfaces:
+  - "dúguru"
+  - "dúguu"
+x-dicts: [bamadaba]
+---
+
+## dúguru
+
+*bamadaba (bm)*
+
+- (n) enflure démesurée
+
+## dúguru
+
+*bamadaba (bm)*
+
+- (onomat) très enflé
+    - *ex.* à fúnuna kà kɛ́ dúguru — il a enflé démesurément
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tintintin — tíntintin, títiti"
+description: "Forme écrite tintintin : tíntintin, títiti (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tintintin"
+x-surfaces:
+  - "tíntintin"
+  - "títiti"
+x-dicts: [bamadaba]
+---
+
+## tíntintin
+
+*bamadaba (bm)*
+
+- (adv) sans bouger sans bruit
+

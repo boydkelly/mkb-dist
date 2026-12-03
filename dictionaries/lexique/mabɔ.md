@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màbɔ"
+description: "Entrée du lexique (bamadaba) : màbɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mabɔ"
+x-form-loose: "mabo"
+x-surfaces: ["màbɔ"]
+x-dicts: [bamadaba]
+---
+
+## màbɔ
+
+*bamadaba (bm)*
+
+- (v vt) mettre à l'écart
+    - *ex.* í màbɔ  tásuma ná ! — éloigne-toi du feu !
+

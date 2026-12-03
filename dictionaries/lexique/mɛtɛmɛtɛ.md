@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mɛ́tɛmɛtɛ"
+description: "Entrée du lexique (bamadaba) : mɛ́tɛmɛtɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɛtɛmɛtɛ"
+x-form-loose: "metemete"
+x-surfaces: ["mɛ́tɛmɛtɛ"]
+x-dicts: [bamadaba]
+---
+
+## mɛ́tɛmɛtɛ
+
+*bamadaba (bm)*
+
+- (onomat) flot continu
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "péreperelatìgɛ"
+description: "Entrée du lexique (bamadaba) : péreperelatìgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "pereperelatigɛ"
+x-form-loose: "pereperelatige"
+x-surfaces: ["péreperelatìgɛ"]
+x-dicts: [bamadaba]
+---
+
+## péreperelatìgɛ
+
+*bamadaba (bm)*
+
+- (v vt) bien préciser
+

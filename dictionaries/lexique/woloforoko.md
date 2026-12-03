@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wòloforoko"
+description: "Entrée du lexique (bamadaba) : wòloforoko, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "woloforoko"
+x-surfaces: ["wòloforoko"]
+x-dicts: [bamadaba]
+---
+
+## wòloforoko
+
+*bamadaba (bm)*
+
+- (n) outre en peau
+    - *ex.* Ábrahamu yé wóloforoko fálen jí lá (gn 21, 14) — Abraham prit une outre remplie d'eau
+

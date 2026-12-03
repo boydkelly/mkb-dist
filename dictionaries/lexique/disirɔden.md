@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dísirɔden"
+description: "Entrée du lexique (bamadaba) : dísirɔden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "disirɔden"
+x-form-loose: "disiroden"
+x-surfaces: ["dísirɔden"]
+x-dicts: [bamadaba]
+---
+
+## dísirɔden
+
+*bamadaba (bm)*
+
+- (n) dernier de portée
+

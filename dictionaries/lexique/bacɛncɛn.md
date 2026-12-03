@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bácɛncɛn"
+description: "Entrée du lexique (bamadaba) : bácɛncɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bacɛncɛn"
+x-form-loose: "bacencen"
+x-surfaces: ["bácɛncɛn"]
+x-dicts: [bamadaba]
+---
+
+## bácɛncɛn
+
+*bamadaba (bm)*
+
+- (n) sable de rivière
+

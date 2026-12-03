@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ɲaci — ɲàci, ɲɛ̀ ci"
+description: "Forme écrite ɲaci : ɲàci, ɲɛ̀ ci (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲaci"
+x-form-loose: "nyaci"
+x-surfaces:
+  - "ɲàci"
+  - "ɲɛ̀ ci"
+x-dicts: [bamadaba]
+---
+
+## ɲàci
+
+*bamadaba (bm)*
+
+- (n) emploi
+    - *ex.* í ɲàci yé  jùmɛn yé ? — que sais-tu faire ? quel travail sais-tu faire ?
+

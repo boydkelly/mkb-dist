@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "síramugu"
+description: "Entrée du lexique (bamadaba) : síramugu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "siramugu"
+x-surfaces: ["síramugu"]
+x-dicts: [bamadaba]
+---
+
+## síramugu
+
+*bamadaba (bm)*
+
+- (n) tabac en poudre
+

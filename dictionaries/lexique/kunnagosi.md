@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kunnagosi — kùn na gɔ̀si, kùnnagòsi"
+description: "Forme écrite kunnagosi : kùn na gɔ̀si, kùnnagòsi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnagosi"
+x-surfaces:
+  - "kùn na gɔ̀si"
+  - "kùnnagòsi"
+x-dicts: [bamadaba]
+---
+
+## kùnnagòsi
+
+*bamadaba (bm)*
+
+- (v vt) faire la morale
+

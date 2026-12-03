@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "tùbabufin"
+description: "Entrée du lexique (bamadaba) : tùbabufin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tubabufin"
+x-surfaces: ["tùbabufin"]
+x-dicts: [bamadaba]
+---
+
+## tùbabufin
+
+*bamadaba (bm)*
+
+- (n) noir européanisé
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bilakojugu — bilakojugu, blà ko jugu, bìlakojugu"
+description: "Forme écrite bilakojugu : bilakojugu, blà ko jugu, bìlakojugu (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilakojugu"
+x-surfaces:
+  - "bilakojugu"
+  - "blà ko jugu"
+  - "bìlakojugu"
+x-dicts: [sante, bamadaba]
+---
+
+## bilakojugu
+
+*sante (bm)*
+
+- vaurien
+
+## bìlakojugu
+
+*bamadaba (bm)*
+
+- (adj/n) vaurien
+

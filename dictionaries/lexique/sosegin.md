@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sósègin"
+description: "Entrée du lexique (bamadaba) : sósègin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sosegin"
+x-surfaces: ["sósègin"]
+x-dicts: [bamadaba]
+---
+
+## sósègin
+
+*bamadaba (bm)*
+
+- (v vi) mourir
+    - *cf. syn.* sà, bán, fáatu
+

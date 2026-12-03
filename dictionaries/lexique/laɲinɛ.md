@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "láɲìnɛ"
+description: "Entrée du lexique (bamadaba) : láɲìnɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "laɲinɛ"
+x-form-loose: "lanyine"
+x-surfaces: ["láɲìnɛ"]
+x-dicts: [bamadaba]
+---
+
+## láɲìnɛ
+
+*bamadaba (bm)*
+
+- (v vt) faire oublier
+    - *ex.* màa láɲinɛ  fɛ́n kɔ́
+

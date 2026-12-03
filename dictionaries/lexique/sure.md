@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "súre"
+description: "Entrée du lexique (bamadaba) : súre, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sure"
+x-surfaces: ["súre"]
+x-dicts: [bamadaba]
+---
+
+## súre
+
+*bamadaba (bm)*
+
+- (adj/n) sans propriétaire
+  - étranger sans hôte
+    - *ex.* dúnan dàntigɛbali yé súre yé — un étranger qui n'a pas donné la raison de son passage est toujours un étranger
+  - insolite
+

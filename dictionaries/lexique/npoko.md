@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "npoko — nfúku, npóko"
+description: "Forme écrite npoko : nfúku, npóko (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "npoko"
+x-surfaces:
+  - "nfúku"
+  - "npóko"
+x-dicts: [bamadaba]
+---
+
+## npóko
+
+*bamadaba (bm)*
+
+- (n) taon noir
+

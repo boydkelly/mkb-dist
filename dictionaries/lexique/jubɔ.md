@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "jùbɔ"
+description: "Entrée du lexique (bamadaba) : jùbɔ, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jubɔ"
+x-form-loose: "jubo"
+x-surfaces: ["jùbɔ"]
+x-dicts: [bamadaba]
+---
+
+## jùbɔ
+
+*bamadaba (bm)*
+
+- (v vt) commencer
+
+## jùbɔ
+
+*bamadaba (bm)*
+
+- (n) commencement
+    - *ex.* jùbɔ mán gɛ̀lɛn, à sínsinni ń'á lában dè ká gɛ̀lɛn — commencer n'est pas difficile, persévérer et finir, c'est cela le difficile
+    - *cf. syn.* dábɔ, dáminɛ
+

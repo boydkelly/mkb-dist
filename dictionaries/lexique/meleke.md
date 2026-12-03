@@ -1,0 +1,44 @@
+---
+type: Lexeme
+title: "meleke — meleke, méleke"
+description: "Forme écrite meleke : meleke, méleke (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "meleke"
+x-surfaces:
+  - "meleke"
+  - "méleke"
+x-dicts: [personal, youssouf, coulibaly, bamadaba]
+---
+
+## méleke
+
+*personal (dyu)*
+
+- enrouler
+
+## méleke
+
+*youssouf (dyu)*
+
+- enrouler
+
+## méleke
+
+*coulibaly (dyu)*
+
+- enrouler
+
+## méleke
+
+*bamadaba (bm)*
+
+- (v) entourer
+    - *ex.* fìni méleke  bólo lá — bander le bras(enrouler la bande autour du bras)
+    - *ex.* bólo méleke  fìni ná
+  - faire un détour
+    - *ex.* í tílen  síra mà, kàna táa méleke  síra wɛ́rɛ fɛ̀ — prends directement cette route, ne fais pas de détour par un autre chemin
+

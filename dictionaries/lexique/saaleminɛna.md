@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "saaleminɛna — sáaleminɛna, ságale minɛ na"
+description: "Forme écrite saaleminɛna : sáaleminɛna, ságale minɛ na (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "saaleminɛna"
+x-form-loose: "saaleminena"
+x-surfaces:
+  - "sáaleminɛna"
+  - "ságale minɛ na"
+x-dicts: [bamadaba]
+---
+
+## sáaleminɛna
+
+*bamadaba (bm)*
+
+- (n) percepteur de droits
+

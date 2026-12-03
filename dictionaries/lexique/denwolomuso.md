@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dénwolomuso"
+description: "Entrée du lexique (bamadaba) : dénwolomuso, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "denwolomuso"
+x-surfaces: ["dénwolomuso"]
+x-dicts: [bamadaba]
+---
+
+## dénwolomuso
+
+*bamadaba (bm)*
+
+- (n) mère de famille nombreuse
+    - *ex.* fílɛlikɛla kó : "dénwolomuso tɛ́  à yé ; í kàn'á fúru !" — le devin dit : "ce ne sera pas une femme féconde ; ne la marie pas !"
+

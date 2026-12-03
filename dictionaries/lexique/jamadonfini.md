@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "jàmadonfini"
+description: "Entrée du lexique (bamadaba) : jàmadonfini, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jamadonfini"
+x-surfaces: ["jàmadonfini"]
+x-dicts: [bamadaba]
+---
+
+## jàmadonfini
+
+*bamadaba (bm)*
+
+- (n) habit de fête
+

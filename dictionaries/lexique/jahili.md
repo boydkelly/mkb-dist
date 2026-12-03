@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "jahili — jahili, jáhili"
+description: "Forme écrite jahili : jahili, jáhili (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jahili"
+x-surfaces:
+  - "jahili"
+  - "jáhili"
+x-dicts: [sante, bamadaba]
+---
+
+## jahili
+
+*sante (bm)*
+
+- voyou
+
+## jáhili
+
+*bamadaba (bm)*
+
+- (n) voyou
+

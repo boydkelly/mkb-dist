@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sokoniwolocɛbana"
+description: "Entrée du lexique (sante) : sokoniwolocɛbana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sokoniwolocɛbana"
+x-form-loose: "sokoniwolocebana"
+x-surfaces: ["sokoniwolocɛbana"]
+x-dicts: [sante]
+---
+
+## sokoniwolocɛbana
+
+*sante (bm)*
+
+- douleur de la paroi abdominale
+    - *cf. syn.* wolokoròda, nyòmòkòròbiri, belebelekònòdimi
+

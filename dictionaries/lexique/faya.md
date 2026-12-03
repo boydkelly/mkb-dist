@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fàya"
+description: "Entrée du lexique (bamadaba) : fàya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "faya"
+x-surfaces: ["fàya"]
+x-dicts: [bamadaba]
+---
+
+## fàya
+
+*bamadaba (bm)*
+
+- (n) paternité
+    - *ex.* fàya bɛ́  é ní mɔ̀gɔ wɛ́rɛ fà cɛ́
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "nɔgɔnkunbɛn — null, nɔgɔnkunbɛn"
+description: "Forme écrite nɔgɔnkunbɛn : null, nɔgɔnkunbɛn (youssouf ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "nɔgɔnkunbɛn"
+x-form-loose: "nogonkunben"
+x-surfaces:
+  - "null"
+  - "nɔgɔnkunbɛn"
+x-dicts: [youssouf]
+---
+
+## nɔgɔnkunbɛn
+
+*youssouf (dyu)*
+
+- rencontre
+

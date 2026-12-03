@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "taninɔ — tànínɔ̀, tànɔ"
+description: "Forme écrite taninɔ : tànínɔ̀, tànɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "taninɔ"
+x-form-loose: "tanino"
+x-surfaces:
+  - "tànínɔ̀"
+  - "tànɔ"
+x-dicts: [bamadaba]
+---
+
+## tànínɔ̀
+
+*bamadaba (bm)*
+
+- (adv) exactement ainsi
+

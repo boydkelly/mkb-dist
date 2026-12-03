@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "kɔnɔganbaatɔ — kɔ́nɔ gan baga tɔ, kɔ́nɔ gwan baa tɔ, kɔ́nɔ gwan baga tɔ, kɔ́nɔganbaatɔ"
+description: "Forme écrite kɔnɔganbaatɔ : kɔ́nɔ gan baga tɔ, kɔ́nɔ gwan baa tɔ, kɔ́nɔ gwan baga tɔ, kɔ́nɔganbaatɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔganbaatɔ"
+x-form-loose: "konoganbaato"
+x-surfaces:
+  - "kɔ́nɔ gan baga tɔ"
+  - "kɔ́nɔ gwan baa tɔ"
+  - "kɔ́nɔ gwan baga tɔ"
+  - "kɔ́nɔganbaatɔ"
+x-dicts: [bamadaba]
+---
+
+## kɔ́nɔganbaatɔ
+
+*bamadaba (bm)*
+
+- (adj) accablé de soucis
+

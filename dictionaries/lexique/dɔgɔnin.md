@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "dɔgɔnin — dwá nin, dɔ́gɔnin, jwá nin"
+description: "Forme écrite dɔgɔnin : dwá nin, dɔ́gɔnin, jwá nin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔgɔnin"
+x-form-loose: "dogonin"
+x-surfaces:
+  - "dwá nin"
+  - "dɔ́gɔnin"
+  - "jwá nin"
+x-dicts: [bamadaba]
+---
+
+## dɔ́gɔnin
+
+*bamadaba (bm)*
+
+- (n) cadette
+

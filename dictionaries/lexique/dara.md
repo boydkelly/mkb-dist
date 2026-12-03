@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "dara — drà, dàra"
+description: "Forme écrite dara : drà, dàra (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dara"
+x-surfaces:
+  - "drà"
+  - "dàra"
+x-dicts: [bamadaba]
+---
+
+## dàra
+
+*bamadaba (bm)*
+
+- (n) crasse
+    - *ex.* dàra b'á lá — c'est risqué
+    - *ex.* à yé  dàra kɛ́ ń ná — il m'a joué un sale tour
+

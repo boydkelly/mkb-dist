@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bɛlɛkili — bɛlɛkili, bɛ̀lɛkili"
+description: "Forme écrite bɛlɛkili : bɛlɛkili, bɛ̀lɛkili (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɛlɛkili"
+x-form-loose: "belekili"
+x-surfaces:
+  - "bɛlɛkili"
+  - "bɛ̀lɛkili"
+x-dicts: [sante, bamadaba]
+---
+
+## bɛlɛkili
+
+*sante (bm)*
+
+- testicules
+
+## bɛ̀lɛkili
+
+*bamadaba (bm)*
+
+- (n) testicules
+

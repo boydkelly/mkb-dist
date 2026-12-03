@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tɔ́nfa"
+description: "Entrée du lexique (bamadaba) : tɔ́nfa, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɔnfa"
+x-form-loose: "tonfa"
+x-surfaces: ["tɔ́nfa"]
+x-dicts: [bamadaba]
+---
+
+## tɔ́nfa
+
+*bamadaba (bm)*
+
+- (n) président d'honneur
+

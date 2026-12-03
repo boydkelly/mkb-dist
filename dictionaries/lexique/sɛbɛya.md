@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sɛ̀bɛya"
+description: "Entrée du lexique (bamadaba) : sɛ̀bɛya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛbɛya"
+x-form-loose: "sebeya"
+x-surfaces: ["sɛ̀bɛya"]
+x-dicts: [bamadaba]
+---
+
+## sɛ̀bɛya
+
+*bamadaba (bm)*
+
+- (n) le sérieux
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tɛ́gɛlamisɛn"
+description: "Entrée du lexique (bamadaba) : tɛ́gɛlamisɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɛgɛlamisɛn"
+x-form-loose: "tegelamisen"
+x-surfaces: ["tɛ́gɛlamisɛn"]
+x-dicts: [bamadaba]
+---
+
+## tɛ́gɛlamisɛn
+
+*bamadaba (bm)*
+
+- (adj/n) voleur
+

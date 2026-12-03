@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "cíbaranin"
+description: "Entrée du lexique (bamadaba) : cíbaranin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cibaranin"
+x-surfaces: ["cíbaranin"]
+x-dicts: [bamadaba]
+---
+
+## cíbaranin
+
+*bamadaba (bm)*
+
+- (n) tam-tam
+

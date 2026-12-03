@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "lájàmu"
+description: "Entrée du lexique (bamadaba) : lájàmu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lajamu"
+x-surfaces: ["lájàmu"]
+x-dicts: [bamadaba]
+---
+
+## lájàmu
+
+*bamadaba (bm)*
+
+- (v vt) complimenter
+  - interpeller par le nom de famille
+

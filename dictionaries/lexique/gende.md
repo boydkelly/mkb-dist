@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gende — gènde, gène"
+description: "Forme écrite gende : gènde, gène (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gende"
+x-surfaces:
+  - "gènde"
+  - "gène"
+x-dicts: [bamadaba]
+---
+
+## gènde
+
+*bamadaba (bm)*
+
+- (n) aire de battage
+  - lieu d'exécution capitale
+

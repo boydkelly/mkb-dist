@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "tɛgɛla — tɛ́gɛla, tɛ́gɛrɔ"
+description: "Forme écrite tɛgɛla : tɛ́gɛla, tɛ́gɛrɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɛgɛla"
+x-form-loose: "tegela"
+x-surfaces:
+  - "tɛ́gɛla"
+  - "tɛ́gɛrɔ"
+x-dicts: [bamadaba]
+---
+
+## tɛ́gɛla
+
+*bamadaba (bm)*
+
+- (n) main
+    - *ex.* à tɛ́gɛla ká dí — il est adroit
+    - *ex.* à tɛ́gɛla ká mìsɛn — c'est un touche-à-tout
+

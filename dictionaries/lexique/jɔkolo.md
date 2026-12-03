@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "jɔ̀kolo"
+description: "Entrée du lexique (bamadaba) : jɔ̀kolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔkolo"
+x-form-loose: "jokolo"
+x-surfaces: ["jɔ̀kolo"]
+x-dicts: [bamadaba]
+---
+
+## jɔ̀kolo
+
+*bamadaba (bm)*
+
+- (n) colonne vertébrale
+

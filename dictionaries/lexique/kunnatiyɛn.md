@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "kunnatiyɛn — kùn na cɛn, kùn na tiɲɛ, kùnnatiyɛn, kùnnatiɲɛ"
+description: "Forme écrite kunnatiyɛn : kùn na cɛn, kùn na tiɲɛ, kùnnatiyɛn, kùnnatiɲɛ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnatiyɛn"
+x-form-loose: "kunnatiyen"
+x-surfaces:
+  - "kùn na cɛn"
+  - "kùn na tiɲɛ"
+  - "kùnnatiyɛn"
+  - "kùnnatiɲɛ"
+x-dicts: [bamadaba]
+---
+
+## kùnnatiyɛn
+
+*bamadaba (bm)*
+
+- (n) déshonneur
+
+## kùnnatiyɛn
+
+*bamadaba (bm)*
+
+- (v vt) détourner
+  - séduire
+

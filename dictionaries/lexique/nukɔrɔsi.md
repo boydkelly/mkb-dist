@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "nukɔrɔsi — núkɔrɔsi, nún kɔrɔ si, nún kɔrɔ sii"
+description: "Forme écrite nukɔrɔsi : núkɔrɔsi, nún kɔrɔ si, nún kɔrɔ sii (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nukɔrɔsi"
+x-form-loose: "nukorosi"
+x-surfaces:
+  - "núkɔrɔsi"
+  - "nún kɔrɔ si"
+  - "nún kɔrɔ sii"
+x-dicts: [bamadaba]
+---
+
+## núkɔrɔsi
+
+*bamadaba (bm)*
+
+- (n) moustache
+    - *cf. syn.* dálasi, dási
+

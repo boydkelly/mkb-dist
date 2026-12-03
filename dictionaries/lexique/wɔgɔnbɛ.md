@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "wɔgɔnbɛ — wɔ́gɔbɛ, wɔ́gɔmɛ, wɔ́gɔnbɛ"
+description: "Forme écrite wɔgɔnbɛ : wɔ́gɔbɛ, wɔ́gɔmɛ, wɔ́gɔnbɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɔgɔnbɛ"
+x-form-loose: "wogonbe"
+x-surfaces:
+  - "wɔ́gɔbɛ"
+  - "wɔ́gɔmɛ"
+  - "wɔ́gɔnbɛ"
+x-dicts: [bamadaba]
+---
+
+## wɔ́gɔnbɛ
+
+*bamadaba (bm)*
+
+- (v vt) fouiller
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wáleyabaliya"
+description: "Entrée du lexique (bamadaba) : wáleyabaliya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "waleyabaliya"
+x-surfaces: ["wáleyabaliya"]
+x-dicts: [bamadaba]
+---
+
+## wáleyabaliya
+
+*bamadaba (bm)*
+
+- (n) inaccomplissement
+    - *ex.* yùruguyurugu kɛ̀lɛli mín sàriya tàra, ò wálebaliya — l'inapplication de la loi contre les fraudes ... (kb 12/05 p.4)
+

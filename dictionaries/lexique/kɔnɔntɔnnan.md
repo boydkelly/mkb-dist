@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀nɔntɔnnan"
+description: "Entrée du lexique (bamadaba) : kɔ̀nɔntɔnnan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔntɔnnan"
+x-form-loose: "konontonnan"
+x-surfaces: ["kɔ̀nɔntɔnnan"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀nɔntɔnnan
+
+*bamadaba (bm)*
+
+- (adj) neuvième
+

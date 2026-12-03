@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "takayɛrɛkɛ"
+description: "Entrée du lexique (sante) : takayɛrɛkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "takayɛrɛkɛ"
+x-form-loose: "takayereke"
+x-surfaces: ["takayɛrɛkɛ"]
+x-dicts: [sante]
+---
+
+## takayɛrɛkɛ
+
+*sante (bm)*
+
+- parties sexuelles
+

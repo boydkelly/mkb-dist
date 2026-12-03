@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "múgukuku"
+description: "Entrée du lexique (bamadaba) : múgukuku, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mugukuku"
+x-surfaces: ["múgukuku"]
+x-dicts: [bamadaba]
+---
+
+## múgukuku
+
+*bamadaba (bm)*
+
+- (onomat) hermétiquement
+    - *ex.* à yɛ́lɛla múgukuku — il a ri bouche fermée
+

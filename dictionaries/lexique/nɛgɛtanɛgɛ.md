@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nɛ̀gɛtanɛgɛ"
+description: "Entrée du lexique (bamadaba) : nɛ̀gɛtanɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛgɛtanɛgɛ"
+x-form-loose: "negetanege"
+x-surfaces: ["nɛ̀gɛtanɛgɛ"]
+x-dicts: [bamadaba]
+---
+
+## nɛ̀gɛtanɛgɛ
+
+*bamadaba (bm)*
+
+- (n) aimant
+    - *cf. syn.* nɛ̀gɛtalan
+

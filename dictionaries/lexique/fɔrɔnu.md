@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "fɔrɔnu — fɔrɔnu, fɔ́rɔ nun, fɔ́rɔnu"
+description: "Forme écrite fɔrɔnu : fɔrɔnu, fɔ́rɔ nun, fɔ́rɔnu (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɔrɔnu"
+x-form-loose: "foronu"
+x-surfaces:
+  - "fɔrɔnu"
+  - "fɔ́rɔ nun"
+  - "fɔ́rɔnu"
+x-dicts: [sante, bamadaba]
+---
+
+## fɔrɔnu
+
+*sante (bm)*
+
+- gland
+
+## fɔ́rɔnu
+
+*bamadaba (bm)*
+
+- (n) gland
+

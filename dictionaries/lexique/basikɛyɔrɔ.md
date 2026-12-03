@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "básikɛyɔrɔ"
+description: "Entrée du lexique (bamadaba) : básikɛyɔrɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basikɛyɔrɔ"
+x-form-loose: "basikeyoro"
+x-surfaces: ["básikɛyɔrɔ"]
+x-dicts: [bamadaba]
+---
+
+## básikɛyɔrɔ
+
+*bamadaba (bm)*
+
+- (n) dispensaire
+  - bosquet sacré
+

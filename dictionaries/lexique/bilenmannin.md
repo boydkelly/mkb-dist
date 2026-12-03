@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bilenmannin — blèn man nin, bìlenmannin"
+description: "Forme écrite bilenmannin : blèn man nin, bìlenmannin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilenmannin"
+x-surfaces:
+  - "blèn man nin"
+  - "bìlenmannin"
+x-dicts: [bamadaba]
+---
+
+## bìlenmannin
+
+*bamadaba (bm)*
+
+- (adj) rouge vif
+

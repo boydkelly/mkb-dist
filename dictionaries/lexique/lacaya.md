@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "lácaya"
+description: "Entrée du lexique (bamadaba) : lácaya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lacaya"
+x-surfaces: ["lácaya"]
+x-dicts: [bamadaba]
+---
+
+## lácaya
+
+*bamadaba (bm)*
+
+- (v vt) multiplier
+    - *cf. syn.* lábugun
+

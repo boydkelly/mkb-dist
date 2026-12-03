@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "mɔsɔmɔsɔ — músumusu, mɔ́sɔmɔsɔ"
+description: "Forme écrite mɔsɔmɔsɔ : músumusu, mɔ́sɔmɔsɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔsɔmɔsɔ"
+x-form-loose: "mosomoso"
+x-surfaces:
+  - "músumusu"
+  - "mɔ́sɔmɔsɔ"
+x-dicts: [bamadaba]
+---
+
+## mɔ́sɔmɔsɔ
+
+*bamadaba (bm)*
+
+- (v vi) bruiner
+    - *cf. syn.* fúnfun
+

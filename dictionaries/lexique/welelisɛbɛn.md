@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "wélelisɛbɛn"
+description: "Entrée du lexique (bamadaba) : wélelisɛbɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "welelisɛbɛn"
+x-form-loose: "weleliseben"
+x-surfaces: ["wélelisɛbɛn"]
+x-dicts: [bamadaba]
+---
+
+## wélelisɛbɛn
+
+*bamadaba (bm)*
+
+- (n) convocation écrite
+  - interpellation écrite
+    - *ex.* ɲìnan, wélelisɛbɛn 62 yé ɲɔ́gɔn sɔ̀rɔ sàriya mínisiriso lá... — cette annnée, 62 interpellations sont parvenues au ministère de la Justice (kb 12/05 p.4)
+

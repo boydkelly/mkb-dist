@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "júgusɔn"
+description: "Entrée du lexique (bamadaba) : júgusɔn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jugusɔn"
+x-form-loose: "juguson"
+x-surfaces: ["júgusɔn"]
+x-dicts: [bamadaba]
+---
+
+## júgusɔn
+
+*bamadaba (bm)*
+
+- (n) part réservé aux ennemis
+

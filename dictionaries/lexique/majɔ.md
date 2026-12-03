@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màjɔ̀"
+description: "Entrée du lexique (bamadaba) : màjɔ̀, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "majɔ"
+x-form-loose: "majo"
+x-surfaces: ["màjɔ̀"]
+x-dicts: [bamadaba]
+---
+
+## màjɔ̀
+
+*bamadaba (bm)*
+
+- (v vt) dresser
+    - *ex.* í túlo màjɔ ! — écoute bien ! (dresse l'oreille !)
+

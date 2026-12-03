@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "dònfɛn"
+description: "Entrée du lexique (bamadaba) : dònfɛn, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "donfɛn"
+x-form-loose: "donfen"
+x-surfaces: ["dònfɛn"]
+x-dicts: [bamadaba]
+---
+
+## dònfɛn
+
+*bamadaba (bm)*
+
+- (n) vêtement
+
+## dònfɛn
+
+*bamadaba (bm)*
+
+- (n) monture
+

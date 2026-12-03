@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "cɔgɔri — cwári, cɔ́gɔri"
+description: "Forme écrite cɔgɔri : cwári, cɔ́gɔri (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɔgɔri"
+x-form-loose: "cogori"
+x-surfaces:
+  - "cwári"
+  - "cɔ́gɔri"
+x-dicts: [bamadaba]
+---
+
+## cɔ́gɔri
+
+*bamadaba (bm)*
+
+- (v vt) piler
+

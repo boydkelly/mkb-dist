@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "bolobɔ — bolobɔ, bólobɔ"
+description: "Forme écrite bolobɔ : bolobɔ, bólobɔ (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bolobɔ"
+x-form-loose: "bolobo"
+x-surfaces:
+  - "bolobɔ"
+  - "bólobɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## bolobɔ
+
+*sante (bm)*
+
+- permettre à quelqu'un de se reposer
+- mettre à la retraite.
+
+## bólobɔ
+
+*bamadaba (bm)*
+
+- (v vt) permettre de se reposer
+    - *ex.* dén yé  à fà bólobɔ — le fils a relevé son père
+

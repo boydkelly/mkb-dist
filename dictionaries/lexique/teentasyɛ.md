@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "téentasyɛ"
+description: "Entrée du lexique (bamadaba) : téentasyɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "teentasyɛ"
+x-form-loose: "teentasye"
+x-surfaces: ["téentasyɛ"]
+x-dicts: [bamadaba]
+---
+
+## téentasyɛ
+
+*bamadaba (bm)*
+
+- (n) poule à aigrette
+

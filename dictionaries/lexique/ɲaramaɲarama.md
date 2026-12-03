@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲaramaɲarama — ɲáramaɲarama, ɲɛ́ramaɲɛrama"
+description: "Forme écrite ɲaramaɲarama : ɲáramaɲarama, ɲɛ́ramaɲɛrama (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲaramaɲarama"
+x-form-loose: "nyaramanyarama"
+x-surfaces:
+  - "ɲáramaɲarama"
+  - "ɲɛ́ramaɲɛrama"
+x-dicts: [bamadaba]
+---
+
+## ɲáramaɲarama
+
+*bamadaba (bm)*
+
+- (v vr) marcher en se balançant
+

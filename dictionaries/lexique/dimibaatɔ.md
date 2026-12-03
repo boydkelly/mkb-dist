@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "dimibaatɔ — dimibaatɔ, dimibagatɔ, dími baga tɔ, dímibaatɔ"
+description: "Forme écrite dimibaatɔ : dimibaatɔ, dimibagatɔ, dími baga tɔ, dímibaatɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dimibaatɔ"
+x-form-loose: "dimibaato"
+x-surfaces:
+  - "dimibaatɔ"
+  - "dimibagatɔ"
+  - "dími baga tɔ"
+  - "dímibaatɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## dimibaatɔ
+
+*sante (bm)*
+
+- malade
+
+## dímibaatɔ
+
+*bamadaba (bm)*
+
+- (adj) furieux
+

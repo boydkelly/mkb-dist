@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "tɔgɔma — twáma, tɔgɔma, tɔ́gɔma"
+description: "Forme écrite tɔgɔma : twáma, tɔgɔma, tɔ́gɔma (sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɔgɔma"
+x-form-loose: "togoma"
+x-surfaces:
+  - "twáma"
+  - "tɔgɔma"
+  - "tɔ́gɔma"
+x-dicts: [sante, bamadaba]
+---
+
+## tɔgɔma
+
+*sante (bm)*
+
+- personne qui porte le même prénom
+
+## tɔ́gɔma
+
+*bamadaba (bm)*
+
+- (n) homonyme
+
+## tɔ́gɔma
+
+*bamadaba (bm)*
+
+- (adj) renommé
+    - *cf. syn.* tɔ́gɔtigi
+

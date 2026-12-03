@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "sɔnnabiri — sɔnnabiri, sɔ̀nnabiri"
+description: "Forme écrite sɔnnabiri : sɔnnabiri, sɔ̀nnabiri (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔnnabiri"
+x-form-loose: "sonnabiri"
+x-surfaces:
+  - "sɔnnabiri"
+  - "sɔ̀nnabiri"
+x-dicts: [sante, bamadaba]
+---
+
+## sɔnnabiri
+
+*sante (bm)*
+
+- diaphragme
+
+## sɔ̀nnabiri
+
+*bamadaba (bm)*
+
+- (n) diaphragme
+

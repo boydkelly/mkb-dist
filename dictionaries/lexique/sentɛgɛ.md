@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "sentɛgɛ — sentɛgɛ, sèntɛgɛ"
+description: "Forme écrite sentɛgɛ : sentɛgɛ, sèntɛgɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sentɛgɛ"
+x-form-loose: "sentege"
+x-surfaces:
+  - "sentɛgɛ"
+  - "sèntɛgɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## sentɛgɛ
+
+*sante (bm)*
+
+- plante du pied
+    - *cf. syn.* sentintiri
+
+## sèntɛgɛ
+
+*bamadaba (bm)*
+
+- (n) plante du pied
+    - *ex.* à sèntɛgɛ ká dí — il court vite
+    - *ex.* ù yé sèntɛgɛ bɔ́ — ils se sont mis à courir
+

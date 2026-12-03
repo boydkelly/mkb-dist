@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fólon-kà-kɛ́tala"
+description: "Entrée du lexique (bamadaba) : fólon-kà-kɛ́tala, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "folon-ka-kɛtala"
+x-form-loose: "folon-ka-ketala"
+x-surfaces: ["fólon-kà-kɛ́tala"]
+x-dicts: [bamadaba]
+---
+
+## fólon-kà-kɛ́tala
+
+*bamadaba (bm)*
+
+- (n) plat de mil
+    - *cf. syn.* sàkaroba
+

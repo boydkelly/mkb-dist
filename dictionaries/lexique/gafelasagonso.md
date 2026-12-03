@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "gáfelasagonso"
+description: "Entrée du lexique (bamadaba) : gáfelasagonso, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gafelasagonso"
+x-surfaces: ["gáfelasagonso"]
+x-dicts: [bamadaba]
+---
+
+## gáfelasagonso
+
+*bamadaba (bm)*
+
+- (n) bibliothèque
+

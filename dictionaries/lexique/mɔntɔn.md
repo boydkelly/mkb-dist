@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "mɔntɔn — mɔ́ntɔ, mɔ́ntɔn"
+description: "Forme écrite mɔntɔn : mɔ́ntɔ, mɔ́ntɔn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔntɔn"
+x-form-loose: "monton"
+x-surfaces:
+  - "mɔ́ntɔ"
+  - "mɔ́ntɔn"
+x-dicts: [bamadaba]
+---
+
+## mɔ́ntɔn
+
+*bamadaba (bm)*
+
+- (v) empiler
+  - mettre en boule
+  - se tapir
+

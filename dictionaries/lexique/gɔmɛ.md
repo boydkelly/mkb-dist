@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "gɔmɛ — gɔmɛ, gɔ̀mɛ"
+description: "Forme écrite gɔmɛ : gɔmɛ, gɔ̀mɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɔmɛ"
+x-form-loose: "gome"
+x-surfaces:
+  - "gɔmɛ"
+  - "gɔ̀mɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## gɔmɛ
+
+*sante (bm)*
+
+- petit tabouret de femme
+    - *ex.* suruku ka gɔmɛ — sorte d’amanite (champignon)
+
+## gɔ̀mɛ
+
+*bamadaba (bm)*
+
+- (n) tabouret de femme
+    - *ex.* à kɔ̀rɔlen  fɔ́ k'á dá  gɔ̀mɛ ná ! — il est retombé en enfance !
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dálakuma"
+description: "Entrée du lexique (bamadaba) : dálakuma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dalakuma"
+x-surfaces: ["dálakuma"]
+x-dicts: [bamadaba]
+---
+
+## dálakuma
+
+*bamadaba (bm)*
+
+- (n) parole
+    - *ex.* Í yé í mùso dálakuma mìnɛ (gn 3, 17) — tu as écouté la suggestion de ta femme
+

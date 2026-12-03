@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bólokɔninɛgɛ"
+description: "Entrée du lexique (bamadaba) : bólokɔninɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bolokɔninɛgɛ"
+x-form-loose: "bolokoninege"
+x-surfaces: ["bólokɔninɛgɛ"]
+x-dicts: [bamadaba]
+---
+
+## bólokɔninɛgɛ
+
+*bamadaba (bm)*
+
+- (n) bague
+

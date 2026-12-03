@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "falanko — fálakɔ, fálanko"
+description: "Forme écrite falanko : fálakɔ, fálanko (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "falanko"
+x-surfaces:
+  - "fálakɔ"
+  - "fálanko"
+x-dicts: [bamadaba]
+---
+
+## fálanko
+
+*bamadaba (bm)*
+
+- (n) répétiteur des paroles d'un imam
+

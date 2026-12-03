@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nímakarantɔ"
+description: "Entrée du lexique (bamadaba) : nímakarantɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nimakarantɔ"
+x-form-loose: "nimakaranto"
+x-surfaces: ["nímakarantɔ"]
+x-dicts: [bamadaba]
+---
+
+## nímakarantɔ
+
+*bamadaba (bm)*
+
+- (adj) mourant
+

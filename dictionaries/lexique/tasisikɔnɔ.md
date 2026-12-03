@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tásisikɔnɔ"
+description: "Entrée du lexique (bamadaba) : tásisikɔnɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tasisikɔnɔ"
+x-form-loose: "tasisikono"
+x-surfaces: ["tásisikɔnɔ"]
+x-dicts: [bamadaba]
+---
+
+## tásisikɔnɔ
+
+*bamadaba (bm)*
+
+- (n) guêpier écarlate
+  - guêpier d'Europe
+  - guêpier à gorge rouge
+    - *cf. syn.* kwé, tátugukɔnɔ
+

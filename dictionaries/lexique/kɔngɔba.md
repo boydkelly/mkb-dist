@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "kɔngɔba — kɔngɔba, kɔ́ngɔba"
+description: "Forme écrite kɔngɔba : kɔngɔba, kɔ́ngɔba (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔngɔba"
+x-form-loose: "kongoba"
+x-surfaces:
+  - "kɔngɔba"
+  - "kɔ́ngɔba"
+x-dicts: [sante, bamadaba]
+---
+
+## kɔngɔba
+
+*sante (bm)*
+
+- famine
+
+## kɔ́ngɔba
+
+*bamadaba (bm)*
+
+- (n) famine
+    - *ex.* kɔ́ngɔba bìra — il y eut une grande famine
+

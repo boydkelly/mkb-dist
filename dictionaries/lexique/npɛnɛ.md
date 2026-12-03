@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "npɛ̀nɛ"
+description: "Entrée du lexique (bamadaba) : npɛ̀nɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "npɛnɛ"
+x-form-loose: "npene"
+x-surfaces: ["npɛ̀nɛ"]
+x-dicts: [bamadaba]
+---
+
+## npɛ̀nɛ
+
+*bamadaba (bm)*
+
+- (n) poisson Nannochorax niloticus
+    - *cf. syn.* fárakɔrɔnpɛnɛ
+

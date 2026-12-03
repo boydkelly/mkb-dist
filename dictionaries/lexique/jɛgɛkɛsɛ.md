@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "jɛ́gɛkɛsɛ"
+description: "Entrée du lexique (bamadaba) : jɛ́gɛkɛsɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɛgɛkɛsɛ"
+x-form-loose: "jegekese"
+x-surfaces: ["jɛ́gɛkɛsɛ"]
+x-dicts: [bamadaba]
+---
+
+## jɛ́gɛkɛsɛ
+
+*bamadaba (bm)*
+
+- (n) arête
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "misigɛnkɔnɔ — mìsi gwɛn kɔnɔ, mìsigɛnkɔnɔ"
+description: "Forme écrite misigɛnkɔnɔ : mìsi gwɛn kɔnɔ, mìsigɛnkɔnɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "misigɛnkɔnɔ"
+x-form-loose: "misigenkono"
+x-surfaces:
+  - "mìsi gwɛn kɔnɔ"
+  - "mìsigɛnkɔnɔ"
+x-dicts: [bamadaba]
+---
+
+## mìsigɛnkɔnɔ
+
+*bamadaba (bm)*
+
+- (n) pique-boeuf
+    - *cf. syn.* fàligɛnfulanin, tɛ́rɛbɔkɔnɔnin
+

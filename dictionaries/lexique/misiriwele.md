@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "mìsiriwele"
+description: "Entrée du lexique (bamadaba) : mìsiriwele, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "misiriwele"
+x-surfaces: ["mìsiriwele"]
+x-dicts: [bamadaba]
+---
+
+## mìsiriwele
+
+*bamadaba (bm)*
+
+- (n) appel à la prière
+

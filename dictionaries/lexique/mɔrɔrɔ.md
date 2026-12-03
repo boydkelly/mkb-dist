@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "mɔrɔrɔ — mɔ́rrɔ, mɔ́rɔrɔ"
+description: "Forme écrite mɔrɔrɔ : mɔ́rrɔ, mɔ́rɔrɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔrɔrɔ"
+x-form-loose: "mororo"
+x-surfaces:
+  - "mɔ́rrɔ"
+  - "mɔ́rɔrɔ"
+x-dicts: [bamadaba]
+---
+
+## mɔ́rɔrɔ
+
+*bamadaba (bm)*
+
+- (intj) pouah!
+    - *ex.* mɔ́rɔrɔ ! — que Dieu me préserve de faire une chose pareille !
+

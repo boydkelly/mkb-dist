@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ɲito — nì to, ɲìto"
+description: "Forme écrite ɲito : nì to, ɲìto (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲito"
+x-form-loose: "nyito"
+x-surfaces:
+  - "nì to"
+  - "ɲìto"
+x-dicts: [bamadaba]
+---
+
+## ɲìto
+
+*bamadaba (bm)*
+
+- (n) part de 'to'
+    - *ex.* wáajibi dòn, í bɛ́ dúnan ɲìto bɔ́
+

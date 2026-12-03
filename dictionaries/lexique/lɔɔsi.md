@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "lɔ̀ɔsi"
+description: "Entrée du lexique (bamadaba) : lɔ̀ɔsi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lɔɔsi"
+x-form-loose: "loosi"
+x-surfaces: ["lɔ̀ɔsi"]
+x-dicts: [bamadaba]
+---
+
+## lɔ̀ɔsi
+
+*bamadaba (bm)*
+
+- (n) fusil
+

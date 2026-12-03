@@ -1,0 +1,48 @@
+---
+type: Lexeme
+title: "jɔrɔ — jɔrɔ, jɔ̀rɔ, jɔ̀rɛ"
+description: "Forme écrite jɔrɔ : jɔrɔ, jɔ̀rɔ, jɔ̀rɛ (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "jɔrɔ"
+x-form-loose: "joro"
+x-surfaces:
+  - "jɔrɔ"
+  - "jɔ̀rɔ"
+  - "jɔ̀rɛ"
+x-dicts: [personal, sante, bamadaba]
+---
+
+## jɔrɔ
+
+*personal (dyu)*
+
+- (v) inquiéter
+    - *ex.* i kana jɔrɔ. — Ne t'inquiète pas.
+    - *cf. syn.* haminako, hami
+
+## jɔrɔ
+
+*sante (bm)*
+
+- s’inquiéter
+    - *ex.* a jɔrɔla a den ka bana na — elle s’est inquiétée de la maladie de son enfant
+
+## jɔ̀rɔ
+
+*bamadaba (bm)*
+
+- (n) inquiétude
+    - *ex.* mùn jɔ̀rɔko b'í lá ? — de quoi t'inquiètes-tu ?
+
+## jɔ̀rɔ
+
+*bamadaba (bm)*
+
+- (v vi) redouter
+    - *ex.* ɲìnan, mɔ̀gɔ bɛ́ jɔ̀rɔ  bàloko lá — cette année, les gens craignent la disette
+    - *ex.* kàrisa ká bàna bɛ́ ń jɔ̀rɔ — la maladie d'un tel m'inquiète
+

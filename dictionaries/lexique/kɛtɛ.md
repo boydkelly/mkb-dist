@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kɛtɛ — kwɛ̀tɛ, kɔ̀tɛ, kɛ̀tɛ"
+description: "Forme écrite kɛtɛ : kwɛ̀tɛ, kɔ̀tɛ, kɛ̀tɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛtɛ"
+x-form-loose: "kete"
+x-surfaces:
+  - "kwɛ̀tɛ"
+  - "kɔ̀tɛ"
+  - "kɛ̀tɛ"
+x-dicts: [bamadaba]
+---
+
+## kɛ̀tɛ
+
+*bamadaba (bm)*
+
+- (n) coquille d'escargot
+

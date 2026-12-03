@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màtarafa"
+description: "Entrée du lexique (bamadaba) : màtarafa, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "matarafa"
+x-surfaces: ["màtarafa"]
+x-dicts: [bamadaba]
+---
+
+## màtarafa
+
+*bamadaba (bm)*
+
+- (v vt) fréquenter
+    - *ex.* ń'í yé  sòn màtarafa, í nà kɛ́  sòn yé — si tu fréquentes un voleur, tu le deviendras
+  - accomplir scrupuleusement
+

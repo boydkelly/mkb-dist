@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bìson"
+description: "Entrée du lexique (bamadaba) : bìson, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bison"
+x-surfaces: ["bìson"]
+x-dicts: [bamadaba]
+---
+
+## bìson
+
+*bamadaba (bm)*
+
+- (n) point de départ
+

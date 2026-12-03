@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nàfasɔrɔsira"
+description: "Entrée du lexique (bamadaba) : nàfasɔrɔsira, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nafasɔrɔsira"
+x-form-loose: "nafasorosira"
+x-surfaces: ["nàfasɔrɔsira"]
+x-dicts: [bamadaba]
+---
+
+## nàfasɔrɔsira
+
+*bamadaba (bm)*
+
+- (n) économie
+

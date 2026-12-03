@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "nima — nima, niman, níma"
+description: "Forme écrite nima : nima, niman, níma (youssouf, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "nima"
+x-surfaces:
+  - "nima"
+  - "niman"
+  - "níma"
+x-dicts: [youssouf, bamadaba]
+---
+
+## níma
+
+*youssouf (dyu)*
+
+- qui est en vie
+    - *ex.* mɔgɔ niman le — C’est une personne qui a une vie prolongée.
+
+## níma
+
+*bamadaba (bm)*
+
+- (adj) vivant
+

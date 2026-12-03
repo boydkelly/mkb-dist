@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bilaɲɛ — blà ɲɛ, bìlaɲɛ"
+description: "Forme écrite bilaɲɛ : blà ɲɛ, bìlaɲɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilaɲɛ"
+x-form-loose: "bilanye"
+x-surfaces:
+  - "blà ɲɛ"
+  - "bìlaɲɛ"
+x-dicts: [bamadaba]
+---
+
+## bìlaɲɛ
+
+*bamadaba (bm)*
+
+- (n) préposition
+

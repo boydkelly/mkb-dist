@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "kaanagɛlɛya — kàana gwɛlɛn ya, kàanagɛlɛya, kàarɔgwɛlɛn ya, kàarɔgɛlɛn ya"
+description: "Forme écrite kaanagɛlɛya : kàana gwɛlɛn ya, kàanagɛlɛya, kàarɔgwɛlɛn ya, kàarɔgɛlɛn ya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kaanagɛlɛya"
+x-form-loose: "kaanageleya"
+x-surfaces:
+  - "kàana gwɛlɛn ya"
+  - "kàanagɛlɛya"
+  - "kàarɔgwɛlɛn ya"
+  - "kàarɔgɛlɛn ya"
+x-dicts: [bamadaba]
+---
+
+## kàanagɛlɛya
+
+*bamadaba (bm)*
+
+- (n) entêtement
+  - énergie
+  - cruauté
+

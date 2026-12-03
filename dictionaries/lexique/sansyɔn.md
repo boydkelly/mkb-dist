@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sànsyɔ̀n"
+description: "Entrée du lexique (bamadaba) : sànsyɔ̀n, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sansyɔn"
+x-form-loose: "sansyon"
+x-surfaces: ["sànsyɔ̀n"]
+x-dicts: [bamadaba]
+---
+
+## sànsyɔ̀n
+
+*bamadaba (bm)*
+
+- (n) baguette de fusil
+

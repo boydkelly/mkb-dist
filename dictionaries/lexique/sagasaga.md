@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "sagasaga — sàgasága, ságasaga"
+description: "Forme écrite sagasaga : sàgasága, ságasaga (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sagasaga"
+x-surfaces:
+  - "sàgasága"
+  - "ságasaga"
+x-dicts: [bamadaba]
+---
+
+## sàgasága
+
+*bamadaba (bm)*
+
+- (n) sause sp
+
+## ságasaga
+
+*bamadaba (bm)*
+
+- (n) plante Sesbania sp
+    - *cf. syn.* kɔ̀npalanpalan
+

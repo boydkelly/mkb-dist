@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "mɔgɔlango — màa lan go, màa nan go, mɔ̀gɔlango"
+description: "Forme écrite mɔgɔlango : màa lan go, màa nan go, mɔ̀gɔlango (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔgɔlango"
+x-form-loose: "mogolango"
+x-surfaces:
+  - "màa lan go"
+  - "màa nan go"
+  - "mɔ̀gɔlango"
+x-dicts: [bamadaba]
+---
+
+## mɔ̀gɔlango
+
+*bamadaba (bm)*
+
+- (adj/n) insociable
+

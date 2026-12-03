@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "ngáanin"
+description: "Entrée du lexique (bamadaba) : ngáanin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ngaanin"
+x-surfaces: ["ngáanin"]
+x-dicts: [bamadaba]
+---
+
+## ngáanin
+
+*bamadaba (bm)*
+
+- (n) colostrum
+

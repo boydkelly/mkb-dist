@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "madia"
+description: "Entrée du lexique (sante) : madia, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "madia"
+x-surfaces: ["madia"]
+x-dicts: [sante]
+---
+
+## madia
+
+*sante (bm)*
+
+- estime, affection, prédilection...
+    - *ex.* yɛrɛ madia — amour-propre
+    - *ex.* mandi, maduma, madiman — chéri, aimé, privilégié ;
+    - *ex.* n’den mandi filɛ nin ye — voici mon enfant chéri
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kɔnɔtiɲɛn — kɔnɔtinya, kɔnɔtiɲɛn"
+description: "Forme écrite kɔnɔtiɲɛn : kɔnɔtinya, kɔnɔtiɲɛn (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔtiɲɛn"
+x-form-loose: "konotinyen"
+x-surfaces:
+  - "kɔnɔtinya"
+  - "kɔnɔtiɲɛn"
+x-dicts: [sante]
+---
+
+## kɔnɔtiɲɛn
+
+*sante (bm)*
+
+- avortement, fausse couche
+    - *cf. syn.* kònòbila, kònòwòlòwòlò
+

@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "lagare — lagare, làgare"
+description: "Forme écrite lagare : lagare, làgare (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lagare"
+x-surfaces:
+  - "lagare"
+  - "làgare"
+x-dicts: [sante, bamadaba]
+---
+
+## lagare
+
+*sante (bm)*
+
+- dernier-né, benjamin
+- auriculaire
+
+## làgare
+
+*bamadaba (bm)*
+
+- (n) dernier-né
+    - *cf. syn.* sínnaban
+

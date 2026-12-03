@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fiɲɛtɔ"
+description: "Entrée du lexique (sante) : fiɲɛtɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fiɲɛtɔ"
+x-form-loose: "finyeto"
+x-surfaces: ["fiɲɛtɔ"]
+x-dicts: [sante]
+---
+
+## fiɲɛtɔ
+
+*sante (bm)*
+
+- handicapé, infirme
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fàlikama"
+description: "Entrée du lexique (bamadaba) : fàlikama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "falikama"
+x-surfaces: ["fàlikama"]
+x-dicts: [bamadaba]
+---
+
+## fàlikama
+
+*bamadaba (bm)*
+
+- (n) ligne de cheveux
+

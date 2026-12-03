@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "myɛ̀nin"
+description: "Entrée du lexique (bamadaba) : myɛ̀nin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "myɛnin"
+x-form-loose: "myenin"
+x-surfaces: ["myɛ̀nin"]
+x-dicts: [bamadaba]
+---
+
+## myɛ̀nin
+
+*bamadaba (bm)*
+
+- (adj) tendre
+

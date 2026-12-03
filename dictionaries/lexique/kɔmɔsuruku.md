@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀mɔsuruku"
+description: "Entrée du lexique (bamadaba) : kɔ̀mɔsuruku, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔmɔsuruku"
+x-form-loose: "komosuruku"
+x-surfaces: ["kɔ̀mɔsuruku"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀mɔsuruku
+
+*bamadaba (bm)*
+
+- (n) fétiche kòmò-hyène
+

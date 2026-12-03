@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "háyida"
+description: "Entrée du lexique (bamadaba) : háyida, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hayida"
+x-surfaces: ["háyida"]
+x-dicts: [bamadaba]
+---
+
+## háyida
+
+*bamadaba (bm)*
+
+- (n) menstrue
+    - *ex.* à mùso tɛ̀mɛna  háyida kàn — sa femme est à la ménopause
+

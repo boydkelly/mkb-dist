@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲàraki"
+description: "Entrée du lexique (bamadaba) : ɲàraki, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲaraki"
+x-form-loose: "nyaraki"
+x-surfaces: ["ɲàraki"]
+x-dicts: [bamadaba]
+---
+
+## ɲàraki
+
+*bamadaba (bm)*
+
+- (v vt) gaspiller
+  - gâter
+

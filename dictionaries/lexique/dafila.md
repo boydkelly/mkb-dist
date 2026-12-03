@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "dafila — dá fla, dáfila"
+description: "Forme écrite dafila : dá fla, dáfila (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dafila"
+x-surfaces:
+  - "dá fla"
+  - "dáfila"
+x-dicts: [bamadaba]
+---
+
+## dáfila
+
+*bamadaba (bm)*
+
+- (n) fusil à deux coups
+
+## dáfila
+
+*bamadaba (bm)*
+
+- (n) quelques jours
+    - *ex.* dáfila ìn ná — ces jours-ci, récemment
+    - *ex.* í ní  dáfila — toi et quelques jours ! (réponse à une salutation)
+

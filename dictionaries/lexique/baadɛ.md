@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "baadɛ — bàadɛ, bàdɛ"
+description: "Forme écrite baadɛ : bàadɛ, bàdɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "baadɛ"
+x-form-loose: "baade"
+x-surfaces:
+  - "bàadɛ"
+  - "bàdɛ"
+x-dicts: [bamadaba]
+---
+
+## bàadɛ
+
+*bamadaba (bm)*
+
+- (n) bénédiction
+    - *ex.* Ála kà  bàadɛ kɛ́  í yé ! — Que Dieu t'accorde sa grâce !
+

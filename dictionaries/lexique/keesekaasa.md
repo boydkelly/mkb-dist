@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kèesekaasa"
+description: "Entrée du lexique (bamadaba) : kèesekaasa, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "keesekaasa"
+x-surfaces: ["kèesekaasa"]
+x-dicts: [bamadaba]
+---
+
+## kèesekaasa
+
+*bamadaba (bm)*
+
+- (v vi) être inerte
+    - *ex.* ù yé  sòn bùgɔ  k'à kèesekaasalen tó — ils ont battu le voleur et l'ont laissé à demi-mort
+

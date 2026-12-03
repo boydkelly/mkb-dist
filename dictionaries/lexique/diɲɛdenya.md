@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "diɲɛdenya — díyɛn den ya, díɲɛdenya"
+description: "Forme écrite diɲɛdenya : díyɛn den ya, díɲɛdenya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "diɲɛdenya"
+x-form-loose: "dinyedenya"
+x-surfaces:
+  - "díyɛn den ya"
+  - "díɲɛdenya"
+x-dicts: [bamadaba]
+---
+
+## díɲɛdenya
+
+*bamadaba (bm)*
+
+- (n) libertinage
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "féburuye"
+description: "Entrée du lexique (bamadaba) : féburuye, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "feburuye"
+x-surfaces: ["féburuye"]
+x-dicts: [bamadaba]
+---
+
+## féburuye
+
+*bamadaba (bm)*
+
+- (n) février
+

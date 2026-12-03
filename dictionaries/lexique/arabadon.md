@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "àrabadon"
+description: "Entrée du lexique (bamadaba) : àrabadon, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "arabadon"
+x-surfaces: ["àrabadon"]
+x-dicts: [bamadaba]
+---
+
+## àrabadon
+
+*bamadaba (bm)*
+
+- (n) mercredi
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mùrudacɛnnan"
+description: "Entrée du lexique (bamadaba) : mùrudacɛnnan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "murudacɛnnan"
+x-form-loose: "murudacennan"
+x-surfaces: ["mùrudacɛnnan"]
+x-dicts: [bamadaba]
+---
+
+## mùrudacɛnnan
+
+*bamadaba (bm)*
+
+- (n) pierre à aiguiser
+

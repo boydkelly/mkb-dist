@@ -1,0 +1,38 @@
+---
+type: Lexeme
+title: "naga — naa, naga, nàa, nàga, nága"
+description: "Forme écrite naga : naa, naga, nàa, nàga, nága (sante, bamadaba ; 3 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "naga"
+x-surfaces:
+  - "naa"
+  - "naga"
+  - "nàa"
+  - "nàga"
+  - "nága"
+x-dicts: [sante, bamadaba]
+---
+
+## naga
+
+*sante (bm)*
+
+- Bas-ventre
+- autre sens : tronc
+
+## nàga
+
+*bamadaba (bm)*
+
+- (n) tronc
+
+## nága
+
+*bamadaba (bm)*
+
+- (n) grand panier de colas
+

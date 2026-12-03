@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "tereke — tereke, téreke"
+description: "Forme écrite tereke : tereke, téreke (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tereke"
+x-surfaces:
+  - "tereke"
+  - "téreke"
+x-dicts: [sante, bamadaba]
+---
+
+## tereke
+
+*sante (bm)*
+
+- frotter, essuyer, écraser en frottant
+
+## téreke
+
+*bamadaba (bm)*
+
+- (v vt) frotter
+

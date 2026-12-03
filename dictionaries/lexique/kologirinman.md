@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kólogirinman"
+description: "Entrée du lexique (bamadaba) : kólogirinman, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kologirinman"
+x-surfaces: ["kólogirinman"]
+x-dicts: [bamadaba]
+---
+
+## kólogirinman
+
+*bamadaba (bm)*
+
+- (adj) important
+    - *ex.* Zónasi kìbaro bɛ́ tìyɛnkuma kólogirinman dɔ́ jìra — l'histoire de Jonas nous montre des vérités importantes
+    - *cf. syn.* kólogirin
+

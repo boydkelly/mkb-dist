@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "nɔgɔnɔgɔfin — nwánaa fin, nɔ́gɔnɔgɔfin"
+description: "Forme écrite nɔgɔnɔgɔfin : nwánaa fin, nɔ́gɔnɔgɔfin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔgɔnɔgɔfin"
+x-form-loose: "nogonogofin"
+x-surfaces:
+  - "nwánaa fin"
+  - "nɔ́gɔnɔgɔfin"
+x-dicts: [bamadaba]
+---
+
+## nɔ́gɔnɔgɔfin
+
+*bamadaba (bm)*
+
+- (n) arbuste Grewia sp
+

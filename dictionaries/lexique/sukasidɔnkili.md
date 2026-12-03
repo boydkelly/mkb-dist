@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sùkasidɔnkili"
+description: "Entrée du lexique (bamadaba) : sùkasidɔnkili, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sukasidɔnkili"
+x-form-loose: "sukasidonkili"
+x-surfaces: ["sùkasidɔnkili"]
+x-dicts: [bamadaba]
+---
+
+## sùkasidɔnkili
+
+*bamadaba (bm)*
+
+- (n) chant funèbre
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fírisa"
+description: "Entrée du lexique (bamadaba) : fírisa, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "firisa"
+x-surfaces: ["fírisa"]
+x-dicts: [bamadaba]
+---
+
+## fírisa
+
+*bamadaba (bm)*
+
+- (n) tenue camouflée
+

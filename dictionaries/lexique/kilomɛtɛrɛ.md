@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kílomɛtɛrɛ"
+description: "Entrée du lexique (bamadaba) : kílomɛtɛrɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kilomɛtɛrɛ"
+x-form-loose: "kilometere"
+x-surfaces: ["kílomɛtɛrɛ"]
+x-dicts: [bamadaba]
+---
+
+## kílomɛtɛrɛ
+
+*bamadaba (bm)*
+
+- (n) kilomètre
+

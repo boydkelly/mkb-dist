@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "filaninbɔn — flà nin bɔn, fìlaninbɔn"
+description: "Forme écrite filaninbɔn : flà nin bɔn, fìlaninbɔn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "filaninbɔn"
+x-form-loose: "filaninbon"
+x-surfaces:
+  - "flà nin bɔn"
+  - "fìlaninbɔn"
+x-dicts: [bamadaba]
+---
+
+## fìlaninbɔn
+
+*bamadaba (bm)*
+
+- (n) air de tambour en l'honneur des jumeaux
+

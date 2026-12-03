@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bilakoroba — blàkoro ba, bìlakoroba"
+description: "Forme écrite bilakoroba : blàkoro ba, bìlakoroba (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilakoroba"
+x-surfaces:
+  - "blàkoro ba"
+  - "bìlakoroba"
+x-dicts: [bamadaba]
+---
+
+## bìlakoroba
+
+*bamadaba (bm)*
+
+- (n) adolescent incirconcis
+    - *ex.* ò tɛ́  bìlakoroba sàlaya nɔ̀ yé — ce n'est pas que le jeune garçon soit paresseux, ...
+

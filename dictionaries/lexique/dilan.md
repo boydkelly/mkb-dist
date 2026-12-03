@@ -1,0 +1,42 @@
+---
+type: Lexeme
+title: "dilan — dilan, dilán, diá, dián"
+description: "Forme écrite dilan : dilan, dilán, diá, dián (personal ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "dilan"
+x-surfaces:
+  - "dilan"
+  - "dilán"
+  - "diá"
+  - "dián"
+x-dicts: [personal]
+x-attestations:
+  - {source: verses, anchor: "v-a022b261", file: "sources/verses/verses-22.md", line: 1165, dyu: "Jɔn ye mɔgɔ daa dilan?. . . O te ne, Masaba ye wa?—Ɛkiz. 4:11.", fr: "Qui a donné une bouche à l’homme […]\u00a0? N’est-\u200bce pas moi, Dieu\u00a0? (Ex. 4:11)."}
+  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 82, dyu: "1. Bɛɛ sago bɛ ka jɛ dilan, ka ɲɔgɔɲew kɛ.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 97, dyu: "4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
+---
+
+## dilán
+
+*personal (dyu)*
+
+- fabriquer, réparer
+    - *ex.* a bɛ segi dilan lɔgɔfiyɛ la. — Il fabrique des corbeilles au grand marché.
+    - *cf. syn.* ladia, lalaga, ladinɛ
+
+## Attestations
+
+### 📜 Versets
+
+- Jɔn ye mɔgɔ daa dilan?. . . O te ne, Masaba ye wa?—Ɛkiz. 4:11.
+
+### ⚖️ UDHR
+
+- 1. Bɛɛ sago bɛ ka jɛ dilan, ka ɲɔgɔɲew kɛ.
+
+- 4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…
+

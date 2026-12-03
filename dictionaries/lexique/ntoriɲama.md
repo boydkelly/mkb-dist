@@ -1,0 +1,33 @@
+---
+type: Lexeme
+title: "ntoriɲama — ntoriɲama, ntoriɲɛbana, ntòriɲama, ntɔ̀ri ɲama"
+description: "Forme écrite ntoriɲama : ntoriɲama, ntoriɲɛbana, ntòriɲama, ntɔ̀ri ɲama (sante, bamadaba ; 2 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntoriɲama"
+x-form-loose: "ntorinyama"
+x-surfaces:
+  - "ntoriɲama"
+  - "ntoriɲɛbana"
+  - "ntòriɲama"
+  - "ntɔ̀ri ɲama"
+x-dicts: [sante, bamadaba]
+---
+
+## ntoriɲama
+
+*sante (bm)*
+
+- tétanos
+- déshydratation
+- accès pernicieux.
+
+## ntòriɲama
+
+*bamadaba (bm)*
+
+- (n) oedème généralisé
+

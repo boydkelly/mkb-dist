@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "keteketenin — ketekete, keteketenin, kèteketenin, kɔtokɔtoni"
+description: "Forme écrite keteketenin : ketekete, keteketenin, kèteketenin, kɔtokɔtoni (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "keteketenin"
+x-surfaces:
+  - "ketekete"
+  - "keteketenin"
+  - "kèteketenin"
+  - "kɔtokɔtoni"
+x-dicts: [sante, bamadaba]
+---
+
+## keteketenin
+
+*sante (bm)*
+
+- Coqueluche
+    - *cf. syn.* kalosabani
+
+## kèteketenin
+
+*bamadaba (bm)*
+
+- (n) coqueluche
+

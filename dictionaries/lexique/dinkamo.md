@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dínkamo"
+description: "Entrée du lexique (bamadaba) : dínkamo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dinkamo"
+x-surfaces: ["dínkamo"]
+x-dicts: [bamadaba]
+---
+
+## dínkamo
+
+*bamadaba (bm)*
+
+- (n) pollen
+    - *ex.* díkisɛ dɔ́ bɛ́ táa  nkàmo tà, án b'á fɔ́  ò mà kó : "dínkamo" — certaines abeilles vont chercher du pollen que nous appelons "dinkamo"
+

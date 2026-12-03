@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dɔdɔ — dɔ̀dɔ, jɔ̀jɔ"
+description: "Forme écrite dɔdɔ : dɔ̀dɔ, jɔ̀jɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔdɔ"
+x-form-loose: "dodo"
+x-surfaces:
+  - "dɔ̀dɔ"
+  - "jɔ̀jɔ"
+x-dicts: [bamadaba]
+---
+
+## dɔ̀dɔ
+
+*bamadaba (bm)*
+
+- (v vt) surveiller
+

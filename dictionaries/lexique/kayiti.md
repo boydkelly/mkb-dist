@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kayiti — káyeti, káyite, káyiti"
+description: "Forme écrite kayiti : káyeti, káyite, káyiti (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kayiti"
+x-surfaces:
+  - "káyeti"
+  - "káyite"
+  - "káyiti"
+x-dicts: [bamadaba]
+---
+
+## káyiti
+
+*bamadaba (bm)*
+
+- (n) cahier
+

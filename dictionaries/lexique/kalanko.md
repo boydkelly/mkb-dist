@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kàlanko"
+description: "Entrée du lexique (bamadaba) : kàlanko, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kalanko"
+x-surfaces: ["kàlanko"]
+x-dicts: [bamadaba]
+---
+
+## kàlanko
+
+*bamadaba (bm)*
+
+- (n) éducation (nationale)
+    - *ex.* ò wári nà dòn  kàlanko dá fɛ̀ — cett somme sera investie dans l'Education (Kb 9/06 p.1)
+

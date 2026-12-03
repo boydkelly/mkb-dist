@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "goroba — goroba, góroba"
+description: "Forme écrite goroba : goroba, góroba (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "goroba"
+x-surfaces:
+  - "goroba"
+  - "góroba"
+x-dicts: [sante, bamadaba]
+---
+
+## goroba
+
+*sante (bm)*
+
+- kyste
+
+## góroba
+
+*bamadaba (bm)*
+
+- (n) excroissance de chair
+  - caroncule des oiseaux
+

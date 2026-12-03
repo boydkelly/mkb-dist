@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dawɔorɔ"
+description: "Entrée du lexique (sante) : dawɔorɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dawɔorɔ"
+x-form-loose: "dawooro"
+x-surfaces: ["dawɔorɔ"]
+x-dicts: [sante]
+---
+
+## dawɔorɔ
+
+*sante (bm)*
+
+- sixième jour après la circoncision
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fúfɔ"
+description: "Entrée du lexique (bamadaba) : fúfɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fufɔ"
+x-form-loose: "fufo"
+x-surfaces: ["fúfɔ"]
+x-dicts: [bamadaba]
+---
+
+## fúfɔ
+
+*bamadaba (bm)*
+
+- (n) bla-bla-bla
+

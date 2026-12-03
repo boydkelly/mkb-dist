@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kùnnawolosɛbɛn"
+description: "Entrée du lexique (bamadaba) : kùnnawolosɛbɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnawolosɛbɛn"
+x-form-loose: "kunnawoloseben"
+x-surfaces: ["kùnnawolosɛbɛn"]
+x-dicts: [bamadaba]
+---
+
+## kùnnawolosɛbɛn
+
+*bamadaba (bm)*
+
+- (n) prix
+    - *ex.* ń yé bálikukalan kɛ́ fɔ́ kà kùnnawolosɛbɛn sɔ̀rɔ ò lá fáasi !
+

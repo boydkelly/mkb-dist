@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bínfagalan"
+description: "Entrée du lexique (bamadaba) : bínfagalan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "binfagalan"
+x-surfaces: ["bínfagalan"]
+x-dicts: [bamadaba]
+---
+
+## bínfagalan
+
+*bamadaba (bm)*
+
+- (n) herbicide
+    - *ex.* ní kɔ́ɔri kɛ́ra múra mín yé, á múrasɔgɔsɔgɔ yé bínfagalan yé — si l'on considère le coton comme un rhume, son herbicide est une grippe (kb 7/05 p.6)
+

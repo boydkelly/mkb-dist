@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "mirikimaraka — mìrikimaraka, mírikimaraka, mùrukumaraka"
+description: "Forme écrite mirikimaraka : mìrikimaraka, mírikimaraka, mùrukumaraka (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mirikimaraka"
+x-surfaces:
+  - "mìrikimaraka"
+  - "mírikimaraka"
+  - "mùrukumaraka"
+x-dicts: [bamadaba]
+---
+
+## mìrikimaraka
+
+*bamadaba (bm)*
+
+- (n) miettes
+
+## mírikimaraka
+
+*bamadaba (bm)*
+
+- (v vi) se couvrir
+

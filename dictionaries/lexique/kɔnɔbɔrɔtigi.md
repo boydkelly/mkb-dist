@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔ̀nɔbɔ̀rɔtigi"
+description: "Entrée du lexique (bamadaba) : kɔ̀nɔbɔ̀rɔtigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔbɔrɔtigi"
+x-form-loose: "konoborotigi"
+x-surfaces: ["kɔ̀nɔbɔ̀rɔtigi"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀nɔbɔ̀rɔtigi
+
+*bamadaba (bm)*
+
+- (n) pélican gris
+  - pélican blanc
+    - *cf. syn.* kólanjan
+

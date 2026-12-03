@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kànkarimadakan"
+description: "Entrée du lexique (bamadaba) : kànkarimadakan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kankarimadakan"
+x-surfaces: ["kànkarimadakan"]
+x-dicts: [bamadaba]
+---
+
+## kànkarimadakan
+
+*bamadaba (bm)*
+
+- (n) avertissement
+    - *cf. syn.* kànkaridalikan, kànkaridakan
+

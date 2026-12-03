@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nɛ̀gɛsira"
+description: "Entrée du lexique (bamadaba) : nɛ̀gɛsira, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛgɛsira"
+x-form-loose: "negesira"
+x-surfaces: ["nɛ̀gɛsira"]
+x-dicts: [bamadaba]
+---
+
+## nɛ̀gɛsira
+
+*bamadaba (bm)*
+
+- (n) chemin de fer
+    - *ex.* ízini nìn jɔ̀li nà dɔ́ fàra nɛ̀gɛsira nàfa kàn Kíta
+

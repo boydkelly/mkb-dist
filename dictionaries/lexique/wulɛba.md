@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wúlɛba"
+description: "Entrée du lexique (bamadaba) : wúlɛba, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wulɛba"
+x-form-loose: "wuleba"
+x-surfaces: ["wúlɛba"]
+x-dicts: [bamadaba]
+---
+
+## wúlɛba
+
+*bamadaba (bm)*
+
+- (n) arthrite de l'épaule
+

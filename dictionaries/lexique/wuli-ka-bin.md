@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "wuli-ka-bin — wíli-ká-bín, wúli-ká-bín"
+description: "Forme écrite wuli-ka-bin : wíli-ká-bín, wúli-ká-bín (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wuli-ka-bin"
+x-surfaces:
+  - "wíli-ká-bín"
+  - "wúli-ká-bín"
+x-dicts: [bamadaba]
+---
+
+## wúli-ká-bín
+
+*bamadaba (bm)*
+
+- (n) épilepsie
+    - *cf. syn.* kìrikirimasyɛn
+

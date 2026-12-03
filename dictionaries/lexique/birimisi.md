@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "birimisi — brímisu, bírimisi"
+description: "Forme écrite birimisi : brímisu, bírimisi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "birimisi"
+x-surfaces:
+  - "brímisu"
+  - "bírimisi"
+x-dicts: [bamadaba]
+---
+
+## bírimisi
+
+*bamadaba (bm)*
+
+- (n) vache laitière
+

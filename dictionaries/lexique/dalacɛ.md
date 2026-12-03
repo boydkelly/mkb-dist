@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dálacɛ̀"
+description: "Entrée du lexique (bamadaba) : dálacɛ̀, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dalacɛ"
+x-form-loose: "dalace"
+x-surfaces: ["dálacɛ̀"]
+x-dicts: [bamadaba]
+---
+
+## dálacɛ̀
+
+*bamadaba (bm)*
+
+- (v vt) s'essuyer la bouche
+  - se rétracter
+

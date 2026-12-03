@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùnnasùli"
+description: "Entrée du lexique (bamadaba) : kùnnasùli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnasuli"
+x-surfaces: ["kùnnasùli"]
+x-dicts: [bamadaba]
+---
+
+## kùnnasùli
+
+*bamadaba (bm)*
+
+- (v) décevoir
+  - baisser la tête
+

@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "córon"
+description: "Entrée du lexique (bamadaba) : córon, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "coron"
+x-surfaces: ["córon"]
+x-dicts: [bamadaba]
+---
+
+## córon
+
+*bamadaba (bm)*
+
+- (n) botte
+
+## córon
+
+*bamadaba (bm)*
+
+- (v vt) écarquiller les yeux
+    - *ex.* màa córon — couler qn (justice, politique, commerce ...)
+    - *ex.* móbili córonna  bɔ̀gɔ rɔ́ — créer des problèmes, des ennuis à ...
+

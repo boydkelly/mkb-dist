@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dúmunikɛla"
+description: "Entrée du lexique (bamadaba) : dúmunikɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dumunikɛla"
+x-form-loose: "dumunikela"
+x-surfaces: ["dúmunikɛla"]
+x-dicts: [bamadaba]
+---
+
+## dúmunikɛla
+
+*bamadaba (bm)*
+
+- (n) convive
+  - gros mangeur
+

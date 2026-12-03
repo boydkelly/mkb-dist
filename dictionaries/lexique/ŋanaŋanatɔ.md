@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ŋánaŋanatɔ"
+description: "Entrée du lexique (bamadaba) : ŋánaŋanatɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ŋanaŋanatɔ"
+x-form-loose: "ngananganato"
+x-surfaces: ["ŋánaŋanatɔ"]
+x-dicts: [bamadaba]
+---
+
+## ŋánaŋanatɔ
+
+*bamadaba (bm)*
+
+- (n) criant à tue-tête
+

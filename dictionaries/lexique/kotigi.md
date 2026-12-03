@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kótigi"
+description: "Entrée du lexique (bamadaba) : kótigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kotigi"
+x-surfaces: ["kótigi"]
+x-dicts: [bamadaba]
+---
+
+## kótigi
+
+*bamadaba (bm)*
+
+- (n) chef
+

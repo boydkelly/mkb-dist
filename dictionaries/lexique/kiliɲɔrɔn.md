@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kiliɲɔrɔn — kíliɲɔrɔn, kíliɲɔrɔnkɔ"
+description: "Forme écrite kiliɲɔrɔn : kíliɲɔrɔn, kíliɲɔrɔnkɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kiliɲɔrɔn"
+x-form-loose: "kilinyoron"
+x-surfaces:
+  - "kíliɲɔrɔn"
+  - "kíliɲɔrɔnkɔ"
+x-dicts: [bamadaba]
+---
+
+## kíliɲɔrɔn
+
+*bamadaba (bm)*
+
+- (n) oeufs en formation
+  - testicules
+

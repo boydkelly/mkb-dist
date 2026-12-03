@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛjibɔrɛ"
+description: "Entrée du lexique (sante) : ɲɛjibɔrɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛjibɔrɛ"
+x-form-loose: "nyejibore"
+x-surfaces: ["ɲɛjibɔrɛ"]
+x-dicts: [sante]
+---
+
+## ɲɛjibɔrɛ
+
+*sante (bm)*
+
+- Vitré
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yɛrɛyɛrɛbaatɔ — yɛ́rɛyɛrɛ baga tɔ, yɛ́rɛyɛrɛbaatɔ"
+description: "Forme écrite yɛrɛyɛrɛbaatɔ : yɛ́rɛyɛrɛ baga tɔ, yɛ́rɛyɛrɛbaatɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛyɛrɛbaatɔ"
+x-form-loose: "yereyerebaato"
+x-surfaces:
+  - "yɛ́rɛyɛrɛ baga tɔ"
+  - "yɛ́rɛyɛrɛbaatɔ"
+x-dicts: [bamadaba]
+---
+
+## yɛ́rɛyɛrɛbaatɔ
+
+*bamadaba (bm)*
+
+- (adj) tremblant
+

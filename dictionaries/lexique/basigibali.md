@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "básigibali"
+description: "Entrée du lexique (bamadaba) : básigibali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basigibali"
+x-surfaces: ["básigibali"]
+x-dicts: [bamadaba]
+---
+
+## básigibali
+
+*bamadaba (bm)*
+
+- (ptcp) remuant
+  - inappliqué
+

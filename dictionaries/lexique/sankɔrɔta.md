@@ -1,0 +1,36 @@
+---
+type: Lexeme
+title: "sankɔrɔta — sánkɔrɔta, sánkɔrɔtà"
+description: "Forme écrite sankɔrɔta : sánkɔrɔta, sánkɔrɔtà (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sankɔrɔta"
+x-form-loose: "sankorota"
+x-surfaces:
+  - "sánkɔrɔta"
+  - "sánkɔrɔtà"
+x-dicts: [bamadaba]
+---
+
+## sánkɔrɔta
+
+*bamadaba (bm)*
+
+- (n) éloge
+
+## sánkɔrɔtà
+
+*bamadaba (bm)*
+
+- (v) relever le niveau de
+    - *ex.* dúmuni bɛ́  séli sánkɔrɔta — la (bonne) cuisine relève la fête
+    - *ex.* í kán sánkɔrɔta — élève la voix
+  - flatter
+  - grandir
+    - *ex.* kámalennin sánkɔrɔtara — l'adolescent a bien grandi
+  - devenir un 'monsieur'
+  - être dans l'euphorie
+

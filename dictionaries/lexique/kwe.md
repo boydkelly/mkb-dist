@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kwé"
+description: "Entrée du lexique (bamadaba) : kwé, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kwe"
+x-surfaces: ["kwé"]
+x-dicts: [bamadaba]
+---
+
+## kwé
+
+*bamadaba (bm)*
+
+- (n) guêpier d'Europe
+  - guêpier écarlate
+  - guêpier à gorge rouge
+    - *cf. syn.* tásisikɔnɔ, tátugukɔnɔ
+

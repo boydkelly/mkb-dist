@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "kunnasigi — kùnnasigi, kùnnasìgi"
+description: "Forme écrite kunnasigi : kùnnasigi, kùnnasìgi (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnasigi"
+x-surfaces:
+  - "kùnnasigi"
+  - "kùnnasìgi"
+x-dicts: [bamadaba]
+---
+
+## kùnnasigi
+
+*bamadaba (bm)*
+
+- (n) installation de la femme
+
+## kùnnasìgi
+
+*bamadaba (bm)*
+
+- (v vt) épouser une veuve
+

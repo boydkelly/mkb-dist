@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "minnɔgɔtɔ — mìnaa tɔ, mìnnɔgɔtɔ"
+description: "Forme écrite minnɔgɔtɔ : mìnaa tɔ, mìnnɔgɔtɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "minnɔgɔtɔ"
+x-form-loose: "minnogoto"
+x-surfaces:
+  - "mìnaa tɔ"
+  - "mìnnɔgɔtɔ"
+x-dicts: [bamadaba]
+---
+
+## mìnnɔgɔtɔ
+
+*bamadaba (bm)*
+
+- (adj) assoiffé
+

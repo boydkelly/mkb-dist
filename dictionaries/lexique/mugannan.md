@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "mùgannan"
+description: "Entrée du lexique (bamadaba) : mùgannan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mugannan"
+x-surfaces: ["mùgannan"]
+x-dicts: [bamadaba]
+---
+
+## mùgannan
+
+*bamadaba (bm)*
+
+- (n) vingtième
+

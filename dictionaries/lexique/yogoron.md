@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yogoron — yògoro, yògoron"
+description: "Forme écrite yogoron : yògoro, yògoron (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yogoron"
+x-surfaces:
+  - "yògoro"
+  - "yògoron"
+x-dicts: [bamadaba]
+---
+
+## yògoron
+
+*bamadaba (bm)*
+
+- (v vt) faire peur
+    - *cf. syn.* bàgabaga
+

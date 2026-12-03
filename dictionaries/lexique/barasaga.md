@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bárasaga"
+description: "Entrée du lexique (bamadaba) : bárasaga, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "barasaga"
+x-surfaces: ["bárasaga"]
+x-dicts: [bamadaba]
+---
+
+## bárasaga
+
+*bamadaba (bm)*
+
+- (n) mouton de case
+

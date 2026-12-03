@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "tùtufin"
+description: "Entrée du lexique (bamadaba) : tùtufin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tutufin"
+x-surfaces: ["tùtufin"]
+x-dicts: [bamadaba]
+---
+
+## tùtufin
+
+*bamadaba (bm)*
+
+- (n) arbre Parinari polyandra
+

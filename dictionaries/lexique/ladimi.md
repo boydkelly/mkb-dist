@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ladimi — ládimi, ládimin"
+description: "Forme écrite ladimi : ládimi, ládimin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ladimi"
+x-surfaces:
+  - "ládimi"
+  - "ládimin"
+x-dicts: [bamadaba]
+---
+
+## ládimi
+
+*bamadaba (bm)*
+
+- (v vt) mécontenter
+

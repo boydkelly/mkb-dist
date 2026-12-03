@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "bakɔnɔnin — bá la kɔnɔ nin fin, bá la kɔ̀nɔ nin, bákɔnɔnin"
+description: "Forme écrite bakɔnɔnin : bá la kɔnɔ nin fin, bá la kɔ̀nɔ nin, bákɔnɔnin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bakɔnɔnin"
+x-form-loose: "bakononin"
+x-surfaces:
+  - "bá la kɔnɔ nin fin"
+  - "bá la kɔ̀nɔ nin"
+  - "bákɔnɔnin"
+x-dicts: [bamadaba]
+---
+
+## bákɔnɔnin
+
+*bamadaba (bm)*
+
+- (n) pluvian d'Egypte
+

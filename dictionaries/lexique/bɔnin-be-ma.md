@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "bɔnin be… ma"
+description: "Entrée du lexique (personal) : bɔnin be… ma, 1 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "bɔnin-be-ma"
+x-form-loose: "bonin-be-ma"
+x-surfaces: ["bɔnin be… ma"]
+x-dicts: [personal]
+---
+
+## bɔnin be… ma
+
+*personal (dyu)*
+
+- (v) ressembler à…
+    - *ex.* a bɔnin bɛ wulu ma. — Il ressemble à un chien.
+    - *ex.* a bɔnin bɛ mun lo ma? — À quoi ressemble-t-il ?
+    - *ex.* sonzannin bɔnin bɛ fali ma nga a den tɛ. — Le lièvre ressemble a l’âne mais ce n’est pas son petit.
+    - *cf. syn.* bɔra… fɛ
+

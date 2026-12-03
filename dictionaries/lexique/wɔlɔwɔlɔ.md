@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "wɔlɔwɔlɔ — wɔlɔwɔlɔ, wɔ̀lɔwɔlɔ"
+description: "Forme écrite wɔlɔwɔlɔ : wɔlɔwɔlɔ, wɔ̀lɔwɔlɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɔlɔwɔlɔ"
+x-form-loose: "wolowolo"
+x-surfaces:
+  - "wɔlɔwɔlɔ"
+  - "wɔ̀lɔwɔlɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## wɔlɔwɔlɔ
+
+*sante (bm)*
+
+- Avorter
+    - *ex.* den wɔlɔwɔlɔla — il y a eu une fausse couche
+
+## wɔ̀lɔwɔlɔ
+
+*bamadaba (bm)*
+
+- (v vi) tomber
+  - avorter
+

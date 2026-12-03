@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔrɔsiyen"
+description: "Entrée du lexique (sante) : kɔrɔsiyen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔrɔsiyen"
+x-form-loose: "korosiyen"
+x-surfaces: ["kɔrɔsiyen"]
+x-dicts: [sante]
+---
+
+## kɔrɔsiyen
+
+*sante (bm)*
+
+- bilharziose
+

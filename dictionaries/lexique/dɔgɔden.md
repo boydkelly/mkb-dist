@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "dɔgɔden — dwá den, dɔ́gɔden, jwá den"
+description: "Forme écrite dɔgɔden : dwá den, dɔ́gɔden, jwá den (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔgɔden"
+x-form-loose: "dogoden"
+x-surfaces:
+  - "dwá den"
+  - "dɔ́gɔden"
+  - "jwá den"
+x-dicts: [bamadaba]
+---
+
+## dɔ́gɔden
+
+*bamadaba (bm)*
+
+- (n) chaland
+    - *cf. syn.* dɔ́gɔjɔla
+

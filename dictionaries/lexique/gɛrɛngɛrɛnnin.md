@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "gɛ̀rɛngɛrɛnnin"
+description: "Entrée du lexique (bamadaba) : gɛ̀rɛngɛrɛnnin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɛrɛngɛrɛnnin"
+x-form-loose: "gerengerennin"
+x-surfaces: ["gɛ̀rɛngɛrɛnnin"]
+x-dicts: [bamadaba]
+---
+
+## gɛ̀rɛngɛrɛnnin
+
+*bamadaba (bm)*
+
+- (n) coeurs-volants
+    - *cf. syn.* sìfilɛjirinin
+  - plante Hymenocardia acida
+  - plante Hymenocardia lyrata
+

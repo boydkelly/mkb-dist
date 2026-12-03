@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "diyanyebaa — díyanyebaa, já n ye baa"
+description: "Forme écrite diyanyebaa : díyanyebaa, já n ye baa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "diyanyebaa"
+x-surfaces:
+  - "díyanyebaa"
+  - "já n ye baa"
+x-dicts: [bamadaba]
+---
+
+## díyanyebaa
+
+*bamadaba (bm)*
+
+- (n) bien-aimé
+

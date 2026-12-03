@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kasibaatɔ — kàsi baga tɔ, kàsibaatɔ"
+description: "Forme écrite kasibaatɔ : kàsi baga tɔ, kàsibaatɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kasibaatɔ"
+x-form-loose: "kasibaato"
+x-surfaces:
+  - "kàsi baga tɔ"
+  - "kàsibaatɔ"
+x-dicts: [bamadaba]
+---
+
+## kàsibaatɔ
+
+*bamadaba (bm)*
+
+- (adj) pleurnicheur
+

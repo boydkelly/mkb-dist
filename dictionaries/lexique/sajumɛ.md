@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sàjùmɛ"
+description: "Entrée du lexique (bamadaba) : sàjùmɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sajumɛ"
+x-form-loose: "sajume"
+x-surfaces: ["sàjùmɛ"]
+x-dicts: [bamadaba]
+---
+
+## sàjùmɛ
+
+*bamadaba (bm)*
+
+- (n) cigogne d'Abdim
+    - *cf. syn.* bàninkɔnɔ
+

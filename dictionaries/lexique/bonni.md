@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bónni"
+description: "Entrée du lexique (bamadaba) : bónni, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bonni"
+x-surfaces: ["bónni"]
+x-dicts: [bamadaba]
+---
+
+## bónni
+
+*bamadaba (bm)*
+
+- (n) loterie
+  - jet
+    - *ex.* ń'í yé  fíyentɔ kán mɛ́n kó : "án kà  bónni kɛ́", à bɛ́  kábakuru cɛ́mancɛ lá
+    - *ex.* sí tú énten ún áveugle díre "lánçon!", c'é qú'í é áu mílieu dé píerre
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "maɲaga — mà ɲaka, màɲaga"
+description: "Forme écrite maɲaga : mà ɲaka, màɲaga (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maɲaga"
+x-form-loose: "manyaga"
+x-surfaces:
+  - "mà ɲaka"
+  - "màɲaga"
+x-dicts: [bamadaba]
+---
+
+## màɲaga
+
+*bamadaba (bm)*
+
+- (v vi/vr) refuser
+    - *ex.* à màɲakara  né bólo  síra lá — il s'est rebellé en route
+

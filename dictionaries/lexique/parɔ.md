@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "párɔ"
+description: "Entrée du lexique (bamadaba) : párɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "parɔ"
+x-form-loose: "paro"
+x-surfaces: ["párɔ"]
+x-dicts: [bamadaba]
+---
+
+## párɔ
+
+*bamadaba (bm)*
+
+- (onomat) coup frappé
+

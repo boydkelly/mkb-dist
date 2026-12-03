@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "nɔnkɔnɲa — nɔ̀nkɔn ɲɛ, nɔ̀nkɔnɲa"
+description: "Forme écrite nɔnkɔnɲa : nɔ̀nkɔn ɲɛ, nɔ̀nkɔnɲa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔnkɔnɲa"
+x-form-loose: "nonkonnya"
+x-surfaces:
+  - "nɔ̀nkɔn ɲɛ"
+  - "nɔ̀nkɔnɲa"
+x-dicts: [bamadaba]
+---
+
+## nɔ̀nkɔnɲa
+
+*bamadaba (bm)*
+
+- (n) coudée
+

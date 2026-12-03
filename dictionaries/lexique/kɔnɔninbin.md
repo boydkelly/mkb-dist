@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɔ̀nɔninbin"
+description: "Entrée du lexique (bamadaba) : kɔ̀nɔninbin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔninbin"
+x-form-loose: "kononinbin"
+x-surfaces: ["kɔ̀nɔninbin"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀nɔninbin
+
+*bamadaba (bm)*
+
+- (n) riz sauvage
+    - *cf. syn.* díga
+

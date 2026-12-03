@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "gàlajíri"
+description: "Entrée du lexique (bamadaba) : gàlajíri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "galajiri"
+x-surfaces: ["gàlajíri"]
+x-dicts: [bamadaba]
+---
+
+## gàlajíri
+
+*bamadaba (bm)*
+
+- (n) indigo
+

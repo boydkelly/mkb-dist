@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bonge — bónge, búnge"
+description: "Forme écrite bonge : bónge, búnge (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bonge"
+x-surfaces:
+  - "bónge"
+  - "búnge"
+x-dicts: [bamadaba]
+---
+
+## bónge
+
+*bamadaba (bm)*
+
+- (n) poisson Mormyrops deliciosus
+    - *cf. syn.* sònana
+

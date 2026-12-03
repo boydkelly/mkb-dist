@@ -1,0 +1,53 @@
+---
+type: Lexeme
+title: "daraja — daraja, dáraja"
+description: "Forme écrite daraja : daraja, dáraja (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "daraja"
+x-surfaces:
+  - "daraja"
+  - "dáraja"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## dáraja
+
+*personal (dyu)*
+
+- charisme, élevation, degré
+    - *ex.* dáraja bɛ awa la — Awa a du charisme.
+    - *ex.* cɛw bɛ musow ɲɛ ni daraja kelen ye tiɲɛ ko la. — Les hommes sont au-dessus des femmes d'un degré en matière d'héritage.
+
+## dáraja
+
+*youssouf (dyu)*
+
+- charisme, élévation, degré
+    - *ex.* daraja bɛ Awa la — Awa a du charisme
+    - *ex.* cɛw bɛ musow nyan ni daraja kelen ye cɛn ko la. — Les hommes sont au dessus ses femmes d’un degré en matière d’héritage.
+
+## dáraja
+
+*coulibaly (dyu)*
+
+- charisme, élevation,dégré
+    - *ex.* dáraja be awa la — Awa a du charisme
+    - *ex.* cɛw be musow nyɛ ni daraja kelen ye cɛn ko la — Les hommes sont au-dessus des femmes d'un dégré en matière d'héritage
+
+## daraja
+
+*sante (bm)*
+
+- célébrité
+
+## dáraja
+
+*bamadaba (bm)*
+
+- (n) influence
+    - *cf. syn.* dáwula
+

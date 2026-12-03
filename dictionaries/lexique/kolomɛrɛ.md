@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kolomɛrɛ — kolomɛrɛ, kólomɛrɛ"
+description: "Forme écrite kolomɛrɛ : kolomɛrɛ, kólomɛrɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kolomɛrɛ"
+x-form-loose: "kolomere"
+x-surfaces:
+  - "kolomɛrɛ"
+  - "kólomɛrɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## kolomɛrɛ
+
+*sante (bm)*
+
+- cartilage
+
+## kólomɛrɛ
+
+*bamadaba (bm)*
+
+- (n) cartilage
+

@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "layaala — láyaala, rɔ́ yaala"
+description: "Forme écrite layaala : láyaala, rɔ́ yaala (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "layaala"
+x-surfaces:
+  - "láyaala"
+  - "rɔ́ yaala"
+x-dicts: [bamadaba]
+---
+
+## láyaala
+
+*bamadaba (bm)*
+
+- (v vt) promener
+
+## láyaala
+
+*bamadaba (bm)*
+
+- (v vt) faire bailler
+

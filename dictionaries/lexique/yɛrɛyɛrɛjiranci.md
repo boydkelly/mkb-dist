@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "yɛrɛyɛrɛjiranci — yɛrɛyiranci, yɛrɛyɛrɛjiranci"
+description: "Forme écrite yɛrɛyɛrɛjiranci : yɛrɛyiranci, yɛrɛyɛrɛjiranci (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛyɛrɛjiranci"
+x-form-loose: "yereyerejiranci"
+x-surfaces:
+  - "yɛrɛyiranci"
+  - "yɛrɛyɛrɛjiranci"
+x-dicts: [sante]
+---
+
+## yɛrɛyɛrɛjiranci
+
+*sante (bm)*
+
+- Vaniteux
+    - *ex.* yɛrɛyira — vanité
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sògoninkun"
+description: "Entrée du lexique (bamadaba) : sògoninkun, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sogoninkun"
+x-surfaces: ["sògoninkun"]
+x-dicts: [bamadaba]
+---
+
+## sògoninkun
+
+*bamadaba (bm)*
+
+- (n) masque d'antilope
+  - danse du Wassoulou
+  - gland
+

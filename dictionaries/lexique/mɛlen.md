@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "mɛlen — mɛ̀len, mɛ̀ɛn"
+description: "Forme écrite mɛlen : mɛ̀len, mɛ̀ɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɛlen"
+x-form-loose: "melen"
+x-surfaces:
+  - "mɛ̀len"
+  - "mɛ̀ɛn"
+x-dicts: [bamadaba]
+x-attestations:
+  - {source: proverbs, anchor: "p292-17", file: "sources/proverbs/proverbs.md", line: 1311, dyu: "Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.", fr: "Quand les habitants de la case se soumettent les uns aux autres, ça donne longue vie à la case."}
+  - {source: proverbs, anchor: "p297-9", file: "sources/proverbs/proverbs.md", line: 2596, dyu: "Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.", fr: "Si l'offense tarde à être punie, c'est qu'elle est allée chercher un bâton frais."}
+  - {source: proverbs, anchor: "pothers-58", file: "sources/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
+  - {source: proverbs, anchor: "pothers-23", file: "sources/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+---
+
+## mɛ̀len
+
+*bamadaba (bm)*
+
+- (prn) quoi
+    - *ex.* mɛ̀len b'á lá ? — qu'est-ce qu'il a ? (maladie)
+
+## Attestations
+
+### 💡 Proverbes
+
+- Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.
+
+- Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.
+

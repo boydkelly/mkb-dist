@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "filefyɛla — flè fyɛ la, fìlefyɛla"
+description: "Forme écrite filefyɛla : flè fyɛ la, fìlefyɛla (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "filefyɛla"
+x-form-loose: "filefyela"
+x-surfaces:
+  - "flè fyɛ la"
+  - "fìlefyɛla"
+x-dicts: [bamadaba]
+---
+
+## fìlefyɛla
+
+*bamadaba (bm)*
+
+- (n) flûtiste
+

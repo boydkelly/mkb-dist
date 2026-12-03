@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bɔlɔkɔɲama"
+description: "Entrée du lexique (sante) : bɔlɔkɔɲama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔlɔkɔɲama"
+x-form-loose: "bolokonyama"
+x-surfaces: ["bɔlɔkɔɲama"]
+x-dicts: [sante]
+---
+
+## bɔlɔkɔɲama
+
+*sante (bm)*
+
+- eczéma suintant
+

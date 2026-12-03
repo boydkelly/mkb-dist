@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "ɲɔnɔ — ɲɔ̀nɔ, ɲɔ́nɔ"
+description: "Forme écrite ɲɔnɔ : ɲɔ̀nɔ, ɲɔ́nɔ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔnɔ"
+x-form-loose: "nyono"
+x-surfaces:
+  - "ɲɔ̀nɔ"
+  - "ɲɔ́nɔ"
+x-dicts: [bamadaba]
+---
+
+## ɲɔ̀nɔ
+
+*bamadaba (bm)*
+
+- (n) pédoncule
+  - racine aérienne
+
+## ɲɔ́nɔ
+
+*bamadaba (bm)*
+
+- (n) chaînette
+  - chaîne de traction
+  - talisman
+

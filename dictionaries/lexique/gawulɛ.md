@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gawulɛ — gáwulɔ, gáwulɛ"
+description: "Forme écrite gawulɛ : gáwulɔ, gáwulɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gawulɛ"
+x-form-loose: "gawule"
+x-surfaces:
+  - "gáwulɔ"
+  - "gáwulɛ"
+x-dicts: [bamadaba]
+---
+
+## gáwulɛ
+
+*bamadaba (bm)*
+
+- (n) griot
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tímina"
+description: "Entrée du lexique (bamadaba) : tímina, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "timina"
+x-surfaces: ["tímina"]
+x-dicts: [bamadaba]
+---
+
+## tímina
+
+*bamadaba (bm)*
+
+- (n) application
+    - *ex.* ní mín tímina ká dí, à ná dòn  dá lá — celui qui s'applique va réussir
+

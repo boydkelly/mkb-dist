@@ -1,0 +1,33 @@
+---
+type: Lexeme
+title: "cɛbakɔrɔ — cɛbakɔrɔ, cɛ̀bakɔrɔ"
+description: "Forme écrite cɛbakɔrɔ : cɛbakɔrɔ, cɛ̀bakɔrɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛbakɔrɔ"
+x-form-loose: "cebakoro"
+x-surfaces:
+  - "cɛbakɔrɔ"
+  - "cɛ̀bakɔrɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## cɛbakɔrɔ
+
+*sante (bm)*
+
+- adulte
+    - *cf. syn.* cèbalen
+
+## cɛ̀bakɔrɔ
+
+*bamadaba (bm)*
+
+- (n) homme mûr
+    - *ex.* cɛ̀bakɔrɔ mìnɛnan yé  mùso yé mɛ̀nɛ ! : — pour prendre un homme, rien de tel qu'une femme !
+  - homme courageux
+  - circoncis
+

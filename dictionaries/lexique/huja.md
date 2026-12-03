@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "húja"
+description: "Entrée du lexique (bamadaba) : húja, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "huja"
+x-surfaces: ["húja"]
+x-dicts: [bamadaba]
+---
+
+## húja
+
+*bamadaba (bm)*
+
+- (n) prétexte
+

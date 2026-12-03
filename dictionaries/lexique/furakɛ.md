@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "furakɛ — furakɛ, fúrakɛ"
+description: "Forme écrite furakɛ : furakɛ, fúrakɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "furakɛ"
+x-form-loose: "furake"
+x-surfaces:
+  - "furakɛ"
+  - "fúrakɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## furakɛ
+
+*sante (bm)*
+
+- soigner
+
+## fúrakɛ
+
+*bamadaba (bm)*
+
+- (v vt) soigner
+    - *cf. syn.* bási
+

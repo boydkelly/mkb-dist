@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fanan — fánan, nfánan"
+description: "Forme écrite fanan : fánan, nfánan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fanan"
+x-surfaces:
+  - "fánan"
+  - "nfánan"
+x-dicts: [bamadaba]
+---
+
+## fánan
+
+*bamadaba (bm)*
+
+- (n) poisson Heterotis niloticus
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ncàraki"
+description: "Entrée du lexique (bamadaba) : ncàraki, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ncaraki"
+x-surfaces: ["ncàraki"]
+x-dicts: [bamadaba]
+---
+
+## ncàraki
+
+*bamadaba (bm)*
+
+- (v vi) être gâté
+  - être énervé
+

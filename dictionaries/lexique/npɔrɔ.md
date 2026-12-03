@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "npɔ́rɔ"
+description: "Entrée du lexique (bamadaba) : npɔ́rɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "npɔrɔ"
+x-form-loose: "nporo"
+x-surfaces: ["npɔ́rɔ"]
+x-dicts: [bamadaba]
+---
+
+## npɔ́rɔ
+
+*bamadaba (bm)*
+
+- (n) rien
+    - *ex.* háli npɔ́rɔ t'á lá — il n'a absolument rien, il n'est pas malade du tout
+    - *cf. syn.* npáyi
+

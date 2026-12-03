@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ládògo"
+description: "Entrée du lexique (bamadaba) : ládògo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ladogo"
+x-surfaces: ["ládògo"]
+x-dicts: [bamadaba]
+---
+
+## ládògo
+
+*bamadaba (bm)*
+
+- (v vt) cacher
+    - *ex.* à tùn yé mɔ̀gɔ dɔ́ ládogo só kɔ́nɔ — il avait caché des hommes dans le 'fort'  (1 Mc)
+

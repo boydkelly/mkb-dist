@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "kɔ́ɲɔsɛɛnsɛɛn"
+description: "Entrée du lexique (bamadaba) : kɔ́ɲɔsɛɛnsɛɛn, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔɲɔsɛɛnsɛɛn"
+x-form-loose: "konyoseenseen"
+x-surfaces: ["kɔ́ɲɔsɛɛnsɛɛn"]
+x-dicts: [bamadaba]
+---
+
+## kɔ́ɲɔsɛɛnsɛɛn
+
+*bamadaba (bm)*
+
+- (n) cortège nuptial
+
+## kɔ́ɲɔsɛɛnsɛɛn
+
+*bamadaba (bm)*
+
+- (v vt) accompagner comme une mariée
+  - faire durer
+

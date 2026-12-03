@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "kónkon"
+description: "Entrée du lexique (bamadaba) : kónkon, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "konkon"
+x-surfaces: ["kónkon"]
+x-dicts: [bamadaba]
+---
+
+## kónkon
+
+*bamadaba (bm)*
+
+- (n) partie saillante
+  - arcade sourcilière
+  - mâchoire
+
+## kónkon
+
+*bamadaba (bm)*
+
+- (v vt) tapoter
+    - *ex.* né ká jìginɛ kónkonna — mon grenier est épousseté (il est vide = mon dernier garçon a été circoncis !)
+  - décharger
+

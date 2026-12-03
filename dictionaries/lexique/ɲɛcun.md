@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́cun"
+description: "Entrée du lexique (bamadaba) : ɲɛ́cun, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛcun"
+x-form-loose: "nyecun"
+x-surfaces: ["ɲɛ́cun"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́cun
+
+*bamadaba (bm)*
+
+- (v vi) apercevoir
+    - *ex.* kàbi  à ɲɛ́cunna  Ngòlo kàn... — dès qu'elle aperçut Ngolo ...
+

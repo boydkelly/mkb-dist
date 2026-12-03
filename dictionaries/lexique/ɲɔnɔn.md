@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɔ́nɔn"
+description: "Entrée du lexique (bamadaba) : ɲɔ́nɔn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔnɔn"
+x-form-loose: "nyonon"
+x-surfaces: ["ɲɔ́nɔn"]
+x-dicts: [bamadaba]
+---
+
+## ɲɔ́nɔn
+
+*bamadaba (bm)*
+
+- (onomat) écrasement
+

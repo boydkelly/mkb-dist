@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nɔgɔsiwulu — nàasi wulu, nɔ̀gɔsiwulu, nɔ̀nsi wulu"
+description: "Forme écrite nɔgɔsiwulu : nàasi wulu, nɔ̀gɔsiwulu, nɔ̀nsi wulu (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔgɔsiwulu"
+x-form-loose: "nogosiwulu"
+x-surfaces:
+  - "nàasi wulu"
+  - "nɔ̀gɔsiwulu"
+  - "nɔ̀nsi wulu"
+x-dicts: [bamadaba]
+---
+
+## nɔ̀gɔsiwulu
+
+*bamadaba (bm)*
+
+- (n) cynhyène
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kúnakala"
+description: "Entrée du lexique (bamadaba) : kúnakala, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunakala"
+x-surfaces: ["kúnakala"]
+x-dicts: [bamadaba]
+---
+
+## kúnakala
+
+*bamadaba (bm)*
+
+- (n) arbuste Strophantus sarmentosus
+    - *cf. syn.* kúna
+

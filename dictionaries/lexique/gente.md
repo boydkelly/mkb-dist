@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gente — gwènte, gènte"
+description: "Forme écrite gente : gwènte, gènte (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gente"
+x-surfaces:
+  - "gwènte"
+  - "gènte"
+x-dicts: [bamadaba]
+---
+
+## gènte
+
+*bamadaba (bm)*
+
+- (n) amputé de la lèpre
+    - *ex.* bóloɲɔnsɔn tɛ́  gènte lá — le "gente" n'a plus de doigts
+

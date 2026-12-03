@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "denbafura"
+description: "Entrée du lexique (sante) : denbafura, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "denbafura"
+x-surfaces: ["denbafura"]
+x-dicts: [sante]
+---
+
+## denbafura
+
+*sante (bm)*
+
+- médicament
+- donné aux femmes accouchées pour faciliter la contraction de l’utérus et pour arrêter l’hémorragie
+

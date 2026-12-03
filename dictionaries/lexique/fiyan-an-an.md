@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fíyan-an-an"
+description: "Entrée du lexique (bamadaba) : fíyan-an-an, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fiyan-an-an"
+x-surfaces: ["fíyan-an-an"]
+x-dicts: [bamadaba]
+---
+
+## fíyan-an-an
+
+*bamadaba (bm)*
+
+- (onomat) longue soupir de soulagement
+

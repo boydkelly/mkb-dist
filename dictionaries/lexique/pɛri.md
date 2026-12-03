@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "pɛ́ri"
+description: "Entrée du lexique (bamadaba) : pɛ́ri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "pɛri"
+x-form-loose: "peri"
+x-surfaces: ["pɛ́ri"]
+x-dicts: [bamadaba]
+---
+
+## pɛ́ri
+
+*bamadaba (bm)*
+
+- (n) lieu de sacrifice
+

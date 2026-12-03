@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "wɛncɛ — wánjɛ, wɛ́ncɛ"
+description: "Forme écrite wɛncɛ : wánjɛ, wɛ́ncɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɛncɛ"
+x-form-loose: "wence"
+x-surfaces:
+  - "wánjɛ"
+  - "wɛ́ncɛ"
+x-dicts: [bamadaba]
+---
+
+## wɛ́ncɛ
+
+*bamadaba (bm)*
+
+- (n) plaisanterie
+    - *ex.* wɛ́ncɛ kɛ́ màa fɛ̀ — plaisanter avec qn
+

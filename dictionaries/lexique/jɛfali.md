@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "jɛfali — jɛ̀fali, lɛ̀ fali"
+description: "Forme écrite jɛfali : jɛ̀fali, lɛ̀ fali (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɛfali"
+x-form-loose: "jefali"
+x-surfaces:
+  - "jɛ̀fali"
+  - "lɛ̀ fali"
+x-dicts: [bamadaba]
+---
+
+## jɛ̀fali
+
+*bamadaba (bm)*
+
+- (n) verrat
+

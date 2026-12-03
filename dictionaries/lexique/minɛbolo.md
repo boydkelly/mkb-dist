@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mìnɛbolo"
+description: "Entrée du lexique (bamadaba) : mìnɛbolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "minɛbolo"
+x-form-loose: "minebolo"
+x-surfaces: ["mìnɛbolo"]
+x-dicts: [bamadaba]
+---
+
+## mìnɛbolo
+
+*bamadaba (bm)*
+
+- (n) moyen
+

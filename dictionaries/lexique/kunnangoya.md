@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùnnangoya"
+description: "Entrée du lexique (bamadaba) : kùnnangoya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnangoya"
+x-surfaces: ["kùnnangoya"]
+x-dicts: [bamadaba]
+---
+
+## kùnnangoya
+
+*bamadaba (bm)*
+
+- (n) malchance
+    - *ex.* díɲɛ kùnnangoya fɔ́lɔ yé  mùsojugu fúru yé — la première déveine de cette vie est le mariage d'une femme méchante
+

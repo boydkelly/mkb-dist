@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sàjɛgɛjɛ"
+description: "Entrée du lexique (bamadaba) : sàjɛgɛjɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sajɛgɛjɛ"
+x-form-loose: "sajegeje"
+x-surfaces: ["sàjɛgɛjɛ"]
+x-dicts: [bamadaba]
+---
+
+## sàjɛgɛjɛ
+
+*bamadaba (bm)*
+
+- (n) poisson Polypterus senegalus
+  - poisson Polypterus endlicheri
+    - *cf. syn.* lògomi
+

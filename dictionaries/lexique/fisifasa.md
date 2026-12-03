@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fìsifása"
+description: "Entrée du lexique (bamadaba) : fìsifása, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fisifasa"
+x-surfaces: ["fìsifása"]
+x-dicts: [bamadaba]
+---
+
+## fìsifása
+
+*bamadaba (bm)*
+
+- (n) apathique
+    - *ex.* màa fìsifasa — personne un peu dérangée
+

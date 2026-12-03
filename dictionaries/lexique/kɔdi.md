@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kɔ́dí"
+description: "Entrée du lexique (bamadaba) : kɔ́dí, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔdi"
+x-form-loose: "kodi"
+x-surfaces: ["kɔ́dí"]
+x-dicts: [bamadaba]
+---
+
+## kɔ́dí
+
+*bamadaba (bm)*
+
+- (v) aller en tournant le dos
+  - rompre avec
+    - *ex.* à yé  kɔ́di ń mà — il a rompu avec moi
+    - *cf. syn.* kɔ́don
+

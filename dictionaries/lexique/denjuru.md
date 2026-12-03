@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "dénjuru"
+description: "Entrée du lexique (bamadaba) : dénjuru, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "denjuru"
+x-surfaces: ["dénjuru"]
+x-dicts: [bamadaba]
+---
+
+## dénjuru
+
+*bamadaba (bm)*
+
+- (n) pédoncule
+

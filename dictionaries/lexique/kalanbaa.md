@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kalanbaa — kàlan baga, kàlanbaa"
+description: "Forme écrite kalanbaa : kàlan baga, kàlanbaa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kalanbaa"
+x-surfaces:
+  - "kàlan baga"
+  - "kàlanbaa"
+x-dicts: [bamadaba]
+---
+
+## kàlanbaa
+
+*bamadaba (bm)*
+
+- (n) lecteur
+  - étudiant
+  - enseignant
+

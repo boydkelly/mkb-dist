@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "garisikɛsira"
+description: "Entrée du lexique (sante) : garisikɛsira, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "garisikɛsira"
+x-form-loose: "garisikesira"
+x-surfaces: ["garisikɛsira"]
+x-dicts: [sante]
+---
+
+## garisikɛsira
+
+*sante (bm)*
+
+- Trompe
+

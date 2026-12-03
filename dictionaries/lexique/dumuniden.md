@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dúmuniden"
+description: "Entrée du lexique (bamadaba) : dúmuniden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dumuniden"
+x-surfaces: ["dúmuniden"]
+x-dicts: [bamadaba]
+---
+
+## dúmuniden
+
+*bamadaba (bm)*
+
+- (n) gourmand
+  - pensionnaire
+

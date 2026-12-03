@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́nafilɛ"
+description: "Entrée du lexique (bamadaba) : ɲɛ́nafilɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛnafilɛ"
+x-form-loose: "nyenafile"
+x-surfaces: ["ɲɛ́nafilɛ"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́nafilɛ
+
+*bamadaba (bm)*
+
+- (v vt) attendre
+    - *ex.* Án bɛ́na ò dún ní kà án sìgi kà sàya ɲɛ́nafilɛ! — nous allons le manger, puis nous n'aurons plus qu'à attendre la mort (1 R 17, 12)
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mákantaantoolen"
+description: "Entrée du lexique (bamadaba) : mákantaantoolen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "makantaantoolen"
+x-surfaces: ["mákantaantoolen"]
+x-dicts: [bamadaba]
+---
+
+## mákantaantoolen
+
+*bamadaba (bm)*
+
+- (n) calao
+    - *cf. syn.* ntóolenbafin
+

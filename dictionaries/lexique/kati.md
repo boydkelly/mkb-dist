@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "káti"
+description: "Entrée du lexique (bamadaba) : káti, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kati"
+x-surfaces: ["káti"]
+x-dicts: [bamadaba]
+---
+
+## káti
+
+*bamadaba (bm)*
+
+- (n) caractère
+
+## káti
+
+*bamadaba (bm)*
+
+- (onomat) amer
+  - énergiquement
+

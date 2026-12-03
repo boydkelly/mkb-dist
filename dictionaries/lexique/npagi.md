@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "npagi — npàgi, npàgon, pàgi, pàgon"
+description: "Forme écrite npagi : npàgi, npàgon, pàgi, pàgon (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "npagi"
+x-surfaces:
+  - "npàgi"
+  - "npàgon"
+  - "pàgi"
+  - "pàgon"
+x-dicts: [bamadaba]
+---
+
+## npàgi
+
+*bamadaba (bm)*
+
+- (v) faire tomber d'un coup
+  - s'asseoir néglegemment
+  - affaler
+

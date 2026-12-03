@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "boɲugu — boɲugu, bòɲugu"
+description: "Forme écrite boɲugu : boɲugu, bòɲugu (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "boɲugu"
+x-form-loose: "bonyugu"
+x-surfaces:
+  - "boɲugu"
+  - "bòɲugu"
+x-dicts: [sante, bamadaba]
+---
+
+## boɲugu
+
+*sante (bm)*
+
+- intertrigo
+
+## bòɲugu
+
+*bamadaba (bm)*
+
+- (n) intertrigo
+

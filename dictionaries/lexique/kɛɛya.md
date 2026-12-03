@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɛ̀ɛya"
+description: "Entrée du lexique (bamadaba) : kɛ̀ɛya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛɛya"
+x-form-loose: "keeya"
+x-surfaces: ["kɛ̀ɛya"]
+x-dicts: [bamadaba]
+---
+
+## kɛ̀ɛya
+
+*bamadaba (bm)*
+
+- (n) poisson Distichodus brevipennis
+    - *cf. syn.* gàliya, jíŋɛɲɛ, bínɲimi
+

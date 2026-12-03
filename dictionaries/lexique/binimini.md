@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "bìnimini"
+description: "Entrée du lexique (bamadaba) : bìnimini, 3 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "binimini"
+x-surfaces: ["bìnimini"]
+x-dicts: [bamadaba]
+---
+
+## bìnimini
+
+*bamadaba (bm)*
+
+- (n) gros tambour
+
+## bìnimini
+
+*bamadaba (bm)*
+
+- (n) python
+
+## bìnimini
+
+*bamadaba (bm)*
+
+- (v vi) se vautrer
+

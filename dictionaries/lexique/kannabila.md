@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kánnabìla"
+description: "Entrée du lexique (bamadaba) : kánnabìla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kannabila"
+x-surfaces: ["kánnabìla"]
+x-dicts: [bamadaba]
+---
+
+## kánnabìla
+
+*bamadaba (bm)*
+
+- (v) promettre
+    - *ex.* fà yé  à dénmuso kánnabila  ò cɛ̀ yé : — le père a promis sa fille à cet homme
+  - donner sa parole
+  - adresser la parole
+

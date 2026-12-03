@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bilibana — bilibana, bìlibana"
+description: "Forme écrite bilibana : bilibana, bìlibana (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilibana"
+x-surfaces:
+  - "bilibana"
+  - "bìlibana"
+x-dicts: [sante, bamadaba]
+---
+
+## bilibana
+
+*sante (bm)*
+
+- épilepsie
+
+## bìlibana
+
+*bamadaba (bm)*
+
+- (n) épilepsie
+    - *cf. syn.* kìrikirimasyɛn
+

@@ -1,0 +1,59 @@
+---
+type: Lexeme
+title: "malasa — malasa, málasa"
+description: "Forme écrite malasa : malasa, málasa (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "malasa"
+x-surfaces:
+  - "malasa"
+  - "málasa"
+x-dicts: [personal, youssouf, coulibaly, bamadaba]
+---
+
+## málasa
+
+*personal (dyu)*
+
+- mélanger, illusionner, tromper
+    - *ex.* malasabaga — personne qui illusionne (flatte) les autres.
+    - *ex.* mɔgɔ b'i malasabaga fɛ n'i nɛnibaga ye. — On aime mieux le flatteur que celui qui injure.
+
+## málasa
+
+*youssouf (dyu)*
+
+- mélanger, illusionner, tromper
+    - *ex.* malasabaga — Personne qui illusionne (flatte) les autres.
+    - *ex.* mɔgɔ b’i malasabaga fɛ n’i nɛnibaga ye — On préfère celui qui flatte que celui qui dit des injures.
+
+## málasa
+
+*coulibaly (dyu)*
+
+- mélanger, illusionner, tromper
+    - *ex.* malasabaga — personne qui illusionne (flatte) les autres
+    - *ex.* mɔgɔ b'i malasabaga fɛ n'i nɛnibaga ye — On préfère celui qui flatte que celui qui dit des injures
+
+## málasa
+
+*bamadaba (bm)*
+
+- (n) sel gemme
+
+## málasa
+
+*bamadaba (bm)*
+
+- (v vt) économiser
+
+## málasa
+
+*bamadaba (bm)*
+
+- (v vt) mystifier
+    - *ex.* cɛ̀ndala b'á fɔ́ : "Wá ! né tɛ́na  í málasa... — le devin lui dit :" Bon ! je ne vais pas te bercer d'illusions ..."
+

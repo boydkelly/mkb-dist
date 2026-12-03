@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bàrajintanya"
+description: "Entrée du lexique (bamadaba) : bàrajintanya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "barajintanya"
+x-surfaces: ["bàrajintanya"]
+x-dicts: [bamadaba]
+---
+
+## bàrajintanya
+
+*bamadaba (bm)*
+
+- (n) ingratitude
+  - absence de récompense
+

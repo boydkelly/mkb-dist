@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "ntómi"
+description: "Entrée du lexique (bamadaba) : ntómi, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntomi"
+x-surfaces: ["ntómi"]
+x-dicts: [bamadaba]
+---
+
+## ntómi
+
+*bamadaba (bm)*
+
+- (n) tamarinier
+  - aucune réponse!
+    - *cf. syn.* sɛ́gɛ
+
+## ntómi
+
+*bamadaba (bm)*
+
+- (n) serpent Eryx muelleri
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "fɔbaa — fɔ́ baga, fɔ́baa"
+description: "Forme écrite fɔbaa : fɔ́ baga, fɔ́baa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɔbaa"
+x-form-loose: "fobaa"
+x-surfaces:
+  - "fɔ́ baga"
+  - "fɔ́baa"
+x-dicts: [bamadaba]
+---
+
+## fɔ́baa
+
+*bamadaba (bm)*
+
+- (n) parleur
+  - joueur d’un tel instrument
+

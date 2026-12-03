@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dalannabana — dlán na bana, dálannabana"
+description: "Forme écrite dalannabana : dlán na bana, dálannabana (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dalannabana"
+x-surfaces:
+  - "dlán na bana"
+  - "dálannabana"
+x-dicts: [bamadaba]
+---
+
+## dálannabana
+
+*bamadaba (bm)*
+
+- (n) impuissance sexuelle
+    - *cf. syn.* jàlagɔsi, cɛ̀yasa
+

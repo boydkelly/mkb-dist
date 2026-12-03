@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fùrancɛkalo"
+description: "Entrée du lexique (bamadaba) : fùrancɛkalo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "furancɛkalo"
+x-form-loose: "furancekalo"
+x-surfaces: ["fùrancɛkalo"]
+x-dicts: [bamadaba]
+---
+
+## fùrancɛkalo
+
+*bamadaba (bm)*
+
+- (n) Dhu al-Qi'dah
+

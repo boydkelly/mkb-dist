@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "dùsumandiya"
+description: "Entrée du lexique (bamadaba) : dùsumandiya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dusumandiya"
+x-surfaces: ["dùsumandiya"]
+x-dicts: [bamadaba]
+---
+
+## dùsumandiya
+
+*bamadaba (bm)*
+
+- (n) gentillesse
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kùnma"
+description: "Entrée du lexique (bamadaba) : kùnma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunma"
+x-surfaces: ["kùnma"]
+x-dicts: [bamadaba]
+---
+
+## kùnma
+
+*bamadaba (bm)*
+
+- (n) constitution physique
+    - *ex.* ...à kùnma ká dɔ́gɔ — il est chétif
+  - éducation
+    - *ex.* à kùnma ká dɔ́gɔ — il est éhonté, crapule
+

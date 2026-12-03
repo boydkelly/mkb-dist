@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tèrejugu"
+description: "Entrée du lexique (bamadaba) : tèrejugu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "terejugu"
+x-surfaces: ["tèrejugu"]
+x-dicts: [bamadaba]
+---
+
+## tèrejugu
+
+*bamadaba (bm)*
+
+- (adj/n) porte-malheur
+    - *ex.* mùso tèrejugu bɛ́  í káburu dɛ̀ɛnkun — une femme porte-malheur dame ta tombe !
+    - *ex.* tèrejugu tùn bɛ́ tàli kɛ́ mùso fàrikolo fàndɔ bɔ́cogo lá — on devinait cette tare à des signes corporels extérieurs (kb 1/06 p.8)
+

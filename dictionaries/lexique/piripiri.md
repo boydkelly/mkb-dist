@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "píripiri"
+description: "Entrée du lexique (bamadaba) : píripiri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "piripiri"
+x-surfaces: ["píripiri"]
+x-dicts: [bamadaba]
+---
+
+## píripiri
+
+*bamadaba (bm)*
+
+- (v vt) agiter
+

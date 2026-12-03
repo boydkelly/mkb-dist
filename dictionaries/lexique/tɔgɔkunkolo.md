@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "tɔgɔkunkolo — twà kun kolo, tɔgɔkolo, tɔgɔkunkolo, tɔ̀gɔkunkolo"
+description: "Forme écrite tɔgɔkunkolo : twà kun kolo, tɔgɔkolo, tɔgɔkunkolo, tɔ̀gɔkunkolo (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɔgɔkunkolo"
+x-form-loose: "togokunkolo"
+x-surfaces:
+  - "twà kun kolo"
+  - "tɔgɔkolo"
+  - "tɔgɔkunkolo"
+  - "tɔ̀gɔkunkolo"
+x-dicts: [sante, bamadaba]
+---
+
+## tɔgɔkunkolo
+
+*sante (bm)*
+
+- os du bassin
+
+## tɔ̀gɔkunkolo
+
+*bamadaba (bm)*
+
+- (n) os iliaque
+

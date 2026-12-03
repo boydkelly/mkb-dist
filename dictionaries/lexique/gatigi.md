@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gatigi — gwà tigi, gàtigi"
+description: "Forme écrite gatigi : gwà tigi, gàtigi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gatigi"
+x-surfaces:
+  - "gwà tigi"
+  - "gàtigi"
+x-dicts: [bamadaba]
+---
+
+## gàtigi
+
+*bamadaba (bm)*
+
+- (n) chef de la famille
+

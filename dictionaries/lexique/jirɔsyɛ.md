@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "jírɔsyɛ"
+description: "Entrée du lexique (bamadaba) : jírɔsyɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jirɔsyɛ"
+x-form-loose: "jirosye"
+x-surfaces: ["jírɔsyɛ"]
+x-dicts: [bamadaba]
+---
+
+## jírɔsyɛ
+
+*bamadaba (bm)*
+
+- (n) poule d'eau
+  - râle noir
+    - *cf. syn.* kɔ̀syɛnin
+

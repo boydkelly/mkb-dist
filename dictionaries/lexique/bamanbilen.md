@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bámanbilen"
+description: "Entrée du lexique (bamadaba) : bámanbilen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bamanbilen"
+x-surfaces: ["bámanbilen"]
+x-dicts: [bamadaba]
+---
+
+## bámanbilen
+
+*bamadaba (bm)*
+
+- (n) poisson Barbus occidentalis
+    - *cf. syn.* táwali
+  - poisson Barbus foureaui
+    - *cf. syn.* táwali báman.fin, tòno
+

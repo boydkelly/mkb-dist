@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nɛ̀gɛtigɛdabana"
+description: "Entrée du lexique (bamadaba) : nɛ̀gɛtigɛdabana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛgɛtigɛdabana"
+x-form-loose: "negetigedabana"
+x-surfaces: ["nɛ̀gɛtigɛdabana"]
+x-dicts: [bamadaba]
+---
+
+## nɛ̀gɛtigɛdabana
+
+*bamadaba (bm)*
+
+- (n) tétanos
+

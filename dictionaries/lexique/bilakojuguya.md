@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "bilakojuguya — blà ko jugu ya, bìlakojuguya"
+description: "Forme écrite bilakojuguya : blà ko jugu ya, bìlakojuguya (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilakojuguya"
+x-surfaces:
+  - "blà ko jugu ya"
+  - "bìlakojuguya"
+x-dicts: [bamadaba]
+---
+
+## bìlakojuguya
+
+*bamadaba (bm)*
+
+- (n) mauvaise conduite
+
+## bìlakojuguya
+
+*bamadaba (bm)*
+
+- (v) mal ranger
+  - mener une vie désordonnée
+    - *ex.* ní  súngurunnin b'í bìlakojuguya, kámalen b'ú ɲɛ́don  í lá — quand la jeune fille se tient mal, les jeunes l'importunent
+

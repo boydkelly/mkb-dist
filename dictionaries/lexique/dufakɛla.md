@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "dúfakɛla"
+description: "Entrée du lexique (bamadaba) : dúfakɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dufakɛla"
+x-form-loose: "dufakela"
+x-surfaces: ["dúfakɛla"]
+x-dicts: [bamadaba]
+---
+
+## dúfakɛla
+
+*bamadaba (bm)*
+
+- (n) devin
+    - *ex.* ù bɛ́ dòn  dúfakɛla kàn — ils vont chez les devins
+  - consultant
+    - *ex.* fílɛlikɛla kó : ní  dúfakɛla nàna... — le devin dit :" s'il vient un consultant ..."
+

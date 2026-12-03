@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "caloncalon — càloncalo, càloncalon"
+description: "Forme écrite caloncalon : càloncalo, càloncalon (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "caloncalon"
+x-surfaces:
+  - "càloncalo"
+  - "càloncalon"
+x-dicts: [bamadaba]
+---
+
+## càloncalon
+
+*bamadaba (bm)*
+
+- (v vi) vagabonder
+

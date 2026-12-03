@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "basakankɔrɔtikɛ — basakankɔrɔtigɛ, basakankɔrɔtikɛ"
+description: "Forme écrite basakankɔrɔtikɛ : basakankɔrɔtigɛ, basakankɔrɔtikɛ (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basakankɔrɔtikɛ"
+x-form-loose: "basakankorotike"
+x-surfaces:
+  - "basakankɔrɔtigɛ"
+  - "basakankɔrɔtikɛ"
+x-dicts: [sante]
+---
+
+## basakankɔrɔtikɛ
+
+*sante (bm)*
+
+- Ainhum
+

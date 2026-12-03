@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kɔnɔnugu — kɔ́nɔnogo, kɔ́nɔnugu"
+description: "Forme écrite kɔnɔnugu : kɔ́nɔnogo, kɔ́nɔnugu (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔnugu"
+x-form-loose: "kononugu"
+x-surfaces:
+  - "kɔ́nɔnogo"
+  - "kɔ́nɔnugu"
+x-dicts: [bamadaba]
+---
+
+## kɔ́nɔnugu
+
+*bamadaba (bm)*
+
+- (n) intestin
+  - moëlle d'arbre
+

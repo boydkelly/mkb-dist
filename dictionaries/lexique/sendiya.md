@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sendiya — sèn ja, sèndiya"
+description: "Forme écrite sendiya : sèn ja, sèndiya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sendiya"
+x-surfaces:
+  - "sèn ja"
+  - "sèndiya"
+x-dicts: [bamadaba]
+---
+
+## sèndiya
+
+*bamadaba (bm)*
+
+- (n) rapidité
+  - heureuse coïncidence
+

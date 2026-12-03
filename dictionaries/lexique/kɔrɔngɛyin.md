@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "kɔrɔngɛyin — kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin"
+description: "Forme écrite kɔrɔngɛyin : kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔrɔngɛyin"
+x-form-loose: "korongeyin"
+x-surfaces:
+  - "kɔ̀ rɔ́n gwɛ̀yin"
+  - "kɔ̀rɔ́ngɛ̀yin"
+x-dicts: [bamadaba]
+---
+
+## kɔ̀rɔ́ngɛ̀yin
+
+*bamadaba (bm)*
+
+- (n) prunellier-liane
+    - *cf. syn.* sòlaminkɔn, wáraminkɔn
+

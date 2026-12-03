@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fúgarɔnkasanin"
+description: "Entrée du lexique (bamadaba) : fúgarɔnkasanin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fugarɔnkasanin"
+x-form-loose: "fugaronkasanin"
+x-surfaces: ["fúgarɔnkasanin"]
+x-dicts: [bamadaba]
+---
+
+## fúgarɔnkasanin
+
+*bamadaba (bm)*
+
+- (n) herbe Aristida adscensionis
+    - *cf. syn.* bɛ̀lɛlankasa
+

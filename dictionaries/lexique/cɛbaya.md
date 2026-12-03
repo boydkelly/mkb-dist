@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "cɛ̀baya"
+description: "Entrée du lexique (bamadaba) : cɛ̀baya, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛbaya"
+x-form-loose: "cebaya"
+x-surfaces: ["cɛ̀baya"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀baya
+
+*bamadaba (bm)*
+
+- (n) état de circoncis
+
+## cɛ̀baya
+
+*bamadaba (bm)*
+
+- (v vt) circoncire
+    - *cf. syn.* bóloko, sìgi nɛ̀gɛ kɔ́rɔ
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "cɛ̀ntanya"
+description: "Entrée du lexique (bamadaba) : cɛ̀ntanya, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛntanya"
+x-form-loose: "centanya"
+x-surfaces: ["cɛ̀ntanya"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀ntanya
+
+*bamadaba (bm)*
+
+- (n) veuvage
+  - célibat
+
+## cɛ̀ntanya
+
+*bamadaba (bm)*
+
+- (v vt) priver de mari
+  - rendre veuve
+

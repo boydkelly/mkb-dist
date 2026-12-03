@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "làadama"
+description: "Entrée du lexique (bamadaba) : làadama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "laadama"
+x-surfaces: ["làadama"]
+x-dicts: [bamadaba]
+---
+
+## làadama
+
+*bamadaba (bm)*
+
+- (adj) qui a ses règles
+    - *ex.* mùso làadama, cɛ̀ ká kán k'à tó yèn
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́nayebali"
+description: "Entrée du lexique (bamadaba) : ɲɛ́nayebali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛnayebali"
+x-form-loose: "nyenayebali"
+x-surfaces: ["ɲɛ́nayebali"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́nayebali
+
+*bamadaba (bm)*
+
+- (n) invisible
+    - *ex.* bànakisɛ yé ɲɛ́nayebali yé — les microbes sont invisibles à l'oeil nu (donniya 5/6 p.34)
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dùgusɛgɛ"
+description: "Entrée du lexique (bamadaba) : dùgusɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dugusɛgɛ"
+x-form-loose: "dugusege"
+x-surfaces: ["dùgusɛgɛ"]
+x-dicts: [bamadaba]
+---
+
+## dùgusɛgɛ
+
+*bamadaba (bm)*
+
+- (n) salpêtre
+

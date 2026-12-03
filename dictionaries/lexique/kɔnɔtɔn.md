@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kɔnɔtɔn — kɔnɔtɔn, kɔ́nɔtɔn"
+description: "Forme écrite kɔnɔtɔn : kɔnɔtɔn, kɔ́nɔtɔn (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔtɔn"
+x-form-loose: "konoton"
+x-surfaces:
+  - "kɔnɔtɔn"
+  - "kɔ́nɔtɔn"
+x-dicts: [sante, bamadaba]
+---
+
+## kɔnɔtɔn
+
+*sante (bm)*
+
+- ballonnement du ventre, indigestion
+
+## kɔ́nɔtɔn
+
+*bamadaba (bm)*
+
+- (n) constipation
+

@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "woloden — woloden, wóloden"
+description: "Forme écrite woloden : woloden, wóloden (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "woloden"
+x-surfaces:
+  - "woloden"
+  - "wóloden"
+x-dicts: [sante, bamadaba]
+---
+
+## woloden
+
+*sante (bm)*
+
+- propre enfant
+
+## wóloden
+
+*bamadaba (bm)*
+
+- (n) propre enfant
+

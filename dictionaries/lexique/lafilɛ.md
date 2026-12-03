@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "lafilɛ — lá flɛ, láfilɛ"
+description: "Forme écrite lafilɛ : lá flɛ, láfilɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lafilɛ"
+x-form-loose: "lafile"
+x-surfaces:
+  - "lá flɛ"
+  - "láfilɛ"
+x-dicts: [bamadaba]
+---
+
+## láfilɛ
+
+*bamadaba (bm)*
+
+- (v vt) examiner
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sánfa"
+description: "Entrée du lexique (bamadaba) : sánfa, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sanfa"
+x-surfaces: ["sánfa"]
+x-dicts: [bamadaba]
+---
+
+## sánfa
+
+*bamadaba (bm)*
+
+- (adj) grand et fort
+    - *ex.* kámalenkɔrɔ sánfa dùgufa — une 'armoire à glace' de jeune homme
+

@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "syɛkɔrɔ — shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ"
+description: "Forme écrite syɛkɔrɔ : shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "syɛkɔrɔ"
+x-form-loose: "syekoro"
+x-surfaces:
+  - "shyɛ̀ kɔrɔ"
+  - "shɛ̀ kɔrɔ"
+  - "syɛ̀kɔrɔ"
+  - "sɛ̀ kɔrɔ"
+x-dicts: [bamadaba]
+---
+
+## syɛ̀kɔrɔ
+
+*bamadaba (bm)*
+
+- (n) grosse poule adulte
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "lahidu"
+description: "Entrée du lexique (sante) : lahidu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lahidu"
+x-surfaces: ["lahidu"]
+x-dicts: [sante]
+---
+
+## lahidu
+
+*sante (bm)*
+
+- promesse, vœu, engagement.
+    - *ex.* lahidu ta mɔgɔ ye — faire une promesse
+    - *ex.* lahidu tiɲen — manquer à ses engagements ;
+    - *ex.* lahidu kɛ — lahidu tinè = accomplir un vœu, une promesse
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "jɛ́gɛbere"
+description: "Entrée du lexique (bamadaba) : jɛ́gɛbere, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɛgɛbere"
+x-form-loose: "jegebere"
+x-surfaces: ["jɛ́gɛbere"]
+x-dicts: [bamadaba]
+---
+
+## jɛ́gɛbere
+
+*bamadaba (bm)*
+
+- (n) natte
+    - *cf. syn.* jɛ́gɛɲaga
+

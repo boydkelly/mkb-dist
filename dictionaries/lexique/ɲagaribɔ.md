@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲagaribɔ — ɲàgari la bɔ, ɲàgaribɔ"
+description: "Forme écrite ɲagaribɔ : ɲàgari la bɔ, ɲàgaribɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲagaribɔ"
+x-form-loose: "nyagaribo"
+x-surfaces:
+  - "ɲàgari la bɔ"
+  - "ɲàgaribɔ"
+x-dicts: [bamadaba]
+---
+
+## ɲàgaribɔ
+
+*bamadaba (bm)*
+
+- (v vt) vexer
+

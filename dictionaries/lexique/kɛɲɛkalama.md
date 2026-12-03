@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɛ̀ɲɛkalama"
+description: "Entrée du lexique (bamadaba) : kɛ̀ɲɛkalama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛɲɛkalama"
+x-form-loose: "kenyekalama"
+x-surfaces: ["kɛ̀ɲɛkalama"]
+x-dicts: [bamadaba]
+---
+
+## kɛ̀ɲɛkalama
+
+*bamadaba (bm)*
+
+- (n) bougie
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "burabura — bírabira, búrabura"
+description: "Forme écrite burabura : bírabira, búrabura (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "burabura"
+x-surfaces:
+  - "bírabira"
+  - "búrabura"
+x-dicts: [bamadaba]
+---
+
+## búrabura
+
+*bamadaba (bm)*
+
+- (onomat) en abondance
+

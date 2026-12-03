@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fɛ́ngɛkan"
+description: "Entrée du lexique (bamadaba) : fɛ́ngɛkan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛngɛkan"
+x-form-loose: "fengekan"
+x-surfaces: ["fɛ́ngɛkan"]
+x-dicts: [bamadaba]
+---
+
+## fɛ́ngɛkan
+
+*bamadaba (bm)*
+
+- (n) euphémisme
+    - *ex.* kúna fɛ́ngɛkan yé " bànaba" yé — une manière voilée de parler de la lèpre est de dire : "la grande maladie"
+

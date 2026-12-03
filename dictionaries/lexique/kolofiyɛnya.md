@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kólofiyɛnya"
+description: "Entrée du lexique (bamadaba) : kólofiyɛnya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kolofiyɛnya"
+x-form-loose: "kolofiyenya"
+x-surfaces: ["kólofiyɛnya"]
+x-dicts: [bamadaba]
+---
+
+## kólofiyɛnya
+
+*bamadaba (bm)*
+
+- (v vt) diminuer d'épaisseur
+

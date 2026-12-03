@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "lagɛrɛntɛ — lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ, rɔ́ gɛ̀rɛntɛ"
+description: "Forme écrite lagɛrɛntɛ : lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ, rɔ́ gɛ̀rɛntɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lagɛrɛntɛ"
+x-form-loose: "lagerente"
+x-surfaces:
+  - "lá gwɛ̀rɛntɛ"
+  - "lágɛ̀rɛntɛ"
+  - "rɔ́ gwɛ̀rɛntɛ"
+  - "rɔ́ gɛ̀rɛntɛ"
+x-dicts: [bamadaba]
+---
+
+## lágɛ̀rɛntɛ
+
+*bamadaba (bm)*
+
+- (v vt) resserrer
+

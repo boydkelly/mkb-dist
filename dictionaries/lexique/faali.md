@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "faali — fàali, fàga li"
+description: "Forme écrite faali : fàali, fàga li (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "faali"
+x-surfaces:
+  - "fàali"
+  - "fàga li"
+x-dicts: [bamadaba]
+---
+
+## fàali
+
+*bamadaba (bm)*
+
+- (n) action de sacrifier
+

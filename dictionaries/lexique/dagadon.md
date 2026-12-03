@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dàgadon"
+description: "Entrée du lexique (bamadaba) : dàgadon, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dagadon"
+x-surfaces: ["dàgadon"]
+x-dicts: [bamadaba]
+---
+
+## dàgadon
+
+*bamadaba (bm)*
+
+- (n) magie vegetale
+  - canari pour la magie
+

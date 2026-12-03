@@ -1,0 +1,45 @@
+---
+type: Lexeme
+title: "mɛnɛmɛnɛ — mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ"
+description: "Forme écrite mɛnɛmɛnɛ : mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "mɛnɛmɛnɛ"
+x-form-loose: "menemene"
+x-surfaces:
+  - "mɛnɛmɛnɛ"
+  - "mɛ̀nɛmɛnɛ"
+  - "mɛ́nɛmɛnɛ"
+x-dicts: [personal, youssouf, coulibaly, bamadaba]
+---
+
+## mɛ̀nɛmɛnɛ
+
+*personal (dyu)*
+
+- briller
+    - *ex.* kalo bɛ mɛnɛmɛnena — La lune est en train de briller.
+
+## mɛ̀nɛmɛnɛ
+
+*youssouf (dyu)*
+
+- briller
+    - *ex.* kalo bɛ mɛnɛmɛnɛ na — La lune est en train de briller.
+
+## mɛ̀nɛmɛnɛ
+
+*coulibaly (dyu)*
+
+- briller
+    - *ex.* kalo be mɛnɛmɛnena — La lune est en train de briller
+
+## mɛ́nɛmɛnɛ
+
+*bamadaba (bm)*
+
+- (n) petite fourmi
+

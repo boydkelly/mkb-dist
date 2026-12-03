@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀dancɛ"
+description: "Entrée du lexique (bamadaba) : cɛ̀dancɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛdancɛ"
+x-form-loose: "cedance"
+x-surfaces: ["cɛ̀dancɛ"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀dancɛ
+
+*bamadaba (bm)*
+
+- (n) homme courageux
+

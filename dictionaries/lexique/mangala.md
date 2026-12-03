@@ -1,0 +1,36 @@
+---
+type: Lexeme
+title: "mangala — mangala, màngala, má ŋala, mángala"
+description: "Forme écrite mangala : mangala, màngala, má ŋala, mángala (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "mangala"
+x-surfaces:
+  - "mangala"
+  - "màngala"
+  - "má ŋala"
+  - "mángala"
+x-dicts: [youssouf, coulibaly, bamadaba]
+---
+
+## màngala
+
+*youssouf (dyu)*
+
+- biche
+
+## màngala
+
+*coulibaly (dyu)*
+
+- biche
+
+## mángala
+
+*bamadaba (bm)*
+
+- (n) Dieu
+

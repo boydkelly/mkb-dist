@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "jánbɛrɛ"
+description: "Entrée du lexique (bamadaba) : jánbɛrɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "janbɛrɛ"
+x-form-loose: "janbere"
+x-surfaces: ["jánbɛrɛ"]
+x-dicts: [bamadaba]
+---
+
+## jánbɛrɛ
+
+*bamadaba (bm)*
+
+- (n) tambour
+  - air de danse
+    - *ex.* án kà jánbɛrɛ dɔ̀n = án kà syɛ̀n tà — faisons la lutte !
+

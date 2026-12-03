@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "npɛ́tɛ"
+description: "Entrée du lexique (bamadaba) : npɛ́tɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "npɛtɛ"
+x-form-loose: "npete"
+x-surfaces: ["npɛ́tɛ"]
+x-dicts: [bamadaba]
+---
+
+## npɛ́tɛ
+
+*bamadaba (bm)*
+
+- (n) tabatière
+

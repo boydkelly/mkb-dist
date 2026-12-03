@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nɛ́nɛtɔ"
+description: "Entrée du lexique (bamadaba) : nɛ́nɛtɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛnɛtɔ"
+x-form-loose: "neneto"
+x-surfaces: ["nɛ́nɛtɔ"]
+x-dicts: [bamadaba]
+---
+
+## nɛ́nɛtɔ
+
+*bamadaba (bm)*
+
+- (adj) frileux
+

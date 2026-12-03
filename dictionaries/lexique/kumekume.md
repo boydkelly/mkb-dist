@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùmékùmé"
+description: "Entrée du lexique (bamadaba) : kùmékùmé, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kumekume"
+x-surfaces: ["kùmékùmé"]
+x-dicts: [bamadaba]
+---
+
+## kùmékùmé
+
+*bamadaba (bm)*
+
+- (n) vanneau à tête noire
+  - vanneau armé
+

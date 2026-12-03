@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bàna-yɛ̀lɛmata"
+description: "Entrée du lexique (bamadaba) : bàna-yɛ̀lɛmata, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bana-yɛlɛmata"
+x-form-loose: "bana-yelemata"
+x-surfaces: ["bàna-yɛ̀lɛmata"]
+x-dicts: [bamadaba]
+---
+
+## bàna-yɛ̀lɛmata
+
+*bamadaba (bm)*
+
+- (n) maladie contagieuse
+

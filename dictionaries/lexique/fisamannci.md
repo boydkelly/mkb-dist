@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fìsamannci"
+description: "Entrée du lexique (bamadaba) : fìsamannci, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fisamannci"
+x-surfaces: ["fìsamannci"]
+x-dicts: [bamadaba]
+---
+
+## fìsamannci
+
+*bamadaba (bm)*
+
+- (n) meilleur
+    - *ex.* ɲìnan ká fìsa  kàrisa mà, à fìsamannci dòn — cette année est meilleure pour un tel, sa situation est nettement meilleure
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yɛ̀rɛbonya"
+description: "Entrée du lexique (bamadaba) : yɛ̀rɛbonya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛbonya"
+x-form-loose: "yerebonya"
+x-surfaces: ["yɛ̀rɛbonya"]
+x-dicts: [bamadaba]
+---
+
+## yɛ̀rɛbonya
+
+*bamadaba (bm)*
+
+- (n) orgueil
+    - *ex.* Hálakili sábu yé yɛ̀rɛbonyali yé — avant la ruine, il y a l'orgueil (Pr 16, 18) l'orgueil conduit à la faillite
+    - *cf. syn.* yɛ̀rɛbonyali
+

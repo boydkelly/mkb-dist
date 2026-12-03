@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "zɔnzɔn"
+description: "Entrée du lexique (personal) : zɔnzɔn, 1 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "zɔnzɔn"
+x-form-loose: "zonzon"
+x-surfaces: ["zɔnzɔn"]
+x-dicts: [personal]
+---
+
+## zɔnzɔn
+
+*personal (dyu)*
+
+- crevette
+

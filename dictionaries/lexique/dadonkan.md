@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "dadonkan — dadonkan, dádonkan"
+description: "Forme écrite dadonkan : dadonkan, dádonkan (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dadonkan"
+x-surfaces:
+  - "dadonkan"
+  - "dádonkan"
+x-dicts: [sante, bamadaba]
+---
+
+## dadonkan
+
+*sante (bm)*
+
+- destin
+
+## dádonkan
+
+*bamadaba (bm)*
+
+- (n) destin
+    - *cf. syn.* dákan, nàkan
+

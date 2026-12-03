@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fúrunafolo"
+description: "Entrée du lexique (bamadaba) : fúrunafolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "furunafolo"
+x-surfaces: ["fúrunafolo"]
+x-dicts: [bamadaba]
+---
+
+## fúrunafolo
+
+*bamadaba (bm)*
+
+- (n) dot
+

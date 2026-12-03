@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "màkàfo"
+description: "Entrée du lexique (bamadaba) : màkàfo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "makafo"
+x-surfaces: ["màkàfo"]
+x-dicts: [bamadaba]
+---
+
+## màkàfo
+
+*bamadaba (bm)*
+
+- (v vt) rassembler
+

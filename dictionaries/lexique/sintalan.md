@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "síntalan"
+description: "Entrée du lexique (bamadaba) : síntalan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sintalan"
+x-surfaces: ["síntalan"]
+x-dicts: [bamadaba]
+---
+
+## síntalan
+
+*bamadaba (bm)*
+
+- (n) soutien-gorge
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tayi — tá, táwu, táyi"
+description: "Forme écrite tayi : tá, táwu, táyi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tayi"
+x-surfaces:
+  - "tá"
+  - "táwu"
+  - "táyi"
+x-dicts: [bamadaba]
+---
+
+## táyi
+
+*bamadaba (bm)*
+
+- (onomat) complètement
+

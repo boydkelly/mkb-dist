@@ -1,0 +1,35 @@
+---
+type: Lexeme
+title: "ɲagasa — ɲagasa, ɲàgasa"
+description: "Forme écrite ɲagasa : ɲagasa, ɲàgasa (sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲagasa"
+x-form-loose: "nyagasa"
+x-surfaces:
+  - "ɲagasa"
+  - "ɲàgasa"
+x-dicts: [sante, bamadaba]
+---
+
+## ɲagasa
+
+*sante (bm)*
+
+- ordures
+
+## ɲàgasa
+
+*bamadaba (bm)*
+
+- (n) résidus
+
+## ɲàgasa
+
+*bamadaba (bm)*
+
+- (v vi) être mal entretenu
+

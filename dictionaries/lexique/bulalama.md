@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bulalama — búlalama, búlama"
+description: "Forme écrite bulalama : búlalama, búlama (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bulalama"
+x-surfaces:
+  - "búlalama"
+  - "búlama"
+x-dicts: [bamadaba]
+---
+
+## búlalama
+
+*bamadaba (bm)*
+
+- (n) bleu
+

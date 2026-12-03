@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bákɔnɔ"
+description: "Entrée du lexique (bamadaba) : bákɔnɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bakɔnɔ"
+x-form-loose: "bakono"
+x-surfaces: ["bákɔnɔ"]
+x-dicts: [bamadaba]
+---
+
+## bákɔnɔ
+
+*bamadaba (bm)*
+
+- (n) côté d'un fleuve
+

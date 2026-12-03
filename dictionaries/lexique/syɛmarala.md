@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "syɛmarala — shɛ̀marala, syɛ̀marala, sɛ̀marala"
+description: "Forme écrite syɛmarala : shɛ̀marala, syɛ̀marala, sɛ̀marala (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "syɛmarala"
+x-form-loose: "syemarala"
+x-surfaces:
+  - "shɛ̀marala"
+  - "syɛ̀marala"
+  - "sɛ̀marala"
+x-dicts: [bamadaba]
+---
+
+## syɛ̀marala
+
+*bamadaba (bm)*
+
+- (n) aviculteur
+

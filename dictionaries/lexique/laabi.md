@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "laabi — láabi, lábi"
+description: "Forme écrite laabi : láabi, lábi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "laabi"
+x-surfaces:
+  - "láabi"
+  - "lábi"
+x-dicts: [bamadaba]
+---
+
+## láabi
+
+*bamadaba (bm)*
+
+- (v vt) remplacer
+

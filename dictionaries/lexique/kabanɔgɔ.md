@@ -1,0 +1,39 @@
+---
+type: Lexeme
+title: "kabanɔgɔ — kabanɔgɔ, kàbanɔgɔ"
+description: "Forme écrite kabanɔgɔ : kabanɔgɔ, kàbanɔgɔ (personal, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "kabanɔgɔ"
+x-form-loose: "kabanogo"
+x-surfaces:
+  - "kabanɔgɔ"
+  - "kàbanɔgɔ"
+x-dicts: [personal, bamadaba]
+---
+
+## kabanɔgɔ
+
+*personal (dyu)*
+
+- (n.) nuage
+    - *ex.* a flɛ sankolo la, kabanɔgɔ bɛ yen. — Regarde les nuages dans le ciel.
+    - *ex.* kàbanɔgɔ finman — nuage noir
+    - *cf. syn.* sankaba
+
+## kàbanɔgɔ
+
+*bamadaba (bm)*
+
+- (n) engrais pour le maïs
+
+## kàbanɔgɔ
+
+*bamadaba (bm)*
+
+- (n) nuage
+    - *ex.* kàbanɔgɔ kólogirinyana bì — les nuages sont lourds aujourd'hui
+

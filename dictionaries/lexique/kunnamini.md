@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùnnamini"
+description: "Entrée du lexique (bamadaba) : kùnnamini, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnamini"
+x-surfaces: ["kùnnamini"]
+x-dicts: [bamadaba]
+---
+
+## kùnnamini
+
+*bamadaba (bm)*
+
+- (n) turban
+    - *ex.* à yé  sánujala dɔ́ dòn  à kùn ná  kùnnamini sán fɛ̀ — un diadème d'or par-dessus le turban (Si 45, 12)
+

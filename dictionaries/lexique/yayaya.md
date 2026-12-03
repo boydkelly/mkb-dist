@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yáyaya"
+description: "Entrée du lexique (bamadaba) : yáyaya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yayaya"
+x-surfaces: ["yáyaya"]
+x-dicts: [bamadaba]
+---
+
+## yáyaya
+
+*bamadaba (bm)*
+
+- (n) paroles indistinctes
+    - *ex.* í dá yáyaya bɔ́ ń ná ! — arrête ton baratin !
+

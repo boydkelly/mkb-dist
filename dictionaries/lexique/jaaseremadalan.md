@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "jaaseremadalan — jàasere da lan, jàaseremadalan, jàgasere da lan, jàgasere ma da lan"
+description: "Forme écrite jaaseremadalan : jàasere da lan, jàaseremadalan, jàgasere da lan, jàgasere ma da lan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jaaseremadalan"
+x-surfaces:
+  - "jàasere da lan"
+  - "jàaseremadalan"
+  - "jàgasere da lan"
+  - "jàgasere ma da lan"
+x-dicts: [bamadaba]
+---
+
+## jàaseremadalan
+
+*bamadaba (bm)*
+
+- (v) index(doigt)
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nikununi — jɔ, kununi, lɔli, nikununi"
+description: "Forme écrite nikununi : jɔ, kununi, lɔli, nikununi (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nikununi"
+x-surfaces:
+  - "jɔ"
+  - "kununi"
+  - "lɔli"
+  - "nikununi"
+x-dicts: [sante]
+---
+
+## nikununi
+
+*sante (bm)*
+
+- Résurrection
+

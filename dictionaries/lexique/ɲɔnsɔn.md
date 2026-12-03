@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲɔ̀nsɔn"
+description: "Entrée du lexique (bamadaba) : ɲɔ̀nsɔn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔnsɔn"
+x-form-loose: "nyonson"
+x-surfaces: ["ɲɔ̀nsɔn"]
+x-dicts: [bamadaba]
+---
+
+## ɲɔ̀nsɔn
+
+*bamadaba (bm)*
+
+- (n) branchettes feuillues
+  - débris
+  - doigts
+

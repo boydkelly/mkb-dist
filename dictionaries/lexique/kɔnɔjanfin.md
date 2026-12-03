@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɔ̀nɔjanfin"
+description: "Entrée du lexique (bamadaba) : kɔ̀nɔjanfin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔjanfin"
+x-form-loose: "konojanfin"
+x-surfaces: ["kɔ̀nɔjanfin"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀nɔjanfin
+
+*bamadaba (bm)*
+
+- (n) piac-piac
+  - merle métallique
+

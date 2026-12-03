@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bálaba"
+description: "Entrée du lexique (bamadaba) : bálaba, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "balaba"
+x-surfaces: ["bálaba"]
+x-dicts: [bamadaba]
+---
+
+## bálaba
+
+*bamadaba (bm)*
+
+- (n) grand balafon traditionnel du Bèlèdugu
+

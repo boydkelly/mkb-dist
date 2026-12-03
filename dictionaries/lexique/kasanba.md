@@ -1,0 +1,34 @@
+---
+type: Lexeme
+title: "kasanba — kasanba, kàsanba"
+description: "Forme écrite kasanba : kasanba, kàsanba (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "kasanba"
+x-surfaces:
+  - "kasanba"
+  - "kàsanba"
+x-dicts: [personal, youssouf, coulibaly]
+---
+
+## kàsanba
+
+*personal (dyu)*
+
+- homme riche
+
+## kàsanba
+
+*youssouf (dyu)*
+
+- homme riche
+
+## kàsanba
+
+*coulibaly (dyu)*
+
+- homme riche
+

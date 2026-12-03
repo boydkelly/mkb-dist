@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "bɔ̀rɔntɔ"
+description: "Entrée du lexique (bamadaba) : bɔ̀rɔntɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔrɔntɔ"
+x-form-loose: "boronto"
+x-surfaces: ["bɔ̀rɔntɔ"]
+x-dicts: [bamadaba]
+---
+
+## bɔ̀rɔntɔ
+
+*bamadaba (bm)*
+
+- (v vt) faire tomber
+  - tuer
+  - effeuiller complètement
+  - couvrir d'insultes
+

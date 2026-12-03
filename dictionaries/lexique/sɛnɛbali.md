@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sɛ̀nɛbali"
+description: "Entrée du lexique (bamadaba) : sɛ̀nɛbali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛnɛbali"
+x-form-loose: "senebali"
+x-surfaces: ["sɛ̀nɛbali"]
+x-dicts: [bamadaba]
+---
+
+## sɛ̀nɛbali
+
+*bamadaba (bm)*
+
+- (ptcp) non cultivé
+    - *ex.* Án nà dùgukolo sɛ̀nɛbali tó à sàn wólonwulanan ná — tous les sept ans nous laisserons le sol en repos
+

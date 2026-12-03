@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nimɔrɔ"
+description: "Entrée du lexique (bamadaba) : nimɔrɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nimɔrɔ"
+x-form-loose: "nimoro"
+x-surfaces: ["nimɔrɔ"]
+x-dicts: [bamadaba]
+---
+
+## nimɔrɔ
+
+*bamadaba (bm)*
+
+- (n) numéro
+

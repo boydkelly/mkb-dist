@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "ncɔgɔn — ncɔ̀gɔn, ncɛ̀gɛn, ntɛ̀gɛn"
+description: "Forme écrite ncɔgɔn : ncɔ̀gɔn, ncɛ̀gɛn, ntɛ̀gɛn (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ncɔgɔn"
+x-form-loose: "ncogon"
+x-surfaces:
+  - "ncɔ̀gɔn"
+  - "ncɛ̀gɛn"
+  - "ntɛ̀gɛn"
+x-dicts: [bamadaba]
+---
+
+## ncɔ̀gɔn
+
+*bamadaba (bm)*
+
+- (n) maladie des chiens
+
+## ncɔ̀gɔn
+
+*bamadaba (bm)*
+
+- (n) susceptibilité
+    - *ex.* ncɔ̀gɔn b'á lá — il croit que tout le monde se moque de lui
+

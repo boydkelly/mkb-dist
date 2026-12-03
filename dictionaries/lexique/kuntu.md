@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kùntu"
+description: "Entrée du lexique (bamadaba) : kùntu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kuntu"
+x-surfaces: ["kùntu"]
+x-dicts: [bamadaba]
+---
+
+## kùntu
+
+*bamadaba (bm)*
+
+- (n) crinière
+

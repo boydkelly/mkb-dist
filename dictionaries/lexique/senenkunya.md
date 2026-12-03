@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "senenkunya — sènankun ya, sènenkunya, sìnankun ya"
+description: "Forme écrite senenkunya : sènankun ya, sènenkunya, sìnankun ya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "senenkunya"
+x-surfaces:
+  - "sènankun ya"
+  - "sènenkunya"
+  - "sìnankun ya"
+x-dicts: [bamadaba]
+---
+
+## sènenkunya
+
+*bamadaba (bm)*
+
+- (n) cousinage de plaisanterie
+

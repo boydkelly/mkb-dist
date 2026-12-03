@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "díbɔ"
+description: "Entrée du lexique (bamadaba) : díbɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dibɔ"
+x-form-loose: "dibo"
+x-surfaces: ["díbɔ"]
+x-dicts: [bamadaba]
+---
+
+## díbɔ
+
+*bamadaba (bm)*
+
+- (n) chose très agréable
+

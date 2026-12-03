@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gàrijɛgɛma"
+description: "Entrée du lexique (bamadaba) : gàrijɛgɛma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "garijɛgɛma"
+x-form-loose: "garijegema"
+x-surfaces: ["gàrijɛgɛma"]
+x-dicts: [bamadaba]
+---
+
+## gàrijɛgɛma
+
+*bamadaba (bm)*
+
+- (adj) chanceux
+  - enceinte
+

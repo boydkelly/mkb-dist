@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gɛsɛngɛsɛn — gwɛ̀sɛngwɛsɛn, gɛ̀sɛngɛsɛn"
+description: "Forme écrite gɛsɛngɛsɛn : gwɛ̀sɛngwɛsɛn, gɛ̀sɛngɛsɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɛsɛngɛsɛn"
+x-form-loose: "gesengesen"
+x-surfaces:
+  - "gwɛ̀sɛngwɛsɛn"
+  - "gɛ̀sɛngɛsɛn"
+x-dicts: [bamadaba]
+---
+
+## gɛ̀sɛngɛsɛn
+
+*bamadaba (bm)*
+
+- (n) store
+

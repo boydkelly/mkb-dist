@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "túlokɔnɔsima"
+description: "Entrée du lexique (bamadaba) : túlokɔnɔsima, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tulokɔnɔsima"
+x-form-loose: "tulokonosima"
+x-surfaces: ["túlokɔnɔsima"]
+x-dicts: [bamadaba]
+---
+
+## túlokɔnɔsima
+
+*bamadaba (bm)*
+
+- (n) caracal
+    - *cf. syn.* mìsidenwara
+

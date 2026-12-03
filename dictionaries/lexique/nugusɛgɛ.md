@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "núgusɛgɛ"
+description: "Entrée du lexique (bamadaba) : núgusɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nugusɛgɛ"
+x-form-loose: "nugusege"
+x-surfaces: ["núgusɛgɛ"]
+x-dicts: [bamadaba]
+---
+
+## núgusɛgɛ
+
+*bamadaba (bm)*
+
+- (n) herbe Buchnera hispida
+

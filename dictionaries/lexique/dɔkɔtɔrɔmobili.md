@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "dɔkɔtɔrɔmobili — dɔkɔtɔrɔmobili, dɔ̀kɔtɔrɔmobili, dɔ́gɔtɔrɔ mobili"
+description: "Forme écrite dɔkɔtɔrɔmobili : dɔkɔtɔrɔmobili, dɔ̀kɔtɔrɔmobili, dɔ́gɔtɔrɔ mobili (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔkɔtɔrɔmobili"
+x-form-loose: "dokotoromobili"
+x-surfaces:
+  - "dɔkɔtɔrɔmobili"
+  - "dɔ̀kɔtɔrɔmobili"
+  - "dɔ́gɔtɔrɔ mobili"
+x-dicts: [sante, bamadaba]
+---
+
+## dɔkɔtɔrɔmobili
+
+*sante (bm)*
+
+- ambulance
+
+## dɔ̀kɔtɔrɔmobili
+
+*bamadaba (bm)*
+
+- (n) ambulance
+

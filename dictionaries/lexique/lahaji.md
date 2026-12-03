@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "lahaji — làaji, làhaji"
+description: "Forme écrite lahaji : làaji, làhaji (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lahaji"
+x-surfaces:
+  - "làaji"
+  - "làhaji"
+x-dicts: [bamadaba]
+---
+
+## làhaji
+
+*bamadaba (bm)*
+
+- (n) pèlerin de La Mecque
+

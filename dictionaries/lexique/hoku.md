@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "hoku — hógi, hóki, hóku"
+description: "Forme écrite hoku : hógi, hóki, hóku (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hoku"
+x-surfaces:
+  - "hógi"
+  - "hóki"
+  - "hóku"
+x-dicts: [bamadaba]
+---
+
+## hóku
+
+*bamadaba (bm)*
+
+- (onomat) surprise pénible
+    - *ex.* hóku kɔ́rɔ yé : kó(júgu) dɔ́ kɛ́ra
+

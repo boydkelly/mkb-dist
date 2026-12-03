@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yɛ̀rɛlakalila"
+description: "Entrée du lexique (bamadaba) : yɛ̀rɛlakalila, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛlakalila"
+x-form-loose: "yerelakalila"
+x-surfaces: ["yɛ̀rɛlakalila"]
+x-dicts: [bamadaba]
+---
+
+## yɛ̀rɛlakalila
+
+*bamadaba (bm)*
+
+- (n) vantard
+

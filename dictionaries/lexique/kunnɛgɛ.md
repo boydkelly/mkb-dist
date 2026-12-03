@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kunnɛgɛ"
+description: "Entrée du lexique (sante) : kunnɛgɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnɛgɛ"
+x-form-loose: "kunnege"
+x-surfaces: ["kunnɛgɛ"]
+x-dicts: [sante]
+---
+
+## kunnɛgɛ
+
+*sante (bm)*
+
+- cerveau, cervelle
+

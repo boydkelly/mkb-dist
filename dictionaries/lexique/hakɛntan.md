@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "hàkɛntan"
+description: "Entrée du lexique (bamadaba) : hàkɛntan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hakɛntan"
+x-form-loose: "hakentan"
+x-surfaces: ["hàkɛntan"]
+x-dicts: [bamadaba]
+---
+
+## hàkɛntan
+
+*bamadaba (bm)*
+
+- (adj) innocent
+

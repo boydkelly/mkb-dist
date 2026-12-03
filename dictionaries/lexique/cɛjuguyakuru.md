@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀juguyakuru"
+description: "Entrée du lexique (bamadaba) : cɛ̀juguyakuru, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛjuguyakuru"
+x-form-loose: "cejuguyakuru"
+x-surfaces: ["cɛ̀juguyakuru"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀juguyakuru
+
+*bamadaba (bm)*
+
+- (n) grain de beauté
+

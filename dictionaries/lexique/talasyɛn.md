@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tálasyɛn"
+description: "Entrée du lexique (bamadaba) : tálasyɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "talasyɛn"
+x-form-loose: "talasyen"
+x-surfaces: ["tálasyɛn"]
+x-dicts: [bamadaba]
+---
+
+## tálasyɛn
+
+*bamadaba (bm)*
+
+- (n) poisson Citharinus distichodoides
+

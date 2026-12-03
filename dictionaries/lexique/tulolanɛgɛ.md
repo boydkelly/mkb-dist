@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tulolanɛgɛ — tló la nɛgɛ, túlolanɛgɛ"
+description: "Forme écrite tulolanɛgɛ : tló la nɛgɛ, túlolanɛgɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tulolanɛgɛ"
+x-form-loose: "tulolanege"
+x-surfaces:
+  - "tló la nɛgɛ"
+  - "túlolanɛgɛ"
+x-dicts: [bamadaba]
+---
+
+## túlolanɛgɛ
+
+*bamadaba (bm)*
+
+- (n) boucle d'oreille métallique
+

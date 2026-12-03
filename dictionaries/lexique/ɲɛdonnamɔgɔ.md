@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ɲɛdonnamɔgɔ — ɲɛ́ don na maa, ɲɛ́donnamɔgɔ"
+description: "Forme écrite ɲɛdonnamɔgɔ : ɲɛ́ don na maa, ɲɛ́donnamɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛdonnamɔgɔ"
+x-form-loose: "nyedonnamogo"
+x-surfaces:
+  - "ɲɛ́ don na maa"
+  - "ɲɛ́donnamɔgɔ"
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́donnamɔgɔ
+
+*bamadaba (bm)*
+
+- (n) qui n’est pas respecté
+  - personne que l'on sous-estime
+

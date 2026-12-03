@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀gɔmugu"
+description: "Entrée du lexique (bamadaba) : kɔ̀gɔmugu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔgɔmugu"
+x-form-loose: "kogomugu"
+x-surfaces: ["kɔ̀gɔmugu"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀gɔmugu
+
+*bamadaba (bm)*
+
+- (n) sel fin
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wúlafɛla"
+description: "Entrée du lexique (bamadaba) : wúlafɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wulafɛla"
+x-form-loose: "wulafela"
+x-surfaces: ["wúlafɛla"]
+x-dicts: [bamadaba]
+---
+
+## wúlafɛla
+
+*bamadaba (bm)*
+
+- (n) après-midi
+

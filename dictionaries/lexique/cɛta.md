@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "cɛta — cɛ̀ta, cɛ́tà"
+description: "Forme écrite cɛta : cɛ̀ta, cɛ́tà (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛta"
+x-form-loose: "ceta"
+x-surfaces:
+  - "cɛ̀ta"
+  - "cɛ́tà"
+x-dicts: [bamadaba]
+---
+
+## cɛ̀ta
+
+*bamadaba (bm)*
+
+- (n) recrutement
+
+## cɛ́tà
+
+*bamadaba (bm)*
+
+- (v vt) prendre par les pieds et les mains
+

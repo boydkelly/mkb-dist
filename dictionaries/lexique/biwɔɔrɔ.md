@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bíwɔ́ɔrɔ"
+description: "Entrée du lexique (bamadaba) : bíwɔ́ɔrɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "biwɔɔrɔ"
+x-form-loose: "biwooro"
+x-surfaces: ["bíwɔ́ɔrɔ"]
+x-dicts: [bamadaba]
+---
+
+## bíwɔ́ɔrɔ
+
+*bamadaba (bm)*
+
+- (num) soixante
+

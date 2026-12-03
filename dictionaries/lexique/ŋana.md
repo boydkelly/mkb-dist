@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "ŋana — ŋana, ŋàna"
+description: "Forme écrite ŋana : ŋana, ŋàna (personal, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "ŋana"
+x-form-loose: "ngana"
+x-surfaces:
+  - "ŋana"
+  - "ŋàna"
+x-dicts: [personal, bamadaba]
+---
+
+## ŋana
+
+*personal (dyu)*
+
+- brave
+
+## ŋàna
+
+*bamadaba (bm)*
+
+- (n) célèbre
+    - *ex.* bɔ́nfɔla ŋána bɛ́ wúli  kà wòlo fɔ́ kósɛbɛ — un as du tambour se lève et en joue avec ardeur
+  - crapule
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ntana — ntána, ntánan"
+description: "Forme écrite ntana : ntána, ntánan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntana"
+x-surfaces:
+  - "ntána"
+  - "ntánan"
+x-dicts: [bamadaba]
+---
+
+## ntána
+
+*bamadaba (bm)*
+
+- (n) cloche
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dɛ́ndɛndɛn"
+description: "Entrée du lexique (bamadaba) : dɛ́ndɛndɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɛndɛndɛn"
+x-form-loose: "dendenden"
+x-surfaces: ["dɛ́ndɛndɛn"]
+x-dicts: [bamadaba]
+---
+
+## dɛ́ndɛndɛn
+
+*bamadaba (bm)*
+
+- (onomat) très noir
+

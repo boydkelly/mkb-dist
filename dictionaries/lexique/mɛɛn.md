@@ -1,0 +1,61 @@
+---
+type: Lexeme
+title: "mɛɛn — miyɛ́n, myɛn, myɛ́n, mɛɛn, mɛ́ɛn"
+description: "Forme écrite mɛɛn : miyɛ́n, myɛn, myɛ́n, mɛɛn, mɛ́ɛn (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "mɛɛn"
+x-form-loose: "meen"
+x-surfaces:
+  - "miyɛ́n"
+  - "myɛn"
+  - "myɛ́n"
+  - "mɛɛn"
+  - "mɛ́ɛn"
+x-dicts: [personal, youssouf, coulibaly]
+x-attestations:
+  - {source: proverbs, anchor: "p292-17", file: "sources/proverbs/proverbs.md", line: 1311, dyu: "Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.", fr: "Quand les habitants de la case se soumettent les uns aux autres, ça donne longue vie à la case."}
+  - {source: proverbs, anchor: "p297-9", file: "sources/proverbs/proverbs.md", line: 2596, dyu: "Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.", fr: "Si l'offense tarde à être punie, c'est qu'elle est allée chercher un bâton frais."}
+  - {source: proverbs, anchor: "pothers-58", file: "sources/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
+  - {source: proverbs, anchor: "pothers-23", file: "sources/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+---
+
+## mɛ́ɛn
+
+*personal (dyu)*
+
+- durer
+    - *ex.* te mɛɛn na ta la dɛ! — Le thé a duré au feu !
+    - *ex.* a bɛ yan a mɛɛn na wa ? — Il y a longtemps que tu es ici ?
+    - *ex.* a mɛɛn na kosɔbɛ, a ma nɔgɔya fɔlɔ. — Ça dure depuis longtemps, ce n'est pas encore amélioré.
+    - *ex.* a ka baara kɛ ka mɛɛn. / a mɛɛn na baara la. — Il a travaillé longtemps.
+
+## mɛ́ɛn
+
+*youssouf (dyu)*
+
+- durer
+    - *ex.* i bɛ yan, a mɛɛn na wa? — Il y a longtemps que tu es ici?
+    - *ex.* a mɛɛn na kosɔbɛ, a ma nɔgɔya fɔlɔ — Ça dure depuis longtemps, ça ne s’est pas amélioré.
+    - *ex.* a ka baara kɛ ka mɛɛn. ;  a mɛɛn na baara la — Il a travaillé longtemps.
+
+## mɛ́ɛn
+
+*coulibaly (dyu)*
+
+- durer
+    - *ex.* a be yan a mɛɛna wa ? — Il y a longtemps que tu es ici ?
+    - *ex.* a mɛɛna kosɔbɛ, a ma nɔgɔya fɔlɔ — Ça dure depuis longtemps, ça ne s'est pas amélioré
+    - *ex.* a ka baara kɛ ka mɛɛn / a mɛɛna baara la. — Il a travaillé longtemps
+
+## Attestations
+
+### 💡 Proverbes
+
+- Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.
+
+- Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.
+

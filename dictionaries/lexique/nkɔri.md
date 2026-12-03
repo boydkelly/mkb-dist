@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nkɔ̀ri"
+description: "Entrée du lexique (bamadaba) : nkɔ̀ri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkɔri"
+x-form-loose: "nkori"
+x-surfaces: ["nkɔ̀ri"]
+x-dicts: [bamadaba]
+---
+
+## nkɔ̀ri
+
+*bamadaba (bm)*
+
+- (n) anneau
+  - cerceau des ruches
+  - cercle des toits de paille
+  - virgule
+

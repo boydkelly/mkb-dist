@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nàsira"
+description: "Entrée du lexique (bamadaba) : nàsira, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nasira"
+x-surfaces: ["nàsira"]
+x-dicts: [bamadaba]
+---
+
+## nàsira
+
+*bamadaba (bm)*
+
+- (n) moyen
+    - *ex.* ò yé  kóloli nàsira yé — c'est une manière d'éduquer
+    - *ex.* ù b'án dɛ̀mɛ ní  nàsira cáman yé — ils nous aident de beaucoup de façons
+

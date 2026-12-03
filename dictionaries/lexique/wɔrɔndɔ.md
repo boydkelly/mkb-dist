@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "wɔ̀rɔndɔ"
+description: "Entrée du lexique (bamadaba) : wɔ̀rɔndɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɔrɔndɔ"
+x-form-loose: "worondo"
+x-surfaces: ["wɔ̀rɔndɔ"]
+x-dicts: [bamadaba]
+---
+
+## wɔ̀rɔndɔ
+
+*bamadaba (bm)*
+
+- (v vi) passer aux aveux
+

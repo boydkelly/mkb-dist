@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "mɔ̀gɔsogoɲimi"
+description: "Entrée du lexique (bamadaba) : mɔ̀gɔsogoɲimi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔgɔsogoɲimi"
+x-form-loose: "mogosogonyimi"
+x-surfaces: ["mɔ̀gɔsogoɲimi"]
+x-dicts: [bamadaba]
+---
+
+## mɔ̀gɔsogoɲimi
+
+*bamadaba (bm)*
+
+- (n) médisance
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "yawuseya — yàwuseya, yàwɛsi ya, yàwɛsɛ ya"
+description: "Forme écrite yawuseya : yàwuseya, yàwɛsi ya, yàwɛsɛ ya (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yawuseya"
+x-surfaces:
+  - "yàwuseya"
+  - "yàwɛsi ya"
+  - "yàwɛsɛ ya"
+x-dicts: [bamadaba]
+---
+
+## yàwuseya
+
+*bamadaba (bm)*
+
+- (n) orgueil
+
+## yàwuseya
+
+*bamadaba (bm)*
+
+- (v vi ?) faire l'orgueilleux
+

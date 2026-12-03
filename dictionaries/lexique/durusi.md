@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "durusi — durusi, dùrusi"
+description: "Forme écrite durusi : durusi, dùrusi (youssouf, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "durusi"
+x-surfaces:
+  - "durusi"
+  - "dùrusi"
+x-dicts: [youssouf, bamadaba]
+---
+
+## dùrusi
+
+*youssouf (dyu)*
+
+- mémoriser
+    - *ex.* a ka kuranan durusi — Il a memorisé le coran.
+
+## dùrusi
+
+*bamadaba (bm)*
+
+- (v vt) apprendre par coeur
+

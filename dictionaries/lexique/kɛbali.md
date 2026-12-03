@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɛ́bali"
+description: "Entrée du lexique (bamadaba) : kɛ́bali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛbali"
+x-form-loose: "kebali"
+x-surfaces: ["kɛ́bali"]
+x-dicts: [bamadaba]
+---
+
+## kɛ́bali
+
+*bamadaba (bm)*
+
+- (ptcp) non fait
+  - infaisable
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "cɔɔcɔɔ — cɔ̀cɔ, cɔ̀ɔcɔɔ"
+description: "Forme écrite cɔɔcɔɔ : cɔ̀cɔ, cɔ̀ɔcɔɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɔɔcɔɔ"
+x-form-loose: "coocoo"
+x-surfaces:
+  - "cɔ̀cɔ"
+  - "cɔ̀ɔcɔɔ"
+x-dicts: [bamadaba]
+---
+
+## cɔ̀ɔcɔɔ
+
+*bamadaba (bm)*
+
+- (n) fine pluie
+

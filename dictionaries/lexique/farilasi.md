@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fàrilasi"
+description: "Entrée du lexique (bamadaba) : fàrilasi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farilasi"
+x-surfaces: ["fàrilasi"]
+x-dicts: [bamadaba]
+---
+
+## fàrilasi
+
+*bamadaba (bm)*
+
+- (n) poil
+    - *ex.* í fàrilasi bɛ́ɛ dí — rase toi complètement
+    - *cf. syn.* fàrikansi
+

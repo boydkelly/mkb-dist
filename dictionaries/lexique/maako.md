@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màako"
+description: "Entrée du lexique (bamadaba) : màako, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maako"
+x-surfaces: ["màako"]
+x-dicts: [bamadaba]
+---
+
+## màako
+
+*bamadaba (bm)*
+
+- (n) tout ce qui concerne l'homme
+  - besoin de main-d'oeuvre
+    - *ex.* à bɛ́ màako kɛ́ — il s'occupe des gens, s'intéresse à eux
+

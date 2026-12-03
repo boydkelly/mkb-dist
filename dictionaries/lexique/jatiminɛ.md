@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "jatiminɛ — jàte minɛ, jàtiminɛ"
+description: "Forme écrite jatiminɛ : jàte minɛ, jàtiminɛ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jatiminɛ"
+x-form-loose: "jatimine"
+x-surfaces:
+  - "jàte minɛ"
+  - "jàtiminɛ"
+x-dicts: [bamadaba]
+---
+
+## jàtiminɛ
+
+*bamadaba (bm)*
+
+- (n) calcul
+
+## jàtiminɛ
+
+*bamadaba (bm)*
+
+- (v vt) calculer
+

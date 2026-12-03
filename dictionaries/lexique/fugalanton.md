@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fúgalanton"
+description: "Entrée du lexique (bamadaba) : fúgalanton, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fugalanton"
+x-surfaces: ["fúgalanton"]
+x-dicts: [bamadaba]
+---
+
+## fúgalanton
+
+*bamadaba (bm)*
+
+- (n) termitière en forme de champignon
+    - *cf. syn.* ŋánŋan
+

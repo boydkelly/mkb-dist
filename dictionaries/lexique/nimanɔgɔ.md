@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "nimanɔgɔ — nimanɔgɔ, nímanɔgɔ"
+description: "Forme écrite nimanɔgɔ : nimanɔgɔ, nímanɔgɔ (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nimanɔgɔ"
+x-form-loose: "nimanogo"
+x-surfaces:
+  - "nimanɔgɔ"
+  - "nímanɔgɔ"
+x-dicts: [sante, bamadaba]
+---
+
+## nimanɔgɔ
+
+*sante (bm)*
+
+- maltraiter
+- faire souffrir
+    - *cf. syn.* nimanògòsi
+
+## nímanɔgɔ
+
+*bamadaba (bm)*
+
+- (v vt) faire souffrir
+    - *ex.* màa tɛ́  hɛ́rɛ sɔ̀rɔ ń'í má nímanɔgɔ — on n'obtient pas le bonheur sans peine
+

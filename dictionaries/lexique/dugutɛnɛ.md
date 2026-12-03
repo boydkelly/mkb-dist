@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dùgutɛ̀nɛ"
+description: "Entrée du lexique (bamadaba) : dùgutɛ̀nɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dugutɛnɛ"
+x-form-loose: "dugutene"
+x-surfaces: ["dùgutɛ̀nɛ"]
+x-dicts: [bamadaba]
+---
+
+## dùgutɛ̀nɛ
+
+*bamadaba (bm)*
+
+- (n) cambrure du pied
+

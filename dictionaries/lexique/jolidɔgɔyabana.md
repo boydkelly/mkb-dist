@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "jolidɔgɔyabana — jolidɔgɔyabana., jòlidɔgɔyabana"
+description: "Forme écrite jolidɔgɔyabana : jolidɔgɔyabana., jòlidɔgɔyabana (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jolidɔgɔyabana"
+x-form-loose: "jolidogoyabana"
+x-surfaces:
+  - "jolidɔgɔyabana."
+  - "jòlidɔgɔyabana"
+x-dicts: [sante, bamadaba]
+---
+
+## jolidɔgɔyabana.
+
+*sante (bm)*
+
+- Anémie
+
+## jòlidɔgɔyabana
+
+*bamadaba (bm)*
+
+- (n) anémie
+

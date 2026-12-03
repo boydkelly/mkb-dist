@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "ntiri — ntiri, ntirici, ntìri, ntíri"
+description: "Forme écrite ntiri : ntiri, ntirici, ntìri, ntíri (sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntiri"
+x-surfaces:
+  - "ntiri"
+  - "ntirici"
+  - "ntìri"
+  - "ntíri"
+x-dicts: [sante, bamadaba]
+---
+
+## ntiri
+
+*sante (bm)*
+
+- Entre-jambes
+
+## ntìri
+
+*bamadaba (bm)*
+
+- (v vt) frotter
+  - corriger
+
+## ntíri
+
+*bamadaba (bm)*
+
+- (n) coccyx
+

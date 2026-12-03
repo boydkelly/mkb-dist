@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "lariwe — lárawi, láriwe, nárawi"
+description: "Forme écrite lariwe : lárawi, láriwe, nárawi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lariwe"
+x-surfaces:
+  - "lárawi"
+  - "láriwe"
+  - "nárawi"
+x-dicts: [bamadaba]
+---
+
+## láriwe
+
+*bamadaba (bm)*
+
+- (v vt) fouiller
+  - réprimander
+

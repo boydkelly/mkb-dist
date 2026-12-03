@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sɔ̀dòn"
+description: "Entrée du lexique (bamadaba) : sɔ̀dòn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔdon"
+x-form-loose: "sodon"
+x-surfaces: ["sɔ̀dòn"]
+x-dicts: [bamadaba]
+---
+
+## sɔ̀dòn
+
+*bamadaba (bm)*
+
+- (v vt) approcher
+    - *ex.* à b'á sɔ̀don  dúmuni ná — il s'approche du repas
+    - *cf. syn.* màdón
+

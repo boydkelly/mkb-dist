@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "haan — hàa, hàan"
+description: "Forme écrite haan : hàa, hàan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "haan"
+x-surfaces:
+  - "hàa"
+  - "hàan"
+x-dicts: [bamadaba]
+---
+
+## hàan
+
+*bamadaba (bm)*
+
+- (intj) pas possible
+

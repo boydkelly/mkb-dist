@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tìgɛlibana"
+description: "Entrée du lexique (bamadaba) : tìgɛlibana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tigɛlibana"
+x-form-loose: "tigelibana"
+x-surfaces: ["tìgɛlibana"]
+x-dicts: [bamadaba]
+---
+
+## tìgɛlibana
+
+*bamadaba (bm)*
+
+- (n) lèpre/gangrène
+    - *ex.* màa bɛ́ síran tìgɛlibana ɲɛ́ — les gens ont peur de la lèpre
+

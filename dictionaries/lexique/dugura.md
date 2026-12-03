@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "dùgura"
+description: "Entrée du lexique (bamadaba) : dùgura, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dugura"
+x-surfaces: ["dùgura"]
+x-dicts: [bamadaba]
+---
+
+## dùgura
+
+*bamadaba (bm)*
+
+- (n) arbre Cordyla pennata
+

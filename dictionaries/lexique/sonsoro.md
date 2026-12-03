@@ -1,0 +1,49 @@
+---
+type: Lexeme
+title: "sonsoro — sonsori, sonsoro, sònsoli, sònsolima, sònsori, sònsoro, sònsoron"
+description: "Forme écrite sonsoro : sonsori, sonsoro, sònsoli, sònsolima, sònsori, sònsoro, sònsoron (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "sonsoro"
+x-surfaces:
+  - "sonsori"
+  - "sonsoro"
+  - "sònsoli"
+  - "sònsolima"
+  - "sònsori"
+  - "sònsoro"
+  - "sònsoron"
+x-dicts: [personal, youssouf, coulibaly, bamadaba]
+---
+
+## sònsoro
+
+*personal (dyu)*
+
+- s'accroupir
+    - *ex.* a sonsorora ka domuni kɛ. — Il s'est accroupi pour manger.
+
+## sònsoro
+
+*youssouf (dyu)*
+
+- s’accroupir
+    - *ex.* a sonsoro la ka domuni kɛ — Il s’est accroupi pour manger.
+
+## sònsoro
+
+*coulibaly (dyu)*
+
+- s'accroupir
+    - *ex.* a sonsorora ka domuni kɛ — Il s'est accroupi pour manger
+
+## sònsoro
+
+*bamadaba (bm)*
+
+- (v vr) s'accroupir
+    - *ex.* ò bɛ́  né mà íko ntòri jɔ̀len ń'á sònsorolen — cela m'est indifférent (c'est pour moi comme un crapaud debout ou accroupi)
+

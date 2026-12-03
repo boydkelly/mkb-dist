@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "tìgima"
+description: "Entrée du lexique (bamadaba) : tìgima, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tigima"
+x-surfaces: ["tìgima"]
+x-dicts: [bamadaba]
+---
+
+## tìgima
+
+*bamadaba (bm)*
+
+- (adj) ayant propriétaire
+    - *ex.* kàrisa yé bànin tìgima yé — un tel est une petite chèvre qui appartient à qn (il ne s'en sort pas tout seul)
+

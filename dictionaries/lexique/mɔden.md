@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "mɔden — mɔden, mɔ̀den"
+description: "Forme écrite mɔden : mɔden, mɔ̀den (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔden"
+x-form-loose: "moden"
+x-surfaces:
+  - "mɔden"
+  - "mɔ̀den"
+x-dicts: [sante, bamadaba]
+---
+
+## mɔden
+
+*sante (bm)*
+
+- petit-fils ou petite-fille
+
+## mɔ̀den
+
+*bamadaba (bm)*
+
+- (n) petite-fille
+

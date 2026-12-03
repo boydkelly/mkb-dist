@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nganagana — ngánagana, ŋánaŋana"
+description: "Forme écrite nganagana : ngánagana, ŋánaŋana (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nganagana"
+x-surfaces:
+  - "ngánagana"
+  - "ŋánaŋana"
+x-dicts: [bamadaba]
+---
+
+## ngánagana
+
+*bamadaba (bm)*
+
+- (n) grande agitation mentale
+

@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "sogoɲama — sogoɲama, sògoɲama"
+description: "Forme écrite sogoɲama : sogoɲama, sògoɲama (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sogoɲama"
+x-form-loose: "sogonyama"
+x-surfaces:
+  - "sogoɲama"
+  - "sògoɲama"
+x-dicts: [sante, bamadaba]
+---
+
+## sogoɲama
+
+*sante (bm)*
+
+- tétanos néonatal
+- accès pernicieux de paludisme .
+
+## sògoɲama
+
+*bamadaba (bm)*
+
+- (n) tétanos
+  - accès pernicieux de paludisme
+

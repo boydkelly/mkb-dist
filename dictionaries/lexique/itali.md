@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "itali"
+description: "Entrée du lexique (bamadaba) : itali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "itali"
+x-surfaces: ["itali"]
+x-dicts: [bamadaba]
+---
+
+## itali
+
+*bamadaba (bm)*
+
+- (n) italien
+

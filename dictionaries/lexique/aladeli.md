@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "áladeli"
+description: "Entrée du lexique (bamadaba) : áladeli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "aladeli"
+x-surfaces: ["áladeli"]
+x-dicts: [bamadaba]
+---
+
+## áladeli
+
+*bamadaba (bm)*
+
+- (n) prière
+

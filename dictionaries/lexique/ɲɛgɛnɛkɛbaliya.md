@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́gɛnɛkɛbaliya"
+description: "Entrée du lexique (bamadaba) : ɲɛ́gɛnɛkɛbaliya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛgɛnɛkɛbaliya"
+x-form-loose: "nyegenekebaliya"
+x-surfaces: ["ɲɛ́gɛnɛkɛbaliya"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́gɛnɛkɛbaliya
+
+*bamadaba (bm)*
+
+- (n) rétention d'urine
+

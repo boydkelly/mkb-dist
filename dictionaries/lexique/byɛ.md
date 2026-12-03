@@ -1,0 +1,49 @@
+---
+type: Lexeme
+title: "byɛ — byɛ, byɛ̀"
+description: "Forme écrite byɛ : byɛ, byɛ̀ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 7 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "byɛ"
+x-form-loose: "bye"
+x-surfaces:
+  - "byɛ"
+  - "byɛ̀"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## byɛ̀
+
+*personal (dyu)*
+
+- sexe féminin
+
+## byɛ̀
+
+*youssouf (dyu)*
+
+- sexe féminin
+
+## byɛ̀
+
+*coulibaly (dyu)*
+
+- sexe (féminin)
+
+## byɛ
+
+*sante (bm)*
+
+- parties sexuelles féminines
+- vulve
+- vagin
+
+## byɛ̀
+
+*bamadaba (bm)*
+
+- (n) vulve
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "nkànfulori"
+description: "Entrée du lexique (bamadaba) : nkànfulori, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkanfulori"
+x-surfaces: ["nkànfulori"]
+x-dicts: [bamadaba]
+---
+
+## nkànfulori
+
+*bamadaba (bm)*
+
+- (n) espace entre les dents
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "màkanbilen"
+description: "Entrée du lexique (bamadaba) : màkanbilen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "makanbilen"
+x-surfaces: ["màkanbilen"]
+x-dicts: [bamadaba]
+---
+
+## màkanbilen
+
+*bamadaba (bm)*
+
+- (n) rollier à ventre bleu
+

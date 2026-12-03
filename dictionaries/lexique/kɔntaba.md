@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɔ̀ntaba"
+description: "Entrée du lexique (bamadaba) : kɔ̀ntaba, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔntaba"
+x-form-loose: "kontaba"
+x-surfaces: ["kɔ̀ntaba"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀ntaba
+
+*bamadaba (bm)*
+
+- (n) casse ailée
+

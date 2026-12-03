@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sìriki"
+description: "Entrée du lexique (bamadaba) : sìriki, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "siriki"
+x-surfaces: ["sìriki"]
+x-dicts: [bamadaba]
+---
+
+## sìriki
+
+*bamadaba (bm)*
+
+- (n) complot
+    - *ex.* sìriki sìri  màa kɔ́ fɛ̀ — tramer un complot contre quelqu'un  (derrière qn)
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bolokɔniden — bolokɔniden, bólokɔniden"
+description: "Forme écrite bolokɔniden : bolokɔniden, bólokɔniden (youssouf, coulibaly ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "bolokɔniden"
+x-form-loose: "bolokoniden"
+x-surfaces:
+  - "bolokɔniden"
+  - "bólokɔniden"
+x-dicts: [youssouf, coulibaly]
+---
+
+## bólokɔniden
+
+*youssouf (dyu)*
+
+- doigt (cf.senkɔniden=doigt du pied, orteil)
+
+## bólokɔniden
+
+*coulibaly (dyu)*
+
+- doigt
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "gɔ́dɔgɔdɔgɔdɔ"
+description: "Entrée du lexique (bamadaba) : gɔ́dɔgɔdɔgɔdɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɔdɔgɔdɔgɔdɔ"
+x-form-loose: "godogodogodo"
+x-surfaces: ["gɔ́dɔgɔdɔgɔdɔ"]
+x-dicts: [bamadaba]
+---
+
+## gɔ́dɔgɔdɔgɔdɔ
+
+*bamadaba (bm)*
+
+- (onomat) à bord
+

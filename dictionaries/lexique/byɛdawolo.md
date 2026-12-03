@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "byɛdawolo — byɛdawolo, byɛ̀dawolo"
+description: "Forme écrite byɛdawolo : byɛdawolo, byɛ̀dawolo (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "byɛdawolo"
+x-form-loose: "byedawolo"
+x-surfaces:
+  - "byɛdawolo"
+  - "byɛ̀dawolo"
+x-dicts: [sante, bamadaba]
+---
+
+## byɛdawolo
+
+*sante (bm)*
+
+- grandes lèvres du vulve
+
+## byɛ̀dawolo
+
+*bamadaba (bm)*
+
+- (n) grandes lèvres
+

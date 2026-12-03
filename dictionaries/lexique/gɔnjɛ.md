@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "gɔ́njɛ"
+description: "Entrée du lexique (bamadaba) : gɔ́njɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɔnjɛ"
+x-form-loose: "gonje"
+x-surfaces: ["gɔ́njɛ"]
+x-dicts: [bamadaba]
+---
+
+## gɔ́njɛ
+
+*bamadaba (bm)*
+
+- (n) arbuste Adina microcephala
+

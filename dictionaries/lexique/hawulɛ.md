@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "hawulɛ — háwula, háwulɛ"
+description: "Forme écrite hawulɛ : háwula, háwulɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hawulɛ"
+x-form-loose: "hawule"
+x-surfaces:
+  - "háwula"
+  - "háwulɛ"
+x-dicts: [bamadaba]
+---
+
+## háwulɛ
+
+*bamadaba (bm)*
+
+- (n) gourmandise
+

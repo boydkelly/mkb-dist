@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "yɛlendonda"
+description: "Entrée du lexique (sante) : yɛlendonda, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛlendonda"
+x-form-loose: "yelendonda"
+x-surfaces: ["yɛlendonda"]
+x-dicts: [sante]
+---
+
+## yɛlendonda
+
+*sante (bm)*
+
+- Pupille
+- porte par où entre la lumière
+

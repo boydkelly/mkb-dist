@@ -1,0 +1,36 @@
+---
+type: Lexeme
+title: "dankan — dànkan, dánkan"
+description: "Forme écrite dankan : dànkan, dánkan (bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dankan"
+x-surfaces:
+  - "dànkan"
+  - "dánkan"
+x-dicts: [bamadaba]
+---
+
+## dànkan
+
+*bamadaba (bm)*
+
+- (n) ultimatum
+
+## dánkan
+
+*bamadaba (bm)*
+
+- (n) bord
+
+## dánkan
+
+*bamadaba (bm)*
+
+- (n) adjoint
+  - remplaçant
+  - successeur
+

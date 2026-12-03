@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "fasiya — fasiya, fàsiya"
+description: "Forme écrite fasiya : fasiya, fàsiya (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fasiya"
+x-surfaces:
+  - "fasiya"
+  - "fàsiya"
+x-dicts: [sante, bamadaba]
+---
+
+## fasiya
+
+*sante (bm)*
+
+- race dont on est issu
+- métier ou spécialité du père
+
+## fàsiya
+
+*bamadaba (bm)*
+
+- (n) race dont on est issu
+  - métier du papa
+

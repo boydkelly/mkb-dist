@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nɔ̀bìla"
+description: "Entrée du lexique (bamadaba) : nɔ̀bìla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔbila"
+x-form-loose: "nobila"
+x-surfaces: ["nɔ̀bìla"]
+x-dicts: [bamadaba]
+---
+
+## nɔ̀bìla
+
+*bamadaba (bm)*
+
+- (v vt) abandonner chemin
+  - cesser de poursuivre
+

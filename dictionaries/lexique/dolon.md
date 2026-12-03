@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dólon"
+description: "Entrée du lexique (bamadaba) : dólon, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dolon"
+x-surfaces: ["dólon"]
+x-dicts: [bamadaba]
+---
+
+## dólon
+
+*bamadaba (bm)*
+
+- (v vt) faire des cloques
+    - *ex.* jígoni bɔ̀nna  à bólo kàn, à y'á dólon — l'eau bouillante s'est renversée sur sa main, elle a fait des cloques
+

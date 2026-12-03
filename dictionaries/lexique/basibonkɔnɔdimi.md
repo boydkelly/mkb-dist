@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "basibonkɔnɔdimi — basibonkɔnɔdimi, kolikɔnɔdimi"
+description: "Forme écrite basibonkɔnɔdimi : basibonkɔnɔdimi, kolikɔnɔdimi (sante ; 1 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basibonkɔnɔdimi"
+x-form-loose: "basibonkonodimi"
+x-surfaces:
+  - "basibonkɔnɔdimi"
+  - "kolikɔnɔdimi"
+x-dicts: [sante]
+---
+
+## basibonkɔnɔdimi
+
+*sante (bm)*
+
+- Dysmenorrhée métrites et cervicites
+- hémorragie de la grossesse menace d’avortement.
+    - *cf. syn.* ganke jalan
+

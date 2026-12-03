@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bɛɛnnin — bɛ́n nin, bɛ́ɛnnin"
+description: "Forme écrite bɛɛnnin : bɛ́n nin, bɛ́ɛnnin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɛɛnnin"
+x-form-loose: "beennin"
+x-surfaces:
+  - "bɛ́n nin"
+  - "bɛ́ɛnnin"
+x-dicts: [bamadaba]
+---
+
+## bɛ́ɛnnin
+
+*bamadaba (bm)*
+
+- (n) neveu/nièce
+

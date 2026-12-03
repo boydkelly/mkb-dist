@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "nancabɔ"
+description: "Entrée du lexique (sante) : nancabɔ, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nancabɔ"
+x-form-loose: "nancabo"
+x-surfaces: ["nancabɔ"]
+x-dicts: [sante]
+---
+
+## nancabɔ
+
+*sante (bm)*
+
+- hémorroïdes
+- prolapsus rectal
+    - *cf. syn.* kòbò, cèbò
+

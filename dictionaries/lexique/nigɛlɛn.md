@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "nígɛlɛn"
+description: "Entrée du lexique (bamadaba) : nígɛlɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nigɛlɛn"
+x-form-loose: "nigelen"
+x-surfaces: ["nígɛlɛn"]
+x-dicts: [bamadaba]
+---
+
+## nígɛlɛn
+
+*bamadaba (bm)*
+
+- (n) résistant
+  - cruel
+    - *ex.* sòlo ní jàkuma ní ká gɛ̀lɛn / fàrafin ní ká gɛ̀lɛn tìle bólo
+

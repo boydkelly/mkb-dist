@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́fwàn"
+description: "Entrée du lexique (bamadaba) : ɲɛ́fwàn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛfwan"
+x-form-loose: "nyefwan"
+x-surfaces: ["ɲɛ́fwàn"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́fwàn
+
+*bamadaba (bm)*
+
+- (v vt) ouvrir grand les yeux
+    - *ex.* màakɔrɔ b'í ɲɛ́fwan  dénmisɛnnin ná — les personnes âgées font les gros yeux aux petits enfants
+

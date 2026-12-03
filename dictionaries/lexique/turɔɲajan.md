@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "túrɔɲajan"
+description: "Entrée du lexique (bamadaba) : túrɔɲajan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "turɔɲajan"
+x-form-loose: "turonyajan"
+x-surfaces: ["túrɔɲajan"]
+x-dicts: [bamadaba]
+---
+
+## túrɔɲajan
+
+*bamadaba (bm)*
+
+- (n) serpent Dispholidus typus
+    - *cf. syn.* ɲàjan
+

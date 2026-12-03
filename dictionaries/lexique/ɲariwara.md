@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲàriwara"
+description: "Entrée du lexique (bamadaba) : ɲàriwara, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲariwara"
+x-form-loose: "nyariwara"
+x-surfaces: ["ɲàriwara"]
+x-dicts: [bamadaba]
+---
+
+## ɲàriwara
+
+*bamadaba (bm)*
+
+- (n) chat ganté
+    - *cf. syn.* jàkumawara, kólonkari, syɛ̀minawara
+

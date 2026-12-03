@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "dɛmɛɲɔgɔn — dɛmɛɲɔgɔn, dɛ̀mɛɲɔgɔn"
+description: "Forme écrite dɛmɛɲɔgɔn : dɛmɛɲɔgɔn, dɛ̀mɛɲɔgɔn (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɛmɛɲɔgɔn"
+x-form-loose: "demenyogon"
+x-surfaces:
+  - "dɛmɛɲɔgɔn"
+  - "dɛ̀mɛɲɔgɔn"
+x-dicts: [sante, bamadaba]
+---
+
+## dɛmɛɲɔgɔn
+
+*sante (bm)*
+
+- aide, assistant
+
+## dɛ̀mɛɲɔgɔn
+
+*bamadaba (bm)*
+
+- (n) aide
+

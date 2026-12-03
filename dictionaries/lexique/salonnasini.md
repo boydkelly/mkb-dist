@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "salonnasini — sálonnasini, sálòlalasini, sánnasini"
+description: "Forme écrite salonnasini : sálonnasini, sálòlalasini, sánnasini (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "salonnasini"
+x-surfaces:
+  - "sálonnasini"
+  - "sálòlalasini"
+  - "sánnasini"
+x-dicts: [bamadaba]
+---
+
+## sálonnasini
+
+*bamadaba (bm)*
+
+- (n/adv) il y a deux ans
+

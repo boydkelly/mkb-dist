@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tiganinkuru — tìganinkuru, tìgɛ nin kuru"
+description: "Forme écrite tiganinkuru : tìganinkuru, tìgɛ nin kuru (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiganinkuru"
+x-surfaces:
+  - "tìganinkuru"
+  - "tìgɛ nin kuru"
+x-dicts: [bamadaba]
+---
+
+## tìganinkuru
+
+*bamadaba (bm)*
+
+- (n) pois de terre
+    - *cf. syn.* tìganingɛlɛn, tìgagɛlɛn
+

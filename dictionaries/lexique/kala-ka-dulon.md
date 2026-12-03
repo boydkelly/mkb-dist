@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kála-kà-dúlon"
+description: "Entrée du lexique (bamadaba) : kála-kà-dúlon, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kala-ka-dulon"
+x-surfaces: ["kála-kà-dúlon"]
+x-dicts: [bamadaba]
+---
+
+## kála-kà-dúlon
+
+*bamadaba (bm)*
+
+- (n) prêt à porter
+

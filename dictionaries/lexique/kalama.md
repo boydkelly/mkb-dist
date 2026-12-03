@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "kàlama"
+description: "Entrée du lexique (bamadaba) : kàlama, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kalama"
+x-surfaces: ["kàlama"]
+x-dicts: [bamadaba]
+---
+
+## kàlama
+
+*bamadaba (bm)*
+
+- (n) bâtonnet
+
+## kàlama
+
+*bamadaba (bm)*
+
+- (adj) 1ui a un manche
+

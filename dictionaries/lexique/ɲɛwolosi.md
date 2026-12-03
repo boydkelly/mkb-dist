@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́wolosi"
+description: "Entrée du lexique (bamadaba) : ɲɛ́wolosi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛwolosi"
+x-form-loose: "nyewolosi"
+x-surfaces: ["ɲɛ́wolosi"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́wolosi
+
+*bamadaba (bm)*
+
+- (n) cil
+

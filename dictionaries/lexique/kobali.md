@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kòbali"
+description: "Entrée du lexique (bamadaba) : kòbali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kobali"
+x-surfaces: ["kòbali"]
+x-dicts: [bamadaba]
+---
+
+## kòbali
+
+*bamadaba (bm)*
+
+- (ptcp) non lavé
+

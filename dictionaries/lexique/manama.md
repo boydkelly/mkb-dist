@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "manama — mànama, mánama"
+description: "Forme écrite manama : mànama, mánama (bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "manama"
+x-surfaces:
+  - "mànama"
+  - "mánama"
+x-dicts: [bamadaba]
+---
+
+## mànama
+
+*bamadaba (bm)*
+
+- (n) aspect extérieur
+
+## mánama
+
+*bamadaba (bm)*
+
+- (adj) neuf
+  - adhésif
+  - en plastique souple
+
+## mánama
+
+*bamadaba (bm)*
+
+- (n) beauté
+    - *ex.* mánama b'í pɛ́ri  kà yáala — une "beauté" se fait belle et parade
+

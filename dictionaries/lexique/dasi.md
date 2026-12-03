@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "dasi — dàsi, dási, dɛ̀si"
+description: "Forme écrite dasi : dàsi, dási, dɛ̀si (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dasi"
+x-surfaces:
+  - "dàsi"
+  - "dási"
+  - "dɛ̀si"
+x-dicts: [bamadaba]
+---
+
+## dàsi
+
+*bamadaba (bm)*
+
+- (v vt) frapper avec force
+    - *cf. syn.* bùgɔ, gɔ̀si
+
+## dási
+
+*bamadaba (bm)*
+
+- (n) moustache
+  - barbillon des poissons
+

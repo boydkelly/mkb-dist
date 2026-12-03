@@ -1,0 +1,35 @@
+---
+type: Lexeme
+title: "póyi"
+description: "Entrée du lexique (bamadaba) : póyi, 3 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "poyi"
+x-surfaces: ["póyi"]
+x-dicts: [bamadaba]
+---
+
+## póyi
+
+*bamadaba (bm)*
+
+- (n) épopée
+
+## póyi
+
+*bamadaba (bm)*
+
+- (v vi) jaillir
+  - apparaître subitement
+    - *cf. syn.* fúnti
+
+## póyi
+
+*bamadaba (bm)*
+
+- (adv) très tôt
+    - *ex.* ń'ù sòlila póyi kà táa kàba tìgɛ — si elles se lèvent très tôt pour couper des épis de maïs (kb 8/0 p.3)
+

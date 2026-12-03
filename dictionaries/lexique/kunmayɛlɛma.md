@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kunmayɛlɛma — kùnmayɛlɛma, kùnmayɛ̀lɛma"
+description: "Forme écrite kunmayɛlɛma : kùnmayɛlɛma, kùnmayɛ̀lɛma (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunmayɛlɛma"
+x-form-loose: "kunmayelema"
+x-surfaces:
+  - "kùnmayɛlɛma"
+  - "kùnmayɛ̀lɛma"
+x-dicts: [bamadaba]
+---
+
+## kùnmayɛlɛma
+
+*bamadaba (bm)*
+
+- (n) trouble mental
+
+## kùnmayɛ̀lɛma
+
+*bamadaba (bm)*
+
+- (v vt) déranger mentalement
+

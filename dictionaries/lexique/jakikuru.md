@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "jakikuru — jakikuru, jàkikuru"
+description: "Forme écrite jakikuru : jakikuru, jàkikuru (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jakikuru"
+x-surfaces:
+  - "jakikuru"
+  - "jàkikuru"
+x-dicts: [sante, bamadaba]
+---
+
+## jakikuru
+
+*sante (bm)*
+
+- dos voûté
+- mal de Pott
+
+## jàkikuru
+
+*bamadaba (bm)*
+
+- (n) mal de Pott
+    - *cf. syn.* dàn; dànkɔgɔdimi; dágɛkɔgɔdimi
+

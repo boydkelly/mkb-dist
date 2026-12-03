@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "sènnásɔ̀n"
+description: "Entrée du lexique (bamadaba) : sènnásɔ̀n, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sennasɔn"
+x-form-loose: "sennason"
+x-surfaces: ["sènnásɔ̀n"]
+x-dicts: [bamadaba]
+---
+
+## sènnásɔ̀n
+
+*bamadaba (bm)*
+
+- (v vr) arrêter de circuler
+    - *ex.* dùgu máa tíla, màa sènna bɛ́ sɔ̀n — vers minuit, il n'y a plus de circulation
+    - *ex.* màa bɛ́ sènnasɔn
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nɛ̀gɛfin"
+description: "Entrée du lexique (bamadaba) : nɛ̀gɛfin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛgɛfin"
+x-form-loose: "negefin"
+x-surfaces: ["nɛ̀gɛfin"]
+x-dicts: [bamadaba]
+---
+
+## nɛ̀gɛfin
+
+*bamadaba (bm)*
+
+- (n) fer
+

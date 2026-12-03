@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dámaɲinikɛla"
+description: "Entrée du lexique (bamadaba) : dámaɲinikɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "damaɲinikɛla"
+x-form-loose: "damanyinikela"
+x-surfaces: ["dámaɲinikɛla"]
+x-dicts: [bamadaba]
+---
+
+## dámaɲinikɛla
+
+*bamadaba (bm)*
+
+- (n) quémandeur
+  - chicaneur
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "bilanyɛrɛma — blà n yɛrɛ ma, bìlanyɛrɛma"
+description: "Forme écrite bilanyɛrɛma : blà n yɛrɛ ma, bìlanyɛrɛma (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilanyɛrɛma"
+x-form-loose: "bilanyerema"
+x-surfaces:
+  - "blà n yɛrɛ ma"
+  - "bìlanyɛrɛma"
+x-dicts: [bamadaba]
+---
+
+## bìlanyɛrɛma
+
+*bamadaba (bm)*
+
+- (adj) laissé à soi-même
+    - *ex.* dénmisɛn bìlanyɛrɛma — les jeunes laissés à leur propre volonté (kb 9/04 p.7)
+

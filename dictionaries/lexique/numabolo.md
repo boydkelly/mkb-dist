@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "númabolo"
+description: "Entrée du lexique (bamadaba) : númabolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "numabolo"
+x-surfaces: ["númabolo"]
+x-dicts: [bamadaba]
+---
+
+## númabolo
+
+*bamadaba (bm)*
+
+- (n) main gauche
+    - *ex.* kínibolo tɛ́ màga à lá, númabolo kɔ́ — la main droite n'y touche pas, si ce n'est la gauche
+

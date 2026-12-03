@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "fánda"
+description: "Entrée du lexique (bamadaba) : fánda, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fanda"
+x-surfaces: ["fánda"]
+x-dicts: [bamadaba]
+---
+
+## fánda
+
+*bamadaba (bm)*
+
+- (n) forge
+
+## fánda
+
+*bamadaba (bm)*
+
+- (n) ponte
+    - *ex.* kàmi bɛ́  fánda lá — c'est l'époque de la ponte des pintades
+

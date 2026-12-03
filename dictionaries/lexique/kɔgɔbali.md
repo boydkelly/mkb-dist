@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔgɔbali — kwá bali, kɔ́gɔbali"
+description: "Forme écrite kɔgɔbali : kwá bali, kɔ́gɔbali (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔgɔbali"
+x-form-loose: "kogobali"
+x-surfaces:
+  - "kwá bali"
+  - "kɔ́gɔbali"
+x-dicts: [bamadaba]
+---
+
+## kɔ́gɔbali
+
+*bamadaba (bm)*
+
+- (ptcp) non nubile
+

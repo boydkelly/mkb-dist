@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bágankulu"
+description: "Entrée du lexique (bamadaba) : bágankulu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bagankulu"
+x-surfaces: ["bágankulu"]
+x-dicts: [bamadaba]
+---
+
+## bágankulu
+
+*bamadaba (bm)*
+
+- (n) troupeau
+    - *ex.* "Né ní  bágankulu mín bɛ̀nna, í bɛ́  à fɛ̀  kà mùn kɛ́ ní  ò yé?" — que comptais-tu faire avec tout ce troupeau que j'ai rencontré ? (gn 33, 8)
+

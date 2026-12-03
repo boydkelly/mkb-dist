@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ɲɛtilen — ɲɛ́ tlén, ɲɛ́tilen"
+description: "Forme écrite ɲɛtilen : ɲɛ́ tlén, ɲɛ́tilen (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛtilen"
+x-form-loose: "nyetilen"
+x-surfaces:
+  - "ɲɛ́ tlén"
+  - "ɲɛ́tilen"
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́tilen
+
+*bamadaba (bm)*
+
+- (v vr) regarder droit
+    - *ex.* í ɲɛ́tilen  án kà bɔ́lɔn tìgɛ — regarde devant toi, on va traverser la rue
+

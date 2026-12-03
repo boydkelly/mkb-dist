@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "wɔrɔnkɔmi — wɔ̀rɔnkɔmi, wɔ̀rɔnkɔyi"
+description: "Forme écrite wɔrɔnkɔmi : wɔ̀rɔnkɔmi, wɔ̀rɔnkɔyi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wɔrɔnkɔmi"
+x-form-loose: "woronkomi"
+x-surfaces:
+  - "wɔ̀rɔnkɔmi"
+  - "wɔ̀rɔnkɔyi"
+x-dicts: [bamadaba]
+---
+
+## wɔ̀rɔnkɔmi
+
+*bamadaba (bm)*
+
+- (v vt) jalouser
+

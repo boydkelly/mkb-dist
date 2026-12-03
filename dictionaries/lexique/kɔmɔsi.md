@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kɔ̀mɔsi"
+description: "Entrée du lexique (bamadaba) : kɔ̀mɔsi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔmɔsi"
+x-form-loose: "komosi"
+x-surfaces: ["kɔ̀mɔsi"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀mɔsi
+
+*bamadaba (bm)*
+
+- (v vt) toucher du doigt
+    - *cf. syn.* kɔ́ri
+

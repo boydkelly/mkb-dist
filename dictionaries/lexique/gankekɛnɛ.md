@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gankekɛnɛ"
+description: "Entrée du lexique (sante) : gankekɛnɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gankekɛnɛ"
+x-form-loose: "gankekene"
+x-surfaces: ["gankekɛnɛ"]
+x-dicts: [sante]
+---
+
+## gankekɛnɛ
+
+*sante (bm)*
+
+- tranchées utérines
+    - *cf. syn.* jiginninkaliya = jobakònòdimi = ganke kènè
+

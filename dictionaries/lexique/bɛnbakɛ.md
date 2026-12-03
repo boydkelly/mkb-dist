@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bɛ́nbakɛ"
+description: "Entrée du lexique (bamadaba) : bɛ́nbakɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɛnbakɛ"
+x-form-loose: "benbake"
+x-surfaces: ["bɛ́nbakɛ"]
+x-dicts: [bamadaba]
+---
+
+## bɛ́nbakɛ
+
+*bamadaba (bm)*
+
+- (n) ancêtre
+

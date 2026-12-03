@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "sánujilama"
+description: "Entrée du lexique (bamadaba) : sánujilama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sanujilama"
+x-surfaces: ["sánujilama"]
+x-dicts: [bamadaba]
+---
+
+## sánujilama
+
+*bamadaba (bm)*
+
+- (adj) doré
+

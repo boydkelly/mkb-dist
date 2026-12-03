@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "kɔnɔtigɛ — kɔnɔtigɛ, kɔ́nɔtigɛ"
+description: "Forme écrite kɔnɔtigɛ : kɔnɔtigɛ, kɔ́nɔtigɛ (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔtigɛ"
+x-form-loose: "konotige"
+x-surfaces:
+  - "kɔnɔtigɛ"
+  - "kɔ́nɔtigɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## kɔnɔtigɛ
+
+*sante (bm)*
+
+- indigestion
+- parasitose digestive.
+
+## kɔ́nɔtigɛ
+
+*bamadaba (bm)*
+
+- (n) douleur abdominale
+    - *cf. syn.* kɔ́nɔnugutigɛ
+

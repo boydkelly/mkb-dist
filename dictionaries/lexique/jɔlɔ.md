@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "jɔlɔ — jɔ̀lɔ, jɔ́lɔ"
+description: "Forme écrite jɔlɔ : jɔ̀lɔ, jɔ́lɔ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔlɔ"
+x-form-loose: "jolo"
+x-surfaces:
+  - "jɔ̀lɔ"
+  - "jɔ́lɔ"
+x-dicts: [bamadaba]
+---
+
+## jɔ̀lɔ
+
+*bamadaba (bm)*
+
+- (n) germe
+
+## jɔ́lɔ
+
+*bamadaba (bm)*
+
+- (n) ovaire fécondé
+  - racines latérales
+

@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "gada — gwà da, gàda, gáda, gádɛ"
+description: "Forme écrite gada : gwà da, gàda, gáda, gádɛ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gada"
+x-surfaces:
+  - "gwà da"
+  - "gàda"
+  - "gáda"
+  - "gádɛ"
+x-dicts: [bamadaba]
+---
+
+## gàda
+
+*bamadaba (bm)*
+
+- (n) cuisine
+    - *ex.* mùso bɛ́  gàda fúran  kà dàga kò — la femme balaie les abords de la cuisine et lave les canaris
+  - servante
+
+## gáda
+
+*bamadaba (bm)*
+
+- (n) traverse
+

@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "ɲamɔgɔmuso — ɲamɔgɔmuso, ɲàmaamuso, ɲàmɔgɔmuso"
+description: "Forme écrite ɲamɔgɔmuso : ɲamɔgɔmuso, ɲàmaamuso, ɲàmɔgɔmuso (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲamɔgɔmuso"
+x-form-loose: "nyamogomuso"
+x-surfaces:
+  - "ɲamɔgɔmuso"
+  - "ɲàmaamuso"
+  - "ɲàmɔgɔmuso"
+x-dicts: [sante, bamadaba]
+---
+
+## ɲamɔgɔmuso
+
+*sante (bm)*
+
+- maîtresse
+
+## ɲàmɔgɔmuso
+
+*bamadaba (bm)*
+
+- (n) amante
+

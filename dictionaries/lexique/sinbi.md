@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sinbi — sínba, sínbi"
+description: "Forme écrite sinbi : sínba, sínbi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sinbi"
+x-surfaces:
+  - "sínba"
+  - "sínbi"
+x-dicts: [bamadaba]
+---
+
+## sínbi
+
+*bamadaba (bm)*
+
+- (n) harpe
+

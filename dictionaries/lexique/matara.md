@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "màtara"
+description: "Entrée du lexique (bamadaba) : màtara, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "matara"
+x-surfaces: ["màtara"]
+x-dicts: [bamadaba]
+---
+
+## màtara
+
+*bamadaba (bm)*
+
+- (v vt) invoquer
+    - *ex.* ù bɛ́  Ála màtara  ò kàn — ils invoquent Dieu sur l'offrande
+

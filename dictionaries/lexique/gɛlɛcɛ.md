@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "gɛ̀lɛcɛ"
+description: "Entrée du lexique (bamadaba) : gɛ̀lɛcɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɛlɛcɛ"
+x-form-loose: "gelece"
+x-surfaces: ["gɛ̀lɛcɛ"]
+x-dicts: [bamadaba]
+---
+
+## gɛ̀lɛcɛ
+
+*bamadaba (bm)*
+
+- (n) homme stérile
+    - *cf. syn.* cɛ̀jalan
+

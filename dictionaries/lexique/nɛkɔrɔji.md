@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nɛ̀kɔrɔji"
+description: "Entrée du lexique (bamadaba) : nɛ̀kɔrɔji, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛkɔrɔji"
+x-form-loose: "nekoroji"
+x-surfaces: ["nɛ̀kɔrɔji"]
+x-dicts: [bamadaba]
+---
+
+## nɛ̀kɔrɔji
+
+*bamadaba (bm)*
+
+- (n) salive
+  - formule magique
+    - *ex.* tùbabufura bɛ́ dɛ́sɛ bàna dɔ́ lá, nɛ̀kɔrɔji b'á fúra kɛ́ — là où les remèdes européens échouent, les formules magiques réussissent
+    - *cf. syn.* kílisi
+

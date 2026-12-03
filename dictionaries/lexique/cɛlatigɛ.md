@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "cɛlatigɛ — cɛ́ rɔ tigɛ, cɛ́latigɛ"
+description: "Forme écrite cɛlatigɛ : cɛ́ rɔ tigɛ, cɛ́latigɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛlatigɛ"
+x-form-loose: "celatige"
+x-surfaces:
+  - "cɛ́ rɔ tigɛ"
+  - "cɛ́latigɛ"
+x-dicts: [bamadaba]
+---
+
+## cɛ́latigɛ
+
+*bamadaba (bm)*
+
+- (n) tambour principal
+  - contre-temps
+

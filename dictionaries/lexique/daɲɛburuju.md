@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dáɲɛburuju"
+description: "Entrée du lexique (bamadaba) : dáɲɛburuju, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "daɲɛburuju"
+x-form-loose: "danyeburuju"
+x-surfaces: ["dáɲɛburuju"]
+x-dicts: [bamadaba]
+---
+
+## dáɲɛburuju
+
+*bamadaba (bm)*
+
+- (n) étymologie
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bínaani"
+description: "Entrée du lexique (bamadaba) : bínaani, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "binaani"
+x-surfaces: ["bínaani"]
+x-dicts: [bamadaba]
+---
+
+## bínaani
+
+*bamadaba (bm)*
+
+- (n) quarante
+    - *cf. syn.* dɛ̀bɛ
+

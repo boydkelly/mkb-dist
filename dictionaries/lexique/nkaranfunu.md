@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "nkaranfunu — nkaranfunu, nkàranfunu"
+description: "Forme écrite nkaranfunu : nkaranfunu, nkàranfunu (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkaranfunu"
+x-surfaces:
+  - "nkaranfunu"
+  - "nkàranfunu"
+x-dicts: [sante, bamadaba]
+---
+
+## nkaranfunu
+
+*sante (bm)*
+
+- sorte de phlegmon
+
+## nkàranfunu
+
+*bamadaba (bm)*
+
+- (n) phlegmon
+

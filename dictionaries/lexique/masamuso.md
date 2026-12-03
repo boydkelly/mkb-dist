@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "màsamuso"
+description: "Entrée du lexique (bamadaba) : màsamuso, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "masamuso"
+x-surfaces: ["màsamuso"]
+x-dicts: [bamadaba]
+---
+
+## màsamuso
+
+*bamadaba (bm)*
+
+- (n) reine
+

@@ -1,0 +1,58 @@
+---
+type: Lexeme
+title: "baden — baden, bàden, báden"
+description: "Forme écrite baden : baden, bàden, báden (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "baden"
+x-surfaces:
+  - "baden"
+  - "bàden"
+  - "báden"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## báden
+
+*personal (dyu)*
+
+- enfant de la même mère, ami intime
+    - *ex.* n badencɛ le. / nin ye n badencɛ ye. — C'est mon frère.
+    - *cf.* faden, badenmuso, badencɛ
+
+## báden
+
+*youssouf (dyu)*
+
+- frère utérin, ami intime
+
+## báden
+
+*coulibaly (dyu)*
+
+- frère utérin, ami intime
+
+## baden
+
+*sante (bm)*
+
+- frère ou sœur utérin(e) / toute personne que l’on considère comme un frère / une sœur
+
+## bàden
+
+*bamadaba (bm)*
+
+- (n) chevreau
+
+## báden
+
+*bamadaba (bm)*
+
+- (n) frère/soeur utérin(e)
+  - frère
+    - *ex.* fà yé  báden lájɛ — le père a rassemblé ses frères
+  - frère
+

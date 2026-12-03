@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sɛ́gɛkisɛ"
+description: "Entrée du lexique (bamadaba) : sɛ́gɛkisɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛgɛkisɛ"
+x-form-loose: "segekise"
+x-surfaces: ["sɛ́gɛkisɛ"]
+x-dicts: [bamadaba]
+---
+
+## sɛ́gɛkisɛ
+
+*bamadaba (bm)*
+
+- (n) morceau de potasse
+

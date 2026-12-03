@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "làrabu"
+description: "Entrée du lexique (bamadaba) : làrabu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "larabu"
+x-surfaces: ["làrabu"]
+x-dicts: [bamadaba]
+---
+
+## làrabu
+
+*bamadaba (bm)*
+
+- (n) arabe
+

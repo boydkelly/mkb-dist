@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́coron"
+description: "Entrée du lexique (bamadaba) : ɲɛ́coron, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛcoron"
+x-form-loose: "nyecoron"
+x-surfaces: ["ɲɛ́coron"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́coron
+
+*bamadaba (bm)*
+
+- (v vr) regarder fixement
+    - *ex.* màa sí tɛ́ sé  k'à ɲɛ́coron  tìle lá — personne ne peut regarder fixement le soleil
+

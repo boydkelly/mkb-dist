@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bada — báada, báda, bádaa"
+description: "Forme écrite bada : báada, báda, bádaa (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bada"
+x-surfaces:
+  - "báada"
+  - "báda"
+  - "bádaa"
+x-dicts: [bamadaba]
+---
+
+## báda
+
+*bamadaba (bm)*
+
+- (adv) toujours
+
+## báda
+
+*bamadaba (bm)*
+
+- (n) rive
+

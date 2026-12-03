@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "faatu — faatu, fáatu, fátu"
+description: "Forme écrite faatu : faatu, fáatu, fátu (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "faatu"
+x-surfaces:
+  - "faatu"
+  - "fáatu"
+  - "fátu"
+x-dicts: [sante, bamadaba]
+---
+
+## faatu
+
+*sante (bm)*
+
+- mourir, décéder
+    - *ex.* a faatura — il est décédé
+
+## fáatu
+
+*bamadaba (bm)*
+
+- (v) mourir
+

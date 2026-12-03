@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bósoli"
+description: "Entrée du lexique (bamadaba) : bósoli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bosoli"
+x-surfaces: ["bósoli"]
+x-dicts: [bamadaba]
+---
+
+## bósoli
+
+*bamadaba (bm)*
+
+- (n) dépouillement
+    - *ex.* sènnɔminɛ bɛ́  mɔ̀gɔ  sèndón bósoli lá — tenir les pattes d'un animal rend complice de son dépouillement (prov)
+

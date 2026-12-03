@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔnɔnmugu — kɔ́nɔ mugu, kɔ́nɔnmugu"
+description: "Forme écrite kɔnɔnmugu : kɔ́nɔ mugu, kɔ́nɔnmugu (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔnmugu"
+x-form-loose: "kononmugu"
+x-surfaces:
+  - "kɔ́nɔ mugu"
+  - "kɔ́nɔnmugu"
+x-dicts: [bamadaba]
+---
+
+## kɔ́nɔnmugu
+
+*bamadaba (bm)*
+
+- (n) menues perles
+

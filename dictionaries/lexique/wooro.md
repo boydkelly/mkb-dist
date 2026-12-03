@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "wooro — wòoro, wòoron, wùro"
+description: "Forme écrite wooro : wòoro, wòoron, wùro (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wooro"
+x-surfaces:
+  - "wòoro"
+  - "wòoron"
+  - "wùro"
+x-dicts: [bamadaba]
+---
+
+## wòoro
+
+*bamadaba (bm)*
+
+- (n) platine
+

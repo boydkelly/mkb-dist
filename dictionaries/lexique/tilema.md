@@ -1,0 +1,37 @@
+---
+type: Lexeme
+title: "tilema — tilema, tlè ma, tìlema"
+description: "Forme écrite tilema : tilema, tlè ma, tìlema (sante, bamadaba ; 3 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tilema"
+x-surfaces:
+  - "tilema"
+  - "tlè ma"
+  - "tìlema"
+x-dicts: [sante, bamadaba]
+---
+
+## tilema
+
+*sante (bm)*
+
+- saison sèche
+- saison chaude
+
+## tìlema
+
+*bamadaba (bm)*
+
+- (v vi) passer la saison sèche
+    - *ex.* né tìlemana Bàmakɔ — j'ai passé la saison sèche à Bamako
+
+## tìlema
+
+*bamadaba (bm)*
+
+- (n) saison sèche
+

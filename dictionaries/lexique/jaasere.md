@@ -1,0 +1,36 @@
+---
+type: Lexeme
+title: "jaasere — jàasere, jàgasere"
+description: "Forme écrite jaasere : jàasere, jàgasere (bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jaasere"
+x-surfaces:
+  - "jàasere"
+  - "jàgasere"
+x-dicts: [bamadaba]
+---
+
+## jàasere
+
+*bamadaba (bm)*
+
+- (intj) gare!
+    - *ex.* jàasere dá / jàasere màda — menacer  (geste de l'index)
+
+## jàasere
+
+*bamadaba (bm)*
+
+- (n) mise en garde
+  - index
+
+## jàasere
+
+*bamadaba (bm)*
+
+- (v) mettre en garde
+

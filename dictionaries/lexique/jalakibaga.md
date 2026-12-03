@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "jalakibaga — jàlaki baa, jàlakibaga"
+description: "Forme écrite jalakibaga : jàlaki baa, jàlakibaga (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jalakibaga"
+x-surfaces:
+  - "jàlaki baa"
+  - "jàlakibaga"
+x-dicts: [bamadaba]
+---
+
+## jàlakibaga
+
+*bamadaba (bm)*
+
+- (n) accusateur
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tulonkɛden — tlón kɛ den, túlonkɛden"
+description: "Forme écrite tulonkɛden : tlón kɛ den, túlonkɛden (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tulonkɛden"
+x-form-loose: "tulonkeden"
+x-surfaces:
+  - "tlón kɛ den"
+  - "túlonkɛden"
+x-dicts: [bamadaba]
+---
+
+## túlonkɛden
+
+*bamadaba (bm)*
+
+- (n) bâtard
+

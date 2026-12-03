@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ntɛnɛ — ntɛ̀nɛ, ntɛ̀nɛn"
+description: "Forme écrite ntɛnɛ : ntɛ̀nɛ, ntɛ̀nɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntɛnɛ"
+x-form-loose: "ntene"
+x-surfaces:
+  - "ntɛ̀nɛ"
+  - "ntɛ̀nɛn"
+x-dicts: [bamadaba]
+---
+
+## ntɛ̀nɛ
+
+*bamadaba (bm)*
+
+- (n) lundi
+    - *cf. syn.* ntɛ̀nɛdon
+

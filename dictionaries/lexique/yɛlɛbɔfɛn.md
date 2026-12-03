@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yɛ́lɛbɔfɛn"
+description: "Entrée du lexique (bamadaba) : yɛ́lɛbɔfɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛlɛbɔfɛn"
+x-form-loose: "yelebofen"
+x-surfaces: ["yɛ́lɛbɔfɛn"]
+x-dicts: [bamadaba]
+---
+
+## yɛ́lɛbɔfɛn
+
+*bamadaba (bm)*
+
+- (n) objet de risée
+

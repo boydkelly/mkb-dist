@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dákoron"
+description: "Entrée du lexique (bamadaba) : dákoron, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dakoron"
+x-surfaces: ["dákoron"]
+x-dicts: [bamadaba]
+---
+
+## dákoron
+
+*bamadaba (bm)*
+
+- (v vt) assiéger
+    - *ex.* òlu yé ù dákoron tìle bí sàba ní náani kɔ́nɔ — ils les assiégèrent pendant 34 jours(Ju 7, 20)
+    - *cf. syn.* kóron
+

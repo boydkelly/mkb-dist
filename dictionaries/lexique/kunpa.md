@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "kunpa — kùnfa, kùnpa"
+description: "Forme écrite kunpa : kùnfa, kùnpa (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunpa"
+x-surfaces:
+  - "kùnfa"
+  - "kùnpa"
+x-dicts: [bamadaba]
+---
+
+## kùnpa
+
+*bamadaba (bm)*
+
+- (n) attente d'une nouvelle
+    - *ex.* màa kùnpa bɔ́ — avertir qn
+
+## kùnpa
+
+*bamadaba (bm)*
+
+- (v vi) être dans l'attente
+    - *ex.* né kùnpalen tóra tèn — je suis resté dans l'attente
+

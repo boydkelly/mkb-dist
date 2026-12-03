@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "jansa — jansa, jànsa"
+description: "Forme écrite jansa : jansa, jànsa (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jansa"
+x-surfaces:
+  - "jansa"
+  - "jànsa"
+x-dicts: [sante, bamadaba]
+---
+
+## jansa
+
+*sante (bm)*
+
+- gratifier quelqu'un
+
+## jànsa
+
+*bamadaba (bm)*
+
+- (v vt) récompenser
+  - louer
+    - *ex.* bólokoden bɛ́ jànsa, sù bɛ́ jànsa — on loue les circoncis, on loue le défunt ...
+

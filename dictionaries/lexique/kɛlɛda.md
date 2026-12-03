@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɛ̀lɛda"
+description: "Entrée du lexique (bamadaba) : kɛ̀lɛda, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛlɛda"
+x-form-loose: "keleda"
+x-surfaces: ["kɛ̀lɛda"]
+x-dicts: [bamadaba]
+---
+
+## kɛ̀lɛda
+
+*bamadaba (bm)*
+
+- (n) champ de bataille
+

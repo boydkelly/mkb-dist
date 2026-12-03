@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "senpasa — senfasa, senpasa"
+description: "Forme écrite senpasa : senfasa, senpasa (sante ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "senpasa"
+x-surfaces:
+  - "senfasa"
+  - "senpasa"
+x-dicts: [sante]
+---
+
+## senpasa
+
+*sante (bm)*
+
+- tendon d’Achille
+

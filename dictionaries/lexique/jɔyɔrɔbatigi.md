@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "jɔyɔrɔbatigi — jɔ̀ yɔrɔ tigi ba, jɔ̀yɔrɔbatigi"
+description: "Forme écrite jɔyɔrɔbatigi : jɔ̀ yɔrɔ tigi ba, jɔ̀yɔrɔbatigi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔyɔrɔbatigi"
+x-form-loose: "joyorobatigi"
+x-surfaces:
+  - "jɔ̀ yɔrɔ tigi ba"
+  - "jɔ̀yɔrɔbatigi"
+x-dicts: [bamadaba]
+---
+
+## jɔ̀yɔrɔbatigi
+
+*bamadaba (bm)*
+
+- (n) dignitaire
+

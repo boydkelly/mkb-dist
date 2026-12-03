@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́jà"
+description: "Entrée du lexique (bamadaba) : ɲɛ́jà, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛja"
+x-form-loose: "nyeja"
+x-surfaces: ["ɲɛ́jà"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́jà
+
+*bamadaba (bm)*
+
+- (v vt) frustrer
+    - *cf. syn.* ɲɛ́maja, ɲɛ́naja
+

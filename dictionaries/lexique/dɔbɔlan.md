@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dɔ́bɔlan"
+description: "Entrée du lexique (bamadaba) : dɔ́bɔlan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dɔbɔlan"
+x-form-loose: "dobolan"
+x-surfaces: ["dɔ́bɔlan"]
+x-dicts: [bamadaba]
+---
+
+## dɔ́bɔlan
+
+*bamadaba (bm)*
+
+- (n) signe de la soustraction
+

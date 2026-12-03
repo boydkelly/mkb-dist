@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "susulikɛla — sùsulikɛla, súsulikɛla"
+description: "Forme écrite susulikɛla : sùsulikɛla, súsulikɛla (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "susulikɛla"
+x-form-loose: "susulikela"
+x-surfaces:
+  - "sùsulikɛla"
+  - "súsulikɛla"
+x-dicts: [bamadaba]
+---
+
+## sùsulikɛla
+
+*bamadaba (bm)*
+
+- (n) pileuse
+
+## súsulikɛla
+
+*bamadaba (bm)*
+
+- (n) bègue
+

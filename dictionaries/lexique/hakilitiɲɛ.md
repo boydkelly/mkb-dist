@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "hakilitiɲɛ — hákili tiyɛn, hákilitiɲɛ"
+description: "Forme écrite hakilitiɲɛ : hákili tiyɛn, hákilitiɲɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hakilitiɲɛ"
+x-form-loose: "hakilitinye"
+x-surfaces:
+  - "hákili tiyɛn"
+  - "hákilitiɲɛ"
+x-dicts: [bamadaba]
+---
+
+## hákilitiɲɛ
+
+*bamadaba (bm)*
+
+- (n) trouble de l'esprit
+

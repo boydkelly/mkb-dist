@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kùnbìla"
+description: "Entrée du lexique (bamadaba) : kùnbìla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunbila"
+x-surfaces: ["kùnbìla"]
+x-dicts: [bamadaba]
+---
+
+## kùnbìla
+
+*bamadaba (bm)*
+
+- (v vt) lâcher le bout
+  - renoncer à faire
+    - *ex.* à yé  ó kíri kùnbila — il a renoncé à aller en justice pour cela
+

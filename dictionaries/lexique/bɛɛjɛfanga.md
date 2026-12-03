@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bɛ́ɛjɛfanga"
+description: "Entrée du lexique (bamadaba) : bɛ́ɛjɛfanga, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɛɛjɛfanga"
+x-form-loose: "beejefanga"
+x-surfaces: ["bɛ́ɛjɛfanga"]
+x-dicts: [bamadaba]
+---
+
+## bɛ́ɛjɛfanga
+
+*bamadaba (bm)*
+
+- (n) démocratie
+

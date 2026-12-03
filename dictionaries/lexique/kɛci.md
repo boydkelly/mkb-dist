@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɛ́ci"
+description: "Entrée du lexique (bamadaba) : kɛ́ci, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛci"
+x-form-loose: "keci"
+x-surfaces: ["kɛ́ci"]
+x-dicts: [bamadaba]
+---
+
+## kɛ́ci
+
+*bamadaba (bm)*
+
+- (n) mission
+    - *ex.* màasɛbɛ kɛ́ci tɛ́  sònyali yé — le vol n'est pas une oeuvre d'honnête homme
+    - *cf. syn.* cí
+

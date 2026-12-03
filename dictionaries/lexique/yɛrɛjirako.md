@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yɛrɛjirako — yɛ̀rɛ yira ko, yɛ̀rɛjirako"
+description: "Forme écrite yɛrɛjirako : yɛ̀rɛ yira ko, yɛ̀rɛjirako (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛjirako"
+x-form-loose: "yerejirako"
+x-surfaces:
+  - "yɛ̀rɛ yira ko"
+  - "yɛ̀rɛjirako"
+x-dicts: [bamadaba]
+---
+
+## yɛ̀rɛjirako
+
+*bamadaba (bm)*
+
+- (n) action ostentatoire
+

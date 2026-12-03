@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "dugurɔsa — dùgu rɔ sa nin, dùgurɔsa"
+description: "Forme écrite dugurɔsa : dùgu rɔ sa nin, dùgurɔsa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dugurɔsa"
+x-form-loose: "dugurosa"
+x-surfaces:
+  - "dùgu rɔ sa nin"
+  - "dùgurɔsa"
+x-dicts: [bamadaba]
+---
+
+## dùgurɔsa
+
+*bamadaba (bm)*
+
+- (n) lombric
+  - petit serpent fouisseur
+    - *cf. syn.* dùguci, kàlaci
+

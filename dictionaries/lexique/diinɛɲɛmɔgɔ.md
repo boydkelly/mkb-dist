@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "díinɛɲɛmɔgɔ"
+description: "Entrée du lexique (bamadaba) : díinɛɲɛmɔgɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "diinɛɲɛmɔgɔ"
+x-form-loose: "diinenyemogo"
+x-surfaces: ["díinɛɲɛmɔgɔ"]
+x-dicts: [bamadaba]
+---
+
+## díinɛɲɛmɔgɔ
+
+*bamadaba (bm)*
+
+- (n) chef religieux
+    - *ex.* màaba tùn bɛ́ kɛ́nɛ kàn : dùgutigi, díinɛɲɛmɔgɔ àni fàamaɔ ká cíden — bien des personnalités étaient présentes, : chefs de village, chefs religieux et représentants de l'administration
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sɛ́rikili"
+description: "Entrée du lexique (bamadaba) : sɛ́rikili, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɛrikili"
+x-form-loose: "serikili"
+x-surfaces: ["sɛ́rikili"]
+x-dicts: [bamadaba]
+---
+
+## sɛ́rikili
+
+*bamadaba (bm)*
+
+- (n) cercle
+

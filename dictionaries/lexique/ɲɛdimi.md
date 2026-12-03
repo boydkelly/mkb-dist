@@ -1,0 +1,36 @@
+---
+type: Lexeme
+title: "ɲɛdimi — fiɲɛɲɛdimi, kunaɲɛdimi, maraɲɛdimi, ɲamaɲɛdimi, ɲɛdimi, ɲɛdimijalan, ɲɛnɔbana, ɲɛ́dimi"
+description: "Forme écrite ɲɛdimi : fiɲɛɲɛdimi, kunaɲɛdimi, maraɲɛdimi, ɲamaɲɛdimi, ɲɛdimi, ɲɛdimijalan, ɲɛnɔbana, ɲɛ́dimi (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛdimi"
+x-form-loose: "nyedimi"
+x-surfaces:
+  - "fiɲɛɲɛdimi"
+  - "kunaɲɛdimi"
+  - "maraɲɛdimi"
+  - "ɲamaɲɛdimi"
+  - "ɲɛdimi"
+  - "ɲɛdimijalan"
+  - "ɲɛnɔbana"
+  - "ɲɛ́dimi"
+x-dicts: [sante, bamadaba]
+---
+
+## ɲɛdimi
+
+*sante (bm)*
+
+- conjonctivite
+- affection oculaire.
+
+## ɲɛ́dimi
+
+*bamadaba (bm)*
+
+- (n) conjonctivite
+

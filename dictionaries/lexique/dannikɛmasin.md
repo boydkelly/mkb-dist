@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dànnikɛmasin"
+description: "Entrée du lexique (bamadaba) : dànnikɛmasin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dannikɛmasin"
+x-form-loose: "dannikemasin"
+x-surfaces: ["dànnikɛmasin"]
+x-dicts: [bamadaba]
+---
+
+## dànnikɛmasin
+
+*bamadaba (bm)*
+
+- (n) semoir
+

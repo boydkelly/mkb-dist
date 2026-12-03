@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yawuse — yàwuse, yàwɛsi, yàwɛsɛ"
+description: "Forme écrite yawuse : yàwuse, yàwɛsi, yàwɛsɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yawuse"
+x-surfaces:
+  - "yàwuse"
+  - "yàwɛsi"
+  - "yàwɛsɛ"
+x-dicts: [bamadaba]
+---
+
+## yàwuse
+
+*bamadaba (bm)*
+
+- (n) orgueil
+

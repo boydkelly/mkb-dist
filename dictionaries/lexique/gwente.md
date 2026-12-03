@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "gwente"
+description: "Entrée du lexique (sante) : gwente, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gwente"
+x-surfaces: ["gwente"]
+x-dicts: [sante]
+---
+
+## gwente
+
+*sante (bm)*
+
+- amputé de la lèpre
+

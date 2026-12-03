@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nkantigɛ — kàntiga, kàntigɛ, nkàntígɛ"
+description: "Forme écrite nkantigɛ : kàntiga, kàntigɛ, nkàntígɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkantigɛ"
+x-form-loose: "nkantige"
+x-surfaces:
+  - "kàntiga"
+  - "kàntigɛ"
+  - "nkàntígɛ"
+x-dicts: [bamadaba]
+---
+
+## nkàntígɛ
+
+*bamadaba (bm)*
+
+- (n) arachide sp
+

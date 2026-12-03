@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sánjidɛsɛ"
+description: "Entrée du lexique (bamadaba) : sánjidɛsɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sanjidɛsɛ"
+x-form-loose: "sanjidese"
+x-surfaces: ["sánjidɛsɛ"]
+x-dicts: [bamadaba]
+---
+
+## sánjidɛsɛ
+
+*bamadaba (bm)*
+
+- (n) déficit de pluviométrie
+

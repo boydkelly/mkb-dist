@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "jótigiya"
+description: "Entrée du lexique (bamadaba) : jótigiya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jotigiya"
+x-surfaces: ["jótigiya"]
+x-dicts: [bamadaba]
+---
+
+## jótigiya
+
+*bamadaba (bm)*
+
+- (n) le bon droit
+

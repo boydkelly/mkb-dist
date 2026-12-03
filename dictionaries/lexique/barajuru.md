@@ -1,0 +1,51 @@
+---
+type: Lexeme
+title: "barajuru — barajuru, bàrajuru, bàrajùru"
+description: "Forme écrite barajuru : barajuru, bàrajuru, bàrajùru (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "barajuru"
+x-surfaces:
+  - "barajuru"
+  - "bàrajuru"
+  - "bàrajùru"
+x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+---
+
+## bàrajùru
+
+*personal (dyu)*
+
+- cordon ombilical
+    - *ex.* den barajuru bɛ ben a wolonin tere woronflanan. — Le cordon ombilical de l'enfant tombe à sa naissance le septième
+
+## bàrajùru
+
+*youssouf (dyu)*
+
+- cordon ombilical
+    - *ex.* den barajuru bɛ ben a wolonin tere worofilanan. — Le cordon ombilical de l’enfant tombe à sa naissance le septième jour.
+
+## bàrajùru
+
+*coulibaly (dyu)*
+
+- cordon ombilical
+    - *ex.* den barajuru be ben a wolonin tle wolonflanan — Le cordon ombilical de l'enfant tombe à sa naissance le septième
+
+## barajuru
+
+*sante (bm)*
+
+- cordon ombilical
+
+## bàrajuru
+
+*bamadaba (bm)*
+
+- (n) cordon ombilical
+    - *ex.* ní  dén bàrajuru mélekera  à kán ná... — quand le cordon ombilical s'enroule autour du cou de l'enfant...
+

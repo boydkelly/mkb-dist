@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "cíkɛ"
+description: "Entrée du lexique (bamadaba) : cíkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cikɛ"
+x-form-loose: "cike"
+x-surfaces: ["cíkɛ"]
+x-dicts: [bamadaba]
+---
+
+## cíkɛ
+
+*bamadaba (bm)*
+
+- (v vt) cultiver
+    - *ex.* à y'á ká fòro cíkɛ — il a cultivé son champ
+

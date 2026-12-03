@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "jɔyi — jɔ́yi, jɔ́yili"
+description: "Forme écrite jɔyi : jɔ́yi, jɔ́yili (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔyi"
+x-form-loose: "joyi"
+x-surfaces:
+  - "jɔ́yi"
+  - "jɔ́yili"
+x-dicts: [bamadaba]
+---
+
+## jɔ́yi
+
+*bamadaba (bm)*
+
+- (onomat) doucement
+

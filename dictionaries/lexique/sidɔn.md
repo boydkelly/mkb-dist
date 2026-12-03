@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sídɔn"
+description: "Entrée du lexique (bamadaba) : sídɔn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sidɔn"
+x-form-loose: "sidon"
+x-surfaces: ["sídɔn"]
+x-dicts: [bamadaba]
+---
+
+## sídɔn
+
+*bamadaba (bm)*
+
+- (v vt) connaître parfaitement
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fitirifatara — fìsirifasara, fìtirifatara"
+description: "Forme écrite fitirifatara : fìsirifasara, fìtirifatara (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fitirifatara"
+x-surfaces:
+  - "fìsirifasara"
+  - "fìtirifatara"
+x-dicts: [bamadaba]
+---
+
+## fìtirifatara
+
+*bamadaba (bm)*
+
+- (n) ingrat
+

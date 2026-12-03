@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "mɔnɛtɔ — múnɛ tɔ, mɔ́nɛtɔ"
+description: "Forme écrite mɔnɛtɔ : múnɛ tɔ, mɔ́nɛtɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɔnɛtɔ"
+x-form-loose: "moneto"
+x-surfaces:
+  - "múnɛ tɔ"
+  - "mɔ́nɛtɔ"
+x-dicts: [bamadaba]
+---
+
+## mɔ́nɛtɔ
+
+*bamadaba (bm)*
+
+- (adj) plein d'esprit de vengeance
+

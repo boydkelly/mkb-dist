@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "laya — làhiya, làya"
+description: "Forme écrite laya : làhiya, làya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "laya"
+x-surfaces:
+  - "làhiya"
+  - "làya"
+x-dicts: [bamadaba]
+---
+
+## làya
+
+*bamadaba (bm)*
+
+- (n) mouton sacrifié à la Tabaski
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "wùluninkunbere"
+description: "Entrée du lexique (bamadaba) : wùluninkunbere, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wuluninkunbere"
+x-surfaces: ["wùluninkunbere"]
+x-dicts: [bamadaba]
+---
+
+## wùluninkunbere
+
+*bamadaba (bm)*
+
+- (n) herbe Ceropegia nigra
+

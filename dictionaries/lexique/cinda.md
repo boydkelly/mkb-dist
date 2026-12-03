@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "cinda — cinda, cinnida, cín ni da, cínda"
+description: "Forme écrite cinda : cinda, cinnida, cín ni da, cínda (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cinda"
+x-surfaces:
+  - "cinda"
+  - "cinnida"
+  - "cín ni da"
+  - "cínda"
+x-dicts: [sante, bamadaba]
+---
+
+## cinda
+
+*sante (bm)*
+
+- morsure
+- piqûre d’insecte ; morsure de serpent ou d’animaux.
+
+## cínda
+
+*bamadaba (bm)*
+
+- (n) morsure
+  - piqûre
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bólolaminɛn"
+description: "Entrée du lexique (bamadaba) : bólolaminɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bololaminɛn"
+x-form-loose: "bololaminen"
+x-surfaces: ["bólolaminɛn"]
+x-dicts: [bamadaba]
+---
+
+## bólolaminɛn
+
+*bamadaba (bm)*
+
+- (n) bagage à main
+    - *cf. syn.* bólolafɛn
+

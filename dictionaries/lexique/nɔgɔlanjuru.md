@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "nɔgɔlanjuru — nwá nan juru, nɔ́gɔlanjuru"
+description: "Forme écrite nɔgɔlanjuru : nwá nan juru, nɔ́gɔlanjuru (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɔgɔlanjuru"
+x-form-loose: "nogolanjuru"
+x-surfaces:
+  - "nwá nan juru"
+  - "nɔ́gɔlanjuru"
+x-dicts: [bamadaba]
+---
+
+## nɔ́gɔlanjuru
+
+*bamadaba (bm)*
+
+- (n) serpent vert
+  - serpent vert
+  - serpent vert
+  - serpent vert
+    - *cf. syn.* námugulasa, ɲùgujisa
+

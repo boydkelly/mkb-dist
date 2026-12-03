@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "ngulubara — ngùlubàra, ngúlubàrá"
+description: "Forme écrite ngulubara : ngùlubàra, ngúlubàrá (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ngulubara"
+x-surfaces:
+  - "ngùlubàra"
+  - "ngúlubàrá"
+x-dicts: [bamadaba]
+---
+
+## ngùlubàra
+
+*bamadaba (bm)*
+
+- (n) plante Cochlospermum tinctorium
+    - *cf. syn.* ndìlibara
+
+## ngúlubàrá
+
+*bamadaba (bm)*
+
+- (n) gombo
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "jɔ́nnasìgi"
+description: "Entrée du lexique (bamadaba) : jɔ́nnasìgi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jɔnnasigi"
+x-form-loose: "jonnasigi"
+x-surfaces: ["jɔ́nnasìgi"]
+x-dicts: [bamadaba]
+---
+
+## jɔ́nnasìgi
+
+*bamadaba (bm)*
+
+- (v vt) humilier
+

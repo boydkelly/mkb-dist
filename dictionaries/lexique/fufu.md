@@ -1,0 +1,42 @@
+---
+type: Lexeme
+title: "fufu — fùfu, fùtu, fúfu, fúgu"
+description: "Forme écrite fufu : fùfu, fùtu, fúfu, fúgu (bamadaba ; 4 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fufu"
+x-surfaces:
+  - "fùfu"
+  - "fùtu"
+  - "fúfu"
+  - "fúgu"
+x-dicts: [bamadaba]
+---
+
+## fùfu
+
+*bamadaba (bm)*
+
+- (n) plat de pâte d'igname
+
+## fúfu
+
+*bamadaba (bm)*
+
+- (n) plante Holarrhena africana
+
+## fúfu
+
+*bamadaba (bm)*
+
+- (n) panier à kolas
+
+## fúfu
+
+*bamadaba (bm)*
+
+- (n) salve d'honneur
+

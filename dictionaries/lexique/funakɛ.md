@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "funakɛ — fúnakɛ, fúnankɛ"
+description: "Forme écrite funakɛ : fúnakɛ, fúnankɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "funakɛ"
+x-form-loose: "funake"
+x-surfaces:
+  - "fúnakɛ"
+  - "fúnankɛ"
+x-dicts: [bamadaba]
+---
+
+## fúnakɛ
+
+*bamadaba (bm)*
+
+- (n) jeune
+

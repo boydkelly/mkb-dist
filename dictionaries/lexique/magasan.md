@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "magasan — màgasan, màngasa"
+description: "Forme écrite magasan : màgasan, màngasa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "magasan"
+x-surfaces:
+  - "màgasan"
+  - "màngasa"
+x-dicts: [bamadaba]
+---
+
+## màgasan
+
+*bamadaba (bm)*
+
+- (n) magasin
+

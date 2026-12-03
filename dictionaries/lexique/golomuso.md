@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "gòlomuso"
+description: "Entrée du lexique (bamadaba) : gòlomuso, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "golomuso"
+x-surfaces: ["gòlomuso"]
+x-dicts: [bamadaba]
+---
+
+## gòlomuso
+
+*bamadaba (bm)*
+
+- (n) arbre Albizzia boromoensis
+    - *cf. syn.* gòlojɔn
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fàsodensɛbɛn"
+description: "Entrée du lexique (bamadaba) : fàsodensɛbɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fasodensɛbɛn"
+x-form-loose: "fasodenseben"
+x-surfaces: ["fàsodensɛbɛn"]
+x-dicts: [bamadaba]
+---
+
+## fàsodensɛbɛn
+
+*bamadaba (bm)*
+
+- (n) carte d'identité nationale
+    - *ex.* à fɔ́ra kó fàsodensɛbɛn fìla bɛ́ Fréderi Kánute bólo — on dit que Frédéric Kanute possède la double nationalité (kb 9/04 p.6
+

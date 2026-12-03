@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "jàbaranin"
+description: "Entrée du lexique (bamadaba) : jàbaranin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jabaranin"
+x-surfaces: ["jàbaranin"]
+x-dicts: [bamadaba]
+---
+
+## jàbaranin
+
+*bamadaba (bm)*
+
+- (n) télévision
+    - *cf. syn.* téle
+

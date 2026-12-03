@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dònnbolo"
+description: "Entrée du lexique (bamadaba) : dònnbolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "donnbolo"
+x-surfaces: ["dònnbolo"]
+x-dicts: [bamadaba]
+---
+
+## dònnbolo
+
+*bamadaba (bm)*
+
+- (n) commission
+  - récompense
+    - *ex.* dónnbolo wáa kélen láyidu tàra  mɔ̀gɔ yé, mín bɛ́ nà ní fɛ́n túnunen yé — une récompense de 5.000 fr. a été promise à qui rapporterait l'objet perdu
+

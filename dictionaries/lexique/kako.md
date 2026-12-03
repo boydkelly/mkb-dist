@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kàko"
+description: "Entrée du lexique (bamadaba) : kàko, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kako"
+x-surfaces: ["kàko"]
+x-dicts: [bamadaba]
+---
+
+## kàko
+
+*bamadaba (bm)*
+
+- (n) noix de coco
+

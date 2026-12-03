@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "fiyɛnman — fyɛ́n man, fíyɛnman, fíɲɛ man"
+description: "Forme écrite fiyɛnman : fyɛ́n man, fíyɛnman, fíɲɛ man (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fiyɛnman"
+x-form-loose: "fiyenman"
+x-surfaces:
+  - "fyɛ́n man"
+  - "fíyɛnman"
+  - "fíɲɛ man"
+x-dicts: [bamadaba]
+---
+
+## fíyɛnman
+
+*bamadaba (bm)*
+
+- (adj) léger
+  - indiscret
+

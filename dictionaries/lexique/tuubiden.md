@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "túubiden"
+description: "Entrée du lexique (bamadaba) : túubiden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tuubiden"
+x-surfaces: ["túubiden"]
+x-dicts: [bamadaba]
+---
+
+## túubiden
+
+*bamadaba (bm)*
+
+- (n) néophyte musulman
+

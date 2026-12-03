@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɛ́ɲɛkɛ"
+description: "Entrée du lexique (bamadaba) : kɛ́ɲɛkɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛɲɛkɛ"
+x-form-loose: "kenyeke"
+x-surfaces: ["kɛ́ɲɛkɛ"]
+x-dicts: [bamadaba]
+---
+
+## kɛ́ɲɛkɛ
+
+*bamadaba (bm)*
+
+- (adj/n) incorrigible
+

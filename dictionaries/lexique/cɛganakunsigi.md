@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀ganakunsigi"
+description: "Entrée du lexique (bamadaba) : cɛ̀ganakunsigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛganakunsigi"
+x-form-loose: "ceganakunsigi"
+x-surfaces: ["cɛ̀ganakunsigi"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀ganakunsigi
+
+*bamadaba (bm)*
+
+- (n) plante Desmodium gangeticum
+

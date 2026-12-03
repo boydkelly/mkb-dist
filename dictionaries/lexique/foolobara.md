@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fóolobara"
+description: "Entrée du lexique (bamadaba) : fóolobara, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "foolobara"
+x-surfaces: ["fóolobara"]
+x-dicts: [bamadaba]
+---
+
+## fóolobara
+
+*bamadaba (bm)*
+
+- (n) vessie des animaux
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sufɛkunkolodimi"
+description: "Entrée du lexique (sante) : sufɛkunkolodimi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sufɛkunkolodimi"
+x-form-loose: "sufekunkolodimi"
+x-surfaces: ["sufɛkunkolodimi"]
+x-dicts: [sante]
+---
+
+## sufɛkunkolodimi
+
+*sante (bm)*
+
+- céphalée nocturne
+    - *cf. syn.* kunkolodimi
+

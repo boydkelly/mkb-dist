@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "kɔ́nɔnamiiri"
+description: "Entrée du lexique (bamadaba) : kɔ́nɔnamiiri, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔnamiiri"
+x-form-loose: "kononamiiri"
+x-surfaces: ["kɔ́nɔnamiiri"]
+x-dicts: [bamadaba]
+---
+
+## kɔ́nɔnamiiri
+
+*bamadaba (bm)*
+
+- (v vr) réfléchir
+
+## kɔ́nɔnamiiri
+
+*bamadaba (bm)*
+
+- (n) méditation
+

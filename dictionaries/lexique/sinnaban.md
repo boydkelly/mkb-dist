@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "sinnaban — sinlaban, sinnaban, sínnaban"
+description: "Forme écrite sinnaban : sinlaban, sinnaban, sínnaban (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sinnaban"
+x-surfaces:
+  - "sinlaban"
+  - "sinnaban"
+  - "sínnaban"
+x-dicts: [sante, bamadaba]
+---
+
+## sinnaban
+
+*sante (bm)*
+
+- dernier enfant d’une mère
+- benjamin
+
+## sínnaban
+
+*bamadaba (bm)*
+
+- (n) dernier enfant
+    - *cf. syn.* làgare
+  - auriculaire
+

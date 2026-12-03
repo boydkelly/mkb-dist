@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "basibɔn — basibɔn, básibɔn"
+description: "Forme écrite basibɔn : basibɔn, básibɔn (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "basibɔn"
+x-form-loose: "basibon"
+x-surfaces:
+  - "basibɔn"
+  - "básibɔn"
+x-dicts: [sante, bamadaba]
+---
+
+## basibɔn
+
+*sante (bm)*
+
+- hémorragie (p.e.
+- pendant l’accouchement)
+
+## básibɔn
+
+*bamadaba (bm)*
+
+- (n) hémorragie
+  - ménorrhée
+

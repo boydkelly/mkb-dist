@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "duniya — dúniya, dúnuya"
+description: "Forme écrite duniya : dúniya, dúnuya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "duniya"
+x-surfaces:
+  - "dúniya"
+  - "dúnuya"
+x-dicts: [bamadaba]
+---
+
+## dúniya
+
+*bamadaba (bm)*
+
+- (n) monde
+    - *ex.* ní  né tùn y'á dɔ́n  dúniya bɛ́ tàn... — si j'avais su que le monde était ainsi ...
+

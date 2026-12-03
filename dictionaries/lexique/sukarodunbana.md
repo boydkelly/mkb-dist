@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "sukarodunbana"
+description: "Entrée du lexique (sante) : sukarodunbana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sukarodunbana"
+x-surfaces: ["sukarodunbana"]
+x-dicts: [sante]
+---
+
+## sukarodunbana
+
+*sante (bm)*
+
+- diabète
+

@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "dannayamɔgɔ — dá n na ya maa, dánnayamɔgɔ"
+description: "Forme écrite dannayamɔgɔ : dá n na ya maa, dánnayamɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dannayamɔgɔ"
+x-form-loose: "dannayamogo"
+x-surfaces:
+  - "dá n na ya maa"
+  - "dánnayamɔgɔ"
+x-dicts: [bamadaba]
+---
+
+## dánnayamɔgɔ
+
+*bamadaba (bm)*
+
+- (n) personne de confiance
+    - *cf. syn.* dánnamɔgɔ, dánnamaa
+

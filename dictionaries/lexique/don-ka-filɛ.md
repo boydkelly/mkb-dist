@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dòn-kà-fílɛ"
+description: "Entrée du lexique (bamadaba) : dòn-kà-fílɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "don-ka-filɛ"
+x-form-loose: "don-ka-file"
+x-surfaces: ["dòn-kà-fílɛ"]
+x-dicts: [bamadaba]
+---
+
+## dòn-kà-fílɛ
+
+*bamadaba (bm)*
+
+- (n) friperie
+

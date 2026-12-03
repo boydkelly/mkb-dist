@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "tiyan"
+description: "Entrée du lexique (sante) : tiyan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiyan"
+x-surfaces: ["tiyan"]
+x-dicts: [sante]
+---
+
+## tiyan
+
+*sante (bm)*
+
+- gâter, abîmer, détériorer, endommager
+    - *ex.* den tiyan — kònò tiyan= faire avorter, avorter ;
+    - *ex.* tiyan nikɛla — tiyan ba = qui gâte ;
+    - *ex.* tiyanbali — indestructible ;
+    - *ex.* tiyanbaliya — indestructibilité ;
+    - *ex.* tiyanli — dommage
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "yɛɛ — yée, yɛ́ɛ"
+description: "Forme écrite yɛɛ : yée, yɛ́ɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛɛ"
+x-form-loose: "yee"
+x-surfaces:
+  - "yée"
+  - "yɛ́ɛ"
+x-dicts: [bamadaba]
+---
+
+## yɛ́ɛ
+
+*bamadaba (bm)*
+
+- (intj) admiration
+

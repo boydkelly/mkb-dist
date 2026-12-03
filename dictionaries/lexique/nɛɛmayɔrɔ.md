@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "nɛ́ɛmayɔrɔ"
+description: "Entrée du lexique (bamadaba) : nɛ́ɛmayɔrɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nɛɛmayɔrɔ"
+x-form-loose: "neemayoro"
+x-surfaces: ["nɛ́ɛmayɔrɔ"]
+x-dicts: [bamadaba]
+---
+
+## nɛ́ɛmayɔrɔ
+
+*bamadaba (bm)*
+
+- (n) endroit frais
+    - *ex.* bá bɛ́ yɔ́rɔ ó yɔ́rɔ, ò yé nɛ́ɛmayɔrɔ yé
+

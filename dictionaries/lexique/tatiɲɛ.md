@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tatiɲɛ — tá cɛn, tá tiyɛn, tátiɲɛ"
+description: "Forme écrite tatiɲɛ : tá cɛn, tá tiyɛn, tátiɲɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tatiɲɛ"
+x-form-loose: "tatinye"
+x-surfaces:
+  - "tá cɛn"
+  - "tá tiyɛn"
+  - "tátiɲɛ"
+x-dicts: [bamadaba]
+---
+
+## tátiɲɛ
+
+*bamadaba (bm)*
+
+- (n) désastre
+

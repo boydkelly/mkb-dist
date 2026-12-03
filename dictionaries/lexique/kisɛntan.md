@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kìsɛntan"
+description: "Entrée du lexique (bamadaba) : kìsɛntan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kisɛntan"
+x-form-loose: "kisentan"
+x-surfaces: ["kìsɛntan"]
+x-dicts: [bamadaba]
+---
+
+## kìsɛntan
+
+*bamadaba (bm)*
+
+- (adj) sans grain
+  - vain
+    - *ex.* Mɔ̀gɔjugu bɛ́ tɔ̀nɔ kìsɛntan sɔ̀rɔ — le méchant recueille un décevant profit (Pr 11, 18)
+

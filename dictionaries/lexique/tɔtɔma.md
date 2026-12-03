@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tɔ̀tɔma"
+description: "Entrée du lexique (bamadaba) : tɔ̀tɔma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɔtɔma"
+x-form-loose: "totoma"
+x-surfaces: ["tɔ̀tɔma"]
+x-dicts: [bamadaba]
+---
+
+## tɔ̀tɔma
+
+*bamadaba (bm)*
+
+- (v vi/vr) reculer
+    - *ex.* à y'í tɔ̀tɔma à kɔ́ lá — il a marché à reculons
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "yorose — yòrofe, yòrose"
+description: "Forme écrite yorose : yòrofe, yòrose (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yorose"
+x-surfaces:
+  - "yòrofe"
+  - "yòrose"
+x-dicts: [bamadaba]
+---
+
+## yòrose
+
+*bamadaba (bm)*
+
+- (adj/n) froussard
+

@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "bilali — bìlali, bìlɛ li"
+description: "Forme écrite bilali : bìlali, bìlɛ li (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bilali"
+x-surfaces:
+  - "bìlali"
+  - "bìlɛ li"
+x-dicts: [bamadaba]
+---
+
+## bìlali
+
+*bamadaba (bm)*
+
+- (n) permission
+    - *cf. syn.* lábilali
+
+## bìlali
+
+*bamadaba (bm)*
+
+- (n) natte en tiges de mil
+

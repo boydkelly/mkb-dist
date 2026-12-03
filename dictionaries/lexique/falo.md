@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "falo — fálo, fálon"
+description: "Forme écrite falo : fálo, fálon (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "falo"
+x-surfaces:
+  - "fálo"
+  - "fálon"
+x-dicts: [bamadaba]
+---
+
+## fálo
+
+*bamadaba (bm)*
+
+- (n) pioche
+
+## fálo
+
+*bamadaba (bm)*
+
+- (v vt) sarcler avec pioche
+

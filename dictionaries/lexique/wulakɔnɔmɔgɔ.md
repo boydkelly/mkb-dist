@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "wúlakɔnɔmɔgɔ"
+description: "Entrée du lexique (bamadaba) : wúlakɔnɔmɔgɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wulakɔnɔmɔgɔ"
+x-form-loose: "wulakonomogo"
+x-surfaces: ["wúlakɔnɔmɔgɔ"]
+x-dicts: [bamadaba]
+---
+
+## wúlakɔnɔmɔgɔ
+
+*bamadaba (bm)*
+
+- (n) paysan
+    - *ex.* né wúlakɔnɔmɔgɔ bɛ́ ɲáni ná dùgukɔnɔmɔgɔ bólo — moi le paysan, je suis dans la misère au pouvoir des citadins (kb 12/05 p.6)
+

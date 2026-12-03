@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "dusukasi — dùsu kasi ko, dùsukasi"
+description: "Forme écrite dusukasi : dùsu kasi ko, dùsukasi (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dusukasi"
+x-surfaces:
+  - "dùsu kasi ko"
+  - "dùsukasi"
+x-dicts: [bamadaba]
+---
+
+## dùsukasi
+
+*bamadaba (bm)*
+
+- (n) chagrin
+
+## dùsukasi
+
+*bamadaba (bm)*
+
+- (v) être affligé
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲɛ́najɛkɛla"
+description: "Entrée du lexique (bamadaba) : ɲɛ́najɛkɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛnajɛkɛla"
+x-form-loose: "nyenajekela"
+x-surfaces: ["ɲɛ́najɛkɛla"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́najɛkɛla
+
+*bamadaba (bm)*
+
+- (n) animateur
+  - participant de fête
+

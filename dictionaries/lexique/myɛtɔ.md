@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "myɛ̀tɔ"
+description: "Entrée du lexique (bamadaba) : myɛ̀tɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "myɛtɔ"
+x-form-loose: "myeto"
+x-surfaces: ["myɛ̀tɔ"]
+x-dicts: [bamadaba]
+---
+
+## myɛ̀tɔ
+
+*bamadaba (bm)*
+
+- (adj/n) friand de poisson
+

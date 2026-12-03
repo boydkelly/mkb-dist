@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sènnatɛliya"
+description: "Entrée du lexique (bamadaba) : sènnatɛliya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sennatɛliya"
+x-form-loose: "sennateliya"
+x-surfaces: ["sènnatɛliya"]
+x-dicts: [bamadaba]
+---
+
+## sènnatɛliya
+
+*bamadaba (bm)*
+
+- (v vr) presser l'allure
+

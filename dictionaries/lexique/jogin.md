@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "jogin — jogin, jógin, jɔgin, jɔ́gin"
+description: "Forme écrite jogin : jogin, jógin, jɔgin, jɔ́gin (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jogin"
+x-surfaces:
+  - "jogin"
+  - "jógin"
+  - "jɔgin"
+  - "jɔ́gin"
+x-dicts: [sante, bamadaba]
+---
+
+## jogin
+
+*sante (bm)*
+
+- Blesser
+    - *ex.* joginba(g)atɔ — blessé
+    - *ex.* joginda — blessure
+
+## jógin
+
+*bamadaba (bm)*
+
+- (v vt) blesser
+

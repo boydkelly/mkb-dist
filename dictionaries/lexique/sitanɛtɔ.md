@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "sìtanɛtɔ"
+description: "Entrée du lexique (bamadaba) : sìtanɛtɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sitanɛtɔ"
+x-form-loose: "sitaneto"
+x-surfaces: ["sìtanɛtɔ"]
+x-dicts: [bamadaba]
+---
+
+## sìtanɛtɔ
+
+*bamadaba (bm)*
+
+- (adj) possédé du démon
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "látunubali"
+description: "Entrée du lexique (bamadaba) : látunubali, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "latunubali"
+x-surfaces: ["látunubali"]
+x-dicts: [bamadaba]
+---
+
+## látunubali
+
+*bamadaba (bm)*
+
+- (ptcp) indestructible
+    - *ex.* kàtugu  tílennenya yé  sí látunubali yé — car la justice est immortelle (Sg 1, 15)
+

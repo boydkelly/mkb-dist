@@ -1,0 +1,79 @@
+---
+type: Cours
+title: "SÉANCE 42 COURS DE DIOULA"
+x-id: ""
+x-author: "Youssouf DIARRASSOUBA"
+x-date: "2020-12-24"
+x-keywords: []
+tags: []
+description: "SÉANCE 42 COURS DE DIOULA"
+x-lang: "fr"
+x-category: "cours"
+---
+
+# SÉANCE 42 COURS DE DIOULA
+
+## LÉÇON 42 : KALANSEN BI NAANI NI FILANAN
+
+### BARO : DONSOYA
+
+Bamori tun ye donso farin ye.
+A bɛ taga kongo kɔnɔ ka taga donsoya kɛ ka sogo faga.
+Donsoya ka gbɛlɛ.
+N’i bɛ siran, i tɛ se ka taga kongo kɔnɔ.
+Kongosogow, waraw, jaraw, jinajuguw ani waraninkalanw bɛ wulaba kɔnɔ.
+Waraw bɛ mɔgɔ domun kongo kɔnɔ ; sajuguw bɛ yiriw la ani binw na.
+Olugu bɛ mɔgɔw kin.
+N’i ma kɔgɔ, i tɛ se ka donsoya kɛ.
+Donsoncɛ Bamori tun b’a yɛrɛ labɛn k’a yɛrɛ cɛsiri ŋanyi... ka marfa dulon a kaman na, ka sɛmɛn ta, ka jende ta, ka flenin ta, ka wulu wele ka kongosira ta.
+A tɛgɛ tun ka di kosɔbɛ.
+O le kosɔn, tuman bɛɛ a bɛ nan ka bɔ kongo la ni sogo dɔ ye.
+Tere fila o tele fila, a bɛ sogo faga.
+
+Lon dɔ, a bɛ na ni sɔn ye, lon dɔ a bɛ nan ni mangalanin ye.
+A tun bɛ dagbɛ fana faga. N’a tun ka dagbɛ faga lon min na, a tun bɛ nan a tɔɲɔgɔnw wele.
+O tun bɛ taga ɲɔgɔn fɛ ka taga a ta ka nan n’a ye so kɔnɔ.
+
+Bɛɛ ko Bamori ye donsocɛ ba ye. A tun bɛ se ko caman na.
+
+### REVISION POINT DE GRAMMAIRE : L’emploi du « Ka »
+
+1. Pour relier ou connecter des propositions.
+2. Pour auxilliaire devant l’adjectif ka / man
+3. Pour accompli du verbe ka / ma
+
+#### NYININGALI NINUGU JAABI
+
+1. Bamori ye jɔn ye ?
+2. Donsonya ka nɔgɔ wa?
+3. Muna sinabagatɔ (mɔgɔjusuntan) tɛ se ka donsoya kɛ?
+4. Bamori tun bɛ nan a tɔɲɔgɔnw wele wagati jumɛn?
+5. Mun b’a yira ko donsocɛ Bamori tɛgɛ tun ka di?
+6. Ile dege la ka sogo faga tu kɔnɔ wa ?
+7. Donsoya ye suya (subagaya) ye wa ?
+8. Gundo bɛ donsoya la wa?
+9. I be siran kogonsogo jumɛn ɲɛ katimi kongoso tɔw kan ?
+10. Muna kongosow tɔw bɛ siran jaara ɲɛ?
+11. i be se ka sa mara i ya so kɔnɔ wa?
+12. Mɔgɔ caman bɛ kongosogo domun farafina yan. Ile b’a domun fana wa?
+13. Sa kinnɔ bɛ se ka mɔgɔ faga wa?
+14. Adamadenw ni kongosow bɛ se ka sigi so kelen kɔnɔ wa ?
+15. Ile hakili la, donsocɛ kelen bɛ se ka jaara faga wa?
+16. Ile ɲana, muso ka kan ni donsoya ye wa?
+
+1. Bamori ye donso farin ye.
+2. Donsonya ka gɛlɛ.
+3. Sinabagatɔ tɛ se ka donsoya kɛ sabu kongosogow be se ka mɔgɔ faga.
+4. A tun bɛ nan a tɔnɔgɔnw wele n’a tun ka dagbɛ faga.
+5. Sabu tuma bɛɛ a be nan ka bɔ kongo la ni sɔgɔ dɔ ye.
+6. Ɔn-ɔn. n ma dege ka sogo faga. nka dege la kongosogo domu
+7. A bɛ se, ani a tɛ se….
+8. Gundo gɛ donsoya la.
+9. A ka gwɛlɛ. N be siran saa ɲɛ katimi mangalanin kan.
+10. Jaara be se ka kongosogow bɛɛ faga.
+11. Ɔn-ɔn.  Mɔgɔ te se ka sa mara a ya so kɔnɔ.
+12. N dege la ka sa domu. N dege la ka toto domu siyen fɔlɔ.
+13. Ɔh-hɔn. Farati b’a la. Sa kinnɔ bɛ se ka mɔgɔ faga.
+14. Ɔn-ɔn.  O tɛ se.
+15. Ni marfa b’a bɔlɔ, a be se k’a faga. A ka ɲɔgɔ.
+16. N ma faamu…

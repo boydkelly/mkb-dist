@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "taɲa — tá ɲɛ, táɲa"
+description: "Forme écrite taɲa : tá ɲɛ, táɲa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "taɲa"
+x-form-loose: "tanya"
+x-surfaces:
+  - "tá ɲɛ"
+  - "táɲa"
+x-dicts: [bamadaba]
+---
+
+## táɲa
+
+*bamadaba (bm)*
+
+- (n) succès
+

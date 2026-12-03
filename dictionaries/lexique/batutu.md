@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bátutu"
+description: "Entrée du lexique (bamadaba) : bátutu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "batutu"
+x-surfaces: ["bátutu"]
+x-dicts: [bamadaba]
+---
+
+## bátutu
+
+*bamadaba (bm)*
+
+- (n) toutou des berges
+

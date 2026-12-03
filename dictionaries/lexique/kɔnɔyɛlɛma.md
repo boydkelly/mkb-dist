@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "kɔnɔyɛlɛma — kɔnɔyɛlɛma, kɔ́nɔyɛlɛma"
+description: "Forme écrite kɔnɔyɛlɛma : kɔnɔyɛlɛma, kɔ́nɔyɛlɛma (sante, bamadaba ; 2 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔnɔyɛlɛma"
+x-form-loose: "konoyelema"
+x-surfaces:
+  - "kɔnɔyɛlɛma"
+  - "kɔ́nɔyɛlɛma"
+x-dicts: [sante, bamadaba]
+---
+
+## kɔnɔyɛlɛma
+
+*sante (bm)*
+
+- mois de la grossesse où l’enfant change de position
+- faux travail
+
+## kɔ́nɔyɛlɛma
+
+*bamadaba (bm)*
+
+- (n) mois de la grossesse
+

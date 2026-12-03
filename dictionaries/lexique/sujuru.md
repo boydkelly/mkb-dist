@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "sujuru — sùjudu, sùjuru, sújuru"
+description: "Forme écrite sujuru : sùjudu, sùjuru, sújuru (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sujuru"
+x-surfaces:
+  - "sùjudu"
+  - "sùjuru"
+  - "sújuru"
+x-dicts: [bamadaba]
+---
+
+## sùjuru
+
+*bamadaba (bm)*
+
+- (n) prosternation
+    - *ex.* sìlamɛ bɛ́ sùjuru bìn — les musulmans se prosternent
+
+## sújuru
+
+*bamadaba (bm)*
+
+- (n) fétiche de chasseur
+

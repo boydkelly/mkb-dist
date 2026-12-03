@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "nukun — nukun, núkun, nún kun"
+description: "Forme écrite nukun : nukun, núkun, nún kun (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nukun"
+x-surfaces:
+  - "nukun"
+  - "núkun"
+  - "nún kun"
+x-dicts: [sante, bamadaba]
+---
+
+## nukun
+
+*sante (bm)*
+
+- bout du nez
+
+## núkun
+
+*bamadaba (bm)*
+
+- (n) bout du nez
+  - pointe
+

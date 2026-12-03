@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kùnfirifiri"
+description: "Entrée du lexique (bamadaba) : kùnfirifiri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunfirifiri"
+x-surfaces: ["kùnfirifiri"]
+x-dicts: [bamadaba]
+---
+
+## kùnfirifiri
+
+*bamadaba (bm)*
+
+- (n) mouvement de tête
+

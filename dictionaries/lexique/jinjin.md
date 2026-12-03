@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "jinjin — jínjin, jíɲi"
+description: "Forme écrite jinjin : jínjin, jíɲi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jinjin"
+x-surfaces:
+  - "jínjin"
+  - "jíɲi"
+x-dicts: [bamadaba]
+---
+
+## jínjin
+
+*bamadaba (bm)*
+
+- (v vi) sangloter
+

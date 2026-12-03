@@ -1,0 +1,27 @@
+---
+type: Lexeme
+title: "bàlayintanya"
+description: "Entrée du lexique (bamadaba) : bàlayintanya, 2 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "balayintanya"
+x-surfaces: ["bàlayintanya"]
+x-dicts: [bamadaba]
+---
+
+## bàlayintanya
+
+*bamadaba (bm)*
+
+- (v vt) être ingrat
+    - *ex.* à yé  ù bàlayintanya — il a été ingrat envers eux
+
+## bàlayintanya
+
+*bamadaba (bm)*
+
+- (n) ingratitude
+

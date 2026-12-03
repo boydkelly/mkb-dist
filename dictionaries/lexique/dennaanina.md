@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "dénnaanina"
+description: "Entrée du lexique (bamadaba) : dénnaanina, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dennaanina"
+x-surfaces: ["dénnaanina"]
+x-dicts: [bamadaba]
+---
+
+## dénnaanina
+
+*bamadaba (bm)*
+
+- (n) bonne d'enfant
+

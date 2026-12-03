@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "surɔfɛn — súrafɛn, súrɔfɛn"
+description: "Forme écrite surɔfɛn : súrafɛn, súrɔfɛn (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "surɔfɛn"
+x-form-loose: "surofen"
+x-surfaces:
+  - "súrafɛn"
+  - "súrɔfɛn"
+x-dicts: [bamadaba]
+---
+
+## súrɔfɛn
+
+*bamadaba (bm)*
+
+- (n) pot-de-vin
+  - cadeau donné aux pères de la future épouse au moment des
+

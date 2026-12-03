@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "síniɲɛsigi"
+description: "Entrée du lexique (bamadaba) : síniɲɛsigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "siniɲɛsigi"
+x-form-loose: "sininyesigi"
+x-surfaces: ["síniɲɛsigi"]
+x-dicts: [bamadaba]
+---
+
+## síniɲɛsigi
+
+*bamadaba (bm)*
+
+- (n) épargne
+

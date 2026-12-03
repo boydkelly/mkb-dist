@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kali-ka-syɛn — kàli-kà-shyɛ́n, kàli-kà-syɛ́n"
+description: "Forme écrite kali-ka-syɛn : kàli-kà-shyɛ́n, kàli-kà-syɛ́n (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kali-ka-syɛn"
+x-form-loose: "kali-ka-syen"
+x-surfaces:
+  - "kàli-kà-shyɛ́n"
+  - "kàli-kà-syɛ́n"
+x-dicts: [bamadaba]
+---
+
+## kàli-kà-syɛ́n
+
+*bamadaba (bm)*
+
+- (v vi) jurer ses grands dieux
+

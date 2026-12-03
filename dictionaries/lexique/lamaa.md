@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "lamaa — lá màga, lámàa"
+description: "Forme écrite lamaa : lá màga, lámàa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lamaa"
+x-surfaces:
+  - "lá màga"
+  - "lámàa"
+x-dicts: [bamadaba]
+---
+
+## lámàa
+
+*bamadaba (bm)*
+
+- (v vt) remuer
+  - activer
+  - reprendre
+

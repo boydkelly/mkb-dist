@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fɛ̀sigi"
+description: "Entrée du lexique (bamadaba) : fɛ̀sigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛsigi"
+x-form-loose: "fesigi"
+x-surfaces: ["fɛ̀sigi"]
+x-dicts: [bamadaba]
+---
+
+## fɛ̀sigi
+
+*bamadaba (bm)*
+
+- (n) cohabitation
+    - *ex.* Kà sìgi í kélen ná dógodogo lá,  ò ká fìsa ní mùso kɛ̀lɛkɛla fɛ̀sigi yé — mieux vaut vivre seul dans un coin que de cohabiter avec une femme querelleuse (Pr 21, 9, 19)
+

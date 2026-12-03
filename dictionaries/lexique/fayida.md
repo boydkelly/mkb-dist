@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "fáyida"
+description: "Entrée du lexique (bamadaba) : fáyida, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fayida"
+x-surfaces: ["fáyida"]
+x-dicts: [bamadaba]
+---
+
+## fáyida
+
+*bamadaba (bm)*
+
+- (n) élégance
+    - *ex.* gòrobinɛ ní  fáyida ! — quelle élégance !
+    - *ex.* à bɛ́  fáyida lá — elle est bien habillée
+    - *cf. syn.* jánjigiya
+

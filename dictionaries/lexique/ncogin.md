@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ncògin"
+description: "Entrée du lexique (bamadaba) : ncògin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ncogin"
+x-surfaces: ["ncògin"]
+x-dicts: [bamadaba]
+---
+
+## ncògin
+
+*bamadaba (bm)*
+
+- (v vi) surprendre
+    - *ex.* kó ncòginnen bɛ́  súdalen sà (dícton) — un événement subit  fait avorter un projet ancien (l'homme propose et Dieu dispose)
+

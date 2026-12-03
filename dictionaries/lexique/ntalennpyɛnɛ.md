@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ntàlennpyɛnɛ"
+description: "Entrée du lexique (bamadaba) : ntàlennpyɛnɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntalennpyɛnɛ"
+x-form-loose: "ntalennpyene"
+x-surfaces: ["ntàlennpyɛnɛ"]
+x-dicts: [bamadaba]
+---
+
+## ntàlennpyɛnɛ
+
+*bamadaba (bm)*
+
+- (n) toile de nid d'araignée
+

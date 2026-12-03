@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kunnabana — kunnabana, kùnnabana"
+description: "Forme écrite kunnabana : kunnabana, kùnnabana (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunnabana"
+x-surfaces:
+  - "kunnabana"
+  - "kùnnabana"
+x-dicts: [sante, bamadaba]
+---
+
+## kunnabana
+
+*sante (bm)*
+
+- folie
+
+## kùnnabana
+
+*bamadaba (bm)*
+
+- (n) maladie mentale
+    - *cf. syn.* kùnfɛn, kùnnafɛn
+

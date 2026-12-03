@@ -1,0 +1,35 @@
+---
+type: Lexeme
+title: "cɛmancɛrɔbana — cɛmancɛrɔbana, cɛ́mancɛrɔbana"
+description: "Forme écrite cɛmancɛrɔbana : cɛmancɛrɔbana, cɛ́mancɛrɔbana (sante, bamadaba ; 3 entrées, 3 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛmancɛrɔbana"
+x-form-loose: "cemancerobana"
+x-surfaces:
+  - "cɛmancɛrɔbana"
+  - "cɛ́mancɛrɔbana"
+x-dicts: [sante, bamadaba]
+---
+
+## cɛmancɛrɔbana
+
+*sante (bm)*
+
+- faim
+
+## cɛ́mancɛrɔbana
+
+*bamadaba (bm)*
+
+- (n) faim
+
+## cɛ́mancɛrɔbana
+
+*bamadaba (bm)*
+
+- (n) médius
+

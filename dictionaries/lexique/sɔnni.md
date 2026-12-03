@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "sɔnni — sɔ̀nni, sɔ́nni"
+description: "Forme écrite sɔnni : sɔ̀nni, sɔ́nni (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔnni"
+x-form-loose: "sonni"
+x-surfaces:
+  - "sɔ̀nni"
+  - "sɔ́nni"
+x-dicts: [bamadaba]
+---
+
+## sɔ̀nni
+
+*bamadaba (bm)*
+
+- (n) consentement
+
+## sɔ́nni
+
+*bamadaba (bm)*
+
+- (n) sacrifice
+  - arrosage
+

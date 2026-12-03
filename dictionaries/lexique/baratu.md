@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "baratu — bàratu, báratu"
+description: "Forme écrite baratu : bàratu, báratu (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "baratu"
+x-surfaces:
+  - "bàratu"
+  - "báratu"
+x-dicts: [bamadaba]
+---
+
+## bàratu
+
+*bamadaba (bm)*
+
+- (v vt) coudre à gros points
+
+## báratu
+
+*bamadaba (bm)*
+
+- (v) suspendre de travers
+  - porter en bandoulière
+

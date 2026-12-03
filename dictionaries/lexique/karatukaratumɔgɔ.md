@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kàratukaratumɔgɔ"
+description: "Entrée du lexique (bamadaba) : kàratukaratumɔgɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "karatukaratumɔgɔ"
+x-form-loose: "karatukaratumogo"
+x-surfaces: ["kàratukaratumɔgɔ"]
+x-dicts: [bamadaba]
+---
+
+## kàratukaratumɔgɔ
+
+*bamadaba (bm)*
+
+- (n) escroc
+

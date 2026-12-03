@@ -1,0 +1,32 @@
+---
+type: Lexeme
+title: "nyɛki — nyagi, nyàgi, nyàki, nyɛki, nyɛ̀ki"
+description: "Forme écrite nyɛki : nyagi, nyàgi, nyàki, nyɛki, nyɛ̀ki (youssouf, coulibaly ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "nyɛki"
+x-form-loose: "nyeki"
+x-surfaces:
+  - "nyagi"
+  - "nyàgi"
+  - "nyàki"
+  - "nyɛki"
+  - "nyɛ̀ki"
+x-dicts: [youssouf, coulibaly]
+---
+
+## nyɛ̀ki
+
+*youssouf (dyu)*
+
+- trident
+
+## nyɛ̀ki
+
+*coulibaly (dyu)*
+
+- trident
+

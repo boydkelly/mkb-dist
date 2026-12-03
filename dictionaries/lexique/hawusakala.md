@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "háwusakala"
+description: "Entrée du lexique (bamadaba) : háwusakala, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "hawusakala"
+x-surfaces: ["háwusakala"]
+x-dicts: [bamadaba]
+---
+
+## háwusakala
+
+*bamadaba (bm)*
+
+- (n) canne à sucre
+    - *cf. syn.* tímikala, mánkala
+

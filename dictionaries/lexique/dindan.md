@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dindan — dìna, dìndan"
+description: "Forme écrite dindan : dìna, dìndan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dindan"
+x-surfaces:
+  - "dìna"
+  - "dìndan"
+x-dicts: [bamadaba]
+---
+
+## dìndan
+
+*bamadaba (bm)*
+
+- (v vt) placer au dessus de
+    - *ex.* bàgabolo dìndannen tìgɛ — couper les tiges de sisal qui retombent
+

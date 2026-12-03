@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "lɛ̀sogo"
+description: "Entrée du lexique (bamadaba) : lɛ̀sogo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lɛsogo"
+x-form-loose: "lesogo"
+x-surfaces: ["lɛ̀sogo"]
+x-dicts: [bamadaba]
+---
+
+## lɛ̀sogo
+
+*bamadaba (bm)*
+
+- (n) viande de porc
+

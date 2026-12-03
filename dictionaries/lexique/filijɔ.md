@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "filijɔ — flì jɔ, fìlijɔ"
+description: "Forme écrite filijɔ : flì jɔ, fìlijɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "filijɔ"
+x-form-loose: "filijo"
+x-surfaces:
+  - "flì jɔ"
+  - "fìlijɔ"
+x-dicts: [bamadaba]
+---
+
+## fìlijɔ
+
+*bamadaba (bm)*
+
+- (n) épervier
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fòlokofalaka"
+description: "Entrée du lexique (bamadaba) : fòlokofalaka, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "folokofalaka"
+x-surfaces: ["fòlokofalaka"]
+x-dicts: [bamadaba]
+---
+
+## fòlokofalaka
+
+*bamadaba (bm)*
+
+- (v vi) s'agiter légèrement
+    - *ex.* míniɲa dònna  bín ná, fɔ́  bín bɛ́ fòlokofalaka — le boa est entré dans l'herbe qui s'est mise à s'agiter
+  - agir avec peu de sérieux
+

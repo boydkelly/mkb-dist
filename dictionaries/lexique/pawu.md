@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "páwu"
+description: "Entrée du lexique (bamadaba) : páwu, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "pawu"
+x-surfaces: ["páwu"]
+x-dicts: [bamadaba]
+---
+
+## páwu
+
+*bamadaba (bm)*
+
+- (onomat) sèchement
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sìɲɛna"
+description: "Entrée du lexique (bamadaba) : sìɲɛna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "siɲɛna"
+x-form-loose: "sinyena"
+x-surfaces: ["sìɲɛna"]
+x-dicts: [bamadaba]
+---
+
+## sìɲɛna
+
+*bamadaba (bm)*
+
+- (n) veillée
+    - *ex.* ù yé  sìɲɛna kɛ́ — ils ont veillé jusqu'à l'aube
+

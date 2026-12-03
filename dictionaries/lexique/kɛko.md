@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kɛ́ko"
+description: "Entrée du lexique (bamadaba) : kɛ́ko, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɛko"
+x-form-loose: "keko"
+x-surfaces: ["kɛ́ko"]
+x-dicts: [bamadaba]
+---
+
+## kɛ́ko
+
+*bamadaba (bm)*
+
+- (n) fois
+

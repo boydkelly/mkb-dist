@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nkólonìnjɛ́"
+description: "Entrée du lexique (bamadaba) : nkólonìnjɛ́, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkoloninjɛ"
+x-form-loose: "nkoloninje"
+x-surfaces: ["nkólonìnjɛ́"]
+x-dicts: [bamadaba]
+---
+
+## nkólonìnjɛ́
+
+*bamadaba (bm)*
+
+- (n) balan des savanes
+

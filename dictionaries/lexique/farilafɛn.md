@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "farilafɛn"
+description: "Entrée du lexique (sante) : farilafɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farilafɛn"
+x-form-loose: "farilafen"
+x-surfaces: ["farilafɛn"]
+x-dicts: [sante]
+---
+
+## farilafɛn
+
+*sante (bm)*
+
+- parasite sur le corps
+

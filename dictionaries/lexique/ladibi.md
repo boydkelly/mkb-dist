@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ládìbi"
+description: "Entrée du lexique (bamadaba) : ládìbi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ladibi"
+x-surfaces: ["ládìbi"]
+x-dicts: [bamadaba]
+---
+
+## ládìbi
+
+*bamadaba (bm)*
+
+- (v vt) rendre obscur
+    - *ex.* kà tìle ɲɛ́ ládibi íko sú — Dieu a rendu l'apect du soleil comme la nuit (Os 5, 8)
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "yanni dɔɔni"
+description: "Entrée du lexique (personal) : yanni dɔɔni, 1 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "yanni-dɔɔni"
+x-form-loose: "yanni-dooni"
+x-surfaces: ["yanni dɔɔni"]
+x-dicts: [personal]
+---
+
+## yanni dɔɔni
+
+*personal (dyu)*
+
+- (exp.) bientôt
+    - *cf.* yànni
+

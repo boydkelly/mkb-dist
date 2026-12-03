@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nikanmɔgɔ — ní kan maa, níkanmɔgɔ"
+description: "Forme écrite nikanmɔgɔ : ní kan maa, níkanmɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nikanmɔgɔ"
+x-form-loose: "nikanmogo"
+x-surfaces:
+  - "ní kan maa"
+  - "níkanmɔgɔ"
+x-dicts: [bamadaba]
+---
+
+## níkanmɔgɔ
+
+*bamadaba (bm)*
+
+- (n) personne préférée
+    - *cf. syn.* nídɔngɔmɔgɔ, níkantɛri
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bɔ́lɔnfɛkuma"
+description: "Entrée du lexique (bamadaba) : bɔ́lɔnfɛkuma, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔlɔnfɛkuma"
+x-form-loose: "bolonfekuma"
+x-surfaces: ["bɔ́lɔnfɛkuma"]
+x-dicts: [bamadaba]
+---
+
+## bɔ́lɔnfɛkuma
+
+*bamadaba (bm)*
+
+- (n) rumeur
+    - *ex.* bɔ́lɔnfɛkuma yé 'ń y'á mɛ́n' yé, fɔ́baga jɔ́njɔn kélen sí t'á lá — (LD p.66)
+

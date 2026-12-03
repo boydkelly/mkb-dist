@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "ti — ti, tì, tí"
+description: "Forme écrite ti : ti, tì, tí (youssouf, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "ti"
+x-surfaces:
+  - "ti"
+  - "tì"
+  - "tí"
+x-dicts: [youssouf, bamadaba]
+---
+
+## tì
+
+*youssouf (dyu)*
+
+- paille, chaume
+    - *ex.* tibon — Case, maison couverte de paille
+
+## tí
+
+*bamadaba (bm)*
+
+- (adv) très lourd
+

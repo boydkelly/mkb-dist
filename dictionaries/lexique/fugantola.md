@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fúgantola"
+description: "Entrée du lexique (bamadaba) : fúgantola, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fugantola"
+x-surfaces: ["fúgantola"]
+x-dicts: [bamadaba]
+---
+
+## fúgantola
+
+*bamadaba (bm)*
+
+- (n) herbe Kyllinga debilis
+  - herbe Pycreus demangei
+

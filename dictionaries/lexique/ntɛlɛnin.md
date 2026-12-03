@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ntɛlɛnin — ntlɛ̀nin, ntɛ̀lɛnin"
+description: "Forme écrite ntɛlɛnin : ntlɛ̀nin, ntɛ̀lɛnin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ntɛlɛnin"
+x-form-loose: "ntelenin"
+x-surfaces:
+  - "ntlɛ̀nin"
+  - "ntɛ̀lɛnin"
+x-dicts: [bamadaba]
+---
+
+## ntɛ̀lɛnin
+
+*bamadaba (bm)*
+
+- (n) tronc-de-mil
+

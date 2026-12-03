@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bàjanbilaya"
+description: "Entrée du lexique (bamadaba) : bàjanbilaya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bajanbilaya"
+x-surfaces: ["bàjanbilaya"]
+x-dicts: [bamadaba]
+---
+
+## bàjanbilaya
+
+*bamadaba (bm)*
+
+- (n) liberté sans limite
+    - *ex.* dɔ́ kà bɔ́ dénmisɛn ká bàjanbilaya lá — qu'on enlève aux jeunes un peu de leur liberté sans limité (kb 9/04 p.7)
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "sèntɛgɛninjɛ"
+description: "Entrée du lexique (bamadaba) : sèntɛgɛninjɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sentɛgɛninjɛ"
+x-form-loose: "sentegeninje"
+x-surfaces: ["sèntɛgɛninjɛ"]
+x-dicts: [bamadaba]
+---
+
+## sèntɛgɛninjɛ
+
+*bamadaba (bm)*
+
+- (n) course à pied
+    - *ex.* à y'á kɛ́  sèntɛgɛninjɛ yé — il s'est mis à courir
+

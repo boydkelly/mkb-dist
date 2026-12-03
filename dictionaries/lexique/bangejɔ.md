@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bangejɔ"
+description: "Entrée du lexique (sante) : bangejɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bangejɔ"
+x-form-loose: "bangejo"
+x-surfaces: ["bangejɔ"]
+x-dicts: [sante]
+---
+
+## bangejɔ
+
+*sante (bm)*
+
+- ménopause
+

@@ -1,0 +1,40 @@
+---
+type: Lexeme
+title: "dɔgɔmuso — dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso"
+description: "Forme écrite dɔgɔmuso : dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso (personal, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "dɔgɔmuso"
+x-form-loose: "dogomuso"
+x-surfaces:
+  - "dwá muso"
+  - "dɔgɔmuso"
+  - "dɔ́gɔmuso"
+  - "jwá muso"
+x-dicts: [personal, bamadaba]
+x-attestations:
+  - {source: verses, anchor: "v-e3328b49", file: "sources/verses/verses-22.md", line: 955, dyu: "Marita, n’a dɔgɔmuso, ni Lazari koo tun ka di Yezu ye.—Zan 11:5.", fr: "Jésus aimait Marthe et sa sœur et Lazare (Jean 11:5)."}
+---
+
+## dɔgɔmuso
+
+*personal (dyu)*
+
+- soeur cadette
+    - *cf.* mùso
+
+## dɔ́gɔmuso
+
+*bamadaba (bm)*
+
+- (n) cousine cadette
+
+## Attestations
+
+### 📜 Versets
+
+- Marita, n’a dɔgɔmuso, ni Lazari koo tun ka di Yezu ye.—Zan 11:5.
+

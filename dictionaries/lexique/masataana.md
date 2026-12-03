@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "màsataana"
+description: "Entrée du lexique (bamadaba) : màsataana, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "masataana"
+x-surfaces: ["màsataana"]
+x-dicts: [bamadaba]
+---
+
+## màsataana
+
+*bamadaba (bm)*
+
+- (n) Maître suprême
+

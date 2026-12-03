@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "ɲɛgɛnɛbara — ɲɛgɛnɛbara, ɲɛ́gɛnɛbara"
+description: "Forme écrite ɲɛgɛnɛbara : ɲɛgɛnɛbara, ɲɛ́gɛnɛbara (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛgɛnɛbara"
+x-form-loose: "nyegenebara"
+x-surfaces:
+  - "ɲɛgɛnɛbara"
+  - "ɲɛ́gɛnɛbara"
+x-dicts: [sante, bamadaba]
+---
+
+## ɲɛgɛnɛbara
+
+*sante (bm)*
+
+- vessie
+
+## ɲɛ́gɛnɛbara
+
+*bamadaba (bm)*
+
+- (n) vessie
+    - *cf. syn.* súgunɛbara
+

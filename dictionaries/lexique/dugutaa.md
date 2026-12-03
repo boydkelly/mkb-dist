@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "dugutaa — dùgu taga, dùgutaa"
+description: "Forme écrite dugutaa : dùgu taga, dùgutaa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dugutaa"
+x-surfaces:
+  - "dùgu taga"
+  - "dùgutaa"
+x-dicts: [bamadaba]
+---
+
+## dùgutaa
+
+*bamadaba (bm)*
+
+- (n) voyage
+    - *cf. syn.* dùgusen
+

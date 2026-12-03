@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀likɛla"
+description: "Entrée du lexique (bamadaba) : cɛ̀likɛla, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛlikɛla"
+x-form-loose: "celikela"
+x-surfaces: ["cɛ̀likɛla"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀likɛla
+
+*bamadaba (bm)*
+
+- (n) pillard
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "dánpe"
+description: "Entrée du lexique (bamadaba) : dánpe, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "danpe"
+x-surfaces: ["dánpe"]
+x-dicts: [bamadaba]
+---
+
+## dánpe
+
+*bamadaba (bm)*
+
+- (n) vêtements noirs des femmes maures
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "wàtità"
+description: "Entrée du lexique (bamadaba) : wàtità, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "watita"
+x-surfaces: ["wàtità"]
+x-dicts: [bamadaba]
+---
+
+## wàtità
+
+*bamadaba (bm)*
+
+- (adj) acharné
+

@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "fankelensa — fankelensa, fànkelensa"
+description: "Forme écrite fankelensa : fankelensa, fànkelensa (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fankelensa"
+x-surfaces:
+  - "fankelensa"
+  - "fànkelensa"
+x-dicts: [sante, bamadaba]
+---
+
+## fankelensa
+
+*sante (bm)*
+
+- hémiplégie
+
+## fànkelensa
+
+*bamadaba (bm)*
+
+- (n) poliomyélitique
+

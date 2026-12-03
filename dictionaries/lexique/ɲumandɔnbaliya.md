@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲùmandɔnbaliya"
+description: "Entrée du lexique (bamadaba) : ɲùmandɔnbaliya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲumandɔnbaliya"
+x-form-loose: "nyumandonbaliya"
+x-surfaces: ["ɲùmandɔnbaliya"]
+x-dicts: [bamadaba]
+---
+
+## ɲùmandɔnbaliya
+
+*bamadaba (bm)*
+
+- (n) ingratitude
+

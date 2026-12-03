@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "gasabakolomɛrɛnin — gwásaba kolo mɛrɛ nin, gásabakolomɛrɛnin"
+description: "Forme écrite gasabakolomɛrɛnin : gwásaba kolo mɛrɛ nin, gásabakolomɛrɛnin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gasabakolomɛrɛnin"
+x-form-loose: "gasabakolomerenin"
+x-surfaces:
+  - "gwásaba kolo mɛrɛ nin"
+  - "gásabakolomɛrɛnin"
+x-dicts: [bamadaba]
+---
+
+## gásabakolomɛrɛnin
+
+*bamadaba (bm)*
+
+- (n) cartilage costal
+

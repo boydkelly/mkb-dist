@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "fàrikalaya"
+description: "Entrée du lexique (bamadaba) : fàrikalaya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farikalaya"
+x-surfaces: ["fàrikalaya"]
+x-dicts: [bamadaba]
+---
+
+## fàrikalaya
+
+*bamadaba (bm)*
+
+- (n) température élevée
+

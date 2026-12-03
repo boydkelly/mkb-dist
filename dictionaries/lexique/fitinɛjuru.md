@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "fitinɛjuru — fìrina juru, fìtinɛjuru"
+description: "Forme écrite fitinɛjuru : fìrina juru, fìtinɛjuru (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fitinɛjuru"
+x-form-loose: "fitinejuru"
+x-surfaces:
+  - "fìrina juru"
+  - "fìtinɛjuru"
+x-dicts: [bamadaba]
+---
+
+## fìtinɛjuru
+
+*bamadaba (bm)*
+
+- (n) mèche de lampe à huile
+

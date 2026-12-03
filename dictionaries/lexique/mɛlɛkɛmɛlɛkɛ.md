@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "mɛlɛkɛmɛlɛkɛ — mɛ̀lɛkɛmɛlɛkɛ, mɛ́lɛkɛmɛlɛkɛ"
+description: "Forme écrite mɛlɛkɛmɛlɛkɛ : mɛ̀lɛkɛmɛlɛkɛ, mɛ́lɛkɛmɛlɛkɛ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "mɛlɛkɛmɛlɛkɛ"
+x-form-loose: "melekemeleke"
+x-surfaces:
+  - "mɛ̀lɛkɛmɛlɛkɛ"
+  - "mɛ́lɛkɛmɛlɛkɛ"
+x-dicts: [bamadaba]
+---
+
+## mɛ̀lɛkɛmɛlɛkɛ
+
+*bamadaba (bm)*
+
+- (v vr) avoir des soubresauts
+
+## mɛ́lɛkɛmɛlɛkɛ
+
+*bamadaba (bm)*
+
+- (adv) rapidement
+

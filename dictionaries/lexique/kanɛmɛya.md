@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "kanɛmɛya — kàlimɛ ya, kànimɛ ya, kànumɛ ya, kànɛmɛya"
+description: "Forme écrite kanɛmɛya : kàlimɛ ya, kànimɛ ya, kànumɛ ya, kànɛmɛya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kanɛmɛya"
+x-form-loose: "kanemeya"
+x-surfaces:
+  - "kàlimɛ ya"
+  - "kànimɛ ya"
+  - "kànumɛ ya"
+  - "kànɛmɛya"
+x-dicts: [bamadaba]
+---
+
+## kànɛmɛya
+
+*bamadaba (bm)*
+
+- (n) relations de cousinage croisé
+

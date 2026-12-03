@@ -1,0 +1,38 @@
+---
+type: Lexeme
+title: "falaka — falaka, fàlaka"
+description: "Forme écrite falaka : falaka, fàlaka (sante, bamadaba ; 3 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "falaka"
+x-surfaces:
+  - "falaka"
+  - "fàlaka"
+x-dicts: [sante, bamadaba]
+---
+
+## falaka
+
+*sante (bm)*
+
+- glaire
+- dans la gorge, voile visuel ; cataracte
+
+## fàlaka
+
+*bamadaba (bm)*
+
+- (n) membrane
+  - glaire de la gorge
+    - *cf. syn.* yíriyiri
+  - cataracte
+
+## fàlaka
+
+*bamadaba (bm)*
+
+- (n) personne de la famille du beau-père
+

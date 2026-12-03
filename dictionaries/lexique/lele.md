@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "lèle"
+description: "Entrée du lexique (bamadaba) : lèle, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "lele"
+x-surfaces: ["lèle"]
+x-dicts: [bamadaba]
+---
+
+## lèle
+
+*bamadaba (bm)*
+
+- (v vt) négliger
+    - *cf. syn.* tɛ́gɛnsonya
+

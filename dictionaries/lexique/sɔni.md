@@ -1,0 +1,26 @@
+---
+type: Lexeme
+title: "sɔni — sɔ̀ni, sɔ̀nin"
+description: "Forme écrite sɔni : sɔ̀ni, sɔ̀nin (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔni"
+x-form-loose: "soni"
+x-surfaces:
+  - "sɔ̀ni"
+  - "sɔ̀nin"
+x-dicts: [bamadaba]
+---
+
+## sɔ̀ni
+
+*bamadaba (bm)*
+
+- (n) ongle
+    - *ex.* à bɛ́  kó bɛ́ɛ bìla  à sɔ̀ni kɔ́rɔ — il est très rancunier (il garde tout sous ses ongles)
+  - griffe
+  - serre
+

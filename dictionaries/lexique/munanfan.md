@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "múnanfan"
+description: "Entrée du lexique (bamadaba) : múnanfan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "munanfan"
+x-surfaces: ["múnanfan"]
+x-dicts: [bamadaba]
+---
+
+## múnanfan
+
+*bamadaba (bm)*
+
+- (v vi) être satisfait
+    - *cf. syn.* sáwa
+

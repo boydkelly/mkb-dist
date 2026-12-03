@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kunandi"
+description: "Entrée du lexique (sante) : kunandi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunandi"
+x-surfaces: ["kunandi"]
+x-dicts: [sante]
+---
+
+## kunandi
+
+*sante (bm)*
+
+- qui a de la chance, qui porte bonheur
+    - *ex.* kunadia — heureux sort
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "tiibitaaba — tìbitaba, tìibitaaba"
+description: "Forme écrite tiibitaaba : tìbitaba, tìibitaaba (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiibitaaba"
+x-surfaces:
+  - "tìbitaba"
+  - "tìibitaaba"
+x-dicts: [bamadaba]
+---
+
+## tìibitaaba
+
+*bamadaba (bm)*
+
+- (n) désagrément
+

@@ -1,0 +1,34 @@
+---
+type: Lexeme
+title: "nálon"
+description: "Entrée du lexique (bamadaba) : nálon, 3 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nalon"
+x-surfaces: ["nálon"]
+x-dicts: [bamadaba]
+---
+
+## nálon
+
+*bamadaba (bm)*
+
+- (vq) être bête
+    - *ex.* à ká nálon — il est bête
+
+## nálon
+
+*bamadaba (bm)*
+
+- (n) idiot
+  - bêtise
+
+## nálon
+
+*bamadaba (bm)*
+
+- (v vt) abrutir
+

@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "bólodonden"
+description: "Entrée du lexique (bamadaba) : bólodonden, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bolodonden"
+x-surfaces: ["bólodonden"]
+x-dicts: [bamadaba]
+---
+
+## bólodonden
+
+*bamadaba (bm)*
+
+- (n) élève
+

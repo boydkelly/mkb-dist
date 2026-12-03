@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "cɛbilencɛ — cɛ̀ blen cɛ, cɛ̀bilencɛ"
+description: "Forme écrite cɛbilencɛ : cɛ̀ blen cɛ, cɛ̀bilencɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛbilencɛ"
+x-form-loose: "cebilence"
+x-surfaces:
+  - "cɛ̀ blen cɛ"
+  - "cɛ̀bilencɛ"
+x-dicts: [bamadaba]
+---
+
+## cɛ̀bilencɛ
+
+*bamadaba (bm)*
+
+- (n) danseur masqué du Bɛlɛdugu
+

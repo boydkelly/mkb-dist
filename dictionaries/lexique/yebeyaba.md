@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yèbeyaba"
+description: "Entrée du lexique (bamadaba) : yèbeyaba, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yebeyaba"
+x-surfaces: ["yèbeyaba"]
+x-dicts: [bamadaba]
+---
+
+## yèbeyaba
+
+*bamadaba (bm)*
+
+- (v vt) pendre
+    - *ex.* à dáwolo yèbeyabalen — il a la lèvre pendante
+

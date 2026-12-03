@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́túru"
+description: "Entrée du lexique (bamadaba) : ɲɛ́túru, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛturu"
+x-form-loose: "nyeturu"
+x-surfaces: ["ɲɛ́túru"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́túru
+
+*bamadaba (bm)*
+
+- (v vr) braquer les yeux
+

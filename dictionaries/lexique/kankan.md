@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kankan — gàngan, kànkan"
+description: "Forme écrite kankan : gàngan, kànkan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kankan"
+x-surfaces:
+  - "gàngan"
+  - "kànkan"
+x-dicts: [bamadaba]
+---
+
+## kànkan
+
+*bamadaba (bm)*
+
+- (v vt) étendre
+

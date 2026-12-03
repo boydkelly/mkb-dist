@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "cɛ̀nímùsoya"
+description: "Entrée du lexique (bamadaba) : cɛ̀nímùsoya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "cɛnimusoya"
+x-form-loose: "cenimusoya"
+x-surfaces: ["cɛ̀nímùsoya"]
+x-dicts: [bamadaba]
+---
+
+## cɛ̀nímùsoya
+
+*bamadaba (bm)*
+
+- (n) rapports sexuels
+

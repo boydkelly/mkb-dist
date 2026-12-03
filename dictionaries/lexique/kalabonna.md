@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kálabonna"
+description: "Entrée du lexique (bamadaba) : kálabonna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kalabonna"
+x-surfaces: ["kálabonna"]
+x-dicts: [bamadaba]
+---
+
+## kálabonna
+
+*bamadaba (bm)*
+
+- (n) archer
+    - *ex.* kálabonnaŋana / — archer d'élite
+

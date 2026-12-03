@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "kálakalalen"
+description: "Entrée du lexique (bamadaba) : kálakalalen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kalakalalen"
+x-surfaces: ["kálakalalen"]
+x-dicts: [bamadaba]
+---
+
+## kálakalalen
+
+*bamadaba (bm)*
+
+- (n) poisson Synodontis ocellifer
+

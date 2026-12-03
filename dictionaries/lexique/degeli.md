@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dègeli"
+description: "Entrée du lexique (bamadaba) : dègeli, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "degeli"
+x-surfaces: ["dègeli"]
+x-dicts: [bamadaba]
+---
+
+## dègeli
+
+*bamadaba (bm)*
+
+- (n) apprentissage
+  - exercice
+    - *ex.* gáfe ìn másalabolo ń'ú dègeli sínsinnen dòn kàlansen kàn — les développements et les exercices de ce livre s'appuient sur les leçons ...
+

@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "bunukoro — búnukoro, búnukuru"
+description: "Forme écrite bunukoro : búnukoro, búnukuru (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bunukoro"
+x-surfaces:
+  - "búnukoro"
+  - "búnukuru"
+x-dicts: [bamadaba]
+---
+
+## búnukoro
+
+*bamadaba (bm)*
+
+- (n) oie de Gambie
+    - *cf. syn.* búnun
+

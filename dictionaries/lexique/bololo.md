@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "bólolo"
+description: "Entrée du lexique (bamadaba) : bólolo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bololo"
+x-surfaces: ["bólolo"]
+x-dicts: [bamadaba]
+---
+
+## bólolo
+
+*bamadaba (bm)*
+
+- (onomat) longiligne
+    - *ex.* ntìlen ɲɛ́fɛsen ká jàn bólolo ! : — les pattes d'avant de la girafe sont très longues !
+

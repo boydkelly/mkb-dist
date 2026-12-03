@@ -1,0 +1,25 @@
+---
+type: Lexeme
+title: "sifilɛ — sí flɛ, sífilɛ"
+description: "Forme écrite sifilɛ : sí flɛ, sífilɛ (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sifilɛ"
+x-form-loose: "sifile"
+x-surfaces:
+  - "sí flɛ"
+  - "sífilɛ"
+x-dicts: [bamadaba]
+---
+
+## sífilɛ
+
+*bamadaba (bm)*
+
+- (v vt) déguster
+  - essayer
+    - *ex.* fèerelifɛn bɛ́ sífilɛ, háli móbili — on essaie ce qu'on va acheter, même une voiture
+

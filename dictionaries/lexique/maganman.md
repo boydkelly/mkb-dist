@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "màganman"
+description: "Entrée du lexique (bamadaba) : màganman, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "maganman"
+x-surfaces: ["màganman"]
+x-dicts: [bamadaba]
+---
+
+## màganman
+
+*bamadaba (bm)*
+
+- (adj) moelleux
+    - *ex.* kàrisa kán màganman dòn — un tel a une voix grave  (de basse)
+

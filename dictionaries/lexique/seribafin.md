@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "séribafin"
+description: "Entrée du lexique (bamadaba) : séribafin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "seribafin"
+x-surfaces: ["séribafin"]
+x-dicts: [bamadaba]
+---
+
+## séribafin
+
+*bamadaba (bm)*
+
+- (n) genette tigrine
+

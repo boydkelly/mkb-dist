@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "nkunankuna — kúnankunan, nkúnankuna, ŋúnanŋunan"
+description: "Forme écrite nkunankuna : kúnankunan, nkúnankuna, ŋúnanŋunan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkunankuna"
+x-surfaces:
+  - "kúnankunan"
+  - "nkúnankuna"
+  - "ŋúnanŋunan"
+x-dicts: [bamadaba]
+---
+
+## nkúnankuna
+
+*bamadaba (bm)*
+
+- (n) bile
+    - *cf. syn.* fyé
+

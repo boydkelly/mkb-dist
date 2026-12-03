@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "dácogo"
+description: "Entrée du lexique (bamadaba) : dácogo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "dacogo"
+x-surfaces: ["dácogo"]
+x-dicts: [bamadaba]
+---
+
+## dácogo
+
+*bamadaba (bm)*
+
+- (n) constitution
+    - *ex.* Súzani kɔ̀ni dácogo tùn ká ɲì háali! — Suzanne était une belle 'créature' (Dn 13, 31)
+

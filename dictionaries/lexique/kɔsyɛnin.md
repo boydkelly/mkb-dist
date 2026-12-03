@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kɔ̀syɛ̀nin"
+description: "Entrée du lexique (bamadaba) : kɔ̀syɛ̀nin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kɔsyɛnin"
+x-form-loose: "kosyenin"
+x-surfaces: ["kɔ̀syɛ̀nin"]
+x-dicts: [bamadaba]
+---
+
+## kɔ̀syɛ̀nin
+
+*bamadaba (bm)*
+
+- (n) poule d'eau
+  - râle noir
+    - *cf. syn.* jírɔsyɛ
+

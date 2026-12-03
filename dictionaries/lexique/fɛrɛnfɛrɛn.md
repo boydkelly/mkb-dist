@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fɛ́rɛnfɛrɛn"
+description: "Entrée du lexique (bamadaba) : fɛ́rɛnfɛrɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛrɛnfɛrɛn"
+x-form-loose: "ferenferen"
+x-surfaces: ["fɛ́rɛnfɛrɛn"]
+x-dicts: [bamadaba]
+---
+
+## fɛ́rɛnfɛrɛn
+
+*bamadaba (bm)*
+
+- (n) natte sp
+

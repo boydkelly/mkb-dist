@@ -1,0 +1,30 @@
+---
+type: Lexeme
+title: "nsara — nsàra, nsára, nsɛ́rɛ"
+description: "Forme écrite nsara : nsàra, nsára, nsɛ́rɛ (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nsara"
+x-surfaces:
+  - "nsàra"
+  - "nsára"
+  - "nsɛ́rɛ"
+x-dicts: [bamadaba]
+---
+
+## nsàra
+
+*bamadaba (bm)*
+
+- (n) poisson Brycinus nurse
+    - *cf. syn.* nsàra-kúbilen
+
+## nsára
+
+*bamadaba (bm)*
+
+- (n) pastèque
+

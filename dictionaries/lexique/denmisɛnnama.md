@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "dénmisɛnnama"
+description: "Entrée du lexique (bamadaba) : dénmisɛnnama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "denmisɛnnama"
+x-form-loose: "denmisennama"
+x-surfaces: ["dénmisɛnnama"]
+x-dicts: [bamadaba]
+---
+
+## dénmisɛnnama
+
+*bamadaba (bm)*
+
+- (adj) étant enfant
+    - *ex.* án dénmisɛnnama... — dans notre enfance...
+

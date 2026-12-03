@@ -1,0 +1,34 @@
+---
+type: Lexeme
+title: "sɔgɔsɔgɔninjɛ — suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ, sɔ̀gɔsɔgɔninjɛ"
+description: "Forme écrite sɔgɔsɔgɔninjɛ : suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ, sɔ̀gɔsɔgɔninjɛ (sante, bamadaba ; 2 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sɔgɔsɔgɔninjɛ"
+x-form-loose: "sogosogoninje"
+x-surfaces:
+  - "suwasuwaninjɛ"
+  - "swaswaninjɛ"
+  - "sɔgɔsɔgɔninjɛ"
+  - "sɔ̀gɔsɔgɔninjɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## sɔgɔsɔgɔninjɛ
+
+*sante (bm)*
+
+- Tuberculose
+- tuberculose pulmonaire
+- bronchite chronique
+- cancers broncho-pulmonaires.
+
+## sɔ̀gɔsɔgɔninjɛ
+
+*bamadaba (bm)*
+
+- (n) bronchite chronique
+

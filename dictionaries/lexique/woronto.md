@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "wóronto"
+description: "Entrée du lexique (bamadaba) : wóronto, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "woronto"
+x-surfaces: ["wóronto"]
+x-dicts: [bamadaba]
+---
+
+## wóronto
+
+*bamadaba (bm)*
+
+- (v vi) vociférer
+

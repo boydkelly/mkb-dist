@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "jolisu — jolisu, jòlisu"
+description: "Forme écrite jolisu : jolisu, jòlisu (sante, bamadaba ; 2 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jolisu"
+x-surfaces:
+  - "jolisu"
+  - "jòlisu"
+x-dicts: [sante, bamadaba]
+---
+
+## jolisu
+
+*sante (bm)*
+
+- caillot / hématome
+- sang noir
+- sang plus ou moins coagulé, recouvrant ou non une plaie
+
+## jòlisu
+
+*bamadaba (bm)*
+
+- (n) 'bleu'
+  - sang coagulé
+

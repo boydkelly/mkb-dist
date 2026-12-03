@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fɛ́gɛya"
+description: "Entrée du lexique (bamadaba) : fɛ́gɛya, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛgɛya"
+x-form-loose: "fegeya"
+x-surfaces: ["fɛ́gɛya"]
+x-dicts: [bamadaba]
+---
+
+## fɛ́gɛya
+
+*bamadaba (bm)*
+
+- (v vt) affaiblir
+

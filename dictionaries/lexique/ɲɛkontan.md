@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲɛkontan — ɲà ko ntan, ɲɛ̀kontan"
+description: "Forme écrite ɲɛkontan : ɲà ko ntan, ɲɛ̀kontan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛkontan"
+x-form-loose: "nyekontan"
+x-surfaces:
+  - "ɲà ko ntan"
+  - "ɲɛ̀kontan"
+x-dicts: [bamadaba]
+---
+
+## ɲɛ̀kontan
+
+*bamadaba (bm)*
+
+- (adj) inutile
+

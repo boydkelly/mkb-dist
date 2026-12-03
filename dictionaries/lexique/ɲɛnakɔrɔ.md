@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́nakɔ̀rɔ"
+description: "Entrée du lexique (bamadaba) : ɲɛ́nakɔ̀rɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛnakɔrɔ"
+x-form-loose: "nyenakoro"
+x-surfaces: ["ɲɛ́nakɔ̀rɔ"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́nakɔ̀rɔ
+
+*bamadaba (bm)*
+
+- (v vt) peiner
+

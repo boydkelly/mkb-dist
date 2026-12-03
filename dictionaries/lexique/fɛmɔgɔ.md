@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "fɛ̀mɔgɔ"
+description: "Entrée du lexique (bamadaba) : fɛ̀mɔgɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɛmɔgɔ"
+x-form-loose: "femogo"
+x-surfaces: ["fɛ̀mɔgɔ"]
+x-dicts: [bamadaba]
+---
+
+## fɛ̀mɔgɔ
+
+*bamadaba (bm)*
+
+- (n) compagnon
+  - partisan
+

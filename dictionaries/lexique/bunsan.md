@@ -1,0 +1,33 @@
+---
+type: Lexeme
+title: "bùnsan"
+description: "Entrée du lexique (bamadaba) : bùnsan, 3 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bunsan"
+x-surfaces: ["bùnsan"]
+x-dicts: [bamadaba]
+---
+
+## bùnsan
+
+*bamadaba (bm)*
+
+- (n) chevelu des racines aériennes
+    - *cf. syn.* tɔ́n
+
+## bùnsan
+
+*bamadaba (bm)*
+
+- (v vi) être chevelu
+
+## bùnsan
+
+*bamadaba (bm)*
+
+- (v vi) s'ébattre dans l'eau
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "kùndògo"
+description: "Entrée du lexique (bamadaba) : kùndògo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kundogo"
+x-surfaces: ["kùndògo"]
+x-dicts: [bamadaba]
+---
+
+## kùndògo
+
+*bamadaba (bm)*
+
+- (v vr) se cacher
+    - *ex.* à táara à kùndogo bàtoso gàsimaba dɔ́ kɔ́nɔ — il est allé se réfugier dans un temple très vénéré
+

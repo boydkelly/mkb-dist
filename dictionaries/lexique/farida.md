@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fàrida"
+description: "Entrée du lexique (bamadaba) : fàrida, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "farida"
+x-surfaces: ["fàrida"]
+x-dicts: [bamadaba]
+---
+
+## fàrida
+
+*bamadaba (bm)*
+
+- (n) pratique religieuse surérogatoire
+  - menstrue
+

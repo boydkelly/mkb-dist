@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "filenkolonbala — flén kolon bala, fílenkolonbala"
+description: "Forme écrite filenkolonbala : flén kolon bala, fílenkolonbala (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "filenkolonbala"
+x-surfaces:
+  - "flén kolon bala"
+  - "fílenkolonbala"
+x-dicts: [bamadaba]
+---
+
+## fílenkolonbala
+
+*bamadaba (bm)*
+
+- (n) instrument à percussion
+

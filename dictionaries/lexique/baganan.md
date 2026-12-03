@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "baganan — bwànan, bwànɛ, bàganan"
+description: "Forme écrite baganan : bwànan, bwànɛ, bàganan (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "baganan"
+x-surfaces:
+  - "bwànan"
+  - "bwànɛ"
+  - "bàganan"
+x-dicts: [bamadaba]
+---
+
+## bàganan
+
+*bamadaba (bm)*
+
+- (n) acacia tannin
+

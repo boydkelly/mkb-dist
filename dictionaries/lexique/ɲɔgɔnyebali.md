@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "ɲɔgɔnyebali — ɲwànyebali, ɲɔ̀gɔnyebali"
+description: "Forme écrite ɲɔgɔnyebali : ɲwànyebali, ɲɔ̀gɔnyebali (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɔgɔnyebali"
+x-form-loose: "nyogonyebali"
+x-surfaces:
+  - "ɲwànyebali"
+  - "ɲɔ̀gɔnyebali"
+x-dicts: [bamadaba]
+---
+
+## ɲɔ̀gɔnyebali
+
+*bamadaba (bm)*
+
+- (ptcp) extraordinaire
+    - *ex.* à ká báara ɲɔ̀gɔnyebali — son oeuvre insolite (étrange) (Is 28, 21)
+

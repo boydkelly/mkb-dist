@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "màlosɛnɛyɔrɔ"
+description: "Entrée du lexique (bamadaba) : màlosɛnɛyɔrɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "malosɛnɛyɔrɔ"
+x-form-loose: "maloseneyoro"
+x-surfaces: ["màlosɛnɛyɔrɔ"]
+x-dicts: [bamadaba]
+---
+
+## màlosɛnɛyɔrɔ
+
+*bamadaba (bm)*
+
+- (n) rizière
+    - *ex.* màlosɛnɛyɔrɔ bɛ́na lábɛn — on va préparer des rizières (kb 9/04 p.4)
+

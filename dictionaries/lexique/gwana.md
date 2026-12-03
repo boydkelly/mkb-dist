@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "gwana — gbana, gwána"
+description: "Forme écrite gwana : gbana, gwána (personal ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "gwana"
+x-surfaces:
+  - "gbana"
+  - "gwána"
+x-dicts: [personal]
+---
+
+## gwána
+
+*personal (dyu)*
+
+- (adj) célibataire
+    - *ex.* i kɛ la cɛ gwana ye. — Tu es devenu célibataire.
+    - *ex.* Musa bɛ musotigi ye, Mamadu bɛ cɛ gwana ye. — Moussa est marié, Mamadou est célibataire.
+    - *ex.* muso gwana — femme célibataire
+  - pièce de monnaie
+    - *ex.* looru gwana — Une pièce de monnaie de 25 francs
+  - rasé
+    - *ex.* kun bɛ gwana kɛnɛya kosɔn — On rase la tête pour la santé.
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "nkámasen"
+description: "Entrée du lexique (bamadaba) : nkámasen, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkamasen"
+x-surfaces: ["nkámasen"]
+x-dicts: [bamadaba]
+---
+
+## nkámasen
+
+*bamadaba (bm)*
+
+- (n) plante Chrysanthellum americanum
+    - *cf. syn.* ntòrisen
+

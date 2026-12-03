@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "latunu — lá tunun, látunu"
+description: "Forme écrite latunu : lá tunun, látunu (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "latunu"
+x-surfaces:
+  - "lá tunun"
+  - "látunu"
+x-dicts: [bamadaba]
+---
+
+## látunu
+
+*bamadaba (bm)*
+
+- (v vt) égarer
+  - faire périr
+

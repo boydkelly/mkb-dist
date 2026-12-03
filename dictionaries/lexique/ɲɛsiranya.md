@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ɲɛsiranya — ɲɛ́ siran yɛ, ɲɛ́siranya"
+description: "Forme écrite ɲɛsiranya : ɲɛ́ siran yɛ, ɲɛ́siranya (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛsiranya"
+x-form-loose: "nyesiranya"
+x-surfaces:
+  - "ɲɛ́ siran yɛ"
+  - "ɲɛ́siranya"
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́siranya
+
+*bamadaba (bm)*
+
+- (n) crainte respectueuse
+

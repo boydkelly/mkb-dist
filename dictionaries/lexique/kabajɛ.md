@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "kabajɛ — kabajɛ, kàbajɛ"
+description: "Forme écrite kabajɛ : kabajɛ, kàbajɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kabajɛ"
+x-form-loose: "kabaje"
+x-surfaces:
+  - "kabajɛ"
+  - "kàbajɛ"
+x-dicts: [sante, bamadaba]
+---
+
+## kabajɛ
+
+*sante (bm)*
+
+- Vitiligo
+
+## kàbajɛ
+
+*bamadaba (bm)*
+
+- (n) achromie
+

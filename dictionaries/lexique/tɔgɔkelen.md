@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tɔgɔkelen — twà kelen, tɔ̀gɔkelen"
+description: "Forme écrite tɔgɔkelen : twà kelen, tɔ̀gɔkelen (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tɔgɔkelen"
+x-form-loose: "togokelen"
+x-surfaces:
+  - "twà kelen"
+  - "tɔ̀gɔkelen"
+x-dicts: [bamadaba]
+---
+
+## tɔ̀gɔkelen
+
+*bamadaba (bm)*
+
+- (adj/n) déhanché
+

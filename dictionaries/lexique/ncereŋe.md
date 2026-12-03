@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ncéreŋe"
+description: "Entrée du lexique (bamadaba) : ncéreŋe, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ncereŋe"
+x-form-loose: "ncerenge"
+x-surfaces: ["ncéreŋe"]
+x-dicts: [bamadaba]
+---
+
+## ncéreŋe
+
+*bamadaba (bm)*
+
+- (n) houe
+

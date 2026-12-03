@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ɲinsentigɛ"
+description: "Entrée du lexique (sante) : ɲinsentigɛ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲinsentigɛ"
+x-form-loose: "nyinsentige"
+x-surfaces: ["ɲinsentigɛ"]
+x-dicts: [sante]
+---
+
+## ɲinsentigɛ
+
+*sante (bm)*
+
+- Gingivite
+    - *cf. syn.* namantoroko
+

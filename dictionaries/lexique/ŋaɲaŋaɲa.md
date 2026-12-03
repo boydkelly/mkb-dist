@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "ŋaɲaŋaɲa — ngáɲangaɲa, ŋáɲaŋaɲa"
+description: "Forme écrite ŋaɲaŋaɲa : ngáɲangaɲa, ŋáɲaŋaɲa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ŋaɲaŋaɲa"
+x-form-loose: "nganyanganya"
+x-surfaces:
+  - "ngáɲangaɲa"
+  - "ŋáɲaŋaɲa"
+x-dicts: [bamadaba]
+---
+
+## ŋáɲaŋaɲa
+
+*bamadaba (bm)*
+
+- (onomat) excellence
+

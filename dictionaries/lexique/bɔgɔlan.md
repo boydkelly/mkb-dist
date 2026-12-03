@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "bɔ̀gɔlan"
+description: "Entrée du lexique (bamadaba) : bɔ̀gɔlan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bɔgɔlan"
+x-form-loose: "bogolan"
+x-surfaces: ["bɔ̀gɔlan"]
+x-dicts: [bamadaba]
+---
+
+## bɔ̀gɔlan
+
+*bamadaba (bm)*
+
+- (n) pagne des excisées
+    - *cf. syn.* básiya
+

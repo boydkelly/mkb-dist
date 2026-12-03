@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "gɔ̀silan"
+description: "Entrée du lexique (bamadaba) : gɔ̀silan, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "gɔsilan"
+x-form-loose: "gosilan"
+x-surfaces: ["gɔ̀silan"]
+x-dicts: [bamadaba]
+---
+
+## gɔ̀silan
+
+*bamadaba (bm)*
+
+- (n) maillet
+

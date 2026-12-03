@@ -1,0 +1,52 @@
+---
+type: Lexeme
+title: "timi — timi, tími"
+description: "Forme écrite timi : timi, tími (personal, sante, bamadaba ; 5 entrées, 5 sens)."
+tags:
+  - lexique
+  - bm
+  - dyu
+x-langs: [bm, dyu]
+x-form: "timi"
+x-surfaces:
+  - "timi"
+  - "tími"
+x-dicts: [personal, sante, bamadaba]
+---
+
+## timi
+
+*personal (dyu)*
+
+- (vs.) sucré
+    - *ex.* a ka timi. — C'est sucré.
+    - *cf.* sucaroman, timiya, timiman
+
+## timi
+
+*sante (bm)*
+
+- doux au goût
+    - *ex.* timiya — douceur (au goût)
+
+## tími
+
+*bamadaba (bm)*
+
+- (vq) être savoureux
+
+## tími
+
+*bamadaba (bm)*
+
+- (v vr) s'appliquer
+    - *ex.* à b'á tími  à ká báara fɛ̀ (kàn) — il s'applique à son travail
+
+## tími
+
+*bamadaba (bm)*
+
+- (v vi) devenir supportable
+    - *ex.* fɔ́ nɛ́nɛ ká tími í lá, í bɛ́ sɛ̀gɛn — avant que tu ne t'habitues au froid, c'est pénible (avant que le froid ne te devienne supportable ...)
+    - *cf. syn.* jó (avec la même construction)
+

@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "múguri"
+description: "Entrée du lexique (bamadaba) : múguri, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "muguri"
+x-surfaces: ["múguri"]
+x-dicts: [bamadaba]
+---
+
+## múguri
+
+*bamadaba (bm)*
+
+- (v) remuer
+    - *ex.* à b'í dá múguri — il remue la bouche (rinçage)
+  - danser
+

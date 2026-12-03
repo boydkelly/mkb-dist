@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "kò̀rɔfɔ"
+description: "Entrée du lexique (coulibaly) : kò̀rɔfɔ, 1 sens."
+tags:
+  - lexique
+  - dyu
+x-lang: dyu
+x-langs: [dyu]
+x-form: "korɔfɔ"
+x-form-loose: "korofo"
+x-surfaces: ["kò̀rɔfɔ"]
+x-dicts: [coulibaly]
+---
+
+## kò̀rɔfɔ
+
+*coulibaly (dyu)*
+
+- critiquer, tancer
+    - *ex.* nyɔgɔn kɔrɔfɔ man nyi — Ce n'est pas bon de se critiquer les uns et les autres
+

@@ -1,0 +1,31 @@
+---
+type: Lexeme
+title: "bolokɔnidimi — bolokɔnidimi, bólokɔnidimi"
+description: "Forme écrite bolokɔnidimi : bolokɔnidimi, bólokɔnidimi (sante, bamadaba ; 2 entrées, 4 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "bolokɔnidimi"
+x-form-loose: "bolokonidimi"
+x-surfaces:
+  - "bolokɔnidimi"
+  - "bólokɔnidimi"
+x-dicts: [sante, bamadaba]
+---
+
+## bolokɔnidimi
+
+*sante (bm)*
+
+- toute affection du doigt : panaris
+- onyxis
+- onycomycoses.
+
+## bólokɔnidimi
+
+*bamadaba (bm)*
+
+- (n) panaris
+

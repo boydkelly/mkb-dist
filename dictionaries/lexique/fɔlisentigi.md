@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "fɔ́lisentigi"
+description: "Entrée du lexique (bamadaba) : fɔ́lisentigi, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "fɔlisentigi"
+x-form-loose: "folisentigi"
+x-surfaces: ["fɔ́lisentigi"]
+x-dicts: [bamadaba]
+---
+
+## fɔ́lisentigi
+
+*bamadaba (bm)*
+
+- (n) joueur qui donne le rythme
+

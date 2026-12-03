@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "jógojogo"
+description: "Entrée du lexique (bamadaba) : jógojogo, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "jogojogo"
+x-surfaces: ["jógojogo"]
+x-dicts: [bamadaba]
+---
+
+## jógojogo
+
+*bamadaba (bm)*
+
+- (v vi) se dépêcher
+

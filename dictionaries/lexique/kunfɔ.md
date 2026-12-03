@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "kùnfɔ"
+description: "Entrée du lexique (bamadaba) : kùnfɔ, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "kunfɔ"
+x-form-loose: "kunfo"
+x-surfaces: ["kùnfɔ"]
+x-dicts: [bamadaba]
+---
+
+## kùnfɔ
+
+*bamadaba (bm)*
+
+- (v vr) exposer
+  - faire une déclaration
+  - se plaindre
+

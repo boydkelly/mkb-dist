@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "miniɲa — míni ɲan, míniɲa"
+description: "Forme écrite miniɲa : míni ɲan, míniɲa (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "miniɲa"
+x-form-loose: "mininya"
+x-surfaces:
+  - "míni ɲan"
+  - "míniɲa"
+x-dicts: [bamadaba]
+---
+
+## míniɲa
+
+*bamadaba (bm)*
+
+- (n) boa constricteur
+

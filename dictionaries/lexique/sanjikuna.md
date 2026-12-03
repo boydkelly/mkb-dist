@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "sánjikuna"
+description: "Entrée du lexique (bamadaba) : sánjikuna, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "sanjikuna"
+x-surfaces: ["sánjikuna"]
+x-dicts: [bamadaba]
+---
+
+## sánjikuna
+
+*bamadaba (bm)*
+
+- (n) premières pluies
+

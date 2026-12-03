@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "baga-sabali — bwà-sà bali, bàga-sàbali"
+description: "Forme écrite baga-sabali : bwà-sà bali, bàga-sàbali (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "baga-sabali"
+x-surfaces:
+  - "bwà-sà bali"
+  - "bàga-sàbali"
+x-dicts: [bamadaba]
+---
+
+## bàga-sàbali
+
+*bamadaba (bm)*
+
+- (n) plante Urginea altissima
+  - plante à bulbe
+  - plante Haemanthus multiflorus
+

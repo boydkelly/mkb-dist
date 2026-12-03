@@ -1,0 +1,22 @@
+---
+type: Lexeme
+title: "ŋári"
+description: "Entrée du lexique (bamadaba) : ŋári, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ŋari"
+x-form-loose: "ngari"
+x-surfaces: ["ŋári"]
+x-dicts: [bamadaba]
+---
+
+## ŋári
+
+*bamadaba (bm)*
+
+- (v vt) prendre avec énergie
+    - *ex.* bá bɛ́ dén ŋári à kɔ́ lá — la mère prend vivement son bébé sur son dos
+

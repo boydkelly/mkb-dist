@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "tileba — tlè ba, tìleba"
+description: "Forme écrite tileba : tlè ba, tìleba (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tileba"
+x-surfaces:
+  - "tlè ba"
+  - "tìleba"
+x-dicts: [bamadaba]
+---
+
+## tìleba
+
+*bamadaba (bm)*
+
+- (n) cigale
+    - *cf. syn.* tìlebajira
+

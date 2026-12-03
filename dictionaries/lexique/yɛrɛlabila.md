@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "yɛ̀rɛlabila"
+description: "Entrée du lexique (bamadaba) : yɛ̀rɛlabila, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yɛrɛlabila"
+x-form-loose: "yerelabila"
+x-surfaces: ["yɛ̀rɛlabila"]
+x-dicts: [bamadaba]
+---
+
+## yɛ̀rɛlabila
+
+*bamadaba (bm)*
+
+- (n) vie désordonnée
+

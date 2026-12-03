@@ -1,0 +1,29 @@
+---
+type: Lexeme
+title: "wugu — wùgu, wúgu"
+description: "Forme écrite wugu : wùgu, wúgu (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "wugu"
+x-surfaces:
+  - "wùgu"
+  - "wúgu"
+x-dicts: [bamadaba]
+---
+
+## wùgu
+
+*bamadaba (bm)*
+
+- (v vi/vt) déteindre
+  - s'oxyder
+
+## wúgu
+
+*bamadaba (bm)*
+
+- (n) pierre à moudre
+

@@ -1,0 +1,21 @@
+---
+type: Lexeme
+title: "ɲɛ́nitɔlama"
+description: "Entrée du lexique (bamadaba) : ɲɛ́nitɔlama, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "ɲɛnitɔlama"
+x-form-loose: "nyenitolama"
+x-surfaces: ["ɲɛ́nitɔlama"]
+x-dicts: [bamadaba]
+---
+
+## ɲɛ́nitɔlama
+
+*bamadaba (bm)*
+
+- (adj) miséreux
+

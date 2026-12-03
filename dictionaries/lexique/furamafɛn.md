@@ -1,0 +1,23 @@
+---
+type: Lexeme
+title: "fúramafɛn"
+description: "Entrée du lexique (bamadaba) : fúramafɛn, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "furamafɛn"
+x-form-loose: "furamafen"
+x-surfaces: ["fúramafɛn"]
+x-dicts: [bamadaba]
+---
+
+## fúramafɛn
+
+*bamadaba (bm)*
+
+- (n) un feuillu
+  - remède
+    - *ex.* dí ɲɔ̀gɔn fúramafɛn sí tɛ́  án fɛ̀  fàrafinna yàn : — il n'y a pas de remède égal au miel chez nous les africains
+

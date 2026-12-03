@@ -1,0 +1,24 @@
+---
+type: Lexeme
+title: "tiyɛntigi — cɛ̀n tigi, tìyɛntigi, tìɲɛ tigi"
+description: "Forme écrite tiyɛntigi : cɛ̀n tigi, tìyɛntigi, tìɲɛ tigi (bamadaba ; 1 entrées, 1 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "tiyɛntigi"
+x-form-loose: "tiyentigi"
+x-surfaces:
+  - "cɛ̀n tigi"
+  - "tìyɛntigi"
+  - "tìɲɛ tigi"
+x-dicts: [bamadaba]
+---
+
+## tìyɛntigi
+
+*bamadaba (bm)*
+
+- (n) personne véridique
+

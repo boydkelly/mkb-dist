@@ -1,0 +1,20 @@
+---
+type: Lexeme
+title: "nkàrifin"
+description: "Entrée du lexique (bamadaba) : nkàrifin, 1 sens."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "nkarifin"
+x-surfaces: ["nkàrifin"]
+x-dicts: [bamadaba]
+---
+
+## nkàrifin
+
+*bamadaba (bm)*
+
+- (n) poisson Schilbe mystus
+

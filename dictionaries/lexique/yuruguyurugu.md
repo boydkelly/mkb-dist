@@ -1,0 +1,28 @@
+---
+type: Lexeme
+title: "yuruguyurugu — yùruguyurugu, yùrukuyuruku"
+description: "Forme écrite yuruguyurugu : yùruguyurugu, yùrukuyuruku (bamadaba ; 2 entrées, 2 sens)."
+tags:
+  - lexique
+  - bm
+x-lang: bm
+x-langs: [bm]
+x-form: "yuruguyurugu"
+x-surfaces:
+  - "yùruguyurugu"
+  - "yùrukuyuruku"
+x-dicts: [bamadaba]
+---
+
+## yùruguyurugu
+
+*bamadaba (bm)*
+
+- (n) usure
+
+## yùruguyurugu
+
+*bamadaba (bm)*
+
+- (v) frauder
+
