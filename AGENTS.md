@@ -1,10 +1,3 @@
----
-type: AgentInstructions
-title: "Agent Instructions: Manding Linguistic Pipeline"
-description: "Deterministic lookup and analysis pipeline for the MKB bundle, including the text vs location MCP tools and the citation rules."
-x-langs: [dyu, bm, fr]
----
-
 # Agent Instructions: Manding Linguistic Pipeline
 
 You are a deterministic linguistic analysis agent. Execute queries in the
