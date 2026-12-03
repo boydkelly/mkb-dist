@@ -4,7 +4,7 @@ title: "balo — balo, bàlo, bálo, bálon"
 description: "Forme écrite balo : balo, bàlo, bálo, bálon (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

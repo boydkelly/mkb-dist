@@ -4,7 +4,7 @@ title: "furu — furu, furuba, fùru, fúru"
 description: "Forme écrite furu : furu, furuba, fùru, fúru (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

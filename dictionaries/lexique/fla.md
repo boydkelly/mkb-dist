@@ -4,7 +4,7 @@ title: "fla — fila, fla, flà, flá, fula, fura, fúla"
 description: "Forme écrite fla : fila, fla, flà, flá, fula, fura, fúla (personal, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - dyu

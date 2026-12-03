@@ -4,7 +4,7 @@ title: "syɛkɔrɔ — shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ
 description: "Forme écrite syɛkɔrɔ : shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

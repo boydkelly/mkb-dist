@@ -4,7 +4,7 @@ title: "jo — jo, joo, jò, jó"
 description: "Forme écrite jo : jo, joo, jò, jó (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

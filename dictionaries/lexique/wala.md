@@ -4,7 +4,7 @@ title: "wala — =waa, =wáa, waa, wala, walima, wàla, wàlima, wàya, wála, w
 description: "Forme écrite wala : =waa, =wáa, waa, wala, walima, wàla, wàlima, wàya, wála, wáli, wálima, wúla (personal, youssouf, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

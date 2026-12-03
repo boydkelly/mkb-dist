@@ -4,7 +4,7 @@ title: "dɛɛmu — dɛ̀ɛmu, jɛ̀mu"
 description: "Forme écrite dɛɛmu : dɛ̀ɛmu, jɛ̀mu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

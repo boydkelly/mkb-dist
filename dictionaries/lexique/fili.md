@@ -4,7 +4,7 @@ title: "fili — fili, flì, fìli, fíli"
 description: "Forme écrite fili : fili, flì, fìli, fíli (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

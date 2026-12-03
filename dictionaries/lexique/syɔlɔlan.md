@@ -4,7 +4,7 @@ title: "syɔlɔlan — shyɔ́lɔ lan, syɔ́lɔlan"
 description: "Forme écrite syɔlɔlan : shyɔ́lɔ lan, syɔ́lɔlan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "juguya — ennemi, jugu, juguya, júguya, méchant"
 description: "Forme écrite juguya : ennemi, jugu, juguya, júguya, méchant (personal, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

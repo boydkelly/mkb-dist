@@ -4,7 +4,7 @@ title: "syɛdanga — shyɛ̀ danga, shɛ̀ danga, syɛ̀danga, sɛ̀ danga"
 description: "Forme écrite syɛdanga : shyɛ̀ danga, shɛ̀ danga, syɛ̀danga, sɛ̀ danga (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

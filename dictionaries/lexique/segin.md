@@ -4,7 +4,7 @@ title: "segin — segi, sègi, sègin, séegin, ségin, sɛ̀gin"
 description: "Forme écrite segin : segi, sègi, sègin, séegin, ségin, sɛ̀gin (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

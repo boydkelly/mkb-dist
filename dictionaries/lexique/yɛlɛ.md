@@ -4,7 +4,7 @@ title: "yɛlɛ — yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ"
 description: "Forme écrite yɛlɛ : yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

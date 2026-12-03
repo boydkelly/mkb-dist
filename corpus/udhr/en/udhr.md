@@ -3,7 +3,7 @@ type: LegalDocument
 title: "Déclaration universelle des droits de l'homme — anglais"
 description: "Texte intégral de la Déclaration universelle des droits de l'homme (en), aligné par article avec les autres versions linguistiques."
 generated:
-  by: process:scripts/udhr.sh
+  by: process:scripts/okf-udhr.sh
   at: "2026-07-26T11:31:40Z"
 x-lang: en
 tags: [udhr, human-rights, parallel-text]

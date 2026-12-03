@@ -4,7 +4,7 @@ title: "nson — nson, nsoo, nsòn, nsón, sòn"
 description: "Forme écrite nson : nson, nsoo, nsòn, nsón, sòn (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

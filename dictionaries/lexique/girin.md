@@ -4,7 +4,7 @@ title: "girin — grín, gíni, gínin, gírin"
 description: "Forme écrite girin : grín, gíni, gínin, gírin (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

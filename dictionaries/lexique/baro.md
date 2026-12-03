@@ -4,7 +4,7 @@ title: "baro — baro, bàro"
 description: "Forme écrite baro : baro, bàro (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "kanu — kani, kanu, kàni, kànu, kànun"
 description: "Forme écrite kanu : kani, kanu, kàni, kànu, kànun (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

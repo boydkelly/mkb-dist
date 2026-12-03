@@ -4,7 +4,7 @@ title: "dun — dun, dùn, dún"
 description: "Forme écrite dun : dun, dùn, dún (personal, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

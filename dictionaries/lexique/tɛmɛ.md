@@ -4,7 +4,7 @@ title: "tɛmɛ — timi, tìmi, tɛmɛ, tɛ̀mɛ, tɛ̀mɛn"
 description: "Forme écrite tɛmɛ : timi, tìmi, tɛmɛ, tɛ̀mɛ, tɛ̀mɛn (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

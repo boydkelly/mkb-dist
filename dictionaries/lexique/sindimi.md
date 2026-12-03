@@ -4,7 +4,7 @@ title: "sindimi — duku, sindimi, sinfunun, sinimi, sinkelendimi, sinkɔrɔntal
 description: "Forme écrite sindimi : duku, sindimi, sinfunun, sinimi, sinkelendimi, sinkɔrɔntalen (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

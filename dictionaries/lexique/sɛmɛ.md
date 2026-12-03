@@ -4,7 +4,7 @@ title: "sɛmɛ — nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ"
 description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

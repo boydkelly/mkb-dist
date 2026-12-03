@@ -4,7 +4,7 @@ title: "kannakolon — kannakolon, kán nan kolon, kánnakolon"
 description: "Forme écrite kannakolon : kannakolon, kán nan kolon, kánnakolon (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

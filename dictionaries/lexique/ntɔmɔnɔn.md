@@ -4,7 +4,7 @@ title: "ntɔmɔnɔn — ntɔ́mɔlɔn, ntɔ́mɔnɔn, ntɔ́mɔ̀lɔ́n, ntɔ́m
 description: "Forme écrite ntɔmɔnɔn : ntɔ́mɔlɔn, ntɔ́mɔnɔn, ntɔ́mɔ̀lɔ́n, ntɔ́mɔ̀nɔ́n (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

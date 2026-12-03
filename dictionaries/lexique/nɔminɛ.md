@@ -4,7 +4,7 @@ title: "nɔminɛ — nɔ̀ mìna, nɔ̀mìnɛ"
 description: "Forme écrite nɔminɛ : nɔ̀ mìna, nɔ̀mìnɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

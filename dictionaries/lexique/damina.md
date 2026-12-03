@@ -4,7 +4,7 @@ title: "damina — damina, daminɛ, dámina"
 description: "Forme écrite damina : damina, daminɛ, dámina (personal ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - dyu

@@ -4,7 +4,7 @@ title: "kɔnyɔ — kɔnyɔ, kɔnyɔko, kɔ́nyɔ, kɔ́nyɔko"
 description: "Forme écrite kɔnyɔ : kɔnyɔ, kɔnyɔko, kɔ́nyɔ, kɔ́nyɔko (youssouf, coulibaly, sante ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

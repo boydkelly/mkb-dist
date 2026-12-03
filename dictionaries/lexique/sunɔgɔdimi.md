@@ -4,7 +4,7 @@ title: "sunɔgɔdimi — sunɔgɔbana, sunɔgɔdimi"
 description: "Forme écrite sunɔgɔdimi : sunɔgɔbana, sunɔgɔdimi (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

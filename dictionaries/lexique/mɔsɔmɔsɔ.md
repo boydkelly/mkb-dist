@@ -4,7 +4,7 @@ title: "mɔsɔmɔsɔ — músumusu, mɔ́sɔmɔsɔ"
 description: "Forme écrite mɔsɔmɔsɔ : músumusu, mɔ́sɔmɔsɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

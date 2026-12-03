@@ -4,7 +4,7 @@ title: "ɲɔgɔn — nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, 
 description: "Forme écrite ɲɔgɔn : nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

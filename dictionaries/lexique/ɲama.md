@@ -4,7 +4,7 @@ title: "ɲama — kɔnɔɲama, nkolonkolonbaɲama, nkɔbɔɲama, ntoriɲama, sog
 description: "Forme écrite ɲama : kɔnɔɲama, nkolonkolonbaɲama, nkɔbɔɲama, ntoriɲama, sogoɲama, ɲama, ɲamani, ɲàma, ɲàman, ɲáma (sante, bamadaba ; 4 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

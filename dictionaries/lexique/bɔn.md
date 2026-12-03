@@ -4,7 +4,7 @@ title: "bɔn — bɔn, bɔ̀n, bɔ́n"
 description: "Forme écrite bɔn : bɔn, bɔ̀n, bɔ́n (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

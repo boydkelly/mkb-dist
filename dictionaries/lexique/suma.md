@@ -4,7 +4,7 @@ title: "suma — siman, suma, sùma, sùman, súma"
 description: "Forme écrite suma : siman, suma, sùma, sùman, súma (personal, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

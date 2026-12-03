@@ -4,7 +4,7 @@ title: "gana — gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan"
 description: "Forme écrite gana : gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

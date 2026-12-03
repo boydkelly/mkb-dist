@@ -4,7 +4,7 @@ title: "sen — sen, sègin, sèlin, sèn, sèni, sén, sòni"
 description: "Forme écrite sen : sen, sègin, sèlin, sèn, sèni, sén, sòni (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "lajɛ — lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, láj�
 description: "Forme écrite lajɛ : lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

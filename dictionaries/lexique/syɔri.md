@@ -4,7 +4,7 @@ title: "syɔri — shyɔ́ri, shɔ́ri, shɔ́ɔri, syɔ́ri, sɔ́ɔri"
 description: "Forme écrite syɔri : shyɔ́ri, shɔ́ri, shɔ́ɔri, syɔ́ri, sɔ́ɔri (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

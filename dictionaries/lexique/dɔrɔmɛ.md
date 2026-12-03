@@ -4,7 +4,7 @@ title: "dɔrɔmɛ — dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null"
 description: "Forme écrite dɔrɔmɛ : dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "kankaliba — gàngalaba, kànkàlíba, kànkálabà, kànkálǐbá, kɛ
 description: "Forme écrite kankaliba : gàngalaba, kànkàlíba, kànkálabà, kànkálǐbá, kɛ̀nkaliba (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

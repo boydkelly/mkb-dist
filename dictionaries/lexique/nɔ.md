@@ -4,7 +4,7 @@ title: "nɔ — nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n"
 description: "Forme écrite nɔ : nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

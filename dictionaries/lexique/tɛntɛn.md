@@ -4,7 +4,7 @@ title: "tɛntɛn — tɛntɛn, tɛ́ntɛn"
 description: "Forme écrite tɛntɛn : tɛntɛn, tɛ́ntɛn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

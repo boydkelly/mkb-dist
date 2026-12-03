@@ -4,7 +4,7 @@ title: "wɛrɛ — gbɛrɛ, gwɛrɛ, wɛrɛ, wɛ̀rɛ, wɛ́rɛ"
 description: "Forme écrite wɛrɛ : gbɛrɛ, gwɛrɛ, wɛrɛ, wɛ̀rɛ, wɛ́rɛ (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

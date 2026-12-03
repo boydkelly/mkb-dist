@@ -4,7 +4,7 @@ title: "mɔgɔtɔ — mɔgɔtɔ, mɔ̀gɔtɔ"
 description: "Forme écrite mɔgɔtɔ : mɔgɔtɔ, mɔ̀gɔtɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

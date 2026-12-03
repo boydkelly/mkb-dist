@@ -4,7 +4,7 @@ title: "siɲɛ — shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sì�
 description: "Forme écrite siɲɛ : shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

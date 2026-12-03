@@ -4,7 +4,7 @@ title: "gɛrɛgɛrɛ — gwɛ̀rɛgwɛrɛ, gwɛ́rɛgwɛ̀rɛ, gɛ̀rɛgɛrɛ, g
 description: "Forme écrite gɛrɛgɛrɛ : gwɛ̀rɛgwɛrɛ, gwɛ́rɛgwɛ̀rɛ, gɛ̀rɛgɛrɛ, gɛ́rɛgɛ̀rɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

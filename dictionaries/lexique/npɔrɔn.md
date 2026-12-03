@@ -4,7 +4,7 @@ title: "npɔrɔn — npɔrɔn, npɔ̀rɔn, pɔ̀rɔn"
 description: "Forme écrite npɔrɔn : npɔrɔn, npɔ̀rɔn, pɔ̀rɔn (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

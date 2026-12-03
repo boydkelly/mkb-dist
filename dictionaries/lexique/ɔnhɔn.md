@@ -4,7 +4,7 @@ title: "ɔnhɔn — ɔnhɔn, ɔnɔn, ɔ̀nhɔn, ɔ̀nhɔ́n, ɔ́nhɔ̀n"
 description: "Forme écrite ɔnhɔn : ɔnhɔn, ɔnɔn, ɔ̀nhɔn, ɔ̀nhɔ́n, ɔ́nhɔ̀n (personal, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

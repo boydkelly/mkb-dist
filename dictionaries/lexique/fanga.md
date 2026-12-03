@@ -4,7 +4,7 @@ title: "fanga — fanga, fwàn, fàa, fàan, fàgan, fànga"
 description: "Forme écrite fanga : fanga, fwàn, fàa, fàan, fàgan, fànga (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

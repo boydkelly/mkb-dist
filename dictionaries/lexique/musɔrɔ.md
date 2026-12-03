@@ -4,7 +4,7 @@ title: "musɔrɔ — musɔrɔ, mùsɔrɔ, músɔrɔ"
 description: "Forme écrite musɔrɔ : musɔrɔ, mùsɔrɔ, músɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

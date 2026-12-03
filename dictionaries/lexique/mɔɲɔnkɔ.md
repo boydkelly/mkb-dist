@@ -4,7 +4,7 @@ title: "mɔɲɔnkɔ — mɔnyɔngɔ, mɔnyɔnkɔ, mɔɲɔnkɔ, mɔ̀ɲɔnkɔ"
 description: "Forme écrite mɔɲɔnkɔ : mɔnyɔngɔ, mɔnyɔnkɔ, mɔɲɔnkɔ, mɔ̀ɲɔnkɔ (personal, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

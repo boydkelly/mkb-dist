@@ -4,7 +4,7 @@ title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
 description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (personal, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

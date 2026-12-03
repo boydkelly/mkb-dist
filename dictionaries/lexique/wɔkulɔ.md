@@ -4,7 +4,7 @@ title: "wɔkulɔ — wɔ̀fulɔ, wɔ̀klɔ, wɔ̀kulɔ, wɔ̀kɔlɔ"
 description: "Forme écrite wɔkulɔ : wɔ̀fulɔ, wɔ̀klɔ, wɔ̀kulɔ, wɔ̀kɔlɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

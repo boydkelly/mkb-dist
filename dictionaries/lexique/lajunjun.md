@@ -4,7 +4,7 @@ title: "lajunjun — lá jùnyu, lá jùɲu, lájùnjun, rɔ́ jùnjun, rɔ́ j�
 description: "Forme écrite lajunjun : lá jùnyu, lá jùɲu, lájùnjun, rɔ́ jùnjun, rɔ́ jùnyu, rɔ́ jùɲu (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "nkànfyɛ̀lɛ́"
 description: "Entrée du lexique (bamadaba) : nkànfyɛ̀lɛ́, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

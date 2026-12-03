@@ -4,7 +4,7 @@ title: "ɲɛdimi — fiɲɛɲɛdimi, kunaɲɛdimi, maraɲɛdimi, ɲamaɲɛdimi, 
 description: "Forme écrite ɲɛdimi : fiɲɛɲɛdimi, kunaɲɛdimi, maraɲɛdimi, ɲamaɲɛdimi, ɲɛdimi, ɲɛdimijalan, ɲɛnɔbana, ɲɛ́dimi (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm

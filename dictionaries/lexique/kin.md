@@ -4,7 +4,7 @@ title: "kin — cin, cìn, cín, kin, kìn"
 description: "Forme écrite kin : cin, cìn, cín, kin, kìn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T12:43:57Z"
+  at: "2026-12-03T13:56:17Z"
 tags:
   - lexique
   - bm
