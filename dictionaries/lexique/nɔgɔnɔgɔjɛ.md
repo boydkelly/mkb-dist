@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔnɔgɔjɛ — nwánaa jɛ, nɔ́gɔnɔgɔjɛ"
 description: "Forme écrite nɔgɔnɔgɔjɛ : nwánaa jɛ, nɔ́gɔnɔgɔjɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

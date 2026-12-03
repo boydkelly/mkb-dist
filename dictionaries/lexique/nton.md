@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nton — ntò, ntòn, ntó, ntón"
 description: "Forme écrite nton : ntò, ntòn, ntó, ntón (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

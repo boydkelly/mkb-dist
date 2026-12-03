@@ -2,6 +2,9 @@
 type: Lexeme
 title: "di — d', di, dì, dí, li"
 description: "Forme écrite di : d', di, dì, dí, li (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 15 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sinikɛnɛ — sinikɛnɛ, sínikɛnɛ, sínin kɛnɛ"
 description: "Forme écrite sinikɛnɛ : sinikɛnɛ, sínikɛnɛ, sínin kɛnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

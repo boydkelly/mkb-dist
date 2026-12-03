@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛri — bɛri, bɛ́ri"
 description: "Forme écrite bɛri : bɛri, bɛ́ri (youssouf ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

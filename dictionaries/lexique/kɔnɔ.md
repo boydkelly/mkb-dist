@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔ — kɔnɔ, kɔ̀nɔ, kɔ́nɔ"
 description: "Forme écrite kɔnɔ : kɔnɔ, kɔ̀nɔ, kɔ́nɔ (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

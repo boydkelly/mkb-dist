@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nuguya — nuguya, nùguya"
 description: "Forme écrite nuguya : nuguya, nùguya (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

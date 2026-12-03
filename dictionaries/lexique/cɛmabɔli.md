@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛ́mabɔli"
 description: "Entrée du lexique (bamadaba) : cɛ́mabɔli, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

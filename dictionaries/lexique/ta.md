@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ta — ta, tà, tá, tága, ya"
 description: "Forme écrite ta : ta, tà, tá, tága, ya (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 14 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

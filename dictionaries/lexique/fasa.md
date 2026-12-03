@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fasa — fasa, fasa juru, fàsa, fàsan, pàsa, pàsan"
 description: "Forme écrite fasa : fasa, fasa juru, fàsa, fàsan, pàsa, pàsan (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

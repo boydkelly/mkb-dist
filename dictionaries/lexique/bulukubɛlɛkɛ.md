@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bùlukubɛlɛkɛ"
 description: "Entrée du lexique (bamadaba) : bùlukubɛlɛkɛ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

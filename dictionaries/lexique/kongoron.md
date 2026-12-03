@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kongoron — kòngoron, kónkoron"
 description: "Forme écrite kongoron : kòngoron, kónkoron (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

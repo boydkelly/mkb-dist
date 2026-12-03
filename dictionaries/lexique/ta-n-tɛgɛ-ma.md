@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tà-ń-tɛ́gɛ-má"
 description: "Entrée du lexique (bamadaba) : tà-ń-tɛ́gɛ-má, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔmɔgɔ — kɔmɔgɔ, kɔ́ maa, kɔ́mɔgɔ"
 description: "Forme écrite kɔmɔgɔ : kɔmɔgɔ, kɔ́ maa, kɔ́mɔgɔ (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

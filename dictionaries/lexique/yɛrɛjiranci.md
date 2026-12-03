@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛrɛjiranci — yɛ̀rɛ yira nci, yɛ̀rɛjiranci"
 description: "Forme écrite yɛrɛjiranci : yɛ̀rɛ yira nci, yɛ̀rɛjiranci (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

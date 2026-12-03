@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛn — shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲɛn, sɛ́n"
 description: "Forme écrite syɛn : shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲɛn, sɛ́n (bamadaba ; 8 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

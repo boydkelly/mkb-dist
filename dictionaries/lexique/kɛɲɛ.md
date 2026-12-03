@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛɲɛ — cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́ɲɛ"
 description: "Forme écrite kɛɲɛ : cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́ɲɛ (personal, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

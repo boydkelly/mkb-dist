@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mini — mini, munu, míni, múnu"
 description: "Forme écrite mini : mini, munu, míni, múnu (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

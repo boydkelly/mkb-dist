@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɔlɔn — flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn"
 description: "Forme écrite fɔlɔn : flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

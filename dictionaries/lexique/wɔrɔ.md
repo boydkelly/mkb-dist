@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wɔrɔ — wɔrɔ, wɔrɔn, wɔ́rɔ, wɔ́rɔn"
 description: "Forme écrite wɔrɔ : wɔrɔ, wɔrɔn, wɔ́rɔ, wɔ́rɔn (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

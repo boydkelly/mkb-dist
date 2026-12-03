@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ŋɛn — ŋàn, ŋɛ̀n"
 description: "Forme écrite ŋɛn : ŋàn, ŋɛ̀n (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

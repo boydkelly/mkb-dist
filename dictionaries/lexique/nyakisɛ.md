@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nyakisɛ — nyaden, nyakili, nyakisɛ, nyáden, nyákili, nyákisɛ"
 description: "Forme écrite nyakisɛ : nyaden, nyakili, nyakisɛ, nyáden, nyákili, nyákisɛ (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔɲɔgɔnko — bɔ́ ɲɔɔn ko, bɔ́ɲɔgɔnko"
 description: "Forme écrite bɔɲɔgɔnko : bɔ́ ɲɔɔn ko, bɔ́ɲɔgɔnko (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

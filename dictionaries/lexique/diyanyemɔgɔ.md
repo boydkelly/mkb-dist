@@ -2,6 +2,9 @@
 type: Lexeme
 title: "diyanyemɔgɔ — dí ya n ye maa, díyanyemɔgɔ, já n ye maa, já n ye mɔgɔ"
 description: "Forme écrite diyanyemɔgɔ : dí ya n ye maa, díyanyemɔgɔ, já n ye maa, já n ye mɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sogo — sogo, sògo"
 description: "Forme écrite sogo : sogo, sògo (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

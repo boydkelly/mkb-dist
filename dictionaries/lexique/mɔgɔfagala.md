@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔfagala — màa faa la, mɔ̀gɔfagala"
 description: "Forme écrite mɔgɔfagala : màa faa la, mɔ̀gɔfagala (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

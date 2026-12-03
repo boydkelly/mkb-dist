@@ -2,6 +2,9 @@
 type: Lexeme
 title: "buguninka — buguninka, bùguninka, búguninka, búguninkaro"
 description: "Forme écrite buguninka : buguninka, bùguninka, búguninka, búguninkaro (sante, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnkɔnbilen — kɔ́nkɔn blen, kɔ́nkɔnbilen"
 description: "Forme écrite kɔnkɔnbilen : kɔ́nkɔn blen, kɔ́nkɔnbilen (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

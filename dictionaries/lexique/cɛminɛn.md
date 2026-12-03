@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛminɛn — cɛ̀ minan, cɛ̀minɛn"
 description: "Forme écrite cɛminɛn : cɛ̀ minan, cɛ̀minɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

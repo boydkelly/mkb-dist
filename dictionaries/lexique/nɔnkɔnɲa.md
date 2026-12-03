@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔnkɔnɲa — nɔ̀nkɔn ɲɛ, nɔ̀nkɔnɲa"
 description: "Forme écrite nɔnkɔnɲa : nɔ̀nkɔn ɲɛ, nɔ̀nkɔnɲa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "koloci — koloci, kólo ti, kóloci"
 description: "Forme écrite koloci : koloci, kólo ti, kóloci (personal, sante, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

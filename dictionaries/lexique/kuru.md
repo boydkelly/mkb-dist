@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kuru — kulu, kuru, kurun, kùru, kùrun, kúru, kúrun"
 description: "Forme écrite kuru : kulu, kuru, kurun, kùru, kùrun, kúru, kúrun (personal, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

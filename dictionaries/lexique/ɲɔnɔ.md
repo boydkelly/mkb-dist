@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɔnɔ — ɲɔ̀nɔ, ɲɔ́nɔ"
 description: "Forme écrite ɲɔnɔ : ɲɔ̀nɔ, ɲɔ́nɔ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

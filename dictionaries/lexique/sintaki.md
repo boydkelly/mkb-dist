@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sintaki — sindaki, sintaki, sitaki, síntàkí"
 description: "Forme écrite sintaki : sindaki, sintaki, sitaki, síntàkí (sante, bamadaba ; 2 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

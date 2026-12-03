@@ -2,6 +2,9 @@
 type: Lexeme
 title: "naalo — náalo, náalon"
 description: "Forme écrite naalo : náalo, náalon (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

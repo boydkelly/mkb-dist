@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lɔ̀ɔsi"
 description: "Entrée du lexique (bamadaba) : lɔ̀ɔsi, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "teli — teli, teliya, téli, télin, tɛ́li"
 description: "Forme écrite teli : teli, teliya, téli, télin, tɛ́li (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

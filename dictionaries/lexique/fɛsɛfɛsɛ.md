@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛsɛfɛsɛ — fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛsɛ"
 description: "Forme écrite fɛsɛfɛsɛ : fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛsɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

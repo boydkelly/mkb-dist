@@ -2,6 +2,9 @@
 type: Lexeme
 title: "filankafo — flàn kafo, fìlankafo"
 description: "Forme écrite filankafo : flàn kafo, fìlankafo (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

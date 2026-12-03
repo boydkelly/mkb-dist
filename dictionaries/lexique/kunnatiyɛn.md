@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kunnatiyɛn — kùn na cɛn, kùn na tiɲɛ, kùnnatiyɛn, kùnnatiɲɛ"
 description: "Forme écrite kunnatiyɛn : kùn na cɛn, kùn na tiɲɛ, kùnnatiyɛn, kùnnatiɲɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

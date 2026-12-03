@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɔri — tori, tɔri"
 description: "Forme écrite tɔri : tori, tɔri (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bori — boli, bori, bòri"
 description: "Forme écrite bori : boli, bori, bòri (personal, youssouf ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

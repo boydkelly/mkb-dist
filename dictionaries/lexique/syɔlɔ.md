@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɔlɔ — shyɔ̀lɔ, shyɔ́lɔ, syɔ̀lɔ, syɔ́lɔ, sɔ́ɔlɔ"
 description: "Forme écrite syɔlɔ : shyɔ̀lɔ, shyɔ́lɔ, syɔ̀lɔ, syɔ́lɔ, sɔ́ɔlɔ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

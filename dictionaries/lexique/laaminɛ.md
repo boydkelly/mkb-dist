@@ -2,6 +2,9 @@
 type: Lexeme
 title: "laaminɛ — laaminɛ, làaminɛ, làamɔnɛ"
 description: "Forme écrite laaminɛ : laaminɛ, làaminɛ, làamɔnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

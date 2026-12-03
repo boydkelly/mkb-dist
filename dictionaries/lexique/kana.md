@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kana — kana, kanda, kanta, kàn', kàna, kána"
 description: "Forme écrite kana : kana, kanda, kanta, kàn', kàna, kána (youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

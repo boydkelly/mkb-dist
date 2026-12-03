@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jigilatigɛ — jìgilatigɛ, jìgilatìgɛ"
 description: "Forme écrite jigilatigɛ : jìgilatigɛ, jìgilatìgɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

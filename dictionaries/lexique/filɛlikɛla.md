@@ -2,6 +2,9 @@
 type: Lexeme
 title: "filɛlikɛla — flɛ́ li kɛ la, fílɛlikɛla"
 description: "Forme écrite filɛlikɛla : flɛ́ li kɛ la, fílɛlikɛla (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

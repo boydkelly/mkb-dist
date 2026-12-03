@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fagantan — faantan, fagantan, fàantan, fàgantan"
 description: "Forme écrite fagantan : faantan, fagantan, fàantan, fàgantan (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

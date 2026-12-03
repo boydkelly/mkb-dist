@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔnni — sɔ̀nni, sɔ́nni"
 description: "Forme écrite sɔnni : sɔ̀nni, sɔ́nni (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

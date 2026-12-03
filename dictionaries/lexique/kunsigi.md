@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kunsigi — kunsigi, kùnsi, kùnsigi"
 description: "Forme écrite kunsigi : kunsigi, kùnsi, kùnsigi (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

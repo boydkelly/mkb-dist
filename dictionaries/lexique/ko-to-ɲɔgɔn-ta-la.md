@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kó-tó-ɲɔ́gɔn-tá-lá"
 description: "Entrée du lexique (bamadaba) : kó-tó-ɲɔ́gɔn-tá-lá, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

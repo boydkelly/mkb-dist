@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛkunanci — ɲɛ́ kunan nci, ɲɛ́kunanci"
 description: "Forme écrite ɲɛkunanci : ɲɛ́ kunan nci, ɲɛ́kunanci (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

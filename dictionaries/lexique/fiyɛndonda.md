@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fiyɛndonda — fyɛ́n don da, fíyɛndonda, fíɲɛ don da"
 description: "Forme écrite fiyɛndonda : fyɛ́n don da, fíyɛndonda, fíɲɛ don da (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

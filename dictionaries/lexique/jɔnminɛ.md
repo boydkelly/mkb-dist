@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jɔ̀nminɛ"
 description: "Entrée du lexique (bamadaba) : jɔ̀nminɛ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

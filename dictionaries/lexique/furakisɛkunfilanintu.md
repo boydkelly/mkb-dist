@@ -2,6 +2,9 @@
 type: Lexeme
 title: "furakisɛkunfilanintu — fúra kisɛ kùn flà nìn tú, fúrakisɛkùnfìlanìntú"
 description: "Forme écrite furakisɛkunfilanintu : fúra kisɛ kùn flà nìn tú, fúrakisɛkùnfìlanìntú (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

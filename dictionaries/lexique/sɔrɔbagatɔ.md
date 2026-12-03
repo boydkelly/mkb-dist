@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔrɔbagatɔ — sɔ̀rɔ baa tɔ, sɔ̀rɔbagatɔ"
 description: "Forme écrite sɔrɔbagatɔ : sɔ̀rɔ baa tɔ, sɔ̀rɔbagatɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

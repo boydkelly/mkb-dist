@@ -2,6 +2,9 @@
 type: Lexeme
 title: "npɔ̀rɔnŋɔ́nintan"
 description: "Entrée du lexique (bamadaba) : npɔ̀rɔnŋɔ́nintan, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "san — san, sanji, sankolo, sàn, sànga, sán, sánkolo"
 description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 14 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

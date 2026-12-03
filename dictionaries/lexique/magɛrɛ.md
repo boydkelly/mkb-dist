@@ -2,6 +2,9 @@
 type: Lexeme
 title: "magɛrɛ — mà gara, mà gwara, mà gwɛrɛ, màgɛrɛ"
 description: "Forme écrite magɛrɛ : mà gara, mà gwara, mà gwɛrɛ, màgɛrɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

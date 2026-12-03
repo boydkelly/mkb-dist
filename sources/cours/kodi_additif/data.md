@@ -7,6 +7,9 @@ x-date: "2026-03-05"
 x-keywords: ["Julakan","Language","Leçons"]
 tags: ["Julakan","Language","Leçons"]
 description: "ADDITIF À KÓ DÌ COURS DE DIOULA"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---

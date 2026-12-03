@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɔn-ɔn — ń-ń, ɔ́n-ɔn, ɔ́n-ɔ̀n, ɔ́n-ɔ́n"
 description: "Forme écrite ɔn-ɔn : ń-ń, ɔ́n-ɔn, ɔ́n-ɔ̀n, ɔ́n-ɔ́n (youssouf, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wuri — wùri, wùruyi, úruyi"
 description: "Forme écrite wuri : wùri, wùruyi, úruyi (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

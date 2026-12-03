@@ -2,6 +2,9 @@
 type: Lexeme
 title: "manjaraki — bànjaraki, mànjaraki, mɔ̀njaraki, nkànjaraki"
 description: "Forme écrite manjaraki : bànjaraki, mànjaraki, mɔ̀njaraki, nkànjaraki (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tiganinkuru — tìganinkuru, tìgɛ nin kuru"
 description: "Forme écrite tiganinkuru : tìganinkuru, tìgɛ nin kuru (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

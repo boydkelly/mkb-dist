@@ -2,6 +2,9 @@
 type: Lexeme
 title: "muru — muru, mùru, múru"
 description: "Forme écrite muru : muru, mùru, múru (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

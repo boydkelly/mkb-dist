@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntɔgɔntɔgɔ — ndɔ́gɔndɔgɔ, ntɔ́gɔntɔgɔ, nɔ́gɔnɔgɔ"
 description: "Forme écrite ntɔgɔntɔgɔ : ndɔ́gɔndɔgɔ, ntɔ́gɔntɔgɔ, nɔ́gɔnɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

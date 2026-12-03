@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛkelen — ɲɛkelen, ɲɛkelennin, ɲɛ́kelen"
 description: "Forme écrite ɲɛkelen : ɲɛkelen, ɲɛkelennin, ɲɛ́kelen (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

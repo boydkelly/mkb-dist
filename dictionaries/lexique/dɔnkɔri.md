@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔnkɔri — dòngari, dònkari, dɔ̀ngari, dɔ̀nkari, dɔ̀nkɔri"
 description: "Forme écrite dɔnkɔri : dòngari, dònkari, dɔ̀ngari, dɔ̀nkari, dɔ̀nkɔri (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

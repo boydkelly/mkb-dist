@@ -7,6 +7,9 @@ x-date: "2026-01-05"
 x-keywords: ["jula","dioula","leçon","abidjan","Ivory Coast","Côte d'ivoire"]
 tags: []
 description: "Quelques précisions sur l'usage de tugun, belen et fɔlɔ"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---

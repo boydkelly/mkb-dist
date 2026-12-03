@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kooro — kòolo, kòoro, kóoro, kóro, nkóoro"
 description: "Forme écrite kooro : kòolo, kòoro, kóoro, kóro, nkóoro (bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

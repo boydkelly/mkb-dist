@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tulofura — tló fura, tulofura, túlofura"
 description: "Forme écrite tulofura : tló fura, tulofura, túlofura (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

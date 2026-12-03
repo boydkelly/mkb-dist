@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kasa — kasa, kàsa, kása"
 description: "Forme écrite kasa : kasa, kàsa, kása (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

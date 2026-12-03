@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɛgɛmagɛlɛya — tɛ́gɛmagɛlɛya, tɛ́gɛmagɛ̀lɛya"
 description: "Forme écrite tɛgɛmagɛlɛya : tɛ́gɛmagɛlɛya, tɛ́gɛmagɛ̀lɛya (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

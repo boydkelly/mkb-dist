@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dama — dama, dàma, dàman, dànma, dáma, ntàma"
 description: "Forme écrite dama : dama, dàma, dàman, dànma, dáma, ntàma (personal, youssouf, coulibaly, bamadaba ; 11 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

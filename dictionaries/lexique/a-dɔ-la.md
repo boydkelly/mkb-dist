@@ -2,6 +2,9 @@
 type: Lexeme
 title: "a-dɔ-la — à dɔ́ lá, à dɔ́ rá, à dɔ́ rɔ́"
 description: "Forme écrite a-dɔ-la : à dɔ́ lá, à dɔ́ rá, à dɔ́ rɔ́ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

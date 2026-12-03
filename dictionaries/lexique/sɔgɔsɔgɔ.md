@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔgɔsɔgɔ —  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ"
 description: "Forme écrite sɔgɔsɔgɔ :  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ (personal, sante, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛfin — ɲɛfin, ɲɛ́fin"
 description: "Forme écrite ɲɛfin : ɲɛfin, ɲɛ́fin (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

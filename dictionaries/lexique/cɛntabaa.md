@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛntabaa — cíyɛn ta baa, cíyɛn ta baga, cɛ́ntabaa"
 description: "Forme écrite cɛntabaa : cíyɛn ta baa, cíyɛn ta baga, cɛ́ntabaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

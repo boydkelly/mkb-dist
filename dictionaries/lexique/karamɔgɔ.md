@@ -2,6 +2,9 @@
 type: Lexeme
 title: "karamɔgɔ — karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ"
 description: "Forme écrite karamɔgɔ : karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

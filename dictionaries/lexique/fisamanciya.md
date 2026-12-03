@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fisamanciya — fìsamanciya, fùsa baa nci ya"
 description: "Forme écrite fisamanciya : fìsamanciya, fùsa baa nci ya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

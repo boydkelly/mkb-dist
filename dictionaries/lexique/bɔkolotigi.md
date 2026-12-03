@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔ́kolotigi"
 description: "Entrée du lexique (bamadaba) : bɔ́kolotigi, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

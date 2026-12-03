@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tugu — tugu, tuguni, tùgu, túgu, túguni"
 description: "Forme écrite tugu : tugu, tuguni, tùgu, túgu, túguni (youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

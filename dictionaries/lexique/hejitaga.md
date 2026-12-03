@@ -2,6 +2,9 @@
 type: Lexeme
 title: "hejitaga"
 description: "Entrée du lexique (personal) : hejitaga, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɔgɔyɔgɔ — yìgiyɔgɔ, yɔ̀gɔyɔgɔ"
 description: "Forme écrite yɔgɔyɔgɔ : yìgiyɔgɔ, yɔ̀gɔyɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

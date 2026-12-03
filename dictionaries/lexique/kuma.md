@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kuma — kuma, kuman, kúma, kúman"
 description: "Forme écrite kuma : kuma, kuman, kúma, kúman (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

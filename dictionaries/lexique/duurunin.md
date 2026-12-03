@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dúurunin"
 description: "Entrée du lexique (bamadaba) : dúurunin, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

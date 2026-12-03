@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jiminnɔgɔ — jiminlɔgɔ, jiminnɔgɔ, jimínnɔgɔ, jíminnɔgɔ"
 description: "Forme écrite jiminnɔgɔ : jiminlɔgɔ, jiminnɔgɔ, jimínnɔgɔ, jíminnɔgɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

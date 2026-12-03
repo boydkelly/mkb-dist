@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔka — nɔ̀gɔka, nɔ̀ɔka"
 description: "Forme écrite nɔgɔka : nɔ̀gɔka, nɔ̀ɔka (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

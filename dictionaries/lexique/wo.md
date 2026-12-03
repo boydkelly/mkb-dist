@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wo — wo, wò, wó"
 description: "Forme écrite wo : wo, wò, wó (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

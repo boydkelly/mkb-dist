@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔgɔfin — kwà fin, kɔ̀gɔfin"
 description: "Forme écrite kɔgɔfin : kwà fin, kɔ̀gɔfin (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

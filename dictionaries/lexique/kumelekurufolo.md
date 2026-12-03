@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kumelekurufolo — kumeledimi, kumelefolo, kumelekurufolo"
 description: "Forme écrite kumelekurufolo : kumeledimi, kumelefolo, kumelekurufolo (sante ; 1 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

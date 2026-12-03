@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gana — gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan"
 description: "Forme écrite gana : gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

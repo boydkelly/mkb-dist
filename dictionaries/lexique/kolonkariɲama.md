@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kolonkariɲama — kolonkariɲama, kólonkariɲama"
 description: "Forme écrite kolonkariɲama : kolonkariɲama, kólonkariɲama (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

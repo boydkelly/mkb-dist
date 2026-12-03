@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kalanya — kála ya, kálanya"
 description: "Forme écrite kalanya : kála ya, kálanya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

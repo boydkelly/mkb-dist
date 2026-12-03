@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛngɛɲɛ — fɛ́ngɛngɛ, fɛ́ngɛɲɛ"
 description: "Forme écrite fɛngɛɲɛ : fɛ́ngɛngɛ, fɛ́ngɛɲɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

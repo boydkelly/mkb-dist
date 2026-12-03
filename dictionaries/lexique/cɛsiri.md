@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛsiri — cɛsiri, cɛ̀siri, cɛ́siri, cɛ́sìri"
 description: "Forme écrite cɛsiri : cɛsiri, cɛ̀siri, cɛ́siri, cɛ́sìri (personal, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

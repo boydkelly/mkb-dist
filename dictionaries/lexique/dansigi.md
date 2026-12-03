@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dansigi — dansigi, dànsìgi, dánsigi"
 description: "Forme écrite dansigi : dansigi, dànsìgi, dánsigi (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

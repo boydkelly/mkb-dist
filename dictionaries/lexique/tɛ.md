@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɛ — t', té, tí, tɛ, tɛ́"
 description: "Forme écrite tɛ : t', té, tí, tɛ, tɛ́ (personal, youssouf, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

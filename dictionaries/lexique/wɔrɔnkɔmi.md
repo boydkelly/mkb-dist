@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wɔrɔnkɔmi — wɔ̀rɔnkɔmi, wɔ̀rɔnkɔyi"
 description: "Forme écrite wɔrɔnkɔmi : wɔ̀rɔnkɔmi, wɔ̀rɔnkɔyi (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɛlɛku — mɛ́lɛku, mɛ́lɛkun"
 description: "Forme écrite mɛlɛku : mɛ́lɛku, mɛ́lɛkun (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

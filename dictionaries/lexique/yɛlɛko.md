@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛlɛko — yɛlɛko, yɛ́lɛko"
 description: "Forme écrite yɛlɛko : yɛlɛko, yɛ́lɛko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

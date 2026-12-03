@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kibaro — kibariya, kibaro, kibaroya, kibaruya, kìbaro, kíbaro"
 description: "Forme écrite kibaro : kibariya, kibaro, kibaroya, kibaruya, kìbaro, kíbaro (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

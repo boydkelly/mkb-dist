@@ -7,6 +7,9 @@ x-date: "2020-06-23"
 x-keywords: []
 tags: []
 description: "SÉANCE 14 COURS DE DIOULA"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

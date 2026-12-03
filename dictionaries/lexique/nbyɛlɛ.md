@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nbyɛlɛ — byɛ́lɛ, bɛ́ɛlɛ, nbyɛ́lɛ"
 description: "Forme écrite nbyɛlɛ : byɛ́lɛ, bɛ́ɛlɛ, nbyɛ́lɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

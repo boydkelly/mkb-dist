@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛ́nɛjɛnda"
 description: "Entrée du lexique (bamadaba) : kɛ́nɛjɛnda, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

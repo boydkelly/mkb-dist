@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dugutaga — dugutaga, ortho"
 description: "Forme écrite dugutaga : dugutaga, ortho (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

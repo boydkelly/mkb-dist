@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sabali — sabali, sàbali, sábali"
 description: "Forme écrite sabali : sabali, sàbali, sábali (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

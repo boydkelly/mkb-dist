@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɔrɔmɔjɔnya — tɔ̀rɔmajɔn ya, tɔ̀rɔmɔjɔnya"
 description: "Forme écrite tɔrɔmɔjɔnya : tɔ̀rɔmajɔn ya, tɔ̀rɔmɔjɔnya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

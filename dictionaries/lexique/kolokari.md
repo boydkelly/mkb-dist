@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kolokari — kolokari, kólokari, kólonkari"
 description: "Forme écrite kolokari : kolokari, kólokari, kólonkari (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

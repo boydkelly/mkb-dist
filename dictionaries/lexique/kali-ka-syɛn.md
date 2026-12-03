@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kali-ka-syɛn — kàli-kà-shyɛ́n, kàli-kà-syɛ́n"
 description: "Forme écrite kali-ka-syɛn : kàli-kà-shyɛ́n, kàli-kà-syɛ́n (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

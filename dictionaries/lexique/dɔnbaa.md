@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔnbaa — dɔ́n baga, dɔ́nbaa"
 description: "Forme écrite dɔnbaa : dɔ́n baga, dɔ́nbaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔlango — màa lan go, màa nan go, mɔ̀gɔlango"
 description: "Forme écrite mɔgɔlango : màa lan go, màa nan go, mɔ̀gɔlango (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

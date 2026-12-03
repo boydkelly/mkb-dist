@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dumaŋere — dùmáŋèré, tùmawule"
 description: "Forme écrite dumaŋere : dùmáŋèré, tùmawule (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

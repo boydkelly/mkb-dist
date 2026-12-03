@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kolo — kolo, kólo, kólon"
 description: "Forme écrite kolo : kolo, kólo, kólon (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

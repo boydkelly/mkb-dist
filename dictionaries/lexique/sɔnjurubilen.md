@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔnjurubilen — sɔnjurubilen, sɔnzurubile"
 description: "Forme écrite sɔnjurubilen : sɔnjurubilen, sɔnzurubile (sante ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gbana — gbana, gbána"
 description: "Forme écrite gbana : gbana, gbána (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

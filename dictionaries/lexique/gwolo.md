@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gwolo — gbolo, gwòlo"
 description: "Forme écrite gwolo : gbolo, gwòlo (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dakun — bondakun, dakun, dákun, null"
 description: "Forme écrite dakun : bondakun, dakun, dákun, null (youssouf, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

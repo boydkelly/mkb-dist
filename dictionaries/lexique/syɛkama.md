@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛkama — shyɛ̀ kama, shɛ̀ kama, syɛ̀kama, sɛ̀ kama"
 description: "Forme écrite syɛkama : shyɛ̀ kama, shɛ̀ kama, syɛ̀kama, sɛ̀ kama (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

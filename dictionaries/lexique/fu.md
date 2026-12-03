@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fu — fu, fù, fú"
 description: "Forme écrite fu : fu, fù, fú (personal, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

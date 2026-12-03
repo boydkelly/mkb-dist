@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔnɔ — nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ"
 description: "Forme écrite nɔnɔ : nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

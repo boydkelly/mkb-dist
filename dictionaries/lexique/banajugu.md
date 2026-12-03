@@ -2,6 +2,9 @@
 type: Lexeme
 title: "banajugu — bànajugu, bànan jugu"
 description: "Forme écrite banajugu : bànajugu, bànan jugu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

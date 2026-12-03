@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔlɔkasila — dlɔ̀ kasi la, dɔ̀lɔkasila"
 description: "Forme écrite dɔlɔkasila : dlɔ̀ kasi la, dɔ̀lɔkasila (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

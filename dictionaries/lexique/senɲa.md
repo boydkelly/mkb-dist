@@ -2,6 +2,9 @@
 type: Lexeme
 title: "senɲa — shyɛ̀n, syɛ̀n, sènɲa, sìnɲɛ, sìyɛn, sìɲɛ"
 description: "Forme écrite senɲa : shyɛ̀n, syɛ̀n, sènɲa, sìnɲɛ, sìyɛn, sìɲɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

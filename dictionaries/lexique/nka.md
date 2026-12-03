@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nka — nga, nk', nka, nkà, nká"
 description: "Forme écrite nka : nga, nk', nka, nkà, nká (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

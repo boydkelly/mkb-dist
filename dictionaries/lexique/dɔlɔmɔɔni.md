@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔlɔmɔɔni — dlɔ̀ mɔɔni, dɔ̀lɔmɔɔni"
 description: "Forme écrite dɔlɔmɔɔni : dlɔ̀ mɔɔni, dɔ̀lɔmɔɔni (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

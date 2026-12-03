@@ -2,6 +2,9 @@
 type: Lexeme
 title: "seriji — seriji, sériji"
 description: "Forme écrite seriji : seriji, sériji (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

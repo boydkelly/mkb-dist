@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fiyɛnbana — fiyɛnbana, fyɛ́n bana, fíyɛnbana, fíɲɛ bana"
 description: "Forme écrite fiyɛnbana : fiyɛnbana, fyɛ́n bana, fíyɛnbana, fíɲɛ bana (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

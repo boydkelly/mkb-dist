@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fara — fara, faran, fàra, fára"
 description: "Forme écrite fara : fara, faran, fàra, fára (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 16 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɛɛn — miyɛ́n, myɛn, myɛ́n, mɛɛn, mɛ́ɛn"
 description: "Forme écrite mɛɛn : miyɛ́n, myɛn, myɛ́n, mɛɛn, mɛ́ɛn (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

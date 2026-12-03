@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nyinɛ — nyana, nyinɛ, nyàna, nyìnɛ, nyɛna, nyɛ̀na"
 description: "Forme écrite nyinɛ : nyana, nyinɛ, nyàna, nyìnɛ, nyɛna, nyɛ̀na (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

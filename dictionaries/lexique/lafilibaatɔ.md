@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lafilibaatɔ — lá fili baga tɔ, lá fli baa tɔ, lá fli baga tɔ, láfilibaatɔ"
 description: "Forme écrite lafilibaatɔ : lá fili baga tɔ, lá fli baa tɔ, lá fli baga tɔ, láfilibaatɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

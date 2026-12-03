@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nsɔngɔn — nsɔ̀ngɔn, sɔ̀ngɔn"
 description: "Forme écrite nsɔngɔn : nsɔ̀ngɔn, sɔ̀ngɔn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

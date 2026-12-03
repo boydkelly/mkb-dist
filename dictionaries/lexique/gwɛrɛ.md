@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gwɛrɛ — gbara, gbɛrɛ, gwɛ̀rɛ, gwɛ́rɛ"
 description: "Forme écrite gwɛrɛ : gbara, gbɛrɛ, gwɛ̀rɛ, gwɛ́rɛ (personal ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

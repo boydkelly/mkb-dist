@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wɔgɔnbɛ — wɔ́gɔbɛ, wɔ́gɔmɛ, wɔ́gɔnbɛ"
 description: "Forme écrite wɔgɔnbɛ : wɔ́gɔbɛ, wɔ́gɔmɛ, wɔ́gɔnbɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɔ — f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ"
 description: "Forme écrite fɔ : f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

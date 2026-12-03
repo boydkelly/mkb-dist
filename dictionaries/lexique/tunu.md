@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tunu — tunu, tunun, túnu, túnun"
 description: "Forme écrite tunu : tunu, tunun, túnu, túnun (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

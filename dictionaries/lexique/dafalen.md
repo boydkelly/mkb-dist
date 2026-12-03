@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dafalen — dáfalen, dáfàlen, dáfɛlɛn"
 description: "Forme écrite dafalen : dáfalen, dáfàlen, dáfɛlɛn (bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

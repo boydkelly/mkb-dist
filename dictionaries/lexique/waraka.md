@@ -2,6 +2,9 @@
 type: Lexeme
 title: "waraka — waraka, wálaka, wáraka"
 description: "Forme écrite waraka : waraka, wálaka, wáraka (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

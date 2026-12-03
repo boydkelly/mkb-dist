@@ -2,6 +2,9 @@
 type: Lexeme
 title: "degi — degi, dègi"
 description: "Forme écrite degi : degi, dègi (personal, youssouf, coulibaly ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

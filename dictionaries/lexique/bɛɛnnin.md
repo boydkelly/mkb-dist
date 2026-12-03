@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛɛnnin — bɛ́n nin, bɛ́ɛnnin"
 description: "Forme écrite bɛɛnnin : bɛ́n nin, bɛ́ɛnnin (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gada — gwà da, gàda, gáda, gádɛ"
 description: "Forme écrite gada : gwà da, gàda, gáda, gádɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

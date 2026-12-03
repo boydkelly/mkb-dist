@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fitinɛ — fitinɛ, fìrina, fìtinɛ, fítinɛ"
 description: "Forme écrite fitinɛ : fitinɛ, fìrina, fìtinɛ, fítinɛ (sante, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

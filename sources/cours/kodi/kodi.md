@@ -7,6 +7,9 @@ x-date: "2020-05-07"
 x-keywords: []
 tags: ["jula","dioula","dyula","kodi","Leçons","lesson","abidjan","côte d'ivoire"]
 description: "Kodi notes pour l'apprentissage de la langue dioula"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

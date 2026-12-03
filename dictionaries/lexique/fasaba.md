@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fasaba — fàsaba, pàsa ba"
 description: "Forme écrite fasaba : fàsaba, pàsa ba (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

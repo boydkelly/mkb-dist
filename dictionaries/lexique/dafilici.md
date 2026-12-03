@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dafilici — dá fli ci, dáfilici"
 description: "Forme écrite dafilici : dá fli ci, dáfilici (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲaga — ɲàga, ɲága, ɲáka"
 description: "Forme écrite ɲaga : ɲàga, ɲága, ɲáka (bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

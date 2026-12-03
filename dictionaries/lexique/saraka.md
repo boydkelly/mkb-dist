@@ -2,6 +2,9 @@
 type: Lexeme
 title: "saraka — saraka, sáraka"
 description: "Forme écrite saraka : saraka, sáraka (personal, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

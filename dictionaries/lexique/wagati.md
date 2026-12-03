@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wagati — waati, wagati, wagáti"
 description: "Forme écrite wagati : waati, wagati, wagáti (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

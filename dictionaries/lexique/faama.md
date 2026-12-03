@@ -2,6 +2,9 @@
 type: Lexeme
 title: "faama — faama, fàama, fáama"
 description: "Forme écrite faama : faama, fàama, fáama (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

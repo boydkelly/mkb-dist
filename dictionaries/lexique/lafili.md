@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lafili — lafili, lá fli, láfili"
 description: "Forme écrite lafili : lafili, lá fli, láfili (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

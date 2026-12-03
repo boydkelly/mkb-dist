@@ -2,6 +2,9 @@
 type: Lexeme
 title: "màkɔ̀nɔ"
 description: "Entrée du lexique (bamadaba) : màkɔ̀nɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

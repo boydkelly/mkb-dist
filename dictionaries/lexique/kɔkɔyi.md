@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔkɔyi — kwɔ̀ɔri, kɔ̀kɔyi, kɔ̀ɔri"
 description: "Forme écrite kɔkɔyi : kwɔ̀ɔri, kɔ̀kɔyi, kɔ̀ɔri (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "si — si, sii, sì, sí, síi"
 description: "Forme écrite si : si, sii, sì, sí, síi (personal, youssouf, coulibaly, sante, bamadaba ; 18 entrées, 21 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

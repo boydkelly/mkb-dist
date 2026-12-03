@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jɔlɔ — jɔ̀lɔ, jɔ́lɔ"
 description: "Forme écrite jɔlɔ : jɔ̀lɔ, jɔ́lɔ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

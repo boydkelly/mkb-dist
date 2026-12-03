@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gbɛsɛ — gbɛsɛ, gbɛ́sɛ"
 description: "Forme écrite gbɛsɛ : gbɛsɛ, gbɛ́sɛ (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɔkala — shyɔ̀ kala, syɔ̀kala"
 description: "Forme écrite syɔkala : shyɔ̀ kala, syɔ̀kala (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

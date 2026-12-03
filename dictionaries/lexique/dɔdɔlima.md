@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔdɔlima — dɔ̀dɔlima, jɔ̀jɔ li ma"
 description: "Forme écrite dɔdɔlima : dɔ̀dɔlima, jɔ̀jɔ li ma (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

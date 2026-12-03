@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔ̀gɔsogoɲimi"
 description: "Entrée du lexique (bamadaba) : mɔ̀gɔsogoɲimi, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

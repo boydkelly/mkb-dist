@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɔgɔri — ɲwári, ɲɔ̀gɔri, ɲɔ́gɔri, ɲɔ́ɔri"
 description: "Forme écrite ɲɔgɔri : ɲwári, ɲɔ̀gɔri, ɲɔ́gɔri, ɲɔ́ɔri (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

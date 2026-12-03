@@ -2,6 +2,9 @@
 type: Lexeme
 title: "banabaatɔ — banabaatɔ, banabagatɔ, bàna baga tɔ, bànabaatɔ"
 description: "Forme écrite banabaatɔ : banabaatɔ, banabagatɔ, bàna baga tɔ, bànabaatɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

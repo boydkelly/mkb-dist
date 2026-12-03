@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔgosili — kɔ́ gɔsi li, kɔ́gosili"
 description: "Forme écrite kɔgosili : kɔ́ gɔsi li, kɔ́gosili (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

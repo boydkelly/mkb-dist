@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔtigɛ — kɔnɔtigɛ, kɔ́nɔtigɛ"
 description: "Forme écrite kɔnɔtigɛ : kɔnɔtigɛ, kɔ́nɔtigɛ (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "waga — waa, waga, wàa, wàga, wága"
 description: "Forme écrite waga : waa, waga, wàa, wàga, wága (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 15 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

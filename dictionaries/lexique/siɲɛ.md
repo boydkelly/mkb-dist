@@ -2,6 +2,9 @@
 type: Lexeme
 title: "siɲɛ — shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ"
 description: "Forme écrite siɲɛ : shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

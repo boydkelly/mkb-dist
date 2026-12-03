@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ci — ci, cì, cìi, cí"
 description: "Forme écrite ci : ci, cì, cìi, cí (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

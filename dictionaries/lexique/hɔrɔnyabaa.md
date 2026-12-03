@@ -2,6 +2,9 @@
 type: Lexeme
 title: "hɔrɔnyabaa — hɔ́rɔn ya baga, hɔ́rɔnyabaa"
 description: "Forme écrite hɔrɔnyabaa : hɔ́rɔn ya baga, hɔ́rɔnyabaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

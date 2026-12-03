@@ -2,6 +2,9 @@
 type: Lexeme
 title: "don — do, don, dò, dòn, dón, dún"
 description: "Forme écrite don : do, don, dò, dòn, dón, dún (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

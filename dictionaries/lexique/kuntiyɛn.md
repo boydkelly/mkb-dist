@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kuntiyɛn — kùn cɛn, kùn tiɲɛ, kùntiyɛn"
 description: "Forme écrite kuntiyɛn : kùn cɛn, kùn tiɲɛ, kùntiyɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kari — kari, kàari, kàri, kári"
 description: "Forme écrite kari : kari, kàari, kàri, kári (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

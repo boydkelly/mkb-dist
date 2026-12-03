@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntala — ntàla, ntála"
 description: "Forme écrite ntala : ntàla, ntála (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "laɲini — lanyini, laɲini, làɲini, láɲini"
 description: "Forme écrite laɲini : lanyini, laɲini, làɲini, láɲini (personal, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

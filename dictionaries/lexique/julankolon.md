@@ -2,6 +2,9 @@
 type: Lexeme
 title: "julankolon — julankolon, jù rɔn kolon, jùlankolon"
 description: "Forme écrite julankolon : julankolon, jù rɔn kolon, jùlankolon (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

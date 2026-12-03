@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔja — kɔnɔja, kɔ́nɔja"
 description: "Forme écrite kɔnɔja : kɔnɔja, kɔ́nɔja (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

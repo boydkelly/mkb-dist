@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔn — sɔn, sɔ̀n, sɔ́n"
 description: "Forme écrite sɔn : sɔn, sɔ̀n, sɔ́n (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

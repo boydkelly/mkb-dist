@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lamɛbaa — lá mɛn baga, lámɛbaa"
 description: "Forme écrite lamɛbaa : lá mɛn baga, lámɛbaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

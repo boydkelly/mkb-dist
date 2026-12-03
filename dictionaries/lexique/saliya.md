@@ -2,6 +2,9 @@
 type: Lexeme
 title: "saliya — saliya, sàliya"
 description: "Forme écrite saliya : saliya, sàliya (personal, youssouf, coulibaly ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

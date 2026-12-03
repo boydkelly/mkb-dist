@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔɔsi — bɔ̀si, bɔ̀ɔsi"
 description: "Forme écrite bɔɔsi : bɔ̀si, bɔ̀ɔsi (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

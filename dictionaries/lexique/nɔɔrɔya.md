@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔ́ɔrɔya"
 description: "Entrée du lexique (bamadaba) : nɔ́ɔrɔya, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

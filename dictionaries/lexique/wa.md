@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wa — wa, waga, wà"
 description: "Forme écrite wa : wa, waga, wà (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

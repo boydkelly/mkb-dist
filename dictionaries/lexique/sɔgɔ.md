@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔgɔ — shwà, swà, sɔgɔ, sɔ̀gɔ"
 description: "Forme écrite sɔgɔ : shwà, swà, sɔgɔ, sɔ̀gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

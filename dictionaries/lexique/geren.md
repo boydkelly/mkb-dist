@@ -2,6 +2,9 @@
 type: Lexeme
 title: "geren — gwèren, gwéren, gèren, géren"
 description: "Forme écrite geren : gwèren, gwéren, gèren, géren (bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

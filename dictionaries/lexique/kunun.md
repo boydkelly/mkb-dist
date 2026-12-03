@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kunun — kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun"
 description: "Forme écrite kunun : kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun (personal, coulibaly ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

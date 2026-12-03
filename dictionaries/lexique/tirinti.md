@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tirinti — ntùuru, tìrinti, tùruntu"
 description: "Forme écrite tirinti : ntùuru, tìrinti, tùruntu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -12,6 +12,9 @@ x-segment_count: 14
 x-author: "Unknown"
 x-date: "2025-02-24"
 description: "Dioula conte à propos de Jaradenw"
+generated:
+  by: process:scripts/adoc-contes.mjs
+  at: "2026-11-16T10:38:12Z"
 x-keywords: ["dioula","jula","dyula","contes"]
 tags: ["Julakan","Language","Contes","Histoires"]
 x-category: ["Julakan"]

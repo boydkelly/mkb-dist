@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛɛlɛ — sɛ̀lɛ, sɛ̀ɛlɛ"
 description: "Forme écrite sɛɛlɛ : sɛ̀lɛ, sɛ̀ɛlɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

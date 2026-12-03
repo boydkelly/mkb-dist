@@ -2,6 +2,9 @@
 type: Lexeme
 title: "saba — saba, sàba, sába, sában, sáma"
 description: "Forme écrite saba : saba, sàba, sába, sában, sáma (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

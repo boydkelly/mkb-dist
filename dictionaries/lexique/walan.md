@@ -2,6 +2,9 @@
 type: Lexeme
 title: "walan — wàlaha, wàlan, wála, wálan"
 description: "Forme écrite walan : wàlaha, wàlan, wála, wálan (bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

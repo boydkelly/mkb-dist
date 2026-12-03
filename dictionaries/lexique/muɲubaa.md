@@ -2,6 +2,9 @@
 type: Lexeme
 title: "muɲubaa — mùɲu baga, mùɲubaa"
 description: "Forme écrite muɲubaa : mùɲu baga, mùɲubaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

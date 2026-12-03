@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛrɛn-ka-da — gwɛ̀rɛn-kà-dá, gɛ̀rɛn-kà-dá"
 description: "Forme écrite gɛrɛn-ka-da : gwɛ̀rɛn-kà-dá, gɛ̀rɛn-kà-dá (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "feren — fère, fèren, fìro, fòron"
 description: "Forme écrite feren : fère, fèren, fìro, fòron (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

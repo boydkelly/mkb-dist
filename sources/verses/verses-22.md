@@ -2,6 +2,9 @@
 type: ParallelData
 title: Selection de versets de la Bible en dioula et français.
 description: A collection of some Bible verses in dyula and french.
+generated:
+  by: process:scripts/okf-verses.mjs
+  at: "2026-07-26T11:31:40Z"
 tags: [culture, stories, tradition]
 ---
 

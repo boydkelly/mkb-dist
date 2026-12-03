@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛkun — kɛkun, kɛ̀kun, kɛ́kun"
 description: "Forme écrite kɛkun : kɛkun, kɛ̀kun, kɛ́kun (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

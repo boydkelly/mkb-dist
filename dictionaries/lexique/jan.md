@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jan — jan, jàn, ján"
 description: "Forme écrite jan : jan, jàn, ján (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

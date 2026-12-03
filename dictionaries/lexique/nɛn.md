@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
 description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (personal, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

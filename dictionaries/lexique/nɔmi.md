@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔmi — nɔ̀mi, nɔ̀min"
 description: "Forme écrite nɔmi : nɔ̀mi, nɔ̀min (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

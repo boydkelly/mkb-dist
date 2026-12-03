@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nukɔrɔsi — núkɔrɔsi, nún kɔrɔ si, nún kɔrɔ sii"
 description: "Forme écrite nukɔrɔsi : núkɔrɔsi, nún kɔrɔ si, nún kɔrɔ sii (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

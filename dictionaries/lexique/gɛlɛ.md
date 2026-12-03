@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛlɛ — gwála, gwɛ̀lɛ, gwɛ́lɛ, gála, gɛlɛ, gɛ̀lɛ, gɛ́lɛ"
 description: "Forme écrite gɛlɛ : gwála, gwɛ̀lɛ, gwɛ́lɛ, gála, gɛlɛ, gɛ̀lɛ, gɛ́lɛ (sante, bamadaba ; 4 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

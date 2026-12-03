@@ -2,6 +2,9 @@
 type: Lexeme
 title: "myɛ̀myɛ̀nin"
 description: "Entrée du lexique (bamadaba) : myɛ̀myɛ̀nin, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

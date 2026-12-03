@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛnatigɛ — ɲɛ́natigɛ, ɲɛ́natìgɛ"
 description: "Forme écrite ɲɛnatigɛ : ɲɛ́natigɛ, ɲɛ́natìgɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

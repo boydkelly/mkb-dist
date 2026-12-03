@@ -2,6 +2,9 @@
 type: Lexeme
 title: "galabuntanya — gwálabu ntan ya, gálabuntanya"
 description: "Forme écrite galabuntanya : gwálabu ntan ya, gálabuntanya (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

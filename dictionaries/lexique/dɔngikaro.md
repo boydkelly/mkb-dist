@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔngikaro — dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro"
 description: "Forme écrite dɔngikaro : dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

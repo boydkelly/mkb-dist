@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛkun — nɛ̀kun, nɛ̀n kun"
 description: "Forme écrite nɛkun : nɛ̀kun, nɛ̀n kun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

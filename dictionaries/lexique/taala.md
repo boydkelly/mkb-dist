@@ -2,6 +2,9 @@
 type: Lexeme
 title: "taala — tàala, tàana, táala"
 description: "Forme écrite taala : tàala, tàana, táala (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

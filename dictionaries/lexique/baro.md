@@ -2,6 +2,9 @@
 type: Lexeme
 title: "baro — baro, bàro"
 description: "Forme écrite baro : baro, bàro (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

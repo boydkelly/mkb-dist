@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɛmɛdɛmɛ — dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀ndɛ, dɛ̀ɛndɛɛn"
 description: "Forme écrite dɛmɛdɛmɛ : dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀ndɛ, dɛ̀ɛndɛɛn (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

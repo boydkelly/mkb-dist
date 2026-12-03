@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ciyabɛɛkɛ — cá bɛɛ kɛ, cíyabɛɛkɛ"
 description: "Forme écrite ciyabɛɛkɛ : cá bɛɛ kɛ, cíyabɛɛkɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

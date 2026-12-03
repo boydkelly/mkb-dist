@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntɛgɛlɛn — ntɛ́gɛlɛn, ntɛ́gɛnɛ, ntɛ́ɛnɛ, tɛ́gɛnɛ"
 description: "Forme écrite ntɛgɛlɛn : ntɛ́gɛlɛn, ntɛ́gɛnɛ, ntɛ́ɛnɛ, tɛ́gɛnɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

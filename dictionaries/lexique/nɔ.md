@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔ — nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n"
 description: "Forme écrite nɔ : nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

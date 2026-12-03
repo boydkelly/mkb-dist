@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkɔrɔɲɔ — nkɔ̀kɔɲɔ, nkɔ̀rɔɲɔ"
 description: "Forme écrite nkɔrɔɲɔ : nkɔ̀kɔɲɔ, nkɔ̀rɔɲɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

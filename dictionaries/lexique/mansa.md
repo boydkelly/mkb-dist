@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mansa — mansa, masa, mànsa, màsa, mánsa"
 description: "Forme écrite mansa : mansa, masa, mànsa, màsa, mánsa (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

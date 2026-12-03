@@ -2,6 +2,9 @@
 type: Lexeme
 title: "halala — halala, hàlala, hálala"
 description: "Forme écrite halala : halala, hàlala, hálala (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lánkolon"
 description: "Entrée du lexique (bamadaba) : lánkolon, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

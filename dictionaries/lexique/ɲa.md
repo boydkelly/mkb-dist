@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲa — nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀"
 description: "Forme écrite ɲa : nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀ (personal, bamadaba ; 10 entrées, 12 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

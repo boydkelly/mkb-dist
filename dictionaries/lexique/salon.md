@@ -2,6 +2,9 @@
 type: Lexeme
 title: "salon — salon, sálon, sánwo"
 description: "Forme écrite salon : salon, sálon, sánwo (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

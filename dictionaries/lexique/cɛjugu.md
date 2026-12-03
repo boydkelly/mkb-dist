@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛjugu — cɛjugu, cɛ̀jugu"
 description: "Forme écrite cɛjugu : cɛjugu, cɛ̀jugu (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

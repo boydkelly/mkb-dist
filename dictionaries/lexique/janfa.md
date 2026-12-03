@@ -2,6 +2,9 @@
 type: Lexeme
 title: "janfa — janfa, janfan, jàanfa, jànfa, jànfan"
 description: "Forme écrite janfa : janfa, janfan, jàanfa, jànfa, jànfan (youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

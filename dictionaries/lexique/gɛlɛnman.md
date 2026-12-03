@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛlɛnman — gwɛ̀lɛn man, gɛ̀lɛnman"
 description: "Forme écrite gɛlɛnman : gwɛ̀lɛn man, gɛ̀lɛnman (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

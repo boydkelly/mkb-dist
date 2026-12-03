@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gundomajira — gìndo ma jira, gùndomajira"
 description: "Forme écrite gundomajira : gìndo ma jira, gùndomajira (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ngɔ — ngɔ̀, nkɔ̀"
 description: "Forme écrite ngɔ : ngɔ̀, nkɔ̀ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

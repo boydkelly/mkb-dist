@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nsɛmɛ — nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma"
 description: "Forme écrite nsɛmɛ : nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

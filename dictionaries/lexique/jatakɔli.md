@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jatakɔli — jàtákɔ̀lí, jàtákɔ̀yí"
 description: "Forme écrite jatakɔli : jàtákɔ̀lí, jàtákɔ̀yí (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

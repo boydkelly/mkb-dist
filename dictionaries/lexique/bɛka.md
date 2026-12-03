@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛka — bága, béga, búga, bɛ́ga, bɛ́k', bɛ́ka"
 description: "Forme écrite bɛka : bága, béga, búga, bɛ́ga, bɛ́k', bɛ́ka (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

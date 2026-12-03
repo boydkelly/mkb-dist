@@ -2,6 +2,9 @@
 type: Lexeme
 title: "daɲɛdili — dá ɲɛ gili, dáɲɛdili"
 description: "Forme écrite daɲɛdili : dá ɲɛ gili, dáɲɛdili (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

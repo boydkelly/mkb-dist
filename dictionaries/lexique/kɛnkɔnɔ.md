@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛnkɔnɔ — kɛnkɔnɔ, kɛ́nkɔnɔ"
 description: "Forme écrite kɛnkɔnɔ : kɛnkɔnɔ, kɛ́nkɔnɔ (sante, bamadaba ; 2 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

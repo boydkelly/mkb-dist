@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔkɔrɔbaya — màa kɔrɔ ba ya, mɔgɔkɔrɔbaya, mɔ̀gɔkɔrɔbaya"
 description: "Forme écrite mɔgɔkɔrɔbaya : màa kɔrɔ ba ya, mɔgɔkɔrɔbaya, mɔ̀gɔkɔrɔbaya (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

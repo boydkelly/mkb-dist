@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛ́bɛnniden"
 description: "Entrée du lexique (bamadaba) : sɛ́bɛnniden, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

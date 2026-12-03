@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntele — dère, ntele, ntèle, ntère"
 description: "Forme écrite ntele : dère, ntele, ntèle, ntère (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

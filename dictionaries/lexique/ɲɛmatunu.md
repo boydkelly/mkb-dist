@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛmatunu — ɲɛ́ ma tunun, ɲɛ́matunu"
 description: "Forme écrite ɲɛmatunu : ɲɛ́ ma tunun, ɲɛ́matunu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

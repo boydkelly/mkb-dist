@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkuma — nkúma, nkúman"
 description: "Forme écrite nkuma : nkúma, nkúman (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

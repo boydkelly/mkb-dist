@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lamina — lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mìnɛ"
 description: "Forme écrite lamina : lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mìnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

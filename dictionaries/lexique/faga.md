@@ -2,6 +2,9 @@
 type: Lexeme
 title: "faga — faga, fwá, fàa, fàga, fáa, fága"
 description: "Forme écrite faga : faga, fwá, fàa, fàga, fáa, fága (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

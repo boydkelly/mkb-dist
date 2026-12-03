@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dara — drà, dàra"
 description: "Forme écrite dara : drà, dàra (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

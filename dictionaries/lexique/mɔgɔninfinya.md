@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔninfinya — màa nin fin ya, mɔ̀gɔninfinya"
 description: "Forme écrite mɔgɔninfinya : màa nin fin ya, mɔ̀gɔninfinya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -7,6 +7,9 @@ x-date: "2020-10-24"
 x-keywords: []
 tags: []
 description: "SEANCE 34 COURS DE DIOULA"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

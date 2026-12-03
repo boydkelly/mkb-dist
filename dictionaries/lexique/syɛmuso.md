@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛmuso — shyɛ̀ muso, shɛ̀ muso, syɛ̀muso, sɛ̀ muso"
 description: "Forme écrite syɛmuso : shyɛ̀ muso, shɛ̀ muso, syɛ̀muso, sɛ̀ muso (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

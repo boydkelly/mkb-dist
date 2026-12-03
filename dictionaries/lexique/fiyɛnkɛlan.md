@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fiyɛnkɛlan — fyɛ́n kɛ lan, fíyɛnkɛlan, fíɲɛ kɛ lan"
 description: "Forme écrite fiyɛnkɛlan : fyɛ́n kɛ lan, fíyɛnkɛlan, fíɲɛ kɛ lan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔɔrɔ — nɔ̀rɔ, nɔ̀ɔrɔ, nɔ́ɔrɔ"
 description: "Forme écrite nɔɔrɔ : nɔ̀rɔ, nɔ̀ɔrɔ, nɔ́ɔrɔ (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sunɔgɔbaatɔ — sùnaa baa tɔ, sùnɔgɔ baga tɔ, sùnɔgɔbaatɔ"
 description: "Forme écrite sunɔgɔbaatɔ : sùnaa baa tɔ, sùnɔgɔ baga tɔ, sùnɔgɔbaatɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

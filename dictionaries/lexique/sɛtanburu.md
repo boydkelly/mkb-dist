@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛtanburu — sɛ́tanbru, sɛ́tanburu"
 description: "Forme écrite sɛtanburu : sɛ́tanbru, sɛ́tanburu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

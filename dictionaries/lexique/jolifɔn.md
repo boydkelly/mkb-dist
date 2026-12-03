@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jolifɔn — jolifɔn, jóli fwɔn, jólifɔn"
 description: "Forme écrite jolifɔn : jolifɔn, jóli fwɔn, jólifɔn (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

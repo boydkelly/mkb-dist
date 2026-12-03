@@ -2,6 +2,9 @@
 type: Lexeme
 title: "taamaseere — taamaseere, taamashyɛ, tàamaseere"
 description: "Forme écrite taamaseere : taamaseere, taamashyɛ, tàamaseere (sante, bamadaba ; 2 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

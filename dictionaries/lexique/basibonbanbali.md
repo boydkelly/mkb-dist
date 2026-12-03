@@ -2,6 +2,9 @@
 type: Lexeme
 title: "basibonbanbali — basibon, basibonbanbali"
 description: "Forme écrite basibonbanbali : basibon, basibonbanbali (sante ; 1 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

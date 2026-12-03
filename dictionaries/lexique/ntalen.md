@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntalen — ntalen, ntàlen, ntàlon, talen"
 description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

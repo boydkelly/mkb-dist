@@ -2,6 +2,9 @@
 type: Lexeme
 title: "su — shù, su, sù, sú"
 description: "Forme écrite su : shù, su, sù, sú (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 17 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

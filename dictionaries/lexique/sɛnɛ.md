@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛnɛ — sɛnɛ, sɛ̀nɛ, sɛ́nɛ"
 description: "Forme écrite sɛnɛ : sɛnɛ, sɛ̀nɛ, sɛ́nɛ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

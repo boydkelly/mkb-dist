@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bara — bara, bàra, bára"
 description: "Forme écrite bara : bara, bàra, bára (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

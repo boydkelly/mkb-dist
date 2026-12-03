@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛɛnninkɛ — bɛ́n nin kɛ, bɛ́ɛnninkɛ"
 description: "Forme écrite bɛɛnninkɛ : bɛ́n nin kɛ, bɛ́ɛnninkɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

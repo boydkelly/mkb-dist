@@ -2,6 +2,9 @@
 type: Lexeme
 title: "toro — tolo, toro, tulo, tòro, tòto, tóro"
 description: "Forme écrite toro : tolo, toro, tulo, tòro, tòto, tóro (personal, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

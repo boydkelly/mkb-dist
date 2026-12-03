@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔmɔ — sɔmɔ, sɔmɔn, sɔ̀mɔ, sɔ́mɔ, sɔ́mɔn"
 description: "Forme écrite sɔmɔ : sɔmɔ, sɔmɔn, sɔ̀mɔ, sɔ́mɔ, sɔ́mɔn (youssouf, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

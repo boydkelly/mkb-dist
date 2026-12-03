@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lájàmu"
 description: "Entrée du lexique (bamadaba) : lájàmu, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

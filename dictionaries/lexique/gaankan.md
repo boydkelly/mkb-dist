@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gaankan — gàankan, gànga, gàngan, kànkan"
 description: "Forme écrite gaankan : gàankan, gànga, gàngan, kànkan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

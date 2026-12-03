@@ -2,6 +2,9 @@
 type: Lexeme
 title: "belebelekɔnɔdimi — belebele, belebelekɔnɔdimi, kɔnɔbelebele"
 description: "Forme écrite belebelekɔnɔdimi : belebele, belebelekɔnɔdimi, kɔnɔbelebele (sante ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

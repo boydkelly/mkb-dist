@@ -2,6 +2,9 @@
 type: Lexeme
 title: "du — du, dù, dùn, dú"
 description: "Forme écrite du : du, dù, dùn, dú (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

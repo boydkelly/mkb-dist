@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jamu — jamu, jamun, jàmu"
 description: "Forme écrite jamu : jamu, jamun, jàmu (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

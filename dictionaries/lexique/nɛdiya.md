@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛdiya — nɛ̀diya, nɛ̀n di ya"
 description: "Forme écrite nɛdiya : nɛ̀diya, nɛ̀n di ya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ncɔɔlɔ — cɔ́ɔlɔ, ncɔ́ɔlɔ"
 description: "Forme écrite ncɔɔlɔ : cɔ́ɔlɔ, ncɔ́ɔlɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

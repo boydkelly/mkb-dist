@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sunɔgɔ — sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ"
 description: "Forme écrite sunɔgɔ : sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

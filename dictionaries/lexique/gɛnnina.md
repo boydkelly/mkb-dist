@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛnnina — gwɛ́n ni na, gɛ́nnina"
 description: "Forme écrite gɛnnina : gwɛ́n ni na, gɛ́nnina (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

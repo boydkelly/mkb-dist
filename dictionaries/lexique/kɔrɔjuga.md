@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔrɔjuga — kɔ̀rɔduga, kɔ̀rɔjuga"
 description: "Forme écrite kɔrɔjuga : kɔ̀rɔduga, kɔ̀rɔjuga (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

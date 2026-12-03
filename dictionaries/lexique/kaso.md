@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kaso — kaso, kasó, kàso"
 description: "Forme écrite kaso : kaso, kasó, kàso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

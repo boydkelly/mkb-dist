@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sàbaba"
 description: "Entrée du lexique (bamadaba) : sàbaba, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

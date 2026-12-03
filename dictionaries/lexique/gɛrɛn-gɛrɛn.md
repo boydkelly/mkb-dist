@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛrɛn-gɛrɛn — gwɛ̀rɛn-gwɛrɛn, gɛ̀rɛn-gɛrɛn"
 description: "Forme écrite gɛrɛn-gɛrɛn : gwɛ̀rɛn-gwɛrɛn, gɛ̀rɛn-gɛrɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

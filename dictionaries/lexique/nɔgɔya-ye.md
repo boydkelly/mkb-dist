@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔya-ye — nɔgɔya… bolo., nɔgɔya… ye."
 description: "Forme écrite nɔgɔya-ye : nɔgɔya… bolo., nɔgɔya… ye. (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

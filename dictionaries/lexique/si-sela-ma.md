@@ -2,6 +2,9 @@
 type: Lexeme
 title: "si sela… ma"
 description: "Entrée du lexique (personal) : si sela… ma, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

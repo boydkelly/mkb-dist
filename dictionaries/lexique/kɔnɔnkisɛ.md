@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔnkisɛ — kɔ́nɔ kisɛ, kɔ́nɔnkisɛ"
 description: "Forme écrite kɔnɔnkisɛ : kɔ́nɔ kisɛ, kɔ́nɔnkisɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

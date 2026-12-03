@@ -2,6 +2,9 @@
 type: Lexeme
 title: "janya — janya, jànya"
 description: "Forme écrite janya : janya, jànya (personal, sante, bamadaba ; 4 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

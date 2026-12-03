@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔ — mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔ : mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

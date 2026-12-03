@@ -2,6 +2,9 @@
 type: Lexeme
 title: "siri — siri, sìri, síi, síri"
 description: "Forme écrite siri : siri, sìri, síi, síri (personal, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

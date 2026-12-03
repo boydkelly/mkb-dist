@@ -2,6 +2,9 @@
 type: Lexeme
 title: "banbagatɔ — banbagatɔ, bànbagatɔ, bánbagatɔ"
 description: "Forme écrite banbagatɔ : banbagatɔ, bànbagatɔ, bánbagatɔ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

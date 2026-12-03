@@ -2,6 +2,9 @@
 type: Lexeme
 title: "somɔgɔ — somɔgɔ, sómɔgɔ"
 description: "Forme écrite somɔgɔ : somɔgɔ, sómɔgɔ (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

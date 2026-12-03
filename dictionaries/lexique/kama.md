@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kama — gama, kama, kaman, kanma, kàma, kàman, kában, káma, kámà, kán mà, kánma"
 description: "Forme écrite kama : gama, kama, kaman, kanma, kàma, kàman, kában, káma, kámà, kán mà, kánma (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

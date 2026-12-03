@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɔgɔtiyɛn — twátiyɛn, twátiɲɛ, tɔ́gɔ cɛn, tɔ́gɔ tiɲɛ, tɔ́gɔtiyɛn"
 description: "Forme écrite tɔgɔtiyɛn : twátiyɛn, twátiɲɛ, tɔ́gɔ cɛn, tɔ́gɔ tiɲɛ, tɔ́gɔtiyɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

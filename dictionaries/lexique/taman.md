@@ -2,6 +2,9 @@
 type: Lexeme
 title: "taman — tama, taman, tamanda, tàma(n), tàman"
 description: "Forme écrite taman : tama, taman, tamanda, tàma(n), tàman (personal, coulibaly, sante ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lájɛ̀ngɛ́n"
 description: "Entrée du lexique (bamadaba) : lájɛ̀ngɛ́n, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

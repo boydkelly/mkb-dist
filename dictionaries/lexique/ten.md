@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ten — ten, tenda, tèn, tén"
 description: "Forme écrite ten : ten, tenda, tèn, tén (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

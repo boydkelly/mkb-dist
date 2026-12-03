@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kirikɛ — kílike, kírike, kírikɛ, kɛ́rikɛ, kɛ́rɛke"
 description: "Forme écrite kirikɛ : kílike, kírike, kírikɛ, kɛ́rikɛ, kɛ́rɛke (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

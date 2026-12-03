@@ -2,6 +2,9 @@
 type: Lexeme
 title: "daga — daga, dàa, dàga, dága"
 description: "Forme écrite daga : daga, dàa, dàga, dága (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

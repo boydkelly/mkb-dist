@@ -2,6 +2,9 @@
 type: Lexeme
 title: "naga — naa, naga, nàa, nàga, nága"
 description: "Forme écrite naga : naa, naga, nàa, nàga, nága (sante, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

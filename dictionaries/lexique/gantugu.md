@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gantugu — gwàntugu, gàntugu"
 description: "Forme écrite gantugu : gwàntugu, gàntugu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

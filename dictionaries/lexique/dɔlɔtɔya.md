@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔlɔtɔya — dlɔ̀ tɔ ya, dɔ̀lɔtɔya"
 description: "Forme écrite dɔlɔtɔya : dlɔ̀ tɔ ya, dɔ̀lɔtɔya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

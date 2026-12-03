@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛ́nbɔla"
 description: "Entrée du lexique (bamadaba) : fɛ́nbɔla, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

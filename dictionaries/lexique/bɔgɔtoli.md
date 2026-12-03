@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔgɔtoli — bɔ̀gɔ ti, bɔ̀gɔtoli"
 description: "Forme écrite bɔgɔtoli : bɔ̀gɔ ti, bɔ̀gɔtoli (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

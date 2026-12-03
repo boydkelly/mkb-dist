@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɔriɲɔri — ɲèruɲèru, ɲɔ̀riɲɔ̀ri"
 description: "Forme écrite ɲɔriɲɔri : ɲèruɲèru, ɲɔ̀riɲɔ̀ri (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

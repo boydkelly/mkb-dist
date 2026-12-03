@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lataama-taama — lá tagama-tágama, látaama-táama"
 description: "Forme écrite lataama-taama : lá tagama-tágama, látaama-táama (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔraɲɔn — kɔ́ rɔ ɲɔ́n, kɔ́raɲɔ́n"
 description: "Forme écrite kɔraɲɔn : kɔ́ rɔ ɲɔ́n, kɔ́raɲɔ́n (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

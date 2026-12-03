@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kona — kòna, kɔ́nan"
 description: "Forme écrite kona : kòna, kɔ́nan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

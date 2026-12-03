@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dugutila — dùgu tila ma, dùgutila"
 description: "Forme écrite dugutila : dùgu tila ma, dùgutila (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

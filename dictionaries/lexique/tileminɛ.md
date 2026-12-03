@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tileminɛ — tlè mina, tlè minɛ, tlè mnɛ, tìleminɛ"
 description: "Forme écrite tileminɛ : tlè mina, tlè minɛ, tlè mnɛ, tìleminɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ban — ban, bàn, bá, bán, nbàn"
 description: "Forme écrite ban : ban, bàn, bá, bán, nbàn (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

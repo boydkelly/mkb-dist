@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛnamini — ɲɛnamini, ɲɛ́namini"
 description: "Forme écrite ɲɛnamini : ɲɛnamini, ɲɛ́namini (sante, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

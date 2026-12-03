@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkiliki — nkìliki, ntìliki"
 description: "Forme écrite nkiliki : nkìliki, ntìliki (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

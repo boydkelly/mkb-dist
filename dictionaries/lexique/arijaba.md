@@ -2,6 +2,9 @@
 type: Lexeme
 title: "arijaba — arijaba, àrajaba, àrijaba, àrjaba"
 description: "Forme écrite arijaba : arijaba, àrajaba, àrijaba, àrjaba (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

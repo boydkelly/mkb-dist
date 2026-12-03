@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kala — kala, kalan, karan, kàla, kàlan, kála, kálan, káran"
 description: "Forme écrite kala : kala, kalan, karan, kàla, kàlan, kála, kálan, káran (personal, youssouf, coulibaly, bamadaba ; 13 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

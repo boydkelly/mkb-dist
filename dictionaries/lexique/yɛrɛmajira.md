@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛrɛmajira — yɛ̀rɛ ma yira, yɛ̀rɛmajira"
 description: "Forme écrite yɛrɛmajira : yɛ̀rɛ ma yira, yɛ̀rɛmajira (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "na — dán, n', na, nan, nà, nàn, ná, nán"
 description: "Forme écrite na : dán, n', na, nan, nà, nàn, ná, nán (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

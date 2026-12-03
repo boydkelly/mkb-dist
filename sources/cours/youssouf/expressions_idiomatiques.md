@@ -7,6 +7,9 @@ x-date: "2025-11-04"
 x-keywords: ["jula","dioula","leçon","abidjan","Ivory Coast","Côte d'ivoire"]
 tags: []
 description: "Quelques expressions idiomatiques en dioula"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---

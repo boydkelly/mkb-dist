@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tilen — tilen, tilén, tlèn, tlén, tìlen, tílen"
 description: "Forme écrite tilen : tilen, tilén, tlèn, tlén, tìlen, tílen (personal, sante, bamadaba ; 6 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔgɔsɔgɔninjɛ — suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ, sɔ̀gɔsɔgɔninjɛ"
 description: "Forme écrite sɔgɔsɔgɔninjɛ : suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ, sɔ̀gɔsɔgɔninjɛ (sante, bamadaba ; 2 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

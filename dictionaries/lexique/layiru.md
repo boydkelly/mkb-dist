@@ -2,6 +2,9 @@
 type: Lexeme
 title: "layiru — layidu, layiri, layiru, láyidu, láyiru"
 description: "Forme écrite layiru : layidu, layiri, layiru, láyidu, láyiru (personal, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "minnɔgɔ — minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ"
 description: "Forme écrite minnɔgɔ : minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

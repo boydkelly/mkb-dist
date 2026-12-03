@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɔli — yɔ̀li, yɔ̀ɔli"
 description: "Forme écrite yɔli : yɔ̀li, yɔ̀ɔli (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

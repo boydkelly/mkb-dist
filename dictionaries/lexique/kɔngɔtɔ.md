@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔ́ngɔtɔ"
 description: "Entrée du lexique (bamadaba) : kɔ́ngɔtɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

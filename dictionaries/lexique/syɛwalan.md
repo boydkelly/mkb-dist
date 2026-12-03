@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛwalan — shyɛ̀ walan, syɛ̀walan"
 description: "Forme écrite syɛwalan : shyɛ̀ walan, syɛ̀walan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

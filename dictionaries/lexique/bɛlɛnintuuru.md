@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛ̀lɛnintuuru"
 description: "Entrée du lexique (bamadaba) : bɛ̀lɛnintuuru, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

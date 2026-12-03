@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nson — nson, nsoo, nsòn, nsón, sòn"
 description: "Forme écrite nson : nson, nsoo, nsòn, nsón, sòn (sante, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -7,6 +7,9 @@ x-date: "2020-08-15"
 x-keywords: []
 tags: []
 description: "Explique ses mésaventures à ses amis de Bouaké"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cinda — cinda, cinnida, cín ni da, cínda"
 description: "Forme écrite cinda : cinda, cinnida, cín ni da, cínda (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

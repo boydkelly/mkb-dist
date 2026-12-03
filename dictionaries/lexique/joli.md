@@ -2,6 +2,9 @@
 type: Lexeme
 title: "joli — joli, jolida, jori, jòli, jóli, jólida"
 description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

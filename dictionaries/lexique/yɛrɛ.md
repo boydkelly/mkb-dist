@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛrɛ — yɛrɛ, yɛ̀rɛ, yɛ̀rɛ̂"
 description: "Forme écrite yɛrɛ : yɛrɛ, yɛ̀rɛ, yɛ̀rɛ̂ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

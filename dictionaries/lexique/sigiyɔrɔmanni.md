@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sìgiyɔrɔman(ni)"
 description: "Entrée du lexique (coulibaly) : sìgiyɔrɔman(ni), 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

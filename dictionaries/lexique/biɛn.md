@@ -2,6 +2,9 @@
 type: Lexeme
 title: "biɛn — binyɛ, biɛn, byɛn, byɛ́n, bìyɛ, bìɛn, bínyɛ, bíɛn"
 description: "Forme écrite biɛn : binyɛ, biɛn, byɛn, byɛ́n, bìyɛ, bìɛn, bínyɛ, bíɛn (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛmara — shɛ̀mara, syɛ̀mara, sɛ̀mara"
 description: "Forme écrite syɛmara : shɛ̀mara, syɛ̀mara, sɛ̀mara (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

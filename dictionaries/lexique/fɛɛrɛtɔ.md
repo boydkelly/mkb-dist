@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛɛrɛtɔ — fyɛ́rɛ tɔ, fɛ́ɛrɛtɔ"
 description: "Forme écrite fɛɛrɛtɔ : fyɛ́rɛ tɔ, fɛ́ɛrɛtɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

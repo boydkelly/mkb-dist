@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jɛɲɔgɔnya — jɛ̀ɲwanya, jɛ̀ɲɔgɔnya"
 description: "Forme écrite jɛɲɔgɔnya : jɛ̀ɲwanya, jɛ̀ɲɔgɔnya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

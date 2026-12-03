@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛnnikɛla — gwɛ́n ni kɛ la, gɛ́nnikɛla"
 description: "Forme écrite gɛnnikɛla : gwɛ́n ni kɛ la, gɛ́nnikɛla (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

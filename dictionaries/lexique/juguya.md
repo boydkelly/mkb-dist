@@ -2,6 +2,9 @@
 type: Lexeme
 title: "juguya — ennemi, jugu, juguya, júguya, méchant"
 description: "Forme écrite juguya : ennemi, jugu, juguya, júguya, méchant (personal, sante, bamadaba ; 4 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

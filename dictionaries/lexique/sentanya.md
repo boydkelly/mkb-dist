@@ -2,6 +2,9 @@
 type: Lexeme
 title: "séntanya"
 description: "Entrée du lexique (bamadaba) : séntanya, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

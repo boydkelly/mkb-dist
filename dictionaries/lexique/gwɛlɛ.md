@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gwɛlɛ — gbɛlɛ, gwɛlɛ, gwɛrɛn, gwɛ̀lɛ"
 description: "Forme écrite gwɛlɛ : gbɛlɛ, gwɛlɛ, gwɛrɛn, gwɛ̀lɛ (personal, sante ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

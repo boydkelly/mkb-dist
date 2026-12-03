@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛkɔrɔ — shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ"
 description: "Forme écrite syɛkɔrɔ : shyɛ̀ kɔrɔ, shɛ̀ kɔrɔ, syɛ̀kɔrɔ, sɛ̀ kɔrɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

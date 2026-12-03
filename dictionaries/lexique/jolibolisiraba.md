@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jolibolisiraba"
 description: "Entrée du lexique (sante) : jolibolisiraba, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

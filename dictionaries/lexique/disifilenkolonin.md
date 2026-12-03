@@ -2,6 +2,9 @@
 type: Lexeme
 title: "disifilenkolonin — disi filen nin, disifilenkolonin, disifilɛkoloni, dísifilenkolonin"
 description: "Forme écrite disifilenkolonin : disi filen nin, disifilenkolonin, disifilɛkoloni, dísifilenkolonin (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

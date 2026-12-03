@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dagɛnnan — dá gwɛn nan, dágɛnnan"
 description: "Forme écrite dagɛnnan : dá gwɛn nan, dágɛnnan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

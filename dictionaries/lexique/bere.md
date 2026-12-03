@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bere — bere, bère, bèri, bére"
 description: "Forme écrite bere : bere, bère, bèri, bére (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jiri — jiri, jíri, yíri"
 description: "Forme écrite jiri : jiri, jíri, yíri (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

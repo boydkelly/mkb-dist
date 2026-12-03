@@ -2,6 +2,9 @@
 type: Lexeme
 title: "koono — kóono, kɔ́ɔnɔ"
 description: "Forme écrite koono : kóono, kɔ́ɔnɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

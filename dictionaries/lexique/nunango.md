@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nunango — nu nɔn go, núnango"
 description: "Forme écrite nunango : nu nɔn go, núnango (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

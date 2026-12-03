@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛ̀rɛbaya"
 description: "Entrée du lexique (bamadaba) : yɛ̀rɛbaya, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

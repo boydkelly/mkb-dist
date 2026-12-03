@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔgɔden — dwá den, dɔ́gɔden, jwá den"
 description: "Forme écrite dɔgɔden : dwá den, dɔ́gɔden, jwá den (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

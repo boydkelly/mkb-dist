@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fàamadugu"
 description: "Entrée du lexique (bamadaba) : fàamadugu, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

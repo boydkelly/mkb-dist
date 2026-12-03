@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛdanga — shyɛ̀ danga, shɛ̀ danga, syɛ̀danga, sɛ̀ danga"
 description: "Forme écrite syɛdanga : shyɛ̀ danga, shɛ̀ danga, syɛ̀danga, sɛ̀ danga (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gban — gban, gbàn, gbán"
 description: "Forme écrite gban : gban, gbàn, gbán (youssouf, coulibaly ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

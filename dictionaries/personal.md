@@ -2,6 +2,9 @@
 type: Dictionary
 title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
+generated:
+  by: process:scripts/okf-dicts.sh
+  at: "2026-12-03T09:52:18Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]

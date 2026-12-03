@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ncɛgɛn — ncɔ̀n, ncɛ̀gɛn, ncɛ̀n"
 description: "Forme écrite ncɛgɛn : ncɔ̀n, ncɛ̀gɛn, ncɛ̀n (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

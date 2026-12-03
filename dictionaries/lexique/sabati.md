@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sabati — sabati, sàbati, sábati"
 description: "Forme écrite sabati : sabati, sàbati, sábati (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

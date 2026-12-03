@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛnɛ — kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ"
 description: "Forme écrite kɛnɛ : kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

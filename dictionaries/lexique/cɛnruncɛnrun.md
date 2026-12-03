@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cɛnruncɛnrun — cɛ̀nruncɛnrun, cɛ̀ɛnruncɛɛnrun"
 description: "Forme écrite cɛnruncɛnrun : cɛ̀nruncɛnrun, cɛ̀ɛnruncɛɛnrun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

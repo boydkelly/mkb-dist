@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛngɛnbaa — gwɛ́n gwɛn baa, gɛ́ngɛnbaa"
 description: "Forme écrite gɛngɛnbaa : gwɛ́n gwɛn baa, gɛ́ngɛnbaa (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kùnfɔ"
 description: "Entrée du lexique (bamadaba) : kùnfɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

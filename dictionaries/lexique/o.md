@@ -2,6 +2,9 @@
 type: Lexeme
 title: "o — o, wó, ò, ó, ô, ôo, ù"
 description: "Forme écrite o : o, wó, ò, ó, ô, ôo, ù (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

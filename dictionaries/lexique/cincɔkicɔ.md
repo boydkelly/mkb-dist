@@ -2,6 +2,9 @@
 type: Lexeme
 title: "cíncɔ̀kícɔ̀"
 description: "Entrée du lexique (bamadaba) : cíncɔ̀kícɔ̀, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

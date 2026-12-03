@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jɔrɔ — jɔrɔ, jɔ̀rɔ, jɔ̀rɛ"
 description: "Forme écrite jɔrɔ : jɔrɔ, jɔ̀rɔ, jɔ̀rɛ (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

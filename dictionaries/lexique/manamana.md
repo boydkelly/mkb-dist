@@ -2,6 +2,9 @@
 type: Lexeme
 title: "manamana — manamana, mànamana, mánamana, mɛ́nɛmɛnɛ"
 description: "Forme écrite manamana : manamana, mànamana, mánamana, mɛ́nɛmɛnɛ (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

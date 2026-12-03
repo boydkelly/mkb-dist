@@ -2,6 +2,9 @@
 type: Lexeme
 title: "pine — pine, píne"
 description: "Forme écrite pine : pine, píne (personal, youssouf ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

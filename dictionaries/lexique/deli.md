@@ -2,6 +2,9 @@
 type: Lexeme
 title: "deli — dèli, déli, dɛ̀li, dɛ́li"
 description: "Forme écrite deli : dèli, déli, dɛ̀li, dɛ́li (coulibaly, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

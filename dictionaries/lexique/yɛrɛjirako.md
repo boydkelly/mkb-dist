@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛrɛjirako — yɛ̀rɛ yira ko, yɛ̀rɛjirako"
 description: "Forme écrite yɛrɛjirako : yɛ̀rɛ yira ko, yɛ̀rɛjirako (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

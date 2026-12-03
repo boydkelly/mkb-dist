@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔganbaatɔ — kɔ́nɔ gan baga tɔ, kɔ́nɔ gwan baa tɔ, kɔ́nɔ gwan baga tɔ, kɔ́nɔganbaatɔ"
 description: "Forme écrite kɔnɔganbaatɔ : kɔ́nɔ gan baga tɔ, kɔ́nɔ gwan baa tɔ, kɔ́nɔ gwan baga tɔ, kɔ́nɔganbaatɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

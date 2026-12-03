@@ -2,6 +2,9 @@
 type: Lexeme
 title: "la — la, lá, ná, rá"
 description: "Forme écrite la : la, lá, ná, rá (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

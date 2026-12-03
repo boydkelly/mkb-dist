@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kaba — kaba, kaba bilen, kabafin, kabajɛ, kàba, kàbà, kába"
 description: "Forme écrite kaba : kaba, kaba bilen, kabafin, kabajɛ, kàba, kàbà, kába (personal, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 20 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

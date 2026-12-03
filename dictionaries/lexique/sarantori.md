@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sarantori — sára ntɔri, sárantori"
 description: "Forme écrite sarantori : sára ntɔri, sárantori (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kankaliba — gàngalaba, kànkàlíba, kànkálabà, kànkálǐbá, kɛ̀nkaliba"
 description: "Forme écrite kankaliba : gàngalaba, kànkàlíba, kànkálabà, kànkálǐbá, kɛ̀nkaliba (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

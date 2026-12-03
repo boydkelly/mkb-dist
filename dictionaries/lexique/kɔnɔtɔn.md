@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔtɔn — kɔnɔtɔn, kɔ́nɔtɔn"
 description: "Forme écrite kɔnɔtɔn : kɔnɔtɔn, kɔ́nɔtɔn (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

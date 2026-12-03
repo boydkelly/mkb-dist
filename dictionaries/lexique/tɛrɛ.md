@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɛrɛ — cɛ̀rɛ, trɛ, tɛrɛ, tɛ̀rɛ, tɛ́rɛ"
 description: "Forme écrite tɛrɛ : cɛ̀rɛ, trɛ, tɛrɛ, tɛ̀rɛ, tɛ́rɛ (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

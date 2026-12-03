@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lagɛrɛntɛ — lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ, rɔ́ gɛ̀rɛntɛ"
 description: "Forme écrite lagɛrɛntɛ : lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ, rɔ́ gɛ̀rɛntɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntɛbɛn — ntɛ́bɛn, ntɛ́fɛn"
 description: "Forme écrite ntɛbɛn : ntɛ́bɛn, ntɛ́fɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

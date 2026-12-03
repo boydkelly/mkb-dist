@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkɔyɔ — nkwɔ̀yɔ, nkwɛ̀yɛ, nkɔ̀yɔ, nkɛ̀yɛ"
 description: "Forme écrite nkɔyɔ : nkwɔ̀yɔ, nkwɛ̀yɛ, nkɔ̀yɔ, nkɛ̀yɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

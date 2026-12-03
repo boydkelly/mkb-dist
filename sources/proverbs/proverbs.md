@@ -2,6 +2,9 @@
 type: ProverbCollection
 title: Recueil de Proverbes Mandings
 description: A collection of traditional Dioula proverbs paired with French translations and meanings.
+generated:
+  by: process:scripts/render-proverbs.mjs
+  at: "2026-12-03T08:40:27Z"
 tags: [culture, proverbs, oral-tradition]
 ---
 

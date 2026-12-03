@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jarabiji — jarabiji, jàrabiji"
 description: "Forme écrite jarabiji : jarabiji, jàrabiji (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

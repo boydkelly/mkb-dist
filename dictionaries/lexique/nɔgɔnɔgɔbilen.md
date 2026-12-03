@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔnɔgɔbilen — nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, nɔ́gɔnɔgɔbilen"
 description: "Forme écrite nɔgɔnɔgɔbilen : nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, nɔ́gɔnɔgɔbilen (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

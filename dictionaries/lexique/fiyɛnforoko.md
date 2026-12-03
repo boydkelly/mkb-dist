@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fiyɛnforoko — fyɛ́n foroko, fíyɛnforoko, fíɲɛ foroko"
 description: "Forme écrite fiyɛnforoko : fyɛ́n foroko, fíyɛnforoko, fíɲɛ foroko (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

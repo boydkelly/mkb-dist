@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lɛbɛlɛbɛ — lébilèbí, lɛ́bɛlɛ̀bɛ́"
 description: "Forme écrite lɛbɛlɛbɛ : lébilèbí, lɛ́bɛlɛ̀bɛ́ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

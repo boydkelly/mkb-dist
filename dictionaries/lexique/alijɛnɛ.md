@@ -2,6 +2,9 @@
 type: Lexeme
 title: "alijɛnɛ — ali-jinɛ, alijana, alijɛnɛ, arijana, àlijana, àlijinɛ, àlijɛnɛ, àljana, àljinɛ, àrijana"
 description: "Forme écrite alijɛnɛ : ali-jinɛ, alijana, alijɛnɛ, arijana, àlijana, àlijinɛ, àlijɛnɛ, àljana, àljinɛ, àrijana (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

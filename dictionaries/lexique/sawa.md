@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sawa — sawa, sewa, sáwa, séwa, sɛ́wa"
 description: "Forme écrite sawa : sawa, sewa, sáwa, séwa, sɛ́wa (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

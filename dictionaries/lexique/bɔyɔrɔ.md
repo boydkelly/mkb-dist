@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔyɔrɔ — bɔyɔrɔ, bɔ̀yɔrɔ, bɔ́yɔrɔ"
 description: "Forme écrite bɔyɔrɔ : bɔyɔrɔ, bɔ̀yɔrɔ, bɔ́yɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "swɛ — shwɛ́, swɛ́, súwɛ"
 description: "Forme écrite swɛ : shwɛ́, swɛ́, súwɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

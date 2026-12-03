@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yawuse — yàwuse, yàwɛsi, yàwɛsɛ"
 description: "Forme écrite yawuse : yàwuse, yàwɛsi, yàwɛsɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

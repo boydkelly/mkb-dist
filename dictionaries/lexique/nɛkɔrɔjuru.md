@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛkɔrɔjuru — nɛ̀kɔrɔjuru, nɛ̀n kɔrɔ juru"
 description: "Forme écrite nɛkɔrɔjuru : nɛ̀kɔrɔjuru, nɛ̀n kɔrɔ juru (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

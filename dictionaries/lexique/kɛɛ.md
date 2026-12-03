@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɛɛ — kɛ̀ɛ́, tɛ̀ɛ́n"
 description: "Forme écrite kɛɛ : kɛ̀ɛ́, tɛ̀ɛ́n (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

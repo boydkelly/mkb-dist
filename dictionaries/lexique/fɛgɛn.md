@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛgɛn — fyɛ́n, fíyɛn, fíɲɛ, fɛ́gɛn, fɛ́ngɛ"
 description: "Forme écrite fɛgɛn : fyɛ́n, fíyɛn, fíɲɛ, fɛ́gɛn, fɛ́ngɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

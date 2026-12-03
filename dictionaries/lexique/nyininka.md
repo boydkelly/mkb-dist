@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nyininka — nyininga, nyìninga, nyìninka"
 description: "Forme écrite nyininka : nyininga, nyìninga, nyìninka (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

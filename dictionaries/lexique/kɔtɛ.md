@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔtɛ — kwɔ̀tɛ, kɔ̀tɛ, kɔ́tɛ"
 description: "Forme écrite kɔtɛ : kwɔ̀tɛ, kɔ̀tɛ, kɔ́tɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

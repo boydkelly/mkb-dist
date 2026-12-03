@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sa — sa, syɛn, syɛ̀n, sà, sá"
 description: "Forme écrite sa : sa, syɛn, syɛ̀n, sà, sá (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

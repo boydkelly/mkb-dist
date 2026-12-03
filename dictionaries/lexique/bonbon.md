@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bonbon — bonbon, bonbon kun, bòmon, bòn, bònbon, bòon"
 description: "Forme écrite bonbon : bonbon, bonbon kun, bòmon, bòn, bònbon, bòon (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔɲɔgɔn — màa ɲɔgɔn, mɔgɔɲɔgɔn, mɔ̀gɔɲɔgɔn"
 description: "Forme écrite mɔgɔɲɔgɔn : màa ɲɔgɔn, mɔgɔɲɔgɔn, mɔ̀gɔɲɔgɔn (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

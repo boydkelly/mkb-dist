@@ -2,6 +2,9 @@
 type: Lexeme
 title: "merun — méru, mérun"
 description: "Forme écrite merun : méru, mérun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

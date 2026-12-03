@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɛ́gɛkoji"
 description: "Entrée du lexique (bamadaba) : tɛ́gɛkoji, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

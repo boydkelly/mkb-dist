@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkɔlɔbɛ — kwɛ̀lɛbɛ, kɔ̀lɔbɛ, kɛ̀lɛbɛ, nkwɔ̀lɔbɛ, nkɔ̀lɔbɛ"
 description: "Forme écrite nkɔlɔbɛ : kwɛ̀lɛbɛ, kɔ̀lɔbɛ, kɛ̀lɛbɛ, nkwɔ̀lɔbɛ, nkɔ̀lɔbɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

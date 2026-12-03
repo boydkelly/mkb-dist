@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dila — bíla, dila, dilan, dilá, dilán, diá, dián, dla, dlan, dlá, dlán, díla, dílan"
 description: "Forme écrite dila : bíla, dila, dilan, dilá, dilán, diá, dián, dla, dlan, dlá, dlán, díla, dílan (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

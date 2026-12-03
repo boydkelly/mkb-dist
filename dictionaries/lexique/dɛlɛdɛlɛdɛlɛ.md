@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɛlɛdɛlɛdɛlɛ — dlɛ́dlɛdlɛ, dɛ́lɛdɛlɛdɛlɛ"
 description: "Forme écrite dɛlɛdɛlɛdɛlɛ : dlɛ́dlɛdlɛ, dɛ́lɛdɛlɛdɛlɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

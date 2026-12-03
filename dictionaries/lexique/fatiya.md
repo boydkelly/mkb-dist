@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fátiya"
 description: "Entrée du lexique (bamadaba) : fátiya, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

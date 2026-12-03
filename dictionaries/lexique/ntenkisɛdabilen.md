@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntenkisɛdabilen — ntèn kìsɛ dá blén, ntènkìsɛdábílen"
 description: "Forme écrite ntenkisɛdabilen : ntèn kìsɛ dá blén, ntènkìsɛdábílen (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

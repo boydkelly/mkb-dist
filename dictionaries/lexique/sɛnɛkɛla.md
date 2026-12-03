@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla"
 description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

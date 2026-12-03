@@ -2,6 +2,9 @@
 type: Lexeme
 title: "majigi — majigi, màjigi"
 description: "Forme écrite majigi : majigi, màjigi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

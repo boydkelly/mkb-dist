@@ -2,6 +2,9 @@
 type: Lexeme
 title: "musogana — mùso gwana, mùsogana"
 description: "Forme écrite musogana : mùso gwana, mùsogana (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

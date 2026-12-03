@@ -2,6 +2,9 @@
 type: Lexeme
 title: "niman — nima, niman, níma(n), níman"
 description: "Forme écrite niman : nima, niman, níma(n), níman (personal, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

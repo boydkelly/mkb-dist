@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bololafiɲɛya — bólo la fiyɛn ya, bólo la fɛgɛn ya, bólolafiɲɛya"
 description: "Forme écrite bololafiɲɛya : bólo la fiyɛn ya, bólo la fɛgɛn ya, bólolafiɲɛya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

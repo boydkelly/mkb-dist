@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kiri — kili, kiri, kíiri, kíli, kíri, kíti"
 description: "Forme écrite kiri : kili, kiri, kíiri, kíli, kíri, kíti (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

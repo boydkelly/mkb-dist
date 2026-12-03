@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔgɔ — dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ"
 description: "Forme écrite dɔgɔ : dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔrɔngɛyin — kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin"
 description: "Forme écrite kɔrɔngɛyin : kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

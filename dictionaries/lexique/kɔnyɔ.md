@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnyɔ — kɔnyɔ, kɔnyɔko, kɔ́nyɔ, kɔ́nyɔko"
 description: "Forme écrite kɔnyɔ : kɔnyɔ, kɔnyɔko, kɔ́nyɔ, kɔ́nyɔko (youssouf, coulibaly, sante ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

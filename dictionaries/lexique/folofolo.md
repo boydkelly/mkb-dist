@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fòlofolo"
 description: "Entrée du lexique (bamadaba) : fòlofolo, 2 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

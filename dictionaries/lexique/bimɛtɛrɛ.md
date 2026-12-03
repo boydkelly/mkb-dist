@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bimɛtɛrɛ — bí mɛtrɛ, bímɛtɛrɛ"
 description: "Forme écrite bimɛtɛrɛ : bí mɛtrɛ, bímɛtɛrɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tímiman"
 description: "Entrée du lexique (bamadaba) : tímiman, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -5,6 +5,9 @@ x-lang: dyu
 x-translation_peer: "../fr/syllabaire.md"
 title: "Syllabaire — Karan (dioula)"
 description: "41 leçons de lecture en dioula (1–20, 22–42), alignées par segment avec la traduction française."
+generated:
+  by: process:scripts/okf-syllabaire.sh
+  at: "2026-12-02T21:00:38Z"
 tags: ["syllabaire", "karan", "lecture", "parallel-text"]
 ---
 

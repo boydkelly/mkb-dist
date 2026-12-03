@@ -2,6 +2,9 @@
 type: Lexeme
 title: "makama — màkaamà, màkaba, màkama, màkanma"
 description: "Forme écrite makama : màkaamà, màkaba, màkama, màkanma (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

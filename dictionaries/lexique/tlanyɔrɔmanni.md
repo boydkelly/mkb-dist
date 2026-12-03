@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tlanyɔrɔmanni — tlanyɔrɔman, tlanyɔrɔmanni, tlányɔrɔman(ni), tlányɔrɔmanni"
 description: "Forme écrite tlanyɔrɔmanni : tlanyɔrɔman, tlanyɔrɔmanni, tlányɔrɔman(ni), tlányɔrɔmanni (personal, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

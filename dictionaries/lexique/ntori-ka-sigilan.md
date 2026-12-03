@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ntori-ka-sigilan — ntòri-ká-sìgilan, ntòrisìgilan"
 description: "Forme écrite ntori-ka-sigilan : ntòri-ká-sìgilan, ntòrisìgilan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

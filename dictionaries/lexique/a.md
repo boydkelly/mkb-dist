@@ -2,6 +2,9 @@
 type: Lexeme
 title: "a — a, aw, à, á, á'"
 description: "Forme écrite a : a, aw, à, á, á' (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

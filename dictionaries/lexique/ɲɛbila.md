@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛbila — ɲɛ́ bla, ɲɛ́ blà, ɲɛ́bila, ɲɛ́bìla"
 description: "Forme écrite ɲɛbila : ɲɛ́ bla, ɲɛ́ blà, ɲɛ́bila, ɲɛ́bìla (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bari — bari, bàri, bári, bɛ̀ri"
 description: "Forme écrite bari : bari, bàri, bári, bɛ̀ri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

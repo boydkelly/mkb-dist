@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛdonnamɔgɔ — ɲɛ́ don na maa, ɲɛ́donnamɔgɔ"
 description: "Forme écrite ɲɛdonnamɔgɔ : ɲɛ́ don na maa, ɲɛ́donnamɔgɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

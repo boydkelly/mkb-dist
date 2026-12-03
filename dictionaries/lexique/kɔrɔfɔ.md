@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔrɔfɔ — kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́"
 description: "Forme écrite kɔrɔfɔ : kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

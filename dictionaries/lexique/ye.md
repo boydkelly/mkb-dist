@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ye — y', ye, yé"
 description: "Forme écrite ye : y', ye, yé (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 15 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

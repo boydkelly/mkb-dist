@@ -2,6 +2,9 @@
 type: Lexeme
 title: "musɔrɔ — musɔrɔ, mùsɔrɔ, músɔrɔ"
 description: "Forme écrite musɔrɔ : musɔrɔ, mùsɔrɔ, músɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

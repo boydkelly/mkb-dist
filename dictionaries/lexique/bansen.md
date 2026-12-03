@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bànsen"
 description: "Entrée du lexique (bamadaba) : bànsen, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sara — sara, sàra, sára"
 description: "Forme écrite sara : sara, sàra, sára (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 18 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

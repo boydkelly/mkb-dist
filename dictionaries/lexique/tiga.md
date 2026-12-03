@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tiga — tiga, tìga, tìgɛ"
 description: "Forme écrite tiga : tiga, tìga, tìgɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

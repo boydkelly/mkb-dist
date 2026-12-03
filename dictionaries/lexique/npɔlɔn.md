@@ -2,6 +2,9 @@
 type: Lexeme
 title: "npɔlɔn — bɔ̀lɔn, nbɔ̀lɔn, npɔ̀lɔn"
 description: "Forme écrite npɔlɔn : bɔ̀lɔn, nbɔ̀lɔn, npɔ̀lɔn (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

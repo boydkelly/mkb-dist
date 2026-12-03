@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bena — bena, béna, bɛna, bɛ́na"
 description: "Forme écrite bena : bena, béna, bɛna, bɛ́na (personal, youssouf ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

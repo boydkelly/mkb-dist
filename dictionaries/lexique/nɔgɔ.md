@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔ — nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ"
 description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

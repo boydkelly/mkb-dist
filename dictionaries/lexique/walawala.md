@@ -2,6 +2,9 @@
 type: Lexeme
 title: "walawala — walawala, wálawala"
 description: "Forme écrite walawala : walawala, wálawala (personal, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

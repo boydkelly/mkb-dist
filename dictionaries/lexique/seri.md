@@ -2,6 +2,9 @@
 type: Lexeme
 title: "seri — seri, sèri, séri, sɛ̀ri, sɛ́ri"
 description: "Forme écrite seri : seri, sèri, séri, sɛ̀ri, sɛ́ri (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

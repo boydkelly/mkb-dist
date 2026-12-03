@@ -2,6 +2,9 @@
 type: Lexeme
 title: "leminanpo — leminanpo, leminenpo, liminanbo, lèminanpo"
 description: "Forme écrite leminanpo : leminanpo, leminenpo, liminanbo, lèminanpo (sante, bamadaba ; 2 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

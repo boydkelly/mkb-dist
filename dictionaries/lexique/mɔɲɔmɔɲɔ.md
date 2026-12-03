@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔɲɔmɔɲɔ — mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ"
 description: "Forme écrite mɔɲɔmɔɲɔ : mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ (personal, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

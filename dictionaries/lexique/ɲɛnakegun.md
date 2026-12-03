@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛnakegun — ɲɛ́ na kekun, ɲɛ́nakegun"
 description: "Forme écrite ɲɛnakegun : ɲɛ́ na kekun, ɲɛ́nakegun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

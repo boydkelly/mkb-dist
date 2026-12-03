@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɛmɛ — dɛmɛ, dɛ̀mɛ"
 description: "Forme écrite dɛmɛ : dɛmɛ, dɛ̀mɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

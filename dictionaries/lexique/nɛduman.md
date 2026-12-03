@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛduman — nɛ̀duman, nɛ̀n duman"
 description: "Forme écrite nɛduman : nɛ̀duman, nɛ̀n duman (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

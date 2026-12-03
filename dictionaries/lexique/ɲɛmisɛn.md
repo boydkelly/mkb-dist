@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛ́misɛn"
 description: "Entrée du lexique (bamadaba) : ɲɛ́misɛn, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

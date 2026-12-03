@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔsa — kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà"
 description: "Forme écrite kɔsa : kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà (sante, bamadaba ; 7 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

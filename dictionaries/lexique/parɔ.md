@@ -2,6 +2,9 @@
 type: Lexeme
 title: "párɔ"
 description: "Entrée du lexique (bamadaba) : párɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

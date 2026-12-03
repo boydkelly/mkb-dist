@@ -2,6 +2,9 @@
 type: Lexeme
 title: "latɛmɛ — látɛ̀mɛ, látɛ̀mɛn"
 description: "Forme écrite latɛmɛ : látɛ̀mɛ, látɛ̀mɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

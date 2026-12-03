@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fitirimagɛn — fìtiri ma gwɛn, fìtirimagɛn"
 description: "Forme écrite fitirimagɛn : fìtiri ma gwɛn, fìtirimagɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

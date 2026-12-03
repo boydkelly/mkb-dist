@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔgɔya — nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya"
 description: "Forme écrite nɔgɔya : nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

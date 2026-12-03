@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnkɔn — kɔ̀nkɔn, kɔ́n-kɔ́n-kɔ́n, kɔ́nkɔn, kɔ́nkɔ́n"
 description: "Forme écrite kɔnkɔn : kɔ̀nkɔn, kɔ́n-kɔ́n-kɔ́n, kɔ́nkɔn, kɔ́nkɔ́n (bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

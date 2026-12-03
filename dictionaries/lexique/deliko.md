@@ -2,6 +2,9 @@
 type: Lexeme
 title: "deliko — deliko, delimako, dèli ma ko, dèliko"
 description: "Forme écrite deliko : deliko, delimako, dèli ma ko, dèliko (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

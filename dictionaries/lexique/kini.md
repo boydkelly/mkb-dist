@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kini — kini, kinin, kíni, kínin"
 description: "Forme écrite kini : kini, kinin, kíni, kínin (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

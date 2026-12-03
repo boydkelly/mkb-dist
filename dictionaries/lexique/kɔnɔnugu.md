@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔnugu — kɔ́nɔnogo, kɔ́nɔnugu"
 description: "Forme écrite kɔnɔnugu : kɔ́nɔnogo, kɔ́nɔnugu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

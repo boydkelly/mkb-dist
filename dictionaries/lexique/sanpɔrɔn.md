@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sanpɔrɔn — nsánpɔ̀rɔn, sánpɔ̀rɔn"
 description: "Forme écrite sanpɔrɔn : nsánpɔ̀rɔn, sánpɔ̀rɔn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

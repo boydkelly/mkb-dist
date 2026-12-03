@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɛnɛ — mána, mɛnɛ, mɛnɛn, mɛ̀nɛ, mɛ́nɛ, mɛ́nɛn"
 description: "Forme écrite mɛnɛ : mána, mɛnɛ, mɛnɛn, mɛ̀nɛ, mɛ́nɛ, mɛ́nɛn (youssouf, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

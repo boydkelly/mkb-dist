@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nugu — nugu, nògo, nùgu, núgu"
 description: "Forme écrite nugu : nugu, nògo, nùgu, núgu (personal, sante, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

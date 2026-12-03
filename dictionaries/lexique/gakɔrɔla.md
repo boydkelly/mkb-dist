@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gakɔrɔla — gwá kɔrɔ la, gákɔrɔla"
 description: "Forme écrite gakɔrɔla : gwá kɔrɔ la, gákɔrɔla (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

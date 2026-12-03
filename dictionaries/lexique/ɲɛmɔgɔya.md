@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛmɔgɔya — ɲɛ́ maa ya, ɲɛ́mɔgɔya"
 description: "Forme écrite ɲɛmɔgɔya : ɲɛ́ maa ya, ɲɛ́mɔgɔya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

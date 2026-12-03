@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲafɔ — nyafɔ, ɲáfɔ"
 description: "Forme écrite ɲafɔ : nyafɔ, ɲáfɔ (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

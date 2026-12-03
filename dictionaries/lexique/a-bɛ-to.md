@@ -2,6 +2,9 @@
 type: Lexeme
 title: "a bɛ to…"
 description: "Entrée du lexique (personal) : a bɛ to…, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

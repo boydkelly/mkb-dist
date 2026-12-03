@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɔgɔtɔgɔnin — cuwacuwani, njownjowani, twatwanin, twàtwanin, tɔgɔtɔgɔnin, tɔkɔtɔkɔni, tɔ̀gɔtɔgɔnin"
 description: "Forme écrite tɔgɔtɔgɔnin : cuwacuwani, njownjowani, twatwanin, twàtwanin, tɔgɔtɔgɔnin, tɔkɔtɔkɔni, tɔ̀gɔtɔgɔnin (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

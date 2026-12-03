@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛ́bɔ"
 description: "Entrée du lexique (bamadaba) : ɲɛ́bɔ, 3 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

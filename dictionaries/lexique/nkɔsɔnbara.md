@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nkɔsɔnbara — ngɔ́sɔnbara, nkósonbara, nkúsunbara, nkɔ́sɔkɔ, nkɔ́sɔnbara"
 description: "Forme écrite nkɔsɔnbara : ngɔ́sɔnbara, nkósonbara, nkúsunbara, nkɔ́sɔkɔ, nkɔ́sɔnbara (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

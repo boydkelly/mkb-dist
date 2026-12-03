@@ -2,6 +2,9 @@
 type: Lexeme
 title: "waanɛ — waanɛ, wáanɛ, wánɛ"
 description: "Forme écrite waanɛ : waanɛ, wáanɛ, wánɛ (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -7,6 +7,9 @@ x-date: "2020-05-06"
 x-keywords: []
 tags: []
 description: "Cours de dioula séance 10"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

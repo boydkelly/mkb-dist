@@ -2,6 +2,9 @@
 type: Lexeme
 title: "diyanye — díyanye, já n ye"
 description: "Forme écrite diyanye : díyanye, já n ye (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

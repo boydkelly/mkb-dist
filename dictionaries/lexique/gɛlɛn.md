@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛlɛn — gwɛ̀lɛ, gwɛ̀lɛn, gwɛ̀nɛn, gɛ̀lɛ, gɛ̀lɛn, gɛ̀nɛn"
 description: "Forme écrite gɛlɛn : gwɛ̀lɛ, gwɛ̀lɛn, gwɛ̀nɛn, gɛ̀lɛ, gɛ̀lɛn, gɛ̀nɛn (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

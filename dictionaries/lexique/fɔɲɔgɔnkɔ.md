@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɔ́ɲɔgɔnkɔ"
 description: "Entrée du lexique (bamadaba) : fɔ́ɲɔgɔnkɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

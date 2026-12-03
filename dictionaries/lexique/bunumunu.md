@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bunumunu — bunumunu, burunburun, bùnumunu, búnumunu, búnunbunun"
 description: "Forme écrite bunumunu : bunumunu, burunburun, bùnumunu, búnumunu, búnunbunun (sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

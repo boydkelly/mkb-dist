@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bòtontonkolo"
 description: "Entrée du lexique (bamadaba) : bòtontonkolo, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "musalaka — músalaha, músalaka"
 description: "Forme écrite musalaka : músalaha, músalaka (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

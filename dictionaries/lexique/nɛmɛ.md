@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɛmɛ — náma, nɛ́mɛ"
 description: "Forme écrite nɛmɛ : náma, nɛ́mɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

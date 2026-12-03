@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔrɔmuso — kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso"
 description: "Forme écrite kɔrɔmuso : kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

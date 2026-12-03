@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sulama — silama, silamɛ, sulama, sìlama, sìlamɛ, sùlama"
 description: "Forme écrite sulama : silama, silamɛ, sulama, sìlama, sìlamɛ, sùlama (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

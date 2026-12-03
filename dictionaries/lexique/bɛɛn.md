@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛɛn — bélen, béren, bɛ́lɛn, bɛ́n, bɛ́rɛn, bɛ́ɛn"
 description: "Forme écrite bɛɛn : bélen, béren, bɛ́lɛn, bɛ́n, bɛ́rɛn, bɛ́ɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

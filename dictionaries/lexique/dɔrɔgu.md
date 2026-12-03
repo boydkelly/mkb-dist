@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dɔrɔgu — drɔ́gu, dɔrɔgu, dɔ́rɔgu"
 description: "Forme écrite dɔrɔgu : drɔ́gu, dɔrɔgu, dɔ́rɔgu (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

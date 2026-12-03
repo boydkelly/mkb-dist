@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kalanson — káanso, kálanso, kálanson, kólonso, kólonson, kúlensen, nkáanson"
 description: "Forme écrite kalanson : káanso, kálanso, kálanson, kólonso, kólonson, kúlensen, nkáanson (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

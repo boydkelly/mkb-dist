@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛsiranya — ɲɛ́ siran yɛ, ɲɛ́siranya"
 description: "Forme écrite ɲɛsiranya : ɲɛ́ siran yɛ, ɲɛ́siranya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

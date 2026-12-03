@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tere — tere, tile, tle, tère"
 description: "Forme écrite tere : tere, tile, tle, tère (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

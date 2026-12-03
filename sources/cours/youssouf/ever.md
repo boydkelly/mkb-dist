@@ -7,6 +7,9 @@ x-date: ""
 x-keywords: []
 tags: []
 description: "Situmu"
+generated:
+  by: process:scripts/cours_convert.mjs
+  at: "2026-11-30T12:34:08Z"
 x-lang: "fr"
 x-category: "cours"
 ---

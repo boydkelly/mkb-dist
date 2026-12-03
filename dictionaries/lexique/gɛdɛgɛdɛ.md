@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gɛdɛgɛdɛ — gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ"
 description: "Forme écrite gɛdɛgɛdɛ : gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

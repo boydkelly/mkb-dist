@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nyagami — nyagami, nyagamin, nyágami"
 description: "Forme écrite nyagami : nyagami, nyagamin, nyágami (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

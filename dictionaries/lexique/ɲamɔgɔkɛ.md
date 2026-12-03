@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲamɔgɔkɛ — ɲamɔgɔkɛ, ɲàmaakɛ, ɲàmɔgɔkɛ"
 description: "Forme écrite ɲamɔgɔkɛ : ɲamɔgɔkɛ, ɲàmaakɛ, ɲàmɔgɔkɛ (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

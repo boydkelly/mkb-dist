@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kaliya — kaliya, káliya, kɛ́liya"
 description: "Forme écrite kaliya : kaliya, káliya, kɛ́liya (youssouf, sante, bamadaba ; 3 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

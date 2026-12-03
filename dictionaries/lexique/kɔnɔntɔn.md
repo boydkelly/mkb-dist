@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔnɔntɔn — kɔ̀nɔntɔ, kɔ̀nɔntɔn"
 description: "Forme écrite kɔnɔntɔn : kɔ̀nɔntɔ, kɔ̀nɔntɔn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

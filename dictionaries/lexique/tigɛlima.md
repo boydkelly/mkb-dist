@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tigɛlima — tìgɛlima, tìgɛ̀li, tìgɛ̀lu, tìgɛ̀lùma"
 description: "Forme écrite tigɛlima : tìgɛlima, tìgɛ̀li, tìgɛ̀lu, tìgɛ̀lùma (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

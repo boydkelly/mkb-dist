@@ -2,6 +2,9 @@
 type: Lexeme
 title: "segin — segi, sègi, sègin, séegin, ségin, sɛ̀gin"
 description: "Forme écrite segin : segi, sègi, sègin, séegin, ségin, sɛ̀gin (personal, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

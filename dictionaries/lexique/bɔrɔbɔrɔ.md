@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔrɔbɔrɔ — bɔrɔbɔrɔ, bɔ̀rɔbɔ̀rɔ"
 description: "Forme écrite bɔrɔbɔrɔ : bɔrɔbɔrɔ, bɔ̀rɔbɔ̀rɔ (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

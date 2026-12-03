@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lajunjun — lá jùnyu, lá jùɲu, lájùnjun, rɔ́ jùnjun, rɔ́ jùnyu, rɔ́ jùɲu"
 description: "Forme écrite lajunjun : lá jùnyu, lá jùɲu, lájùnjun, rɔ́ jùnjun, rɔ́ jùnyu, rɔ́ jùɲu (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

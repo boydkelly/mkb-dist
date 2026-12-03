@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kabakuru — kabakuru, kabakurun, kába kurun, kábakuru, kábakurun"
 description: "Forme écrite kabakuru : kabakuru, kabakurun, kába kurun, kábakuru, kábakurun (youssouf, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

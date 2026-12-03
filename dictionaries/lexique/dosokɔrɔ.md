@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dósokɔrɔ"
 description: "Entrée du lexique (bamadaba) : dósokɔrɔ, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nyɛgɛn — nyɛgɛn, nyɛ́gɛn"
 description: "Forme écrite nyɛgɛn : nyɛgɛn, nyɛ́gɛn (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

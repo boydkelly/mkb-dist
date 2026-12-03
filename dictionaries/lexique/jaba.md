@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jaba — jaba, jàba"
 description: "Forme écrite jaba : jaba, jàba (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

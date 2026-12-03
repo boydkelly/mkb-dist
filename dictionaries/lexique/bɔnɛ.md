@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔnɛ — bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ"
 description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (personal, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

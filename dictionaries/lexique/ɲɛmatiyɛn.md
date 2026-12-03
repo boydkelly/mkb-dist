@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛmatiyɛn — ɲɛ́ ma tiɲɛ, ɲɛ́matiyɛn"
 description: "Forme écrite ɲɛmatiyɛn : ɲɛ́ ma tiɲɛ, ɲɛ́matiyɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dunanjiginso — dnán jigin so, dúnanjiginso"
 description: "Forme écrite dunanjiginso : dnán jigin so, dúnanjiginso (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

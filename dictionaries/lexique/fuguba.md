@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fuguba — fúguba, fúgubɛ, wúguba"
 description: "Forme écrite fuguba : fúguba, fúgubɛ, wúguba (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

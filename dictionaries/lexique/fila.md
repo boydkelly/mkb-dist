@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fila — fila, filà, fla, flà, flàn, fìla, fìlan"
 description: "Forme écrite fila : fila, filà, fla, flà, flàn, fìla, fìlan (personal, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

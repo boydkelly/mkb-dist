@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔminɛ — nɔ̀ mìna, nɔ̀mìnɛ"
 description: "Forme écrite nɔminɛ : nɔ̀ mìna, nɔ̀mìnɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

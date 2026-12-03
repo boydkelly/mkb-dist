@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sununkun — sununkun, sùnkun, sùnunkun"
 description: "Forme écrite sununkun : sununkun, sùnkun, sùnunkun (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "waajibi — wáajibi, wájibi"
 description: "Forme écrite waajibi : wáajibi, wájibi (bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

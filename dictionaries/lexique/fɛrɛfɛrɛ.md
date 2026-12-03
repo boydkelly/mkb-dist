@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛrɛfɛrɛ — fɛ́rɛfɛrɛ, pɛ́rɛpɛrɛ, pɛ́tɛpɛtɛ, wɛ́rɛwɛrɛ"
 description: "Forme écrite fɛrɛfɛrɛ : fɛ́rɛfɛrɛ, pɛ́rɛpɛrɛ, pɛ́tɛpɛtɛ, wɛ́rɛwɛrɛ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɛ — b', bé, bí, bɛ́"
 description: "Forme écrite bɛ : b', bé, bí, bɛ́ (bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛfan — shyɛ̀ fan, shɛ̀ fan, syɛ̀fan, sɛ̀ fan"
 description: "Forme écrite syɛfan : shyɛ̀ fan, shɛ̀ fan, syɛ̀fan, sɛ̀ fan (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

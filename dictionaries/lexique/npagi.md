@@ -2,6 +2,9 @@
 type: Lexeme
 title: "npagi — npàgi, npàgon, pàgi, pàgon"
 description: "Forme écrite npagi : npàgi, npàgon, pàgi, pàgon (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

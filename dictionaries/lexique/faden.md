@@ -2,6 +2,9 @@
 type: Lexeme
 title: "faden — faden, fadencɛ, fàden"
 description: "Forme écrite faden : faden, fadencɛ, fàden (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

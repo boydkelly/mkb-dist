@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sugunɛkɛbana — sugunɛkɛbana, súgunɛkɛbana, ɲɔgɔnɔkɛbana"
 description: "Forme écrite sugunɛkɛbana : sugunɛkɛbana, súgunɛkɛbana, ɲɔgɔnɔkɛbana (sante, bamadaba ; 2 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

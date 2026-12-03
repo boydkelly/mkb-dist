@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jakuma — jakuma, jàkuma"
 description: "Forme écrite jakuma : jakuma, jàkuma (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

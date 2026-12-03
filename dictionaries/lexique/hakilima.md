@@ -2,6 +2,9 @@
 type: Lexeme
 title: "hákilima"
 description: "Entrée du lexique (bamadaba) : hákilima, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

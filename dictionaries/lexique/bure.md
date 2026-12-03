@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bure — bùre, bùri, bùru"
 description: "Forme écrite bure : bùre, bùri, bùru (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

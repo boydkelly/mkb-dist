@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔda — sɔ́da, sɔ́dɛ"
 description: "Forme écrite sɔda : sɔ́da, sɔ́dɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

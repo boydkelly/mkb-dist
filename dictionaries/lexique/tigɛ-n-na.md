@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tigɛ-n-na — tìgɛ-ń-ná, tìgɛ-ń-nɔ́"
 description: "Forme écrite tigɛ-n-na : tìgɛ-ń-ná, tìgɛ-ń-nɔ́ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

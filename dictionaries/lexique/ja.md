@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ja — ja, jà"
 description: "Forme écrite ja : ja, jà (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

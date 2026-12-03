@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ń-bɛ́-ń-díya"
 description: "Entrée du lexique (bamadaba) : ń-bɛ́-ń-díya, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

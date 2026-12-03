@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sugunɛbilen — sugunɛbilen, súgunɛ blen, súgunɛbilen"
 description: "Forme écrite sugunɛbilen : sugunɛbilen, súgunɛ blen, súgunɛbilen (sante, bamadaba ; 2 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

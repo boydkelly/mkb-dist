@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fàrilasi"
 description: "Entrée du lexique (bamadaba) : fàrilasi, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

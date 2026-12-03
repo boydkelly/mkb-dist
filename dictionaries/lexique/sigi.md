@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sigi — sigi, sìgi, sígi"
 description: "Forme écrite sigi : sigi, sìgi, sígi (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tilelafana — tlè la fana, tlè rɔ fana, tìle rɔ fana, tìlelafana"
 description: "Forme écrite tilelafana : tlè la fana, tlè rɔ fana, tìle rɔ fana, tìlelafana (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

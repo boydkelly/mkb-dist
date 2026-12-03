@@ -2,6 +2,9 @@
 type: Lexeme
 title: "silatunu — sílatunu, sílatunun, sítunu, sítunun"
 description: "Forme écrite silatunu : sílatunu, sílatunun, sítunu, sítunun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

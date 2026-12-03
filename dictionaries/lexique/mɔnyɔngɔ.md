@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔnyɔngɔ — mɔnyɔngɔ, mɔ̀nyɔngɔ"
 description: "Forme écrite mɔnyɔngɔ : mɔnyɔngɔ, mɔ̀nyɔngɔ (youssouf, coulibaly ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

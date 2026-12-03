@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛnbɔ — shyɛ̀n bɔ, syɛ̀nbɔ"
 description: "Forme écrite syɛnbɔ : shyɛ̀n bɔ, syɛ̀nbɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

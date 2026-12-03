@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kúngosogo"
 description: "Entrée du lexique (bamadaba) : kúngosogo, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔgɔlangoya — màa nan go ya, mɔ̀gɔlangoya"
 description: "Forme écrite mɔgɔlangoya : màa nan go ya, mɔ̀gɔlangoya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

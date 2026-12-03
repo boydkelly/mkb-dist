@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fólon-kà-kɛ́tala"
 description: "Entrée du lexique (bamadaba) : fólon-kà-kɛ́tala, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

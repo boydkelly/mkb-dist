@@ -2,6 +2,9 @@
 type: Lexeme
 title: "wolo — gòlo, wolo, woro, wòlo, wólo"
 description: "Forme écrite wolo : gòlo, wolo, woro, wòlo, wólo (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ŋɔni — mɔ́ni, ŋani, ŋɔni, ŋɔ́ni"
 description: "Forme écrite ŋɔni : mɔ́ni, ŋani, ŋɔni, ŋɔ́ni (personal, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

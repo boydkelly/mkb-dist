@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛriwusida — sɛ̀riwusida, sɛ̀rɛwusida"
 description: "Forme écrite sɛriwusida : sɛ̀riwusida, sɛ̀rɛwusida (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

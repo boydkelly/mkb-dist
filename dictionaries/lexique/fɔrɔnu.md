@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɔrɔnu — fɔrɔnu, fɔ́rɔ nun, fɔ́rɔnu"
 description: "Forme écrite fɔrɔnu : fɔrɔnu, fɔ́rɔ nun, fɔ́rɔnu (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

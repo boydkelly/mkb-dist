@@ -2,6 +2,9 @@
 type: Lexeme
 title: "miirinata — míiri lata, míirinata"
 description: "Forme écrite miirinata : míiri lata, míirinata (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

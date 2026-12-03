@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɛnsɛn — sɛnsɛn, sɛ̀nsɛ, sɛ̀nsɛn, sɛ̀ɛnsɛɛn, sɛ́nsɛn"
 description: "Forme écrite sɛnsɛn : sɛnsɛn, sɛ̀nsɛ, sɛ̀nsɛn, sɛ̀ɛnsɛɛn, sɛ́nsɛn (sante, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

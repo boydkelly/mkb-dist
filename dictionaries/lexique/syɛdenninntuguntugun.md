@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛdenninntuguntugun — shyɛ̀denninntuguntugun, shɛ̀denninntuguntugun, syɛ̀denninntuguntugun, sɛ̀denninntuguntugun"
 description: "Forme écrite syɛdenninntuguntugun : shyɛ̀denninntuguntugun, shɛ̀denninntuguntugun, syɛ̀denninntuguntugun, sɛ̀denninntuguntugun (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

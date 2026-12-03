@@ -2,6 +2,9 @@
 type: Lexeme
 title: "danpɛri — dánpere, dánpɛri, dánpɛru"
 description: "Forme écrite danpɛri : dánpere, dánpɛri, dánpɛru (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "lafiya — lafiya, lafɔnyɔn, làfiya, làfya, láfiya, láfyɛn, láfɔnyɔ, láfɔnyɔn"
 description: "Forme écrite lafiya : lafiya, lafɔnyɔn, làfiya, làfya, láfiya, láfyɛn, láfɔnyɔ, láfɔnyɔn (youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

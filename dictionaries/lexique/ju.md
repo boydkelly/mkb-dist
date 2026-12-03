@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ju — ju, jù"
 description: "Forme écrite ju : ju, jù (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

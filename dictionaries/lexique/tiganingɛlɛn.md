@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tiganingɛlɛn — tìga nin gwɛlɛn, tìganingɛlɛn, tìgɛ nin gwɛlɛn, tìgɛ nin gɛlɛn"
 description: "Forme écrite tiganingɛlɛn : tìga nin gwɛlɛn, tìganingɛlɛn, tìgɛ nin gwɛlɛn, tìgɛ nin gɛlɛn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

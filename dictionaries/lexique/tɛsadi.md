@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tɛ́sadì"
 description: "Entrée du lexique (bamadaba) : tɛ́sadì, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

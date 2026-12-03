@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔ̀rɔ́gɔ̀si"
 description: "Entrée du lexique (bamadaba) : nɔ̀rɔ́gɔ̀si, 1 sens."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fan — fan, fàn, fán"
 description: "Forme écrite fan : fan, fàn, fán (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

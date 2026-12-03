@@ -2,6 +2,9 @@
 type: Lexeme
 title: "gan — gwàn, gwán, gàn, gán"
 description: "Forme écrite gan : gwàn, gwán, gàn, gán (bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ferin — fèrin, fèrun, fɛ̀rin"
 description: "Forme écrite ferin : fèrin, fèrun, fɛ̀rin (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

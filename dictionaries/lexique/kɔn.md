@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔn — kwɔ̀n, kɔn, kɔ̀n, kɔ́n"
 description: "Forme écrite kɔn : kwɔ̀n, kɔn, kɔ̀n, kɔ́n (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "waati — waati, wagati, waáti, wáati, wágati"
 description: "Forme écrite waati : waati, wagati, waáti, wáati, wágati (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

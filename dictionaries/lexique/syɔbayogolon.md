@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɔbayogolon — shyɔ̀ ba yogolon, syɔ̀bayogolon"
 description: "Forme écrite syɔbayogolon : shyɔ̀ ba yogolon, syɔ̀bayogolon (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

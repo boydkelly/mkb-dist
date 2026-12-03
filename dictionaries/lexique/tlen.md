@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tlen — tere, teren, tlen, tlèn, tlén, tère, téren"
 description: "Forme écrite tlen : tere, teren, tlen, tlèn, tlén, tère, téren (youssouf, coulibaly ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

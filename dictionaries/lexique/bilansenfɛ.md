@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bilansenfɛ — blà n sen fɛ, bìlansenfɛ"
 description: "Forme écrite bilansenfɛ : blà n sen fɛ, bìlansenfɛ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

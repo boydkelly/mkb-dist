@@ -2,6 +2,9 @@
 type: Lexeme
 title: "kɔgɔsɔkɔgɔsɔ — kɔ́gɔsɔkɔgɔsɔ, kɔ́ɔsikɔɔsi, kɔ́ɔsɔkɔɔsɔ"
 description: "Forme écrite kɔgɔsɔkɔgɔsɔ : kɔ́gɔsɔkɔgɔsɔ, kɔ́ɔsikɔɔsi, kɔ́ɔsɔkɔɔsɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tigafara — tìgafara, tìgɛ fara"
 description: "Forme écrite tigafara : tìgafara, tìgɛ fara (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

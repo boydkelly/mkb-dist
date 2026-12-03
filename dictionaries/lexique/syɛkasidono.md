@@ -2,6 +2,9 @@
 type: Lexeme
 title: "syɛkasidono — shɛ̀kasidono, syɛ̀kasidono, sɛ̀kasidono"
 description: "Forme écrite syɛkasidono : shɛ̀kasidono, syɛ̀kasidono, sɛ̀kasidono (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

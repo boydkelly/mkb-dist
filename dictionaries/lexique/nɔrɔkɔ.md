@@ -2,6 +2,9 @@
 type: Lexeme
 title: "nɔrɔkɔ — nɔrɔkɔ, nɔ́rɔkɔ, nɔ́rɔngo"
 description: "Forme écrite nɔrɔkɔ : nɔrɔkɔ, nɔ́rɔkɔ, nɔ́rɔngo (sante, bamadaba ; 2 entrées, 2 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

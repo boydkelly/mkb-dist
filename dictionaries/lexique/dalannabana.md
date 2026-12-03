@@ -2,6 +2,9 @@
 type: Lexeme
 title: "dalannabana — dlán na bana, dálannabana"
 description: "Forme écrite dalannabana : dlán na bana, dálannabana (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

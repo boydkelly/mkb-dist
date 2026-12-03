@@ -2,6 +2,9 @@
 type: Lexeme
 title: "mɔsi — mɔsi, mɔ̀si, mɔ́si"
 description: "Forme écrite mɔsi : mɔsi, mɔ̀si, mɔ́si (sante, bamadaba ; 3 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

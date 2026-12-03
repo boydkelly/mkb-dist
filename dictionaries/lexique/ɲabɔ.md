@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲabɔ — nyabɔ, ɲabɔ, ɲàbɔ"
 description: "Forme écrite ɲabɔ : nyabɔ, ɲabɔ, ɲàbɔ (personal ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - dyu

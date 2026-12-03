@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ba — ba, baa, bà, bá"
 description: "Forme écrite ba : ba, baa, bà, bá (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

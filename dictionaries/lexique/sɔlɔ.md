@@ -2,6 +2,9 @@
 type: Lexeme
 title: "sɔlɔ — nsɔ́lɔ, sɔ́lɔ, sɔ́lɔn"
 description: "Forme écrite sɔlɔ : nsɔ́lɔ, sɔ́lɔ, sɔ́lɔn (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

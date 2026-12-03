@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jo — jo, joo, jò, jó"
 description: "Forme écrite jo : jo, joo, jò, jó (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

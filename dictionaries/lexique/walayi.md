@@ -2,6 +2,9 @@
 type: Lexeme
 title: "walayi — walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi"
 description: "Forme écrite walayi : walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

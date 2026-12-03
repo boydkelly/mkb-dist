@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ko — k', ko, ku, kò, kó"
 description: "Forme écrite ko : k', ko, ku, kò, kó (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

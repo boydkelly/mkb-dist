@@ -2,6 +2,9 @@
 type: Lexeme
 title: "npɔtɔ — npɔ́tɔ, npɔ́tɔkɔlɔ"
 description: "Forme écrite npɔtɔ : npɔ́tɔ, npɔ́tɔkɔlɔ (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

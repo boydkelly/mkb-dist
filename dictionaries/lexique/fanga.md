@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fanga — fanga, fwàn, fàa, fàan, fàgan, fànga"
 description: "Forme écrite fanga : fanga, fwàn, fàa, fàan, fàgan, fànga (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

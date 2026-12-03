@@ -2,6 +2,9 @@
 type: Lexeme
 title: "jɛtura — jɛ̀ ntura, jɛ̀tura"
 description: "Forme écrite jɛtura : jɛ̀ ntura, jɛ̀tura (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

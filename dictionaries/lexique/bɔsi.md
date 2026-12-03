@@ -2,6 +2,9 @@
 type: Lexeme
 title: "bɔsi — bɔsi, bɔ̀si"
 description: "Forme écrite bɔsi : bɔsi, bɔ̀si (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

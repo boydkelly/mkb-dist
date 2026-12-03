@@ -2,6 +2,9 @@
 type: Lexeme
 title: "ɲɛgonci — ɲɛ́gonci, ɲɛ́n go nci"
 description: "Forme écrite ɲɛgonci : ɲɛ́gonci, ɲɛ́n go nci (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

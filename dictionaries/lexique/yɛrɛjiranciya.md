@@ -2,6 +2,9 @@
 type: Lexeme
 title: "yɛrɛjiranciya — yɛ̀rɛ yira nci ya, yɛ̀rɛjiranciya"
 description: "Forme écrite yɛrɛjiranciya : yɛ̀rɛ yira nci ya, yɛ̀rɛjiranciya (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

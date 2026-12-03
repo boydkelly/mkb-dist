@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fɛlɛku — fyéku, fyɛ́ku, fɛ́lɛku"
 description: "Forme écrite fɛlɛku : fyéku, fyɛ́ku, fɛ́lɛku (bamadaba ; 1 entrées, 1 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

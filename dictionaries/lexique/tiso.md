@@ -2,6 +2,9 @@
 type: Lexeme
 title: "tiso — tiso, tìso, tìson"
 description: "Forme écrite tiso : tiso, tìso, tìson (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm

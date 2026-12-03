@@ -2,6 +2,9 @@
 type: Lexeme
 title: "fana — fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ"
 description: "Forme écrite fana : fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
+generated:
+  by: process:cmd/lexique
+  at: "2026-12-03T09:52:18Z"
 tags:
   - lexique
   - bm
