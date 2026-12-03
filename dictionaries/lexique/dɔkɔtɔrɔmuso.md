@@ -4,7 +4,7 @@ title: "dɔkɔtɔrɔmuso — dɔkɔtɔrɔmuso, dɔ̀gɔtɔrɔ muso, dɔ̀kɔtɔr
 description: "Forme écrite dɔkɔtɔrɔmuso : dɔkɔtɔrɔmuso, dɔ̀gɔtɔrɔ muso, dɔ̀kɔtɔrɔmuso (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dɔ̀kɔtɔrɔmuso"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "sources/syllabaire/dyu/syllabaire.md", line: 275, dyu: "O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»", fr: "Arrivés là-bas, l'infirmière examina l'enfant et dit : «C'est du paludisme. »"}
+  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 275, dyu: "O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»", fr: "Arrivés là-bas, l'infirmière examina l'enfant et dit : «C'est du paludisme. »"}
 ---
 
 ## dɔkɔtɔrɔmuso

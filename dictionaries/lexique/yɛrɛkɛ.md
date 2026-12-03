@@ -4,7 +4,7 @@ title: "yɛ́rɛkɛ"
 description: "Entrée du lexique (bamadaba) : yɛ́rɛkɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "yereke"
 x-surfaces: ["yɛ́rɛkɛ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-adeeb80a", file: "sources/verses/verses-22.md", line: 1435, dyu: "Ne ka ladiliw ka yɛrɛkɛ i ko sanji.—Deter. 32:2.", fr: "Mon enseignement tombera comme la pluie (Deut. 32:2)."}
+  - {source: verses, anchor: "v-adeeb80a", file: "corpus/verses/verses-22.md", line: 1435, dyu: "Ne ka ladiliw ka yɛrɛkɛ i ko sanji.—Deter. 32:2.", fr: "Mon enseignement tombera comme la pluie (Deut. 32:2)."}
 ---
 
 ## yɛ́rɛkɛ

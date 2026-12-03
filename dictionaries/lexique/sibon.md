@@ -4,7 +4,7 @@ title: "sibon — sibon, sìbon"
 description: "Forme écrite sibon : sibon, sìbon (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sìbon"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-2", file: "sources/proverbs/proverbs.md", line: 161, dyu: "Bakɔrɔnin ka sibon sɔrɔ, a ko « lukɛnɛ !»", fr: "Le bouc a trouvé une chambre, il demande la cour."}
+  - {source: proverbs, anchor: "p305-2", file: "corpus/proverbs/proverbs.md", line: 161, dyu: "Bakɔrɔnin ka sibon sɔrɔ, a ko « lukɛnɛ !»", fr: "Le bouc a trouvé une chambre, il demande la cour."}
 ---
 
 ## sibon

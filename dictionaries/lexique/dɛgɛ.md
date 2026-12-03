@@ -4,7 +4,7 @@ title: "dɛgɛ — dɛgɛ, dɛ̀gɛ"
 description: "Forme écrite dɛgɛ : dɛgɛ, dɛ̀gɛ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "dɛ̀gɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-27", file: "sources/proverbs/proverbs.md", line: 441, dyu: "Denmisɛn tɛgɛkokoɲuman bɛ mɔgɔkɔrɔba dɛgɛ nɔɔni.", fr: "L'enfant dont la main est bien lavée peut préparer le « dégué » d'une vielle personne."}
-  - {source: proverbs, anchor: "p296-25", file: "sources/proverbs/proverbs.md", line: 2301, dyu: "N'i ka mɛn ko « n' bɛ n ta dɛgɛ bla a ye kumu, » i bɛ dɔ ta kɛnɛ le kan.", fr: "Si tu dis que tu vas laisser ton dégué se fermenter bien, c'est que tu es en train de boire le dégué frais d'un autre."}
-  - {source: proverbs, anchor: "p298-16", file: "sources/proverbs/proverbs.md", line: 2861, dyu: "Nɔnɔ tɛ dɛgɛ tiɲɛ.", fr: "Le lait ne gâte pas dégué."}
+  - {source: proverbs, anchor: "p304-27", file: "corpus/proverbs/proverbs.md", line: 441, dyu: "Denmisɛn tɛgɛkokoɲuman bɛ mɔgɔkɔrɔba dɛgɛ nɔɔni.", fr: "L'enfant dont la main est bien lavée peut préparer le « dégué » d'une vielle personne."}
+  - {source: proverbs, anchor: "p296-25", file: "corpus/proverbs/proverbs.md", line: 2301, dyu: "N'i ka mɛn ko « n' bɛ n ta dɛgɛ bla a ye kumu, » i bɛ dɔ ta kɛnɛ le kan.", fr: "Si tu dis que tu vas laisser ton dégué se fermenter bien, c'est que tu es en train de boire le dégué frais d'un autre."}
+  - {source: proverbs, anchor: "p298-16", file: "corpus/proverbs/proverbs.md", line: 2861, dyu: "Nɔnɔ tɛ dɛgɛ tiɲɛ.", fr: "Le lait ne gâte pas dégué."}
 ---
 
 ## dɛgɛ

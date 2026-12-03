@@ -4,7 +4,7 @@ title: "fóni"
 description: "Entrée du lexique (bamadaba) : fóni, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "foni"
 x-surfaces: ["fóni"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-4", file: "sources/proverbs/proverbs.md", line: 721, dyu: "Fɛn min bɛ to misɛnya ra, o dan ye foni ye.", fr: "Il n'y a que le fonio qui reste petit."}
+  - {source: proverbs, anchor: "p308-4", file: "corpus/proverbs/proverbs.md", line: 721, dyu: "Fɛn min bɛ to misɛnya ra, o dan ye foni ye.", fr: "Il n'y a que le fonio qui reste petit."}
 ---
 
 ## fóni

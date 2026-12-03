@@ -4,7 +4,7 @@ title: "sin — si, sin, sìn, sí(n), sín"
 description: "Forme écrite sin : si, sin, sìn, sí(n), sín (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,12 +19,12 @@ x-surfaces:
   - "sín"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-14", file: "sources/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
-  - {source: proverbs, anchor: "pothers-59", file: "sources/proverbs/proverbs.md", line: 1211, dyu: "Ka sin kɔɔ ra, o ka fisa kɔda ra munumunu ye.", fr: "Aller directement au marigot est mieux qu tourner autour."}
-  - {source: proverbs, anchor: "p302-29", file: "sources/proverbs/proverbs.md", line: 2501, dyu: "Ni ba tɛ mɔgɔ min fɛ, i b'i mamamuso sin min.", fr: "Celui qui n'as plus de mère, tête le sein de sa grand-mère."}
-  - {source: proverbs, anchor: "p309-14", file: "sources/proverbs/proverbs.md", line: 2951, dyu: "O bɛ den min bugɔ jɛgɛjalanɲimin kosɔn, ni o kasitɔ b'a da sin baji ma, o tɛ jɛgɛjalanɲimin dab…", fr: "L'enfant qu'on frappe parce qu'il mange du poisson séché, si ce dernier pleure en dirigeant sa bouche vers le fleuve, ce n'est signe qu'il veut arrêter de manger le poisson séché."}
-  - {source: proverbs, anchor: "p291-13", file: "sources/proverbs/proverbs.md", line: 3076, dyu: "Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.", fr: "L'oiseau n'a pas de mamelles, mais Dieu nourrit son petit."}
-  - {source: verses, anchor: "v-f2107df2", file: "sources/verses/verses-22.md", line: 1230, dyu: "I ɲaa sin yɔrɔ kelen i ɲafɛ.—Talenw 4:25.", fr: "Tes yeux doivent regarder droit devant (Prov. 4:25)."}
+  - {source: proverbs, anchor: "p306-14", file: "corpus/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
+  - {source: proverbs, anchor: "pothers-59", file: "corpus/proverbs/proverbs.md", line: 1211, dyu: "Ka sin kɔɔ ra, o ka fisa kɔda ra munumunu ye.", fr: "Aller directement au marigot est mieux qu tourner autour."}
+  - {source: proverbs, anchor: "p302-29", file: "corpus/proverbs/proverbs.md", line: 2501, dyu: "Ni ba tɛ mɔgɔ min fɛ, i b'i mamamuso sin min.", fr: "Celui qui n'as plus de mère, tête le sein de sa grand-mère."}
+  - {source: proverbs, anchor: "p309-14", file: "corpus/proverbs/proverbs.md", line: 2951, dyu: "O bɛ den min bugɔ jɛgɛjalanɲimin kosɔn, ni o kasitɔ b'a da sin baji ma, o tɛ jɛgɛjalanɲimin dab…", fr: "L'enfant qu'on frappe parce qu'il mange du poisson séché, si ce dernier pleure en dirigeant sa bouche vers le fleuve, ce n'est signe qu'il veut arrêter de manger le poisson séché."}
+  - {source: proverbs, anchor: "p291-13", file: "corpus/proverbs/proverbs.md", line: 3076, dyu: "Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.", fr: "L'oiseau n'a pas de mamelles, mais Dieu nourrit son petit."}
+  - {source: verses, anchor: "v-f2107df2", file: "corpus/verses/verses-22.md", line: 1230, dyu: "I ɲaa sin yɔrɔ kelen i ɲafɛ.—Talenw 4:25.", fr: "Tes yeux doivent regarder droit devant (Prov. 4:25)."}
 ---
 
 ## sín

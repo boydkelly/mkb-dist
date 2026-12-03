@@ -4,7 +4,7 @@ title: "subagaya — subagaya, sú baa ya, súbagaya"
 description: "Forme écrite subagaya : subagaya, sú baa ya, súbagaya (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "súbagaya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p298-31", file: "sources/proverbs/proverbs.md", line: 2936, dyu: "Ɲɔgɔn bamusodomu le bɛ subagaya diya.", fr: "Se manger les mères les uns des autres rend la sorcellerie intéressante."}
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/subagaya.md", line: 8, dyu: "Muso tun bɛ miirira ko ale kɔgɔra subagaya ra kosɛbɛ.", fr: "La femme pensait qu’elle était plus forte que son mari."}
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/subagaya.md", line: 9, dyu: "Cɛ fana tun bɛ miirira ko ale ɲɔgɔn tɛ subagaya ra.", fr: "L’homme aussi pensait qu’il était plus fort que sa femme."}
-  - {source: contes, anchor: "segment-06", file: "sources/contes/other/dyu/subagaya.md", line: 36, dyu: "3. Subagaya ka ɲi wa ?", fr: "3. La sorcellerie est-elle une bonne chose\u00a0?"}
+  - {source: proverbs, anchor: "p298-31", file: "corpus/proverbs/proverbs.md", line: 2936, dyu: "Ɲɔgɔn bamusodomu le bɛ subagaya diya.", fr: "Se manger les mères les uns des autres rend la sorcellerie intéressante."}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/subagaya.md", line: 8, dyu: "Muso tun bɛ miirira ko ale kɔgɔra subagaya ra kosɛbɛ.", fr: "La femme pensait qu’elle était plus forte que son mari."}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/subagaya.md", line: 9, dyu: "Cɛ fana tun bɛ miirira ko ale ɲɔgɔn tɛ subagaya ra.", fr: "L’homme aussi pensait qu’il était plus fort que sa femme."}
+  - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/subagaya.md", line: 36, dyu: "3. Subagaya ka ɲi wa ?", fr: "3. La sorcellerie est-elle une bonne chose\u00a0?"}
 ---
 
 ## subagaya

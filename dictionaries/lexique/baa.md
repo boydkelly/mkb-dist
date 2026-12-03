@@ -4,7 +4,7 @@ title: "baa — baa, bà, bàa"
 description: "Forme écrite baa : baa, bà, bàa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bàa"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-65", file: "sources/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
+  - {source: proverbs, anchor: "pothers-65", file: "corpus/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
 ---
 
 ## baa

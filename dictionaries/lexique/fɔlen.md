@@ -4,7 +4,7 @@ title: "fɔ́len"
 description: "Entrée du lexique (bamadaba) : fɔ́len, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "folen"
 x-surfaces: ["fɔ́len"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 12, dyu: "K’a d’a kan ko fɔlen tɛ se ka tiimɛ a ɲɛ ma ni bɛn ma kɛ josiraw ni hɔrɔnɲa faamucogo kan,", fr: "Considérant qu’une conception commune de ces droits et libertés est de la plus haute importance pour remplir pleinement cet engagement,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 12, dyu: "K’a d’a kan ko fɔlen tɛ se ka tiimɛ a ɲɛ ma ni bɛn ma kɛ josiraw ni hɔrɔnɲa faamucogo kan,", fr: "Considérant qu’une conception commune de ces droits et libertés est de la plus haute importance pour remplir pleinement cet engagement,"}
 ---
 
 ## fɔ́len

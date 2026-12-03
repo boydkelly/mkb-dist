@@ -4,7 +4,7 @@ title: "kɔnɔdimi — jimakɔnɔdimi, kaliyakɔnɔdimi, kɔnɔdimi, kɔtigɛ, k
 description: "Forme écrite kɔnɔdimi : jimakɔnɔdimi, kaliyakɔnɔdimi, kɔnɔdimi, kɔtigɛ, kɔ́nɔdimi (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "kɔ́nɔdimi"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-25", file: "sources/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
+  - {source: proverbs, anchor: "p297-25", file: "corpus/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
 ---
 
 ## kɔnɔdimi

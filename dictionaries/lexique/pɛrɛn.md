@@ -4,7 +4,7 @@ title: "pɛ́rɛn"
 description: "Entrée du lexique (bamadaba) : pɛ́rɛn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "peren"
 x-surfaces: ["pɛ́rɛn"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-4", file: "sources/proverbs/proverbs.md", line: 2761, dyu: "Ni san ka pɛrɛn bɛɛ b'a kun le mina.", fr: "Quand le tonnerre gronde, c'est sa propre tête que chacun protège."}
+  - {source: proverbs, anchor: "p302-4", file: "corpus/proverbs/proverbs.md", line: 2761, dyu: "Ni san ka pɛrɛn bɛɛ b'a kun le mina.", fr: "Quand le tonnerre gronde, c'est sa propre tête que chacun protège."}
 ---
 
 ## pɛ́rɛn

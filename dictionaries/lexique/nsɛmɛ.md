@@ -4,7 +4,7 @@ title: "nsɛmɛ — nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma"
 description: "Forme écrite nsɛmɛ : nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "sɛ́ɛma"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "sources/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
+  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## nsɛ́mɛ

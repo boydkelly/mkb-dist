@@ -4,7 +4,7 @@ title: "saraka — saraka, sáraka"
 description: "Forme écrite saraka : saraka, sáraka (personal, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "sáraka"
 x-dicts: [personal, youssouf, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p299-11", file: "sources/proverbs/proverbs.md", line: 3036, dyu: "Saraka bɛ bɔ lon min a tɛ mina o lon.", fr: "Le sacrifice n'est pas exaucé le même jour où on l'offre."}
-  - {source: verses, anchor: "v-842e0c7f", file: "sources/verses/verses-22.md", line: 685, dyu: "Lanaya kosɔn, a ma ban k’a deen kelenpe [Isiyaka] kɛ saraka ye.—Eburuw 11:17.", fr: "Par la foi, Abraham, lorsqu’il a été mis à l’épreuve, a pour ainsi dire offert Isaac en sacrifice (Héb. 11:17)."}
+  - {source: proverbs, anchor: "p299-11", file: "corpus/proverbs/proverbs.md", line: 3036, dyu: "Saraka bɛ bɔ lon min a tɛ mina o lon.", fr: "Le sacrifice n'est pas exaucé le même jour où on l'offre."}
+  - {source: verses, anchor: "v-842e0c7f", file: "corpus/verses/verses-22.md", line: 685, dyu: "Lanaya kosɔn, a ma ban k’a deen kelenpe [Isiyaka] kɛ saraka ye.—Eburuw 11:17.", fr: "Par la foi, Abraham, lorsqu’il a été mis à l’épreuve, a pour ainsi dire offert Isaac en sacrifice (Héb. 11:17)."}
 ---
 
 ## sáraka

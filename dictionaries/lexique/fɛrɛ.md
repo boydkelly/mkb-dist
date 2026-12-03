@@ -4,7 +4,7 @@ title: "fɛrɛ — fɛrɛ, fɛ̀rɛ, fɛ́rɛ"
 description: "Forme écrite fɛrɛ : fɛrɛ, fɛ̀rɛ, fɛ́rɛ (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "fɛ́rɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
 ---
 
 ## fɛ́rɛ

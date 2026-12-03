@@ -4,7 +4,7 @@ title: "kɔngɔ — kmɔ́, kɔngɔ, kɔ́ngɔ"
 description: "Forme écrite kɔngɔ : kmɔ́, kɔngɔ, kɔ́ngɔ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "kɔ́ngɔ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "sources/syllabaire/dyu/syllabaire.md", line: 246, dyu: "Lɔn dɔ, Fatimata wurira k'a yɛrɛ cɛsiri ko a bɛ taga kɔngɔ ra.", fr: "Un jour, Fatimata se ceignit les reins et décida d'aller dans la brousse."}
-  - {source: syllabaire, anchor: "segment-30", file: "sources/syllabaire/dyu/syllabaire.md", line: 247, dyu: "A sera kɔngɔ ra, a ka lɔgɔ caman tigɛ.", fr: "Dans la brousse, elle coupa beaucoup de bois mort."}
-  - {source: verses, anchor: "v-be8b104b", file: "sources/verses/verses-22.md", line: 355, dyu: "Kɔngɔ . . . tena u minɛ tugu.—Yir. 7:16.", fr: "Ils n’auront plus faim (Rév. 7:16)."}
+  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 246, dyu: "Lɔn dɔ, Fatimata wurira k'a yɛrɛ cɛsiri ko a bɛ taga kɔngɔ ra.", fr: "Un jour, Fatimata se ceignit les reins et décida d'aller dans la brousse."}
+  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 247, dyu: "A sera kɔngɔ ra, a ka lɔgɔ caman tigɛ.", fr: "Dans la brousse, elle coupa beaucoup de bois mort."}
+  - {source: verses, anchor: "v-be8b104b", file: "corpus/verses/verses-22.md", line: 355, dyu: "Kɔngɔ . . . tena u minɛ tugu.—Yir. 7:16.", fr: "Ils n’auront plus faim (Rév. 7:16)."}
 ---
 
 ## kɔ́ngɔ

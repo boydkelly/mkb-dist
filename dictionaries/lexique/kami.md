@@ -4,7 +4,7 @@ title: "kami — kami, kàmi, kèmu, kìmi"
 description: "Forme écrite kami : kami, kàmi, kèmu, kìmi (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kìmi"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-3", file: "sources/proverbs/proverbs.md", line: 1231, dyu: "Kami ta ɲɛgɛnw b'a kɔ kan, adamaden ta b'a kɔnɔ.", fr: "Les points de beauté de la pintade sont sur son dos, les points de beauté de l'homme intelligent sont dans son cœur."}
+  - {source: proverbs, anchor: "p292-3", file: "corpus/proverbs/proverbs.md", line: 1231, dyu: "Kami ta ɲɛgɛnw b'a kɔ kan, adamaden ta b'a kɔnɔ.", fr: "Les points de beauté de la pintade sont sur son dos, les points de beauté de l'homme intelligent sont dans son cœur."}
 ---
 
 ## kàmi

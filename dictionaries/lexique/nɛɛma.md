@@ -4,7 +4,7 @@ title: "nɛɛma — nɛ́ɛma, nɛ́ɛmɛ"
 description: "Forme écrite nɛɛma : nɛ́ɛma, nɛ́ɛmɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "nɛ́ɛmɛ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-11ed5c1f", file: "sources/verses/verses-22.md", line: 585, dyu: "[Ala] be nɛɛma kɛ mɔgɔmajigininw ye, ka fariya yɛrɛboɲalaw ma.—Zaki 4:6.", fr: "Dieu s’oppose aux orgueilleux, mais il donne la faveur imméritée aux humbles (Jacq. 4:6)."}
+  - {source: verses, anchor: "v-11ed5c1f", file: "corpus/verses/verses-22.md", line: 585, dyu: "[Ala] be nɛɛma kɛ mɔgɔmajigininw ye, ka fariya yɛrɛboɲalaw ma.—Zaki 4:6.", fr: "Dieu s’oppose aux orgueilleux, mais il donne la faveur imméritée aux humbles (Jacq. 4:6)."}
 ---
 
 ## nɛ́ɛma

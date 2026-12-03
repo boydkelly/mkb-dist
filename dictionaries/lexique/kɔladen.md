@@ -4,7 +4,7 @@ title: "kɔladen — kɔladen, kɔraden, kɔrɔden, kɔ́ ra den, kɔ́ rɔ den,
 description: "Forme écrite kɔladen : kɔladen, kɔraden, kɔrɔden, kɔ́ ra den, kɔ́ rɔ den, kɔ́laden (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

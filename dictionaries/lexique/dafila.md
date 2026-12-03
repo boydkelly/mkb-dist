@@ -4,7 +4,7 @@ title: "dafila — dá fla, dáfila"
 description: "Forme écrite dafila : dá fla, dáfila (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

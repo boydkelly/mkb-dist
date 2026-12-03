@@ -4,7 +4,7 @@ title: "bálimaya"
 description: "Entrée du lexique (bamadaba) : bálimaya, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "balimaya"
 x-surfaces: ["bálimaya"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-9", file: "sources/proverbs/proverbs.md", line: 361, dyu: "Da tɛ balimaya sira bɔ, sen le b'a bɔ.", fr: "Le chemin qui relie les frères n'est pas tracé avec la bouche, mais avec les pieds."}
+  - {source: proverbs, anchor: "p306-9", file: "corpus/proverbs/proverbs.md", line: 361, dyu: "Da tɛ balimaya sira bɔ, sen le b'a bɔ.", fr: "Le chemin qui relie les frères n'est pas tracé avec la bouche, mais avec les pieds."}
 ---
 
 ## bálimaya

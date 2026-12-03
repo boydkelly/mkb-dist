@@ -4,7 +4,7 @@ title: "foronto — foronto, fòronto"
 description: "Forme écrite foronto : foronto, fòronto (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fòronto"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-89", file: "sources/proverbs/proverbs.md", line: 476, dyu: "Dɛsɛ le bɛ woronin bila foronto domun na", fr: "Quand on n'a pas le choix, on fait avec les moyens du bord"}
+  - {source: proverbs, anchor: "pothers-89", file: "corpus/proverbs/proverbs.md", line: 476, dyu: "Dɛsɛ le bɛ woronin bila foronto domun na", fr: "Quand on n'a pas le choix, on fait avec les moyens du bord"}
 ---
 
 ## fòronto

@@ -4,7 +4,7 @@ title: "báju"
 description: "Entrée du lexique (bamadaba) : báju, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "baju"
 x-surfaces: ["báju"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
 ---
 
 ## báju

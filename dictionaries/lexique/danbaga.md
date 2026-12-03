@@ -4,7 +4,7 @@ title: "danbaga — danbaga, dánbaga"
 description: "Forme écrite danbaga : danbaga, dánbaga (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "dánbaga"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: verses, anchor: "v-71bf4e01", file: "sources/verses/verses-22.md", line: 590, dyu: "I hakili to i Danbaga la i kanbelenya waati la, sanni lonjuguw ka se, i ben’a fɔ minw na ko: “N…", fr: "Souviens-\u200btoi de ton Grand Créateur aux jours de ta jeunesse, avant que viennent les jours mauvais et qu’arrivent les années où tu diras\u00a0: «\u00a0Je\u00a0n’ai aucun plaisir à vivre\u00a0» (Eccl. 12:1)."}
+  - {source: verses, anchor: "v-71bf4e01", file: "corpus/verses/verses-22.md", line: 590, dyu: "I hakili to i Danbaga la i kanbelenya waati la, sanni lonjuguw ka se, i ben’a fɔ minw na ko: “N…", fr: "Souviens-\u200btoi de ton Grand Créateur aux jours de ta jeunesse, avant que viennent les jours mauvais et qu’arrivent les années où tu diras\u00a0: «\u00a0Je\u00a0n’ai aucun plaisir à vivre\u00a0» (Eccl. 12:1)."}
 ---
 
 ## dánbaga

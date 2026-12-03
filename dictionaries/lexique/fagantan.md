@@ -4,7 +4,7 @@ title: "fagantan — faantan, fagantan, fàantan, fàgantan"
 description: "Forme écrite fagantan : faantan, fagantan, fàantan, fàgantan (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,9 +18,9 @@ x-surfaces:
   - "fàgantan"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 331, dyu: "Ali facɛ tun ye fagantan ye.", fr: "Le père d'Ali était pauvre."}
-  - {source: proverbs, anchor: "p307-19", file: "sources/proverbs/proverbs.md", line: 656, dyu: "Fagantan ta karafe ye a kanadereke ye.", fr: "Le mors du pauvre c'est la chemise qu'il porte."}
-  - {source: proverbs, anchor: "p307-26", file: "sources/proverbs/proverbs.md", line: 1146, dyu: "K'a fɔ fagantan ma ko : « I ni sɔgɔma », o bɛ bɛn, nka k'a fɔ a ma ko « hɛra sira wa », o ye kɛ…", fr: "Dire à un pauvre « Bonjour », c'est bien, mais lui dire : « tu as bien dormi ?» c'est une provocation."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 331, dyu: "Ali facɛ tun ye fagantan ye.", fr: "Le père d'Ali était pauvre."}
+  - {source: proverbs, anchor: "p307-19", file: "corpus/proverbs/proverbs.md", line: 656, dyu: "Fagantan ta karafe ye a kanadereke ye.", fr: "Le mors du pauvre c'est la chemise qu'il porte."}
+  - {source: proverbs, anchor: "p307-26", file: "corpus/proverbs/proverbs.md", line: 1146, dyu: "K'a fɔ fagantan ma ko : « I ni sɔgɔma », o bɛ bɛn, nka k'a fɔ a ma ko « hɛra sira wa », o ye kɛ…", fr: "Dire à un pauvre « Bonjour », c'est bien, mais lui dire : « tu as bien dormi ?» c'est une provocation."}
 ---
 
 ## fàgantan

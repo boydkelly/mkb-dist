@@ -4,7 +4,7 @@ title: "fòfo"
 description: "Entrée du lexique (bamadaba) : fòfo, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "fofo"
 x-surfaces: ["fòfo"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p296-21", file: "sources/proverbs/proverbs.md", line: 2341, dyu: "N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.", fr: "Si tu mets la vieille femme au dos pendant toute la journée, et que dans la soirée tu la traînes à terre, c'est le fait de l'avoir traînée qu'elle va retenir."}
+  - {source: proverbs, anchor: "p296-21", file: "corpus/proverbs/proverbs.md", line: 2341, dyu: "N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.", fr: "Si tu mets la vieille femme au dos pendant toute la journée, et que dans la soirée tu la traînes à terre, c'est le fait de l'avoir traînée qu'elle va retenir."}
 ---
 
 ## fòfo

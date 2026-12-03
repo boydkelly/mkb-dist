@@ -4,7 +4,7 @@ title: "sɔgɔma — sàgoma, sɔgɔma, sɔ̀gɔma"
 description: "Forme écrite sɔgɔma : sàgoma, sɔgɔma, sɔ̀gɔma (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "sɔ̀gɔma"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 104, dyu: "Kunu sɔgɔma, Fatimata tagara kaba san lɔgɔ ra.", fr: "Hier matin, Fatimata est allée acheter du maïs au marché."}
-  - {source: syllabaire, anchor: "segment-17", file: "sources/syllabaire/dyu/syllabaire.md", line: 113, dyu: "Sɔgɔma o sɔgɔma, Fatimata bɛ taga ku san lɔgɔ ra.", fr: "Chaque matin Fatimata va acheter de l'igname au marché."}
-  - {source: syllabaire, anchor: "segment-18", file: "sources/syllabaire/dyu/syllabaire.md", line: 122, dyu: "Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.", fr: "Ce matin, Moussa a pris le vélo d'Ali pour aller acheter du pain."}
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 162, dyu: "Bi sɔgɔma, Musa tagara dugutigi fɛ.", fr: "Ce matin, Moussa est allé chez le chef du village."}
-  - {source: proverbs, anchor: "p302-27", file: "sources/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
-  - {source: proverbs, anchor: "p307-26", file: "sources/proverbs/proverbs.md", line: 1146, dyu: "K'a fɔ fagantan ma ko : « I ni sɔgɔma », o bɛ bɛn, nka k'a fɔ a ma ko « hɛra sira wa », o ye kɛ…", fr: "Dire à un pauvre « Bonjour », c'est bien, mais lui dire : « tu as bien dormi ?» c'est une provocation."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 104, dyu: "Kunu sɔgɔma, Fatimata tagara kaba san lɔgɔ ra.", fr: "Hier matin, Fatimata est allée acheter du maïs au marché."}
+  - {source: syllabaire, anchor: "segment-17", file: "corpus/syllabaire/dyu/syllabaire.md", line: 113, dyu: "Sɔgɔma o sɔgɔma, Fatimata bɛ taga ku san lɔgɔ ra.", fr: "Chaque matin Fatimata va acheter de l'igname au marché."}
+  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 122, dyu: "Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.", fr: "Ce matin, Moussa a pris le vélo d'Ali pour aller acheter du pain."}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 162, dyu: "Bi sɔgɔma, Musa tagara dugutigi fɛ.", fr: "Ce matin, Moussa est allé chez le chef du village."}
+  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
+  - {source: proverbs, anchor: "p307-26", file: "corpus/proverbs/proverbs.md", line: 1146, dyu: "K'a fɔ fagantan ma ko : « I ni sɔgɔma », o bɛ bɛn, nka k'a fɔ a ma ko « hɛra sira wa », o ye kɛ…", fr: "Dire à un pauvre « Bonjour », c'est bien, mais lui dire : « tu as bien dormi ?» c'est une provocation."}
 ---
 
 ## sɔ̀gɔma

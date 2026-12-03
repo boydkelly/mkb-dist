@@ -4,7 +4,7 @@ title: "go — gò, gó, kó"
 description: "Forme écrite go : gò, gó, kó (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "kó"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-79", file: "sources/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
-  - {source: verses, anchor: "v-32f62678", file: "sources/verses/verses-22.md", line: 155, dyu: "Mɔgɔjugu koo ka go Masaba ye. Nga a be mɔgɔɲumanw kɛ a teriw ye.—Talenw 3:32.", fr: "Dieu déteste la personne pleine de détours, mais il se fait l’ami intime des hommes droits (Prov. 3:32)."}
+  - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
+  - {source: verses, anchor: "v-32f62678", file: "corpus/verses/verses-22.md", line: 155, dyu: "Mɔgɔjugu koo ka go Masaba ye. Nga a be mɔgɔɲumanw kɛ a teriw ye.—Talenw 3:32.", fr: "Dieu déteste la personne pleine de détours, mais il se fait l’ami intime des hommes droits (Prov. 3:32)."}
 ---
 
 ## gò

@@ -4,7 +4,7 @@ title: "nɔ́ɔni"
 description: "Entrée du lexique (bamadaba) : nɔ́ɔni, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,8 @@ x-form-loose: "nooni"
 x-surfaces: ["nɔ́ɔni"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-27", file: "sources/proverbs/proverbs.md", line: 441, dyu: "Denmisɛn tɛgɛkokoɲuman bɛ mɔgɔkɔrɔba dɛgɛ nɔɔni.", fr: "L'enfant dont la main est bien lavée peut préparer le « dégué » d'une vielle personne."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
+  - {source: proverbs, anchor: "p304-27", file: "corpus/proverbs/proverbs.md", line: 441, dyu: "Denmisɛn tɛgɛkokoɲuman bɛ mɔgɔkɔrɔba dɛgɛ nɔɔni.", fr: "L'enfant dont la main est bien lavée peut préparer le « dégué » d'une vielle personne."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
 ---
 
 ## nɔ́ɔni

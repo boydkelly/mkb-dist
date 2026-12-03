@@ -4,7 +4,7 @@ title: "ɲabɔ — nyabɔ, ɲabɔ, ɲàbɔ"
 description: "Forme écrite ɲabɔ : nyabɔ, ɲabɔ, ɲàbɔ (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲàbɔ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p292-11", file: "sources/proverbs/proverbs.md", line: 1316, dyu: "Kofitininkɛ bɛ mɔgɔ fadencɛ ɲadon i ra. Kobakɛ bɛ mɔgɔ fadencɛ ɲabɔ i ra.", fr: "Faire des choses médiocres fait que tes frères te méprisent. Faire de grandes choses fait que tes frères te respectent."}
+  - {source: proverbs, anchor: "p292-11", file: "corpus/proverbs/proverbs.md", line: 1316, dyu: "Kofitininkɛ bɛ mɔgɔ fadencɛ ɲadon i ra. Kobakɛ bɛ mɔgɔ fadencɛ ɲabɔ i ra.", fr: "Faire des choses médiocres fait que tes frères te méprisent. Faire de grandes choses fait que tes frères te respectent."}
 ---
 
 ## ɲàbɔ

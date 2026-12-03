@@ -4,7 +4,7 @@ title: "kanna — kanna, kánna"
 description: "Forme écrite kanna : kanna, kánna (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "kánna"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-20", file: "sources/syllabaire/dyu/syllabaire.md", line: 144, dyu: "Ni seri banna, a bɛ saga mina k'a siri k'a kanna tigɛ ni muru ye k'a sogo tigɛ tigɛ k'a di Fati…", fr: "A la fin de la prière, il prend le mouton, l'attache et l'égorge avec un couteau. Ensuite il découpe la viande et la donne à Fatimata."}
-  - {source: proverbs, anchor: "p307-8", file: "sources/proverbs/proverbs.md", line: 461, dyu: "Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?", fr: "Qu'est ce que ta main cherche dans la poche du boubou de quelqu'un d'autre ?"}
+  - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 144, dyu: "Ni seri banna, a bɛ saga mina k'a siri k'a kanna tigɛ ni muru ye k'a sogo tigɛ tigɛ k'a di Fati…", fr: "A la fin de la prière, il prend le mouton, l'attache et l'égorge avec un couteau. Ensuite il découpe la viande et la donne à Fatimata."}
+  - {source: proverbs, anchor: "p307-8", file: "corpus/proverbs/proverbs.md", line: 461, dyu: "Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?", fr: "Qu'est ce que ta main cherche dans la poche du boubou de quelqu'un d'autre ?"}
 ---
 
 ## kanna

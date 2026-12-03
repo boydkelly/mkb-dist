@@ -4,7 +4,7 @@ title: "kunasini — kunasini, kúnasini"
 description: "Forme écrite kunasini : kunasini, kúnasini (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "kúnasini"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
 ---
 
 ## kúnasini

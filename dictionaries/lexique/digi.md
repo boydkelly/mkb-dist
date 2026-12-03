@@ -4,7 +4,7 @@ title: "digi — digi, dígi"
 description: "Forme écrite digi : digi, dígi (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,9 @@ x-surfaces:
   - "dígi"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
-  - {source: proverbs, anchor: "pothers-83", file: "sources/proverbs/proverbs.md", line: 481, dyu: "Digi dan ye danan ye", fr: "Tout à une limite (se dit dans un contexte d'exaspération)"}
-  - {source: proverbs, anchor: "p296-19", file: "sources/proverbs/proverbs.md", line: 2366, dyu: "N'i ko mɔgɔ ma ko :« Ala ye i sara !» N'a digi ra a ra, i b'a sɔrɔ a ka min kɛ o ma ɲi le.", fr: "Si tu dis à quelqu'un « que Dieu te le rende !» Si ça lui fait mal, c'est que ce qu'il a fait est mauvais."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
+  - {source: proverbs, anchor: "pothers-83", file: "corpus/proverbs/proverbs.md", line: 481, dyu: "Digi dan ye danan ye", fr: "Tout à une limite (se dit dans un contexte d'exaspération)"}
+  - {source: proverbs, anchor: "p296-19", file: "corpus/proverbs/proverbs.md", line: 2366, dyu: "N'i ko mɔgɔ ma ko :« Ala ye i sara !» N'a digi ra a ra, i b'a sɔrɔ a ka min kɛ o ma ɲi le.", fr: "Si tu dis à quelqu'un « que Dieu te le rende !» Si ça lui fait mal, c'est que ce qu'il a fait est mauvais."}
 ---
 
 ## digi

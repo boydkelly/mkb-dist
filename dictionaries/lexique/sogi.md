@@ -4,7 +4,7 @@ title: "sogi"
 description: "Entrée du lexique (personal) : sogi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,8 @@ x-form: "sogi"
 x-surfaces: ["sogi"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p393-36", file: "sources/proverbs/proverbs.md", line: 1701, dyu: "Mɔgɔ bɛ lon dɔ kɔlɔnnin sogi, lon dɔ minlɔgɔnin kosɔn.", fr: "On creuse un petit puits, pour la petite soif d'un jour."}
-  - {source: contes, anchor: "segment-08", file: "sources/contes/other/dyu/jaradenw.md", line: 50, dyu: "Tinba nana dinga sogi damina.", fr: "Il sait bien creuser\u00a0!"}
+  - {source: proverbs, anchor: "p393-36", file: "corpus/proverbs/proverbs.md", line: 1701, dyu: "Mɔgɔ bɛ lon dɔ kɔlɔnnin sogi, lon dɔ minlɔgɔnin kosɔn.", fr: "On creuse un petit puits, pour la petite soif d'un jour."}
+  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 50, dyu: "Tinba nana dinga sogi damina.", fr: "Il sait bien creuser\u00a0!"}
 ---
 
 ## sogi

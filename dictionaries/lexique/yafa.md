@@ -4,7 +4,7 @@ title: "yafa — yafa, yàfa"
 description: "Forme écrite yafa : yafa, yàfa (personal, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "yàfa"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 181, dyu: "Musa ko, «Ali, sabari,yafa n ma o.»", fr: "Moussa a dit : «Ô Ali, je t'en prie, excuse-moi.»"}
-  - {source: verses, anchor: "v-39dffb77", file: "sources/verses/verses-22.md", line: 665, dyu: "Aw ka yafa ɲɔgɔn ma tuma bɛɛ ka ɲɔgɔn dɛmɛdɛmɛ.—Kɔlɔs. 3:13.", fr: "Continuez à vous supporter les uns les autres et à vous pardonner volontiers les uns aux autres (Col. 3:13)."}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 181, dyu: "Musa ko, «Ali, sabari,yafa n ma o.»", fr: "Moussa a dit : «Ô Ali, je t'en prie, excuse-moi.»"}
+  - {source: verses, anchor: "v-39dffb77", file: "corpus/verses/verses-22.md", line: 665, dyu: "Aw ka yafa ɲɔgɔn ma tuma bɛɛ ka ɲɔgɔn dɛmɛdɛmɛ.—Kɔlɔs. 3:13.", fr: "Continuez à vous supporter les uns les autres et à vous pardonner volontiers les uns aux autres (Col. 3:13)."}
 ---
 
 ## yafa

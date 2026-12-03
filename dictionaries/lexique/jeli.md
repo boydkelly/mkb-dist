@@ -4,7 +4,7 @@ title: "jeli — jeli, jèli"
 description: "Forme écrite jeli : jeli, jèli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,10 +16,10 @@ x-surfaces:
   - "jèli"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "sources/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
-  - {source: proverbs, anchor: "p310-14", file: "sources/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
-  - {source: proverbs, anchor: "p309-4", file: "sources/proverbs/proverbs.md", line: 1851, dyu: "Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.", fr: "Il ya trois hommes dans le monde qui ne seront jamais riches : le griot muet, le chasseur qui tousse, le religieux qui ne prie pas."}
-  - {source: proverbs, anchor: "p291-21", file: "sources/proverbs/proverbs.md", line: 2606, dyu: "Ni jeliya diyara jeli min na, o b' a yɛrɛ kɛ Kuyate ye.", fr: "Le Griot qui a bien réussi, se fait appeler Kouyaté."}
+  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
+  - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
+  - {source: proverbs, anchor: "p309-4", file: "corpus/proverbs/proverbs.md", line: 1851, dyu: "Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.", fr: "Il ya trois hommes dans le monde qui ne seront jamais riches : le griot muet, le chasseur qui tousse, le religieux qui ne prie pas."}
+  - {source: proverbs, anchor: "p291-21", file: "corpus/proverbs/proverbs.md", line: 2606, dyu: "Ni jeliya diyara jeli min na, o b' a yɛrɛ kɛ Kuyate ye.", fr: "Le Griot qui a bien réussi, se fait appeler Kouyaté."}
 ---
 
 ## jèli

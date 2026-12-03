@@ -40,9 +40,9 @@ and up to six occurrences from the corpus.
 ## 2. Cite by anchor, never by line
 
 ```
-sources/proverbs/proverbs.md#p291-17
-sources/verses/verses-22.md#v-52101b3c
-sources/udhr/dyu/udhr.md#udhr-16
+corpus/proverbs/proverbs.md#p291-17
+corpus/verses/verses-22.md#v-52101b3c
+corpus/udhr/dyu/udhr.md#udhr-16
 ```
 
 A line number moves as soon as anything above it is inserted; the anchors are
@@ -51,8 +51,8 @@ derived from content or from the structure of the source document.
 ## 3. Cross-check the corpus
 
 Search for the term, and its orthographic variants from `orthography.md`, in
-`sources/proverbs/`, `sources/verses/`, `sources/contes/`,
-`sources/syllabaire/` and `sources/udhr/`. Quote a parallel
+`corpus/proverbs/`, `corpus/verses/`, `corpus/contes/`,
+`corpus/syllabaire/` and `corpus/udhr/`. Quote a parallel
 passage only when both files share the same anchor (`{#segment-NN}`,
 `[segment-NN]`, or a story id); otherwise present it as an editorial
 correspondence, not a word-for-word alignment.

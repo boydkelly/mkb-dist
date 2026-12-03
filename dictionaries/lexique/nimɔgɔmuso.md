@@ -4,7 +4,7 @@ title: "nimɔgɔmuso"
 description: "Entrée du lexique (personal) : nimɔgɔmuso, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "nimogomuso"
 x-surfaces: ["nimɔgɔmuso"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
 ---
 
 ## nimɔgɔmuso

@@ -4,7 +4,7 @@ title: "jugunin — jugunin, júgunin"
 description: "Forme écrite jugunin : jugunin, júgunin (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "júgunin"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-18", file: "sources/proverbs/proverbs.md", line: 166, dyu: "Bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !", fr: "Un porc-épic est mort, un autre porc-épic est mort, si le hérisson n'est pas un bâtard, c'est lui qui doit être le chef de village maintenant."}
-  - {source: proverbs, anchor: "p302-20", file: "sources/proverbs/proverbs.md", line: 1131, dyu: "Jugunin n'a kɔnɔfɛn bɛɛ ye duga ta ye.", fr: "Le hérisson appartient au vautour, avec tout ce qu'il contient."}
+  - {source: proverbs, anchor: "p302-18", file: "corpus/proverbs/proverbs.md", line: 166, dyu: "Bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !", fr: "Un porc-épic est mort, un autre porc-épic est mort, si le hérisson n'est pas un bâtard, c'est lui qui doit être le chef de village maintenant."}
+  - {source: proverbs, anchor: "p302-20", file: "corpus/proverbs/proverbs.md", line: 1131, dyu: "Jugunin n'a kɔnɔfɛn bɛɛ ye duga ta ye.", fr: "Le hérisson appartient au vautour, avec tout ce qu'il contient."}
 ---
 
 ## jugunin

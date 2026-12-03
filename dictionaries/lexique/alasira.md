@@ -4,7 +4,7 @@ title: "alasira — alasira, álasira"
 description: "Forme écrite alasira : alasira, álasira (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "álasira"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-706f5e40", file: "sources/verses/verses-22.md", line: 680, dyu: "Zuwifuw ka Alasira taamako faan fɛ, ne fana tun tɛmɛna n tɔɲɔgɔn caaman kan.—Gal. 1:14.", fr: "Je faisais de plus grands progrès dans le judaïsme que beaucoup de ceux de mon âge et de ma nation (Gal. 1:14)."}
-  - {source: verses, anchor: "v-568a928d", file: "sources/verses/verses-22.md", line: 755, dyu: "I k’i yɛrɛ tanga kuma fufafu ma minw ni Alasira te bɛn.—1 Tim. 6:20.", fr: "Détourne-\u200btoi des discours creux qui profanent ce qui est saint (1\u00a0Tim. 6:20)."}
+  - {source: verses, anchor: "v-706f5e40", file: "corpus/verses/verses-22.md", line: 680, dyu: "Zuwifuw ka Alasira taamako faan fɛ, ne fana tun tɛmɛna n tɔɲɔgɔn caaman kan.—Gal. 1:14.", fr: "Je faisais de plus grands progrès dans le judaïsme que beaucoup de ceux de mon âge et de ma nation (Gal. 1:14)."}
+  - {source: verses, anchor: "v-568a928d", file: "corpus/verses/verses-22.md", line: 755, dyu: "I k’i yɛrɛ tanga kuma fufafu ma minw ni Alasira te bɛn.—1 Tim. 6:20.", fr: "Détourne-\u200btoi des discours creux qui profanent ce qui est saint (1\u00a0Tim. 6:20)."}
 ---
 
 ## alasira

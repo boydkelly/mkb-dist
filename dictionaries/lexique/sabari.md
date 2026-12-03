@@ -4,7 +4,7 @@ title: "sabari — sabali, sabari, sábari"
 description: "Forme écrite sabari : sabali, sabari, sábari (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "sábari"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 181, dyu: "Musa ko, «Ali, sabari,yafa n ma o.»", fr: "Moussa a dit : «Ô Ali, je t'en prie, excuse-moi.»"}
-  - {source: proverbs, anchor: "pothers-42", file: "sources/proverbs/proverbs.md", line: 936, dyu: "Hɛrɛ loon ka jan sabari tɛ.", fr: "Le bonheur est loin mais arrivera."}
-  - {source: proverbs, anchor: "p294-23", file: "sources/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
-  - {source: proverbs, anchor: "p295-27", file: "sources/proverbs/proverbs.md", line: 2976, dyu: "Sabari le bɛ si bɔ sisɛfan na.", fr: "C'est la douceur qui donne des plumes à l'œuf."}
-  - {source: verses, anchor: "v-b69fef3e", file: "sources/verses/verses-22.md", line: 870, dyu: "Cɛɛ nin ye Poli daali kosɔbɛ ko a ka sabali ka na bɔ olu fɛ Maseduwani ka olu dɛmɛ.—Kɛw. 16:9.", fr: "Passe en Macédoine et aide-\u200bnous\u00a0! (Actes 16:9)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 181, dyu: "Musa ko, «Ali, sabari,yafa n ma o.»", fr: "Moussa a dit : «Ô Ali, je t'en prie, excuse-moi.»"}
+  - {source: proverbs, anchor: "pothers-42", file: "corpus/proverbs/proverbs.md", line: 936, dyu: "Hɛrɛ loon ka jan sabari tɛ.", fr: "Le bonheur est loin mais arrivera."}
+  - {source: proverbs, anchor: "p294-23", file: "corpus/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
+  - {source: proverbs, anchor: "p295-27", file: "corpus/proverbs/proverbs.md", line: 2976, dyu: "Sabari le bɛ si bɔ sisɛfan na.", fr: "C'est la douceur qui donne des plumes à l'œuf."}
+  - {source: verses, anchor: "v-b69fef3e", file: "corpus/verses/verses-22.md", line: 870, dyu: "Cɛɛ nin ye Poli daali kosɔbɛ ko a ka sabali ka na bɔ olu fɛ Maseduwani ka olu dɛmɛ.—Kɛw. 16:9.", fr: "Passe en Macédoine et aide-\u200bnous\u00a0! (Actes 16:9)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
 ---
 
 ## sábari

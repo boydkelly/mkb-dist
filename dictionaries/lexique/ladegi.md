@@ -4,7 +4,7 @@ title: "ladegi — ladege, ladegi"
 description: "Forme écrite ladegi : ladege, ladegi (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,8 @@ x-surfaces:
   - "ladegi"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p308-16", file: "sources/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
-  - {source: verses, anchor: "v-92b0d846", file: "sources/verses/verses-22.md", line: 1200, dyu: "Aw kelen kelen bɛɛ ka banba ka to timinadiya la . . . O la, aw fari tena faga. Ala y’a daa di k…", fr: "Montrez le même zèle […], afin que vous ne deveniez pas paresseux, mais que vous soyez des imitateurs de ceux qui, grâce à la foi et à la patience, héritent des promesses (Héb. 6:11, 12)."}
+  - {source: proverbs, anchor: "p308-16", file: "corpus/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
+  - {source: verses, anchor: "v-92b0d846", file: "corpus/verses/verses-22.md", line: 1200, dyu: "Aw kelen kelen bɛɛ ka banba ka to timinadiya la . . . O la, aw fari tena faga. Ala y’a daa di k…", fr: "Montrez le même zèle […], afin que vous ne deveniez pas paresseux, mais que vous soyez des imitateurs de ceux qui, grâce à la foi et à la patience, héritent des promesses (Héb. 6:11, 12)."}
 ---
 
 ## ladegi

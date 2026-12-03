@@ -4,7 +4,7 @@ title: "girin — grín, gíni, gínin, gírin"
 description: "Forme écrite girin : grín, gíni, gínin, gírin (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "gírin"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-7", file: "sources/proverbs/proverbs.md", line: 51, dyu: "« Lɔgɔ girin na », o ye tiɲɛ ye, nka « ne tɛ lɔ ni n' ma se so », walifɛn le b'i kun.", fr: "Le marché s'est terminé dans le désordre, mais celui qui dit qu'il ne s'arrêtera plus jusqu'à la maison, a certainement pris des choses d'autrui."}
+  - {source: proverbs, anchor: "p300-7", file: "corpus/proverbs/proverbs.md", line: 51, dyu: "« Lɔgɔ girin na », o ye tiɲɛ ye, nka « ne tɛ lɔ ni n' ma se so », walifɛn le b'i kun.", fr: "Le marché s'est terminé dans le désordre, mais celui qui dit qu'il ne s'arrêtera plus jusqu'à la maison, a certainement pris des choses d'autrui."}
 ---
 
 ## gírin

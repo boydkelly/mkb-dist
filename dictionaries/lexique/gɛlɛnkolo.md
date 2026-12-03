@@ -4,7 +4,7 @@ title: "gɛlɛnkolo — gwɛ̀lɛn kala, gwɛ̀lɛn kolo, gɛ̀lɛnkala, gɛ̀l�
 description: "Forme écrite gɛlɛnkolo : gwɛ̀lɛn kala, gwɛ̀lɛn kolo, gɛ̀lɛnkala, gɛ̀lɛnkolo (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "sinamuso — sinamuso, sìnamuso"
 description: "Forme écrite sinamuso : sinamuso, sìnamuso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sìnamuso"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p296-14", file: "sources/proverbs/proverbs.md", line: 2126, dyu: "N'i bamuso n'a sinamuso bɛ kɛrɛ ra, i sago ye ko i bamuso y'a ben.", fr: "Si ta mère et sa rivale se battent, ton souhait est que ta mère la fasse tomber."}
+  - {source: proverbs, anchor: "p296-14", file: "corpus/proverbs/proverbs.md", line: 2126, dyu: "N'i bamuso n'a sinamuso bɛ kɛrɛ ra, i sago ye ko i bamuso y'a ben.", fr: "Si ta mère et sa rivale se battent, ton souhait est que ta mère la fasse tomber."}
 ---
 
 ## sìnamuso

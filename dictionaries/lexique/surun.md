@@ -4,7 +4,7 @@ title: "surun — surun, sùrun"
 description: "Forme écrite surun : surun, sùrun (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "sùrun"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-29", file: "sources/proverbs/proverbs.md", line: 301, dyu: "Cɛ dɔ ka surun, nka a ta dereke kan tɛ mina dɛ !", fr: "Certains hommes sont courts, mais on ne peut pas attraper les colles de leur chemise."}
-  - {source: proverbs, anchor: "p304-22", file: "sources/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
+  - {source: proverbs, anchor: "p305-29", file: "corpus/proverbs/proverbs.md", line: 301, dyu: "Cɛ dɔ ka surun, nka a ta dereke kan tɛ mina dɛ !", fr: "Certains hommes sont courts, mais on ne peut pas attraper les colles de leur chemise."}
+  - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
 ---
 
 ## sùrun

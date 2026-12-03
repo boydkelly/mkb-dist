@@ -4,7 +4,7 @@ title: "nɛgɛso — nɛgɛso, nɛ̀gɛso"
 description: "Forme écrite nɛgɛso : nɛgɛso, nɛ̀gɛso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "nɛ̀gɛso"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-12", file: "sources/syllabaire/dyu/syllabaire.md", line: 71, dyu: "A ka nɛgɛso kula san.", fr: "II a acheté un nouveau vélo."}
-  - {source: syllabaire, anchor: "segment-12", file: "sources/syllabaire/dyu/syllabaire.md", line: 74, dyu: "Musa ka Minata ta nɛgɛso ra.", fr: "Moussa a pris Minata sur le vélo."}
-  - {source: syllabaire, anchor: "segment-18", file: "sources/syllabaire/dyu/syllabaire.md", line: 122, dyu: "Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.", fr: "Ce matin, Moussa a pris le vélo d'Ali pour aller acheter du pain."}
-  - {source: syllabaire, anchor: "segment-18", file: "sources/syllabaire/dyu/syllabaire.md", line: 128, dyu: "Nɛgɛso karikarira.", fr: "Le vélo s'est abîmé."}
+  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 71, dyu: "A ka nɛgɛso kula san.", fr: "II a acheté un nouveau vélo."}
+  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 74, dyu: "Musa ka Minata ta nɛgɛso ra.", fr: "Moussa a pris Minata sur le vélo."}
+  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 122, dyu: "Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.", fr: "Ce matin, Moussa a pris le vélo d'Ali pour aller acheter du pain."}
+  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 128, dyu: "Nɛgɛso karikarira.", fr: "Le vélo s'est abîmé."}
 ---
 
 ## nɛ̀gɛso

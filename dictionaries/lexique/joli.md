@@ -4,7 +4,7 @@ title: "joli — joli, jolida, jori, jòli, jóli, jólida"
 description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,12 +20,12 @@ x-surfaces:
   - "jólida"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
-  - {source: syllabaire, anchor: "segment-36", file: "sources/syllabaire/dyu/syllabaire.md", line: 320, dyu: "Fatimata ko, «N b'a feere jori jori ?»", fr: "Fatimata demanda : « À combien je vends le tas ? »"}
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 359, dyu: "Jori bɔnna k'a sen bɛɛ maraga.", fr: "Le sang coula sur tout son pied."}
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 367, dyu: "Tere saba Musa ta jori banna fɛsɛfɛsɛ.", fr: "Trois jours après, Moussa n'avait plus de plaie."}
-  - {source: proverbs, anchor: "p295-21", file: "sources/proverbs/proverbs.md", line: 2026, dyu: "Mɔgɔ worora ka jori min to i facɛ sen na, i ka kan ka deri o kasa ra.", fr: "La plaie que tu as trouvée sur le pied de ton père à ta naissance, tu dois être habitué à l'odeur de cette plaie."}
-  - {source: verses, anchor: "v-6e537e9d", file: "sources/verses/verses-22.md", line: 240, dyu: "U y’u ka faniw ko ka gwɛ Sagaden joli la.—Yir. 7:14.", fr: "Ils ont lavé leurs longues robes et les ont blanchies dans le sang de l’Agneau (Rév. 7:14)."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
+  - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 320, dyu: "Fatimata ko, «N b'a feere jori jori ?»", fr: "Fatimata demanda : « À combien je vends le tas ? »"}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 359, dyu: "Jori bɔnna k'a sen bɛɛ maraga.", fr: "Le sang coula sur tout son pied."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 367, dyu: "Tere saba Musa ta jori banna fɛsɛfɛsɛ.", fr: "Trois jours après, Moussa n'avait plus de plaie."}
+  - {source: proverbs, anchor: "p295-21", file: "corpus/proverbs/proverbs.md", line: 2026, dyu: "Mɔgɔ worora ka jori min to i facɛ sen na, i ka kan ka deri o kasa ra.", fr: "La plaie que tu as trouvée sur le pied de ton père à ta naissance, tu dois être habitué à l'odeur de cette plaie."}
+  - {source: verses, anchor: "v-6e537e9d", file: "corpus/verses/verses-22.md", line: 240, dyu: "U y’u ka faniw ko ka gwɛ Sagaden joli la.—Yir. 7:14.", fr: "Ils ont lavé leurs longues robes et les ont blanchies dans le sang de l’Agneau (Rév. 7:14)."}
 ---
 
 ## jòli

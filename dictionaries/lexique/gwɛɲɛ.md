@@ -4,7 +4,7 @@ title: "gwɛɲɛ — gbɛɲɛ, gwɛɲɛ"
 description: "Forme écrite gwɛɲɛ : gbɛɲɛ, gwɛɲɛ (personal ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "gwɛɲɛ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p294-7", file: "sources/proverbs/proverbs.md", line: 556, dyu: "Dɔw tɛ gwɛɲɛ bɔrɔraman lɔn, n'a ma bɔ k'a yira o ra.", fr: "Certains ne reconnaissent pas un fouet dans un sac, il faut l'enlever pour le leur montrer."}
+  - {source: proverbs, anchor: "p294-7", file: "corpus/proverbs/proverbs.md", line: 556, dyu: "Dɔw tɛ gwɛɲɛ bɔrɔraman lɔn, n'a ma bɔ k'a yira o ra.", fr: "Certains ne reconnaissent pas un fouet dans un sac, il faut l'enlever pour le leur montrer."}
 ---
 
 ## gwɛɲɛ

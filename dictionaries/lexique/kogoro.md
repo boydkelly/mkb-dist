@@ -4,7 +4,7 @@ title: "kogoro — kogoro, kooro"
 description: "Forme écrite kogoro : kogoro, kooro (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,9 @@ x-surfaces:
   - "kooro"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
-  - {source: proverbs, anchor: "p291-19", file: "sources/proverbs/proverbs.md", line: 731, dyu: "Fɛn min ka di kogoro ye, kaganan tɛ o tana.", fr: "Ce que le varan terrestre aime, ne peut pas être le totem du varan d'eau."}
-  - {source: proverbs, anchor: "p292-21", file: "sources/proverbs/proverbs.md", line: 1326, dyu: "Kogoro ɲa wulenna, nka a ta ko tɛ mɔgɔ fɛ.", fr: "La varan terrestre a les yeux rouges mais il n'est pas fâché contre quelqu'un."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
+  - {source: proverbs, anchor: "p291-19", file: "corpus/proverbs/proverbs.md", line: 731, dyu: "Fɛn min ka di kogoro ye, kaganan tɛ o tana.", fr: "Ce que le varan terrestre aime, ne peut pas être le totem du varan d'eau."}
+  - {source: proverbs, anchor: "p292-21", file: "corpus/proverbs/proverbs.md", line: 1326, dyu: "Kogoro ɲa wulenna, nka a ta ko tɛ mɔgɔ fɛ.", fr: "La varan terrestre a les yeux rouges mais il n'est pas fâché contre quelqu'un."}
 ---
 
 ## kogoro

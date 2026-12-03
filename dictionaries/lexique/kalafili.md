@@ -4,7 +4,7 @@ title: "kàlafili"
 description: "Entrée du lexique (bamadaba) : kàlafili, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kalafili"
 x-surfaces: ["kàlafili"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
 ---
 
 ## kàlafili

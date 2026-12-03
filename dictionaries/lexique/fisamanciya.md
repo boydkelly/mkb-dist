@@ -4,7 +4,7 @@ title: "fisamanciya — fìsamanciya, fùsa baa nci ya"
 description: "Forme écrite fisamanciya : fìsamanciya, fùsa baa nci ya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "fùsa baa nci ya"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 36, dyu: "Bɛɛ ka kan sariya la, bɛɛ ka kan ni lakanani ye sariya fɛ Bɛɛ ka kan ka kisi fisamanciyawalew m…", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 36, dyu: "Bɛɛ ka kan sariya la, bɛɛ ka kan ni lakanani ye sariya fɛ Bɛɛ ka kan ka kisi fisamanciyawalew m…", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## fìsamanciya

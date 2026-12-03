@@ -4,7 +4,7 @@ title: "gwansan — gbansan, gwànsan, gwánsan"
 description: "Forme écrite gwansan : gbansan, gwànsan, gwánsan (personal ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,13 +17,13 @@ x-surfaces:
   - "gwánsan"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p295-17", file: "sources/proverbs/proverbs.md", line: 1911, dyu: "Mɔgɔ tɛ gwan mɔgɔ kɔ gwansan, mɔgɔ fana tɛ faran mɔgɔ ra gwansan.", fr: "On ne suit pas quelqu'un sans cause, on ne se sépare pas de quelqu'un sans cause."}
-  - {source: proverbs, anchor: "p302-16", file: "sources/proverbs/proverbs.md", line: 1961, dyu: "Mɔgɔ tɛ ko diman dabla gwansan.", fr: "Quand on arrête de faire quelque chose qu'on aimait, il y a une raison."}
-  - {source: proverbs, anchor: "p296-18", file: "sources/proverbs/proverbs.md", line: 2216, dyu: "N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.", fr: "Si tu enlèves l'acidité de l'oseille, ça devient une simple feuille."}
-  - {source: verses, anchor: "v-53de1d89", file: "sources/verses/verses-22.md", line: 1070, dyu: "An kana kɛ tɔgɔɲinilaw ye gwansan, ka to k’an tɔɲɔgɔnw darabɔ. An ɲaa kana bɔ an tɔɲɔgɔnw ka fɛ…", fr: "Ne cherchons pas à nous mettre en avant, nous provoquant les uns les autres, nous enviant les uns les autres (Gal. 5:26)."}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/sula.md", line: 34, dyu: "2. Sula ka Sonsani dɛmɛ gbansan wa ?", fr: "2. Est-ce gratuitement que le singe a aidé le lièvre\u00a0?"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/sula.md", line: 35, dyu: "3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?", fr: "3. Accepteriez-vous d’aider gratuitement votre ami\u00a0? Pourquoi\u00a0?"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: proverbs, anchor: "p295-17", file: "corpus/proverbs/proverbs.md", line: 1911, dyu: "Mɔgɔ tɛ gwan mɔgɔ kɔ gwansan, mɔgɔ fana tɛ faran mɔgɔ ra gwansan.", fr: "On ne suit pas quelqu'un sans cause, on ne se sépare pas de quelqu'un sans cause."}
+  - {source: proverbs, anchor: "p302-16", file: "corpus/proverbs/proverbs.md", line: 1961, dyu: "Mɔgɔ tɛ ko diman dabla gwansan.", fr: "Quand on arrête de faire quelque chose qu'on aimait, il y a une raison."}
+  - {source: proverbs, anchor: "p296-18", file: "corpus/proverbs/proverbs.md", line: 2216, dyu: "N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.", fr: "Si tu enlèves l'acidité de l'oseille, ça devient une simple feuille."}
+  - {source: verses, anchor: "v-53de1d89", file: "corpus/verses/verses-22.md", line: 1070, dyu: "An kana kɛ tɔgɔɲinilaw ye gwansan, ka to k’an tɔɲɔgɔnw darabɔ. An ɲaa kana bɔ an tɔɲɔgɔnw ka fɛ…", fr: "Ne cherchons pas à nous mettre en avant, nous provoquant les uns les autres, nous enviant les uns les autres (Gal. 5:26)."}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 34, dyu: "2. Sula ka Sonsani dɛmɛ gbansan wa ?", fr: "2. Est-ce gratuitement que le singe a aidé le lièvre\u00a0?"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 35, dyu: "3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?", fr: "3. Accepteriez-vous d’aider gratuitement votre ami\u00a0? Pourquoi\u00a0?"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## gwánsan

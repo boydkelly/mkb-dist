@@ -4,7 +4,7 @@ title: "ɲamaɲama — nyamaɲama, ɲamaɲama, ɲàmanɲáman, ɲàmaɲama, ɲà
 description: "Forme écrite ɲamaɲama : nyamaɲama, ɲamaɲama, ɲàmanɲáman, ɲàmaɲama, ɲàmaɲáma (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "ɲàmaɲáma"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-10", file: "sources/contes/other/dyu/jaradenw.md", line: 67, dyu: "Sura ko : « Oooo, ɲamaɲama donna n ɲa ra. »", fr: "La hyène lui jeta le sel dans les yeux."}
+  - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 67, dyu: "Sura ko : « Oooo, ɲamaɲama donna n ɲa ra. »", fr: "La hyène lui jeta le sel dans les yeux."}
 ---
 
 ## ɲàmaɲama

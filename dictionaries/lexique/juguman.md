@@ -4,7 +4,7 @@ title: "júguman"
 description: "Entrée du lexique (bamadaba) : júguman, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "juguman"
 x-surfaces: ["júguman"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p291-11", file: "sources/proverbs/proverbs.md", line: 1846, dyu: "Mɔgɔ ɲumankɛtɔ bɛ juguman kɛ.", fr: "En faisant le bien, parfois il arrive du mal."}
+  - {source: proverbs, anchor: "p291-11", file: "corpus/proverbs/proverbs.md", line: 1846, dyu: "Mɔgɔ ɲumankɛtɔ bɛ juguman kɛ.", fr: "En faisant le bien, parfois il arrive du mal."}
 ---
 
 ## júguman

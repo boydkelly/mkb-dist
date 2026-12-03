@@ -4,7 +4,7 @@ title: "fɛsɛfɛsɛ — fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛs�
 description: "Forme écrite fɛsɛfɛsɛ : fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛsɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "fɛ́sɛfɛsɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 367, dyu: "Tere saba Musa ta jori banna fɛsɛfɛsɛ.", fr: "Trois jours après, Moussa n'avait plus de plaie."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 367, dyu: "Tere saba Musa ta jori banna fɛsɛfɛsɛ.", fr: "Trois jours après, Moussa n'avait plus de plaie."}
 ---
 
 ## fɛ̀sɛfɛsɛ

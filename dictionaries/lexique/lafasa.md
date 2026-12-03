@@ -4,7 +4,7 @@ title: "lafasa — lafasa, lá pasa, láfasa"
 description: "Forme écrite lafasa : lafasa, lá pasa, láfasa (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "láfasa"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
 ---
 
 ## lafasa

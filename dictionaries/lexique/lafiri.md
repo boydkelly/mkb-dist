@@ -4,7 +4,7 @@ title: "lafiri — lafili, lafiri, láfiri"
 description: "Forme écrite lafiri : lafili, lafiri, láfiri (personal ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu

@@ -4,7 +4,7 @@ title: "mɔnɛ — múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ"
 description: "Forme écrite mɔnɛ : múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

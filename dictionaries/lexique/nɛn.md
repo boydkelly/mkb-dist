@@ -4,7 +4,7 @@ title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
 description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (personal, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "nɛ́n"
 x-dicts: [personal, youssouf, coulibaly, sante]
 x-attestations:
-  - {source: proverbs, anchor: "p292-20", file: "sources/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
-  - {source: proverbs, anchor: "p301-36", file: "sources/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
+  - {source: proverbs, anchor: "p292-20", file: "corpus/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
+  - {source: proverbs, anchor: "p301-36", file: "corpus/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
 ---
 
 ## nɛ̀n

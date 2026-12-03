@@ -4,7 +4,7 @@ title: "saheli — saheli, sáheli"
 description: "Forme écrite saheli : saheli, sáheli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sáheli"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-8d5f49a4", file: "sources/verses/verses-22.md", line: 1240, dyu: "Ni laban waati sera, worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ [ni saheli ɲafan fɛ masacɛ] ye.—…", fr: "Au temps de la fin, le roi du Sud engagera le combat avec lui [le roi du Nord] par une poussée (Dan. 11:40)."}
+  - {source: verses, anchor: "v-8d5f49a4", file: "corpus/verses/verses-22.md", line: 1240, dyu: "Ni laban waati sera, worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ [ni saheli ɲafan fɛ masacɛ] ye.—…", fr: "Au temps de la fin, le roi du Sud engagera le combat avec lui [le roi du Nord] par une poussée (Dan. 11:40)."}
 ---
 
 ## sáheli

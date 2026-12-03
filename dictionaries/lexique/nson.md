@@ -4,7 +4,7 @@ title: "nson — nson, nsoo, nsòn, nsón, sòn"
 description: "Forme écrite nson : nson, nsoo, nsòn, nsón, sòn (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "sòn"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "", file: "sources/verses/verses-22.md", line: 4, dyu: "Chaque verset porte une ancre stable (`{#v-<hash>}`) dérivée de son texte ;"}
+  - {source: verses, anchor: "", file: "corpus/verses/verses-22.md", line: 4, dyu: "Chaque verset porte une ancre stable (`{#v-<hash>}`) dérivée de son texte ;"}
 ---
 
 ## nson

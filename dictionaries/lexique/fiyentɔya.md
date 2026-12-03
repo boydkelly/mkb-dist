@@ -4,7 +4,7 @@ title: "fiyentɔya — fiyentɔya, fyén tɔ ya, fíyentɔya"
 description: "Forme écrite fiyentɔya : fiyentɔya, fyén tɔ ya, fíyentɔya (personal, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "fíyentɔya"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-16", file: "sources/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
-  - {source: proverbs, anchor: "p308-17", file: "sources/proverbs/proverbs.md", line: 806, dyu: "Fiyentɔya o, nanbaraya o, wurudennin ka nin bɛɛ kɛ ka tɛmɛn.", fr: "Vivre sans voir, sans marcher, le petit chiot a passé par toutes ces étapes."}
-  - {source: proverbs, anchor: "p291-23", file: "sources/proverbs/proverbs.md", line: 1306, dyu: "Ko tɛ ko sa, nka fiyentɔya bɛ donsoya sa.", fr: "On dit que rien ne peut rien empêcher, mais la cécité empêche d'être chasseur."}
+  - {source: proverbs, anchor: "p308-16", file: "corpus/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
+  - {source: proverbs, anchor: "p308-17", file: "corpus/proverbs/proverbs.md", line: 806, dyu: "Fiyentɔya o, nanbaraya o, wurudennin ka nin bɛɛ kɛ ka tɛmɛn.", fr: "Vivre sans voir, sans marcher, le petit chiot a passé par toutes ces étapes."}
+  - {source: proverbs, anchor: "p291-23", file: "corpus/proverbs/proverbs.md", line: 1306, dyu: "Ko tɛ ko sa, nka fiyentɔya bɛ donsoya sa.", fr: "On dit que rien ne peut rien empêcher, mais la cécité empêche d'être chasseur."}
 ---
 
 ## fiyentɔya

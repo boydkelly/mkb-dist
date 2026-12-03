@@ -4,7 +4,7 @@ title: "sábanan"
 description: "Entrée du lexique (bamadaba) : sábanan, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "sabanan"
 x-surfaces: ["sábanan"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/sunguru.md", line: 9, dyu: "tun bɛ kanbelen sabanan fɛ.", fr: "chaussure. Le troisième avait des médicaments."}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 9, dyu: "tun bɛ kanbelen sabanan fɛ.", fr: "chaussure. Le troisième avait des médicaments."}
 ---
 
 ## sábanan

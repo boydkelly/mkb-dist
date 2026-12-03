@@ -4,7 +4,7 @@ title: "dánfɛn"
 description: "Entrée du lexique (bamadaba) : dánfɛn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "danfen"
 x-surfaces: ["dánfɛn"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p303", file: "sources/proverbs/proverbs.md", line: 1586, dyu: "Masacɛ dɔ ko a ta jɔncɛ ma ko a ye nan ni fɛn dɔ ye min ka jugu ka tɛmɛ danfɛn bɛɛ kan ; jɔncɛ …", fr: "Un roi dit a son serviteur de lui apporter ce qu'il ya de plus mauvais ; le serviteur lui apporta une langue dans un plat. Le roi lui demanda de lui apporter ce qu'il ya de plus beau, Le serviteur lui apporta une autre langue. Dites moi ce que cela veut dire, si vous êtes intelligent !"}
+  - {source: proverbs, anchor: "p303", file: "corpus/proverbs/proverbs.md", line: 1586, dyu: "Masacɛ dɔ ko a ta jɔncɛ ma ko a ye nan ni fɛn dɔ ye min ka jugu ka tɛmɛ danfɛn bɛɛ kan ; jɔncɛ …", fr: "Un roi dit a son serviteur de lui apporter ce qu'il ya de plus mauvais ; le serviteur lui apporta une langue dans un plat. Le roi lui demanda de lui apporter ce qu'il ya de plus beau, Le serviteur lui apporta une autre langue. Dites moi ce que cela veut dire, si vous êtes intelligent !"}
 ---
 
 ## dánfɛn

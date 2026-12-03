@@ -4,7 +4,7 @@ title: "numuya — numuya, nùmuya"
 description: "Forme écrite numuya : numuya, nùmuya (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "nùmuya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "sources/syllabaire/dyu/syllabaire.md", line: 222, dyu: "Musa bɛ numuya lɔn.", fr: "Moussa connaît le métier de forgeron."}
+  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 222, dyu: "Musa bɛ numuya lɔn.", fr: "Moussa connaît le métier de forgeron."}
 ---
 
 ## numuya

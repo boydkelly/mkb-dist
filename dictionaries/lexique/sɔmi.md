@@ -4,7 +4,7 @@ title: "sɔmi — sòmi, sùmu, sɔmi, sɔ̀mi"
 description: "Forme écrite sɔmi : sòmi, sùmu, sɔmi, sɔ̀mi (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

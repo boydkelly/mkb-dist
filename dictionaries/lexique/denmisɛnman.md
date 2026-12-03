@@ -4,7 +4,7 @@ title: "dénmisɛnman"
 description: "Entrée du lexique (bamadaba) : dénmisɛnman, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "denmisenman"
 x-surfaces: ["dénmisɛnman"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-17", file: "sources/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
+  - {source: proverbs, anchor: "p302-17", file: "corpus/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
 ---
 
 ## dénmisɛnman

@@ -4,7 +4,7 @@ title: "dadiyaya — dadiyaya, null"
 description: "Forme écrite dadiyaya : dadiyaya, null (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "null"
 x-dicts: [youssouf]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-88", file: "sources/proverbs/proverbs.md", line: 371, dyu: "Dadiyaya tɛ kunadiya ye", fr: "Être éloquent ne garantit pas toujours le succès"}
+  - {source: proverbs, anchor: "pothers-88", file: "corpus/proverbs/proverbs.md", line: 371, dyu: "Dadiyaya tɛ kunadiya ye", fr: "Être éloquent ne garantit pas toujours le succès"}
 ---
 
 ## dadiyaya

@@ -4,7 +4,7 @@ title: "faasi — faasi, fáasi"
 description: "Forme écrite faasi : faasi, fáasi (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fáasi"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## fáasi

@@ -4,7 +4,7 @@ title: "gwolo — gbolo, gwòlo"
 description: "Forme écrite gwolo : gbolo, gwòlo (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,9 @@ x-surfaces:
   - "gwòlo"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p291-30", file: "sources/proverbs/proverbs.md", line: 91, dyu: "Ala ka gwolo o gwolo dan, a gwanlon bɛ yi, a sumalon bɛ yi.", fr: "Chaque peau que Dieu a créée a son jour où il est froid, et son jour où il est chaud."}
-  - {source: proverbs, anchor: "p295-18", file: "sources/proverbs/proverbs.md", line: 966, dyu: "I gwolo tɛ se yɔrɔ min na n'i ko i b'a sama k'a se yi, a bɛ faran.", fr: "Là où ta peau n'arrive pas, si tu veux la tirer pour y arriver à tous prix, elle va se déchirer."}
-  - {source: proverbs, anchor: "p307-24", file: "sources/proverbs/proverbs.md", line: 1591, dyu: "Masacɛ fila tɛ kun gwolo kelen kan.", fr: "Deux rois ne peuvent pas s'asseoir sur la même peau."}
+  - {source: proverbs, anchor: "p291-30", file: "corpus/proverbs/proverbs.md", line: 91, dyu: "Ala ka gwolo o gwolo dan, a gwanlon bɛ yi, a sumalon bɛ yi.", fr: "Chaque peau que Dieu a créée a son jour où il est froid, et son jour où il est chaud."}
+  - {source: proverbs, anchor: "p295-18", file: "corpus/proverbs/proverbs.md", line: 966, dyu: "I gwolo tɛ se yɔrɔ min na n'i ko i b'a sama k'a se yi, a bɛ faran.", fr: "Là où ta peau n'arrive pas, si tu veux la tirer pour y arriver à tous prix, elle va se déchirer."}
+  - {source: proverbs, anchor: "p307-24", file: "corpus/proverbs/proverbs.md", line: 1591, dyu: "Masacɛ fila tɛ kun gwolo kelen kan.", fr: "Deux rois ne peuvent pas s'asseoir sur la même peau."}
 ---
 
 ## gwòlo

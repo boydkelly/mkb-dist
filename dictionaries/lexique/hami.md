@@ -4,7 +4,7 @@ title: "hami — hami, hámi"
 description: "Forme écrite hami : hami, hámi (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "hámi"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 340, dyu: "Ali ta hami ko banna.", fr: "Les soucis d'Ali prirent fin."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 340, dyu: "Ali ta hami ko banna.", fr: "Les soucis d'Ali prirent fin."}
 ---
 
 ## hámi

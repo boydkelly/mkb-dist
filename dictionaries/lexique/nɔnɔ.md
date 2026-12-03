@@ -4,7 +4,7 @@ title: "nɔnɔ — nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ"
 description: "Forme écrite nɔnɔ : nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,10 +19,10 @@ x-surfaces:
   - "nɔ́nɔ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-23", file: "sources/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
-  - {source: proverbs, anchor: "p305-5", file: "sources/proverbs/proverbs.md", line: 2496, dyu: "Ni ba nɔnɔ ka diya i da cogo o cogo, i tɛ sɔn ka bakɔrɔnin wele ko i belencɛ.", fr: "Tu as beau aimer le lait de cabri, tu ne vas pas quand même appeler le bouc ton oncle."}
-  - {source: proverbs, anchor: "p298-16", file: "sources/proverbs/proverbs.md", line: 2861, dyu: "Nɔnɔ tɛ dɛgɛ tiɲɛ.", fr: "Le lait ne gâte pas dégué."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 115, dyu: "Dàntigɛlikan’ nɔnɔ hákɛyaw ni hɔrɔnya’ sàbatíli’ sìgida’ la, jàmana’ kɔnɔ, àni dúnya’ mùmɛ kɔnɔ…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: proverbs, anchor: "p304-23", file: "corpus/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
+  - {source: proverbs, anchor: "p305-5", file: "corpus/proverbs/proverbs.md", line: 2496, dyu: "Ni ba nɔnɔ ka diya i da cogo o cogo, i tɛ sɔn ka bakɔrɔnin wele ko i belencɛ.", fr: "Tu as beau aimer le lait de cabri, tu ne vas pas quand même appeler le bouc ton oncle."}
+  - {source: proverbs, anchor: "p298-16", file: "corpus/proverbs/proverbs.md", line: 2861, dyu: "Nɔnɔ tɛ dɛgɛ tiɲɛ.", fr: "Le lait ne gâte pas dégué."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 115, dyu: "Dàntigɛlikan’ nɔnɔ hákɛyaw ni hɔrɔnya’ sàbatíli’ sìgida’ la, jàmana’ kɔnɔ, àni dúnya’ mùmɛ kɔnɔ…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
 ---
 
 ## nɔ́nɔ

@@ -4,7 +4,7 @@ title: "lánkolon"
 description: "Entrée du lexique (bamadaba) : lánkolon, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "lankolon"
 x-surfaces: ["lánkolon"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-77", file: "sources/proverbs/proverbs.md", line: 291, dyu: "Bɔrɔ lankolon tɛ jɔ.", fr: "Un sac vide ne tient pas debout."}
+  - {source: proverbs, anchor: "pothers-77", file: "corpus/proverbs/proverbs.md", line: 291, dyu: "Bɔrɔ lankolon tɛ jɔ.", fr: "Un sac vide ne tient pas debout."}
 ---
 
 ## lánkolon

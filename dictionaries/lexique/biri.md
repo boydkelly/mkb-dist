@@ -4,7 +4,7 @@ title: "biri — biri, brì, brí, bìri, bíri"
 description: "Forme écrite biri : biri, brì, brí, bìri, bíri (sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "bíri"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-19", file: "sources/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
+  - {source: proverbs, anchor: "p309-19", file: "corpus/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
 ---
 
 ## biri

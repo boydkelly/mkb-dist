@@ -4,7 +4,7 @@ title: "tugubaanci — túgubaanci, túgubaganci"
 description: "Forme écrite tugubaanci : túgubaanci, túgubaganci (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "túgubaganci"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-9", file: "sources/proverbs/proverbs.md", line: 3201, dyu: "Sunɔgɔbagatɔ kunun ka di ni tugubaganci ye.", fr: "Le vrai dormeur est plus facile à réveiller que celui qui fait semblant."}
+  - {source: proverbs, anchor: "p300-9", file: "corpus/proverbs/proverbs.md", line: 3201, dyu: "Sunɔgɔbagatɔ kunun ka di ni tugubaganci ye.", fr: "Le vrai dormeur est plus facile à réveiller que celui qui fait semblant."}
 ---
 
 ## túgubaanci

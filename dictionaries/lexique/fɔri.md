@@ -4,7 +4,7 @@ title: "fɔri — fɔri, fɔrin, fɔ̀ri, fɔ́ri"
 description: "Forme écrite fɔri : fɔri, fɔrin, fɔ̀ri, fɔ́ri (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "fɔ́ri"
 x-dicts: [youssouf, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-2", file: "sources/proverbs/proverbs.md", line: 1446, dyu: "Kuma bɛɛ ma na fɔri kama.", fr: "Toutes les paroles ne sont pas venues pour être dites."}
+  - {source: proverbs, anchor: "p393-2", file: "corpus/proverbs/proverbs.md", line: 1446, dyu: "Kuma bɛɛ ma na fɔri kama.", fr: "Toutes les paroles ne sont pas venues pour être dites."}
 ---
 
 ## fɔ̀ri

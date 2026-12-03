@@ -4,7 +4,7 @@ title: "táranna"
 description: "Entrée du lexique (bamadaba) : táranna, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "taranna"
 x-surfaces: ["táranna"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-28", file: "sources/proverbs/proverbs.md", line: 2656, dyu: "Ni kɔnɔboritɔ ko dugu taranna, i b'a sɔrɔ kɔnɔbori tɛ tiɲɛ ye le.", fr: "Si celui qui a la diarrhée dit que la nuit est trop avancée pour sortir, c'est qu'il n'a pas vraiment la diarrhée."}
+  - {source: proverbs, anchor: "p302-28", file: "corpus/proverbs/proverbs.md", line: 2656, dyu: "Ni kɔnɔboritɔ ko dugu taranna, i b'a sɔrɔ kɔnɔbori tɛ tiɲɛ ye le.", fr: "Si celui qui a la diarrhée dit que la nuit est trop avancée pour sortir, c'est qu'il n'a pas vraiment la diarrhée."}
 ---
 
 ## táranna

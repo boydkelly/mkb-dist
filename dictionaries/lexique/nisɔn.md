@@ -4,7 +4,7 @@ title: "nísɔn"
 description: "Entrée du lexique (bamadaba) : nísɔn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "nison"
 x-surfaces: ["nísɔn"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-56e8671a", file: "sources/verses/verses-22.md", line: 875, dyu: "Kumaɲuman be mɔgɔ nisɔn diya.—Talenw 12:25.", fr: "Une bonne parole réjouit [le cœur] (Prov. 12:25)."}
+  - {source: verses, anchor: "v-56e8671a", file: "corpus/verses/verses-22.md", line: 875, dyu: "Kumaɲuman be mɔgɔ nisɔn diya.—Talenw 12:25.", fr: "Une bonne parole réjouit [le cœur] (Prov. 12:25)."}
 ---
 
 ## nísɔn

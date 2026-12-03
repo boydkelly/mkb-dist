@@ -4,7 +4,7 @@ title: "daari — daari, dari, deeli, dáari"
 description: "Forme écrite daari : daari, dari, deeli, dáari (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "dáari"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-35", file: "sources/syllabaire/dyu/syllabaire.md", line: 308, dyu: "A ka Ala daari ka dɛsɛ, a ma baara sɔrɔ.", fr: "Il pria en vain le bon Dieu, il n'eut pas de travail."}
+  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 308, dyu: "A ka Ala daari ka dɛsɛ, a ma baara sɔrɔ.", fr: "Il pria en vain le bon Dieu, il n'eut pas de travail."}
 ---
 
 ## dáari

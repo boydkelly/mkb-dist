@@ -4,7 +4,7 @@ title: "dugutaga — dugutaga, ortho"
 description: "Forme écrite dugutaga : dugutaga, ortho (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "ortho"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p302-8", file: "sources/proverbs/proverbs.md", line: 3111, dyu: "Sisɛ tɛ se ka ban dugutaga ma.", fr: "Le poulet ne peut pas refuser d'aller en voyage."}
+  - {source: proverbs, anchor: "p302-8", file: "corpus/proverbs/proverbs.md", line: 3111, dyu: "Sisɛ tɛ se ka ban dugutaga ma.", fr: "Le poulet ne peut pas refuser d'aller en voyage."}
 ---
 
 ## dugutaga

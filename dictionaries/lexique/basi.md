@@ -4,7 +4,7 @@ title: "basi — basi, bàsi, bási"
 description: "Forme écrite basi : basi, bàsi, bási (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "bási"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-23", file: "sources/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
-  - {source: proverbs, anchor: "pothers-30", file: "sources/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
-  - {source: proverbs, anchor: "p305-11", file: "sources/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
-  - {source: proverbs, anchor: "p298-25", file: "sources/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
+  - {source: proverbs, anchor: "p304-23", file: "corpus/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
+  - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
+  - {source: proverbs, anchor: "p305-11", file: "corpus/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
+  - {source: proverbs, anchor: "p298-25", file: "corpus/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
 ---
 
 ## bási

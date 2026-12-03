@@ -4,7 +4,7 @@ title: "sòku"
 description: "Entrée du lexique (bamadaba) : sòku, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "soku"
 x-surfaces: ["sòku"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-27", file: "sources/proverbs/proverbs.md", line: 516, dyu: "Dɔ bɛ so sanna, dɔ bɛ soku tɛrɛmɛna.", fr: "Certains achètent le cheval, alors que d'autres discutent le prix d'une queue de cheval."}
+  - {source: proverbs, anchor: "p305-27", file: "corpus/proverbs/proverbs.md", line: 516, dyu: "Dɔ bɛ so sanna, dɔ bɛ soku tɛrɛmɛna.", fr: "Certains achètent le cheval, alors que d'autres discutent le prix d'une queue de cheval."}
 ---
 
 ## sòku

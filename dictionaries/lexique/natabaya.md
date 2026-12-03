@@ -4,7 +4,7 @@ title: "natabaya — natabaya, nàtabaya"
 description: "Forme écrite natabaya : natabaya, nàtabaya (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "nàtabaya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-31", file: "sources/proverbs/proverbs.md", line: 2466, dyu: "Natabaya ye mɔgɔ mako sa ra.", fr: "L'avidité rend malheureux."}
+  - {source: proverbs, anchor: "pothers-31", file: "corpus/proverbs/proverbs.md", line: 2466, dyu: "Natabaya ye mɔgɔ mako sa ra.", fr: "L'avidité rend malheureux."}
 ---
 
 ## natabaya

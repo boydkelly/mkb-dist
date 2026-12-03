@@ -4,7 +4,7 @@ title: "ɲɔnin — ɲazani, ɲoninsan, ɲɔni, ɲɔnin"
 description: "Forme écrite ɲɔnin : ɲazani, ɲoninsan, ɲɔni, ɲɔnin (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "ɲɔnin"
 x-dicts: [sante]
 x-attestations:
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
 ---
 
 ## ɲɔnin

@@ -4,7 +4,7 @@ title: "káraba"
 description: "Entrée du lexique (bamadaba) : káraba, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "karaba"
 x-surfaces: ["káraba"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p301-24", file: "sources/proverbs/proverbs.md", line: 3376, dyu: "Wagati sebari tɛ karaba.", fr: "On ne force pas un temps qui n'est pas encore arrivé."}
+  - {source: proverbs, anchor: "p301-24", file: "corpus/proverbs/proverbs.md", line: 3376, dyu: "Wagati sebari tɛ karaba.", fr: "On ne force pas un temps qui n'est pas encore arrivé."}
 ---
 
 ## káraba

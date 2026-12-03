@@ -4,7 +4,7 @@ title: "mankan — mankan, mànkan, mánkan"
 description: "Forme écrite mankan : mankan, mànkan, mánkan (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "mánkan"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
-  - {source: proverbs, anchor: "p292-28", file: "sources/proverbs/proverbs.md", line: 1406, dyu: "Kɔnɔnin min k'a ta fan la lɔgɔfɛ ra, mankan tɛ se ka o lawuri tugun.", fr: "Un oiseau qui a fait son nid dans un marché, quel bruit peut le faire fuir ?"}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
+  - {source: proverbs, anchor: "p292-28", file: "corpus/proverbs/proverbs.md", line: 1406, dyu: "Kɔnɔnin min k'a ta fan la lɔgɔfɛ ra, mankan tɛ se ka o lawuri tugun.", fr: "Un oiseau qui a fait son nid dans un marché, quel bruit peut le faire fuir ?"}
 ---
 
 ## mànkan

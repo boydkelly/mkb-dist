@@ -4,7 +4,7 @@ title: "susu — susu, sùsu, súsu"
 description: "Forme écrite susu : susu, sùsu, súsu (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "súsu"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-15", file: "sources/syllabaire/dyu/syllabaire.md", line: 97, dyu: "Minata ka ku susu, ka kuto kɛ.", fr: "Minata a pilé l'igname pour faire du foutou d'igname."}
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 105, dyu: "A nana n'a ye so kɔnɔ k'a susu.", fr: "Elle l'a apporté à la maison et l'a pilé."}
-  - {source: syllabaire, anchor: "segment-19", file: "sources/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
-  - {source: proverbs, anchor: "p297-16", file: "sources/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
+  - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 97, dyu: "Minata ka ku susu, ka kuto kɛ.", fr: "Minata a pilé l'igname pour faire du foutou d'igname."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 105, dyu: "A nana n'a ye so kɔnɔ k'a susu.", fr: "Elle l'a apporté à la maison et l'a pilé."}
+  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
+  - {source: proverbs, anchor: "p297-16", file: "corpus/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
 ---
 
 ## sùsu

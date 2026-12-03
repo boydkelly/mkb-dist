@@ -4,7 +4,7 @@ title: "fitiri — fitiri, fitirida, fìtiri"
 description: "Forme écrite fitiri : fitiri, fitirida, fìtiri (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "fìtiri"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p296-17", file: "sources/proverbs/proverbs.md", line: 2151, dyu: "N'i bɛ suma feere, ni fitiri ka se i ye dɔ bɔ a sɔngɔ ra, n'o tɛ a bɛ gwala.", fr: "Si tu vends l'ombre, si le crépuscule arrive, diminue le prix, sinon plus personne n'achètera."}
+  - {source: proverbs, anchor: "p296-17", file: "corpus/proverbs/proverbs.md", line: 2151, dyu: "N'i bɛ suma feere, ni fitiri ka se i ye dɔ bɔ a sɔngɔ ra, n'o tɛ a bɛ gwala.", fr: "Si tu vends l'ombre, si le crépuscule arrive, diminue le prix, sinon plus personne n'achètera."}
 ---
 
 ## fìtiri

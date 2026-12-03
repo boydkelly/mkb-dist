@@ -4,7 +4,7 @@ title: "duuru — dùrugu, dùruntu, dùuru, dúuru"
 description: "Forme écrite duuru : dùrugu, dùruntu, dùuru, dúuru (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dúuru"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-1316cb4a", file: "sources/verses/verses-22.md", line: 700, dyu: "Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…", fr: "[Christ] est apparu à plus de 500\u00a0frères à la fois (1\u00a0Cor. 15:6)."}
+  - {source: verses, anchor: "v-1316cb4a", file: "corpus/verses/verses-22.md", line: 700, dyu: "Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…", fr: "[Christ] est apparu à plus de 500\u00a0frères à la fois (1\u00a0Cor. 15:6)."}
 ---
 
 ## dùuru

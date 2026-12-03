@@ -4,7 +4,7 @@ title: "tɔ́nden"
 description: "Entrée du lexique (bamadaba) : tɔ́nden, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "tonden"
 x-surfaces: ["tɔ́nden"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
 ---
 
 ## tɔ́nden

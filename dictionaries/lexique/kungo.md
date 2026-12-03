@@ -4,7 +4,7 @@ title: "kungo — kungo, kúmo, kúngo"
 description: "Forme écrite kungo : kungo, kúmo, kúngo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "kúngo"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-10", file: "sources/proverbs/proverbs.md", line: 2541, dyu: "Ni dalateriya ka kungo min lase mɔgɔ ma, sennateriya tɛ se ka o bɔ i kunna.", fr: "Un problème que tu as créé en parlant trop vite, tu ne peux pas t'en défaire même en courant vite."}
-  - {source: proverbs, anchor: "p310-26", file: "sources/proverbs/proverbs.md", line: 3096, dyu: "Siranbagatɔ kungo man dɔgɔ.", fr: "Un peureux ne manque de problèmes."}
+  - {source: proverbs, anchor: "p306-10", file: "corpus/proverbs/proverbs.md", line: 2541, dyu: "Ni dalateriya ka kungo min lase mɔgɔ ma, sennateriya tɛ se ka o bɔ i kunna.", fr: "Un problème que tu as créé en parlant trop vite, tu ne peux pas t'en défaire même en courant vite."}
+  - {source: proverbs, anchor: "p310-26", file: "corpus/proverbs/proverbs.md", line: 3096, dyu: "Siranbagatɔ kungo man dɔgɔ.", fr: "Un peureux ne manque de problèmes."}
 ---
 
 ## kungo

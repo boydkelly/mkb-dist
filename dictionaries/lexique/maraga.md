@@ -4,7 +4,7 @@ title: "maraga"
 description: "Entrée du lexique (personal) : maraga, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "maraga"
 x-surfaces: ["maraga"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 359, dyu: "Jori bɔnna k'a sen bɛɛ maraga.", fr: "Le sang coula sur tout son pied."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 359, dyu: "Jori bɔnna k'a sen bɛɛ maraga.", fr: "Le sang coula sur tout son pied."}
 ---
 
 ## maraga

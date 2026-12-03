@@ -4,7 +4,7 @@ title: "lɛsɛ"
 description: "Entrée du lexique (personal) : lɛsɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "lese"
 x-surfaces: ["lɛsɛ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "sources/syllabaire/dyu/syllabaire.md", line: 224, dyu: "Musa wurira ka taga kongo kɔnɔ ka taga yiri tigɛ ka kɔlɔn lɛsɛ k'a feere Fatimata ma.", fr: "Moussa est allé dans la brousse couper un arbre et en faire un mortier qu'il vendit à Fatimata."}
+  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 224, dyu: "Musa wurira ka taga kongo kɔnɔ ka taga yiri tigɛ ka kɔlɔn lɛsɛ k'a feere Fatimata ma.", fr: "Moussa est allé dans la brousse couper un arbre et en faire un mortier qu'il vendit à Fatimata."}
 ---
 
 ## lɛsɛ

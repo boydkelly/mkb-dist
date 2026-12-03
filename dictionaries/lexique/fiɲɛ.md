@@ -4,7 +4,7 @@ title: "fiɲɛ — finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, 
 description: "Forme écrite fiɲɛ : finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn (personal, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -28,9 +28,9 @@ x-surfaces:
   - "fɛ́ɲɛn"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-22", file: "sources/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
-  - {source: proverbs, anchor: "p308-13", file: "sources/proverbs/proverbs.md", line: 831, dyu: "Fɔɲɔ bɛ ɲɔfiyɛbaga boro kɔrɔtanin le sɔrɔ.", fr: "Le vent vient trouver les mains de la vanneuse en haut."}
-  - {source: verses, anchor: "v-792965a7", file: "sources/verses/verses-22.md", line: 1405, dyu: "Mɔgɔ min be sigasiga, o tigi bɔnin be baji fɛ, fɔɲɔ be min lamaga ka taga n’a ye faan bɛɛ.—Zaki…", fr: "Celui qui doute est comme une vague de la mer que le vent soulève et pousse dans un sens ou un autre (Jacq. 1:6)."}
+  - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
+  - {source: proverbs, anchor: "p308-13", file: "corpus/proverbs/proverbs.md", line: 831, dyu: "Fɔɲɔ bɛ ɲɔfiyɛbaga boro kɔrɔtanin le sɔrɔ.", fr: "Le vent vient trouver les mains de la vanneuse en haut."}
+  - {source: verses, anchor: "v-792965a7", file: "corpus/verses/verses-22.md", line: 1405, dyu: "Mɔgɔ min be sigasiga, o tigi bɔnin be baji fɛ, fɔɲɔ be min lamaga ka taga n’a ye faan bɛɛ.—Zaki…", fr: "Celui qui doute est comme une vague de la mer que le vent soulève et pousse dans un sens ou un autre (Jacq. 1:6)."}
 ---
 
 ## fíɲɛ

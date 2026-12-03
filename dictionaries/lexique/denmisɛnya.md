@@ -4,7 +4,7 @@ title: "denmisɛnya — denmisɛnya, dénmisɛnya"
 description: "Forme écrite denmisɛnya : denmisɛnya, dénmisɛnya (personal, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dénmisɛnya"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
 ---
 
 ## denmisɛnya

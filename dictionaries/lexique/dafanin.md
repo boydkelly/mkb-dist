@@ -4,7 +4,7 @@ title: "dafanin"
 description: "Entrée du lexique (personal) : dafanin, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "dafanin"
 x-surfaces: ["dafanin"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-33", file: "sources/proverbs/proverbs.md", line: 2146, dyu: "N'i bɛ sogo domu ra, o ya sɔrɔ ko i ɲiiw dafanin le.", fr: "Seul celui qui a toutes ses dents peut manger des grillades."}
+  - {source: proverbs, anchor: "pothers-33", file: "corpus/proverbs/proverbs.md", line: 2146, dyu: "N'i bɛ sogo domu ra, o ya sɔrɔ ko i ɲiiw dafanin le.", fr: "Seul celui qui a toutes ses dents peut manger des grillades."}
 ---
 
 ## dafanin

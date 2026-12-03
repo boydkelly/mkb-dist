@@ -4,7 +4,7 @@ title: "pasazenan — fasa, fasabana, fasazenan, pasani, pasazenan"
 description: "Forme écrite pasazenan : fasa, fasabana, fasazenan, pasani, pasazenan (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "pasazenan"
 x-dicts: [sante]
 x-attestations:
-  - {source: proverbs, anchor: "p294-3", file: "sources/proverbs/proverbs.md", line: 1681, dyu: "Mɔgɔ bɛ fasa k'a sɔrɔ bana tɛ i ra.", fr: "L'homme peut maigrir sans être malade."}
+  - {source: proverbs, anchor: "p294-3", file: "corpus/proverbs/proverbs.md", line: 1681, dyu: "Mɔgɔ bɛ fasa k'a sɔrɔ bana tɛ i ra.", fr: "L'homme peut maigrir sans être malade."}
 ---
 
 ## pasazenan

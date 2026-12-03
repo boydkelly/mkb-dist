@@ -4,7 +4,7 @@ title: "dafa — dafa, dáfa"
 description: "Forme écrite dafa : dafa, dáfa (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "dáfa"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 118, dyu: "1. Sìgida’ ya hákɛ’ ye mɔgɔ kélen kélen bɛɛ kùnko ye, k’à lá à kán ní sìgida’ tɛ, i ya mɔgɔya’ …", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 118, dyu: "1. Sìgida’ ya hákɛ’ ye mɔgɔ kélen kélen bɛɛ kùnko ye, k’à lá à kán ní sìgida’ tɛ, i ya mɔgɔya’ …", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
 ---
 
 ## dáfa

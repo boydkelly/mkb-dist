@@ -4,7 +4,7 @@ title: "yéri"
 description: "Entrée du lexique (bamadaba) : yéri, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "yeri"
 x-surfaces: ["yéri"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p291-29", file: "sources/proverbs/proverbs.md", line: 96, dyu: "Ala ka sula lɔn kojugukɛbaga ye, k'a to a kana yeri kɛ su fɛ.", fr: "Dieu sait que le singe est mauvais, c'est pourquoi il ne lui a pas permis de voir la nuit."}
+  - {source: proverbs, anchor: "p291-29", file: "corpus/proverbs/proverbs.md", line: 96, dyu: "Ala ka sula lɔn kojugukɛbaga ye, k'a to a kana yeri kɛ su fɛ.", fr: "Dieu sait que le singe est mauvais, c'est pourquoi il ne lui a pas permis de voir la nuit."}
 ---
 
 ## yéri

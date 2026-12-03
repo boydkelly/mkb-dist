@@ -4,7 +4,7 @@ title: "baga — baga, bwà, bàa, bàga, bága"
 description: "Forme écrite baga : baga, bwà, bàa, bàga, bága (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,10 +19,10 @@ x-surfaces:
   - "bága"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 106, dyu: "Fatimata ka kabamugu bɔ k'a kɛ baga ye.", fr: "Fatimata a réduit le maïs en farine et en a fait de la bouillie."}
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
-  - {source: syllabaire, anchor: "segment-25", file: "sources/syllabaire/dyu/syllabaire.md", line: 193, dyu: "Tere nana ban, Fatimata ka baga di o ma.", fr: "La journée vint à finir. Fatimata leur a donné de la bouillie."}
-  - {source: proverbs, anchor: "pothers-65", file: "sources/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 106, dyu: "Fatimata ka kabamugu bɔ k'a kɛ baga ye.", fr: "Fatimata a réduit le maïs en farine et en a fait de la bouillie."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
+  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 193, dyu: "Tere nana ban, Fatimata ka baga di o ma.", fr: "La journée vint à finir. Fatimata leur a donné de la bouillie."}
+  - {source: proverbs, anchor: "pothers-65", file: "corpus/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
 ---
 
 ## bága

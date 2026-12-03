@@ -4,7 +4,7 @@ title: "wolo — gòlo, wolo, woro, wòlo, wólo"
 description: "Forme écrite wolo : gòlo, wolo, woro, wòlo, wólo (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,16 +19,16 @@ x-surfaces:
   - "wólo"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 203, dyu: "A ka denmuso wolo.", fr: "Elle donna naissance à une fille."}
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 205, dyu: "Ali ka saga belebeleba san ka wari di Musa ma ko a ye taga wolo san lɔgɔ ra ka na n'a ye.", fr: "Ali a acheté un gros mouton et donné de l'argent à Moussa pour acheter de la kola au marché."}
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
-  - {source: proverbs, anchor: "p305-25", file: "sources/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
-  - {source: proverbs, anchor: "p306-16", file: "sources/proverbs/proverbs.md", line: 416, dyu: "Den bɛ se ka wolo a fa kɔ, nka a tɛ wolo a ba kɔ.", fr: "L'enfant peut naître en l'absence de son père, mais pas en l'absence de sa mère."}
-  - {source: proverbs, anchor: "pothers-56", file: "sources/proverbs/proverbs.md", line: 421, dyu: "Den wolo ka fisa ni jɔn san ye.", fr: "Donner naissance à un enfant est mieux qu'acheter un esclave."}
-  - {source: proverbs, anchor: "p299-2", file: "sources/proverbs/proverbs.md", line: 761, dyu: "Fɛn saba furura fɛn saba ma, ka fɛn saba woro : sigi ka fagantanya woro, tagama ka sɛgɛ woro, w…", fr: "Trois se sont mariés à trois, pour mettre au monde trois : l'oisiveté a mis au monde la pauvreté, la marche a mis au monde la fatigue, la sueur a mis au monde le gain."}
-  - {source: proverbs, anchor: "p297-23", file: "sources/proverbs/proverbs.md", line: 1056, dyu: "Jɛgɛ bɔra Zan ta jɔ ra, ka don N'Golo ta jɔ ra, a bɛɛ ye kelen ye.", fr: "Le poisson a quitté le filet de Jean, pour entrer dans celui de Paul, tout est pareil."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/jaradenw.md", line: 13, dyu: "O y’a sɔrɔ jaramuso tun ka den fla woro.", fr: "Or, la lionne avait mit au monde deux petits et le lièvre savait où elle avait l’habitude de les cacher."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 203, dyu: "A ka denmuso wolo.", fr: "Elle donna naissance à une fille."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 205, dyu: "Ali ka saga belebeleba san ka wari di Musa ma ko a ye taga wolo san lɔgɔ ra ka na n'a ye.", fr: "Ali a acheté un gros mouton et donné de l'argent à Moussa pour acheter de la kola au marché."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
+  - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
+  - {source: proverbs, anchor: "p306-16", file: "corpus/proverbs/proverbs.md", line: 416, dyu: "Den bɛ se ka wolo a fa kɔ, nka a tɛ wolo a ba kɔ.", fr: "L'enfant peut naître en l'absence de son père, mais pas en l'absence de sa mère."}
+  - {source: proverbs, anchor: "pothers-56", file: "corpus/proverbs/proverbs.md", line: 421, dyu: "Den wolo ka fisa ni jɔn san ye.", fr: "Donner naissance à un enfant est mieux qu'acheter un esclave."}
+  - {source: proverbs, anchor: "p299-2", file: "corpus/proverbs/proverbs.md", line: 761, dyu: "Fɛn saba furura fɛn saba ma, ka fɛn saba woro : sigi ka fagantanya woro, tagama ka sɛgɛ woro, w…", fr: "Trois se sont mariés à trois, pour mettre au monde trois : l'oisiveté a mis au monde la pauvreté, la marche a mis au monde la fatigue, la sueur a mis au monde le gain."}
+  - {source: proverbs, anchor: "p297-23", file: "corpus/proverbs/proverbs.md", line: 1056, dyu: "Jɛgɛ bɔra Zan ta jɔ ra, ka don N'Golo ta jɔ ra, a bɛɛ ye kelen ye.", fr: "Le poisson a quitté le filet de Jean, pour entrer dans celui de Paul, tout est pareil."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/jaradenw.md", line: 13, dyu: "O y’a sɔrɔ jaramuso tun ka den fla woro.", fr: "Or, la lionne avait mit au monde deux petits et le lièvre savait où elle avait l’habitude de les cacher."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
 ---
 
 ## wólo

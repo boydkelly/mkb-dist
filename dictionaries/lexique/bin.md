@@ -4,7 +4,7 @@ title: "bin — bin, bì, bìn, bín"
 description: "Forme écrite bin : bin, bì, bìn, bín (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,11 +18,11 @@ x-surfaces:
   - "bín"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-30", file: "sources/proverbs/proverbs.md", line: 1156, dyu: "Ka Ala to san fɛ, duga tɛ bin domu.", fr: "Tant que Dieu reste au ciel, le vautour ne mangera pas de l'herbe."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 64, dyu: "2. Bin tɛ kɛ mɔgɔ si kan k’i jɛ kabilaya la, wali k’i bali ka kabilaya falen.", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 73, dyu: "2. Bin tɛ se ka kɛ mɔgɔ kan k’i tɔgɔlafɛn minɛ i la.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: proverbs, anchor: "p310-30", file: "corpus/proverbs/proverbs.md", line: 1156, dyu: "Ka Ala to san fɛ, duga tɛ bin domu.", fr: "Tant que Dieu reste au ciel, le vautour ne mangera pas de l'herbe."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 64, dyu: "2. Bin tɛ kɛ mɔgɔ si kan k’i jɛ kabilaya la, wali k’i bali ka kabilaya falen.", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 73, dyu: "2. Bin tɛ se ka kɛ mɔgɔ kan k’i tɔgɔlafɛn minɛ i la.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
 ---
 
 ## bin

@@ -4,7 +4,7 @@ title: "sekɔ"
 description: "Entrée du lexique (personal) : sekɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,8 @@ x-form-loose: "seko"
 x-surfaces: ["sekɔ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p306-20", file: "sources/proverbs/proverbs.md", line: 2226, dyu: "N'i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sekɔ dinga kɔnɔ.", fr: "Si tu tapes l'animal qui en train de sortir du trou il y retourne."}
-  - {source: proverbs, anchor: "p296-12", file: "sources/proverbs/proverbs.md", line: 2636, dyu: "Ni kɛnɛsigiri ma bɔ, kɛnɛsigiblan ye sekɔ a tigi ma.", fr: "Si la circoncision n'a plus eu lieu, qu'on retourne le caleçon de circoncision à son propriétaire."}
+  - {source: proverbs, anchor: "p306-20", file: "corpus/proverbs/proverbs.md", line: 2226, dyu: "N'i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sekɔ dinga kɔnɔ.", fr: "Si tu tapes l'animal qui en train de sortir du trou il y retourne."}
+  - {source: proverbs, anchor: "p296-12", file: "corpus/proverbs/proverbs.md", line: 2636, dyu: "Ni kɛnɛsigiri ma bɔ, kɛnɛsigiblan ye sekɔ a tigi ma.", fr: "Si la circoncision n'a plus eu lieu, qu'on retourne le caleçon de circoncision à son propriétaire."}
 ---
 
 ## sekɔ

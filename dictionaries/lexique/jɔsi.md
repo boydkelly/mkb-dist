@@ -4,7 +4,7 @@ title: "jɔsi — jɔsi, jɔ̀si"
 description: "Forme écrite jɔsi : jɔsi, jɔ̀si (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "jɔ̀si"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-14", file: "sources/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
+  - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## jɔ̀si

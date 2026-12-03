@@ -4,7 +4,7 @@ title: "kaya — kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛy�
 description: "Forme écrite kaya : kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛyɛ, kɛ̀yɛ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-surfaces:
   - "kɛ̀yɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
 ---
 
 ## kayá

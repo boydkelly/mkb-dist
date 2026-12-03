@@ -4,7 +4,7 @@ title: "kanya — kanya, kánya, kɛnyɛ, kɛ́nyɛ"
 description: "Forme écrite kanya : kanya, kánya, kɛnyɛ, kɛ́nyɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,9 +18,9 @@ x-surfaces:
   - "kɛ́nyɛ"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: verses, anchor: "v-6a9bfe13", file: "sources/verses/verses-22.md", line: 1500, dyu: "Koo bɛɛ ka kan ka kɛ ka ɲa ani ka kɛnyɛ n’o kɛcogo ye.—1 Kor. 14:40.", fr: "Que tout se fasse selon ce qui est convenable et avec ordre (1\u00a0Cor. 14:40)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: verses, anchor: "v-6a9bfe13", file: "corpus/verses/verses-22.md", line: 1500, dyu: "Koo bɛɛ ka kan ka kɛ ka ɲa ani ka kɛnyɛ n’o kɛcogo ye.—1 Kor. 14:40.", fr: "Que tout se fasse selon ce qui est convenable et avec ordre (1\u00a0Cor. 14:40)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## kánya

@@ -4,7 +4,7 @@ title: "lɔnin"
 description: "Entrée du lexique (personal) : lɔnin, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "lonin"
 x-surfaces: ["lɔnin"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p296-20", file: "sources/proverbs/proverbs.md", line: 2396, dyu: "N'i tagara dugu min na ka taga a sɔrɔ bɛɛ lɔnin bɛ a sen kelen kan, n'i tɛ koɲinibaga ye, i fan…", fr: "Si tu vas dans un village, et tu trouves que tous habitants se tiennent sur un seul pied, si tu ne cherches pas un problème, tu dois aussi te tenir sur un pied."}
+  - {source: proverbs, anchor: "p296-20", file: "corpus/proverbs/proverbs.md", line: 2396, dyu: "N'i tagara dugu min na ka taga a sɔrɔ bɛɛ lɔnin bɛ a sen kelen kan, n'i tɛ koɲinibaga ye, i fan…", fr: "Si tu vas dans un village, et tu trouves que tous habitants se tiennent sur un seul pied, si tu ne cherches pas un problème, tu dois aussi te tenir sur un pied."}
 ---
 
 ## lɔnin

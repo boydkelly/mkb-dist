@@ -4,7 +4,7 @@ title: "banji — bànji, nbàn ji"
 description: "Forme écrite banji : bànji, nbàn ji (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

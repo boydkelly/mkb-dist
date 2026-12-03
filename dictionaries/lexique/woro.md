@@ -4,7 +4,7 @@ title: "woro — woro, wònton, wòro, wóro"
 description: "Forme écrite woro : woro, wònton, wòro, wóro (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,10 @@ x-surfaces:
   - "wóro"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
-  - {source: proverbs, anchor: "p305-25", file: "sources/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
-  - {source: proverbs, anchor: "p299-2", file: "sources/proverbs/proverbs.md", line: 761, dyu: "Fɛn saba furura fɛn saba ma, ka fɛn saba woro : sigi ka fagantanya woro, tagama ka sɛgɛ woro, w…", fr: "Trois se sont mariés à trois, pour mettre au monde trois : l'oisiveté a mis au monde la pauvreté, la marche a mis au monde la fatigue, la sueur a mis au monde le gain."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/jaradenw.md", line: 13, dyu: "O y’a sɔrɔ jaramuso tun ka den fla woro.", fr: "Or, la lionne avait mit au monde deux petits et le lièvre savait où elle avait l’habitude de les cacher."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
+  - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
+  - {source: proverbs, anchor: "p299-2", file: "corpus/proverbs/proverbs.md", line: 761, dyu: "Fɛn saba furura fɛn saba ma, ka fɛn saba woro : sigi ka fagantanya woro, tagama ka sɛgɛ woro, w…", fr: "Trois se sont mariés à trois, pour mettre au monde trois : l'oisiveté a mis au monde la pauvreté, la marche a mis au monde la fatigue, la sueur a mis au monde le gain."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/jaradenw.md", line: 13, dyu: "O y’a sɔrɔ jaramuso tun ka den fla woro.", fr: "Or, la lionne avait mit au monde deux petits et le lièvre savait où elle avait l’habitude de les cacher."}
 ---
 
 ## wòro

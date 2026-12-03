@@ -4,7 +4,7 @@ title: "càn"
 description: "Entrée du lexique (bamadaba) : càn, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "can"
 x-surfaces: ["càn"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-11", file: "sources/contes/other/dyu/dimi.md", line: 78, dyu: "4. « Min ma jɔn o tɛ fɔn » O kɛra can ye wa ?", fr: "4. Le proverbe «\u00a0Qui ne se plaint pas ne perd pas\u00a0» est-il vrai ici\u00a0?"}
+  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 78, dyu: "4. « Min ma jɔn o tɛ fɔn » O kɛra can ye wa ?", fr: "4. Le proverbe «\u00a0Qui ne se plaint pas ne perd pas\u00a0» est-il vrai ici\u00a0?"}
 ---
 
 ## càn

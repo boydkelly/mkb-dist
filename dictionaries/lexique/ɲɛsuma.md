@@ -4,7 +4,7 @@ title: "ɲɛsuma — ɲɛ́suma, ɲɛ́súma"
 description: "Forme écrite ɲɛsuma : ɲɛ́suma, ɲɛ́súma (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ɲɛ́súma"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
 ---
 
 ## ɲɛ́suma

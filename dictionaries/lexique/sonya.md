@@ -4,7 +4,7 @@ title: "sonya — sonya, sonyan, sunya, sònya, sònyɛ, sùnya"
 description: "Forme écrite sonya : sonya, sonyan, sunya, sònya, sònyɛ, sùnya (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "sùnya"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-20", file: "sources/proverbs/proverbs.md", line: 2231, dyu: "N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.", fr: "Si tu voles la flûte d'un autochtone, c'est que tu iras la jouer ailleurs."}
+  - {source: proverbs, anchor: "p297-20", file: "corpus/proverbs/proverbs.md", line: 2231, dyu: "N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.", fr: "Si tu voles la flûte d'un autochtone, c'est que tu iras la jouer ailleurs."}
 ---
 
 ## sònya

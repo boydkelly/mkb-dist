@@ -4,7 +4,7 @@ title: "lakunu — lakunu, lá kunun, lá kùnun, lákunu, lákùnu"
 description: "Forme écrite lakunu : lakunu, lá kunun, lá kùnun, lákunu, lákùnu (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "lákùnu"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/sunguru.md", line: 22, dyu: "sunguru lakunu. A nyanamayara kokura ka kɛ mɔgɔ ye.", fr: "Ils mirent ensemble leurs pieds dans la chaussure et aussitôt ils furent"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 22, dyu: "sunguru lakunu. A nyanamayara kokura ka kɛ mɔgɔ ye.", fr: "Ils mirent ensemble leurs pieds dans la chaussure et aussitôt ils furent"}
 ---
 
 ## lákunu

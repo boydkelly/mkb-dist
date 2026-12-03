@@ -4,7 +4,7 @@ title: "wale — wale, wále"
 description: "Forme écrite wale : wale, wále (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "wále"
 x-dicts: [youssouf, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-4177b51c", file: "sources/verses/verses-22.md", line: 385, dyu: "Krista fana tɔɔrɔla aw kosɔn. A ye wale yira aw la, aw ka kan k’a nɔɔ ta.—1 Piyɛri 2:21.", fr: "Christ aussi a souffert pour vous, vous laissant un modèle pour que vous suiviez fidèlement ses traces (1\u00a0Pierre 2:21)."}
-  - {source: verses, anchor: "v-f92bdbde", file: "sources/verses/verses-22.md", line: 625, dyu: "Krista . . . ye wale yira aw la, aw ka kan k’a nɔɔ ta.—1 Piyɛri 2:21.", fr: "Christ […] vous a laissé un modèle pour que vous suiviez fidèlement ses\u00a0traces\u00a0(1\u00a0Pierre 2:21)."}
+  - {source: verses, anchor: "v-4177b51c", file: "corpus/verses/verses-22.md", line: 385, dyu: "Krista fana tɔɔrɔla aw kosɔn. A ye wale yira aw la, aw ka kan k’a nɔɔ ta.—1 Piyɛri 2:21.", fr: "Christ aussi a souffert pour vous, vous laissant un modèle pour que vous suiviez fidèlement ses traces (1\u00a0Pierre 2:21)."}
+  - {source: verses, anchor: "v-f92bdbde", file: "corpus/verses/verses-22.md", line: 625, dyu: "Krista . . . ye wale yira aw la, aw ka kan k’a nɔɔ ta.—1 Piyɛri 2:21.", fr: "Christ […] vous a laissé un modèle pour que vous suiviez fidèlement ses\u00a0traces\u00a0(1\u00a0Pierre 2:21)."}
 ---
 
 ## wále

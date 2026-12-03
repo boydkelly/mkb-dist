@@ -4,7 +4,7 @@ title: "tlancɛ"
 description: "Entrée du lexique (personal) : tlancɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "tlance"
 x-surfaces: ["tlancɛ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "sources/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
+  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
 ---
 
 ## tlancɛ

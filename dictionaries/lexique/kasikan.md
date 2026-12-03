@@ -4,7 +4,7 @@ title: "kàsikan"
 description: "Entrée du lexique (bamadaba) : kàsikan, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kasikan"
 x-surfaces: ["kàsikan"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-31", file: "sources/syllabaire/dyu/syllabaire.md", line: 262, dyu: "Fatimata ka den kasikan mɛn.", fr: "Fatimata entendit les pleurs de l'en- fant."}
+  - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 262, dyu: "Fatimata ka den kasikan mɛn.", fr: "Fatimata entendit les pleurs de l'en- fant."}
 ---
 
 ## kàsikan

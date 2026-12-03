@@ -4,7 +4,7 @@ title: "cikan — cikan, cíkan"
 description: "Forme écrite cikan : cikan, cíkan (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "cíkan"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p307-22", file: "sources/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
+  - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
 ---
 
 ## cíkan

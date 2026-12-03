@@ -4,7 +4,7 @@ title: "kɔ́rɔbɔli"
 description: "Entrée du lexique (bamadaba) : kɔ́rɔbɔli, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "koroboli"
 x-surfaces: ["kɔ́rɔbɔli"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-66b12d43", file: "sources/verses/verses-22.md", line: 750, dyu: "N badenw, kɔrɔbɔli sifa o sifa mana se aw ma, aw k’aw yɛrɛ jati mɔgɔdagamuninw ye.—Zaki 1:2.", fr: "Considérez-\u200ble comme une immense joie, mes frères, quand vous rencontrez diverses épreuves (Jacq. 1:2)."}
+  - {source: verses, anchor: "v-66b12d43", file: "corpus/verses/verses-22.md", line: 750, dyu: "N badenw, kɔrɔbɔli sifa o sifa mana se aw ma, aw k’aw yɛrɛ jati mɔgɔdagamuninw ye.—Zaki 1:2.", fr: "Considérez-\u200ble comme une immense joie, mes frères, quand vous rencontrez diverses épreuves (Jacq. 1:2)."}
 ---
 
 ## kɔ́rɔbɔli

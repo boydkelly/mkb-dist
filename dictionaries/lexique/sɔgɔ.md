@@ -4,7 +4,7 @@ title: "sɔgɔ — shwà, swà, sɔgɔ, sɔ̀gɔ"
 description: "Forme écrite sɔgɔ : shwà, swà, sɔgɔ, sɔ̀gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "sɔ̀gɔ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 357, dyu: "Ŋani k'a sɔgɔ a sen na.", fr: "Une épine le piqua au pied."}
-  - {source: proverbs, anchor: "p296-10", file: "sources/proverbs/proverbs.md", line: 2111, dyu: "N'a fɔ ra ko mɔgɔ ka di, a sɔgɔ tɛ, a kɛwale lo.", fr: "Quand on dit que les hommes c'est bon, il ne s'agit pas de leur chair, c'est leurs actes."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 357, dyu: "Ŋani k'a sɔgɔ a sen na.", fr: "Une épine le piqua au pied."}
+  - {source: proverbs, anchor: "p296-10", file: "corpus/proverbs/proverbs.md", line: 2111, dyu: "N'a fɔ ra ko mɔgɔ ka di, a sɔgɔ tɛ, a kɛwale lo.", fr: "Quand on dit que les hommes c'est bon, il ne s'agit pas de leur chair, c'est leurs actes."}
 ---
 
 ## sɔ̀gɔ

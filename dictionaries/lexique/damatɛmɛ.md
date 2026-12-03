@@ -4,7 +4,7 @@ title: "damatɛmɛ — dàmatɛmɛ, dàmatɛ̀mɛ, dàn ma tɛmɛ, dàn ma tɛ̀
 description: "Forme écrite damatɛmɛ : dàmatɛmɛ, dàmatɛ̀mɛ, dàn ma tɛmɛ, dàn ma tɛ̀mɛ (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

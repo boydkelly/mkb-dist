@@ -4,7 +4,7 @@ title: "gɛlɛ — gwála, gwɛ̀lɛ, gwɛ́lɛ, gála, gɛlɛ, gɛ̀lɛ, gɛ́l
 description: "Forme écrite gɛlɛ : gwála, gwɛ̀lɛ, gwɛ́lɛ, gála, gɛlɛ, gɛ̀lɛ, gɛ́lɛ (sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,9 @@ x-surfaces:
   - "gɛ́lɛ"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-35", file: "sources/proverbs/proverbs.md", line: 1251, dyu: "Karifa ka gwɛlɛ Ala ma.", fr: "Chose confiée coûte chère à Dieu."}
-  - {source: proverbs, anchor: "p296-17", file: "sources/proverbs/proverbs.md", line: 2151, dyu: "N'i bɛ suma feere, ni fitiri ka se i ye dɔ bɔ a sɔngɔ ra, n'o tɛ a bɛ gwala.", fr: "Si tu vends l'ombre, si le crépuscule arrive, diminue le prix, sinon plus personne n'achètera."}
-  - {source: verses, anchor: "v-2de838bf", file: "sources/verses/verses-22.md", line: 455, dyu: "N’aw dɔ dɛsɛnin lo hakilitigiya la, o tigi k’a daali Ala fɛ, a ben’a d’a ma. A tigɛ man gwɛlɛ, …", fr: "Si […] l’un de vous manque de sagesse, qu’il la demande constamment à Dieu, car il donne à tous généreusement et sans faire de reproche, et elle lui sera donnée (Jacq. 1:5)."}
+  - {source: proverbs, anchor: "p310-35", file: "corpus/proverbs/proverbs.md", line: 1251, dyu: "Karifa ka gwɛlɛ Ala ma.", fr: "Chose confiée coûte chère à Dieu."}
+  - {source: proverbs, anchor: "p296-17", file: "corpus/proverbs/proverbs.md", line: 2151, dyu: "N'i bɛ suma feere, ni fitiri ka se i ye dɔ bɔ a sɔngɔ ra, n'o tɛ a bɛ gwala.", fr: "Si tu vends l'ombre, si le crépuscule arrive, diminue le prix, sinon plus personne n'achètera."}
+  - {source: verses, anchor: "v-2de838bf", file: "corpus/verses/verses-22.md", line: 455, dyu: "N’aw dɔ dɛsɛnin lo hakilitigiya la, o tigi k’a daali Ala fɛ, a ben’a d’a ma. A tigɛ man gwɛlɛ, …", fr: "Si […] l’un de vous manque de sagesse, qu’il la demande constamment à Dieu, car il donne à tous généreusement et sans faire de reproche, et elle lui sera donnée (Jacq. 1:5)."}
 ---
 
 ## gɛlɛ

@@ -4,7 +4,7 @@ title: "lasiran — lasiran, lásiran"
 description: "Forme écrite lasiran : lasiran, lásiran (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "lásiran"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-10", file: "sources/proverbs/proverbs.md", line: 3166, dyu: "Su fɛ yirikurun finman, a tɛ mɔgɔ mina, nka a b'i lasiran.", fr: "Morceau de bois noir la nuit, ça n'attrape pas l'homme, mais ça fait peur."}
+  - {source: proverbs, anchor: "p300-10", file: "corpus/proverbs/proverbs.md", line: 3166, dyu: "Su fɛ yirikurun finman, a tɛ mɔgɔ mina, nka a b'i lasiran.", fr: "Morceau de bois noir la nuit, ça n'attrape pas l'homme, mais ça fait peur."}
 ---
 
 ## lasiran

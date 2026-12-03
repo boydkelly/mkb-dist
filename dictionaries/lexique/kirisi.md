@@ -4,7 +4,7 @@ title: "kirisi"
 description: "Entrée du lexique (personal) : kirisi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kirisi"
 x-surfaces: ["kirisi"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p292-10", file: "sources/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
+  - {source: proverbs, anchor: "p292-10", file: "corpus/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
 ---
 
 ## kirisi

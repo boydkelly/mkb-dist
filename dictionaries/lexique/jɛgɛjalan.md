@@ -4,7 +4,7 @@ title: "jɛ́gɛjalan"
 description: "Entrée du lexique (bamadaba) : jɛ́gɛjalan, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "jegejalan"
 x-surfaces: ["jɛ́gɛjalan"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p299-9", file: "sources/proverbs/proverbs.md", line: 3021, dyu: "Sani i ye jɛgɛjalan kɛ ka su fifa, i tun ye o kɛ nanji ye k'a di a ɲanaman ma.", fr: "Au lieu de souffler le mort avec le poisson séché, il aurait fallu lui en faire un bouillon de son vivant."}
+  - {source: proverbs, anchor: "p299-9", file: "corpus/proverbs/proverbs.md", line: 3021, dyu: "Sani i ye jɛgɛjalan kɛ ka su fifa, i tun ye o kɛ nanji ye k'a di a ɲanaman ma.", fr: "Au lieu de souffler le mort avec le poisson séché, il aurait fallu lui en faire un bouillon de son vivant."}
 ---
 
 ## jɛ́gɛjalan

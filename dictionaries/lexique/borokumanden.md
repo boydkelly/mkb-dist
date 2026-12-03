@@ -4,7 +4,7 @@ title: "borokumanden — boloden, bolokɔniden, borokanden, borokumanden, bórod
 description: "Forme écrite borokumanden : boloden, bolokɔniden, borokanden, borokumanden, bóroden (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -19,8 +19,8 @@ x-surfaces:
   - "bóroden"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p305-24", file: "sources/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
-  - {source: proverbs, anchor: "pothers-34", file: "sources/proverbs/proverbs.md", line: 281, dyu: "Borokumanden kelen tɛ se ka bɛlɛkisɛ ta.", fr: "Un doigt ne peut pas lever un cailloux."}
+  - {source: proverbs, anchor: "p305-24", file: "corpus/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
+  - {source: proverbs, anchor: "pothers-34", file: "corpus/proverbs/proverbs.md", line: 281, dyu: "Borokumanden kelen tɛ se ka bɛlɛkisɛ ta.", fr: "Un doigt ne peut pas lever un cailloux."}
 ---
 
 ## borokumanden

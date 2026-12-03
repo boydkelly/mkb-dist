@@ -4,7 +4,7 @@ title: "tasa — tasa, tása"
 description: "Forme écrite tasa : tasa, tása (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tása"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/subagaya.md", line: 20, dyu: "Muso wurira ka taga a sɔrɔ kongosogoba dɔ fagara ka tigɛtigɛ k’a don tasa dɔ kɔnɔ.", fr: "La femme trouva l’animal déjà découpé dans une cuvette."}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 20, dyu: "Muso wurira ka taga a sɔrɔ kongosogoba dɔ fagara ka tigɛtigɛ k’a don tasa dɔ kɔnɔ.", fr: "La femme trouva l’animal déjà découpé dans une cuvette."}
 ---
 
 ## tása

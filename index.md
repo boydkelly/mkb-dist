@@ -25,7 +25,7 @@ locaux (MCP, plugins d'éditeur) et la recherche lexicographique.
 ## Cartographie du bundle
 
 Le bundle a trois rôles, trois répertoires : `dictionaries/` (les lexiques),
-`sources/` (les textes), `reference/` (les spécifications). Chaque section
+`corpus/` (les textes), `reference/` (les spécifications). Chaque section
 possède son propre `index.md`.
 
 - [📚 Dictionnaires & lexiques (`dictionaries/`)](dictionaries/index.md) — Cinq dictionnaires
@@ -35,31 +35,31 @@ possède son propre `index.md`.
   suivis de la glose et d'exemples dyu/fr. Pour un mot isolé, préférer le
   [lexique par forme écrite](dictionaries/lexique/) : un fichier par graphie
   repliée (`sò`/`só` → `so.md`, `sɔ` → `sɔ.md`), ~1 Ko au lieu de 2,6 Mo.
-- [📖 Contes & récits traditionnels (`sources/contes/`)](sources/contes/other/) — Trois
+- [📖 Contes & récits traditionnels (`corpus/contes/`)](corpus/contes/other/) — Trois
   collections (`other`) en dioula et en français. Les collections `ca` et
   `youssouf` ne sont pas distribuées (voir `lib/restricted.txt`) et n'apparaissent
   donc pas ici.
   ⚠️ **Alignement en cours de consolidation** : toutes les paires ne partagent
   pas encore des ancres `segment` identiques. Vérifier le fichier avant de citer
   un passage parallèle.
-- [🎓 Cours de langues (`sources/cours/`)](sources/cours/index.md) — 85 fiches pédagogiques
+- [🎓 Cours de langues (`corpus/cours/`)](corpus/cours/index.md) — 85 fiches pédagogiques
   (leçons, séances, études de texte, lexiques) réparties en cinq modules :
   `julakankaran`, `kodi`, `kodi_additif`, `soumahoro` et `youssouf`. Les
   explications grammaticales sont en français, les exemples en dioula/bambara.
-- [📖 Syllabaire de lecture (`sources/syllabaire/`)](sources/syllabaire/dyu/syllabaire.md) — 41 leçons de
+- [📖 Syllabaire de lecture (`corpus/syllabaire/`)](corpus/syllabaire/dyu/syllabaire.md) — 41 leçons de
   lecture en dioula (`Karan N`, numérotation 1–20 puis 22–42, sans leçon 21)
   avec leur traduction française (`Leçon N`), alignées par les ancres
   `{#segment-NN}`.
-- [💡 Proverbes & sagesse orale (`sources/proverbs/`)](sources/proverbs/proverbs.md) — 692
+- [💡 Proverbes & sagesse orale (`corpus/proverbs/`)](corpus/proverbs/proverbs.md) — 692
   proverbes dioula avec traduction et explication françaises, dans le fichier
-  unique [`proverbs.md`](sources/proverbs/proverbs.md).
-- [✝️ Versets bibliques (`sources/verses/`)](sources/verses/verses-22.md) — 303 versets en dioula
+  unique [`proverbs.md`](corpus/proverbs/proverbs.md).
+- [✝️ Versets bibliques (`corpus/verses/`)](corpus/verses/verses-22.md) — 303 versets en dioula
   avec leur correspondance française, dans le fichier unique
-  [`verses-22.md`](sources/verses/verses-22.md).
-- [⚖️ Déclaration universelle des droits de l'homme (`sources/udhr/`)](sources/udhr/index.md) —
+  [`verses-22.md`](corpus/verses/verses-22.md).
+- [⚖️ Déclaration universelle des droits de l'homme (`corpus/udhr/`)](corpus/udhr/index.md) —
   Corpus juridique de référence en trois langues (`fr`, `bm`, `dyu`) : préambule
   et articles alignés 1:1 sur 31 sections, servant d'étalon morphosyntaxique.
-- [📰 Actualités RFI (`sources/rfi/`)](sources/rfi/) — Titres RFI en bambara (`bm`)
+- [📰 Actualités RFI (`corpus/rfi/`)](corpus/rfi/) — Titres RFI en bambara (`bm`)
   classés par date, accompagnés de traductions automatiques en français et en
   anglais produites par plusieurs modèles. **Les traductions sont générées par
   machine** et peuvent être erronées ; chaque ligne indique le modèle source.
@@ -105,8 +105,8 @@ are English because they are instructions.
 
 > - Do not stop at dictionary definitions.
 > - For every term, look for its occurrences (and those of its spelling
->   variants) in `sources/proverbs/`, `sources/verses/`, `sources/contes/`,
->   `sources/syllabaire/` and `sources/udhr/`.
+>   variants) in `corpus/proverbs/`, `corpus/verses/`, `corpus/contes/`,
+>   `corpus/syllabaire/` and `corpus/udhr/`.
 >   The lexicon files already list the strongest ones under `## Attestations`.
 > - When a proverb or verse uses the word, use that occurrence: it carries the
 >   cultural range that a gloss cannot.

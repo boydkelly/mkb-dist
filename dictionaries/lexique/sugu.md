@@ -4,7 +4,7 @@ title: "sugu — sugu, suguya, súgu"
 description: "Forme écrite sugu : sugu, suguya, súgu (personal, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,11 +17,11 @@ x-surfaces:
   - "súgu"
 x-dicts: [personal, youssouf, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-6", file: "sources/proverbs/proverbs.md", line: 2706, dyu: "Ni mɔgɔ ma ben, a kunnaminan suguya tɛ lɔn.", fr: "Tant que l'homme ne tombe pas, on ne sait pas ce qu'il y a dans le panier qu'il porte."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 35, dyu: "Bɛɛ ká kán sàriya’ lá, àyiwa bɛɛ ká kán ní sàriya’ ya làtangali’ ye kà à sɔrɔ à má kɛ wólomali …", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: proverbs, anchor: "p304-6", file: "corpus/proverbs/proverbs.md", line: 2706, dyu: "Ni mɔgɔ ma ben, a kunnaminan suguya tɛ lɔn.", fr: "Tant que l'homme ne tombe pas, on ne sait pas ce qu'il y a dans le panier qu'il porte."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 35, dyu: "Bɛɛ ká kán sàriya’ lá, àyiwa bɛɛ ká kán ní sàriya’ ya làtangali’ ye kà à sɔrɔ à má kɛ wólomali …", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## sugu

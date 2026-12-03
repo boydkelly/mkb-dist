@@ -4,7 +4,7 @@ title: "dugumɛnɛnin — dugumɛnɛ, dugumɛnɛnin"
 description: "Forme écrite dugumɛnɛnin : dugumɛnɛ, dugumɛnɛnin (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "dugumɛnɛnin"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p307-5", file: "sources/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
+  - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
 ---
 
 ## dugumɛnɛnin

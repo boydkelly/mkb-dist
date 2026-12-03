@@ -4,7 +4,7 @@ title: "lajɛ — lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, láj�
 description: "Forme écrite lajɛ : lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-surfaces:
   - "rɔ́ jɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## lájɛ

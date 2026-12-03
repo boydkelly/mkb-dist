@@ -4,7 +4,7 @@ title: "tɔn — tɔn, tɔ̀, tɔ̀n, tɔ́n"
 description: "Forme écrite tɔn : tɔn, tɔ̀, tɔ̀n, tɔ́n (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,10 +19,10 @@ x-surfaces:
   - "tɔ́n"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p295-6", file: "sources/proverbs/proverbs.md", line: 1926, dyu: "Mɔgɔ tɛ i ɲaw di i buranw ma ka flɛri kɛ n'i tɔn ye.", fr: "On ne donne pas ses yeux à ses beaux-parents, pour regarder avec sa nuque."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 13, dyu: "Tɔn ɲɛjama y’a kanbɔ", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
+  - {source: proverbs, anchor: "p295-6", file: "corpus/proverbs/proverbs.md", line: 1926, dyu: "Mɔgɔ tɛ i ɲaw di i buranw ma ka flɛri kɛ n'i tɔn ye.", fr: "On ne donne pas ses yeux à ses beaux-parents, pour regarder avec sa nuque."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 13, dyu: "Tɔn ɲɛjama y’a kanbɔ", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
 ---
 
 ## tɔ̀n

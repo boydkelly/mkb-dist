@@ -4,7 +4,7 @@ title: "dubalen — dúbalen, dúfalen, ndúbalen"
 description: "Forme écrite dubalen : dúbalen, dúfalen, ndúbalen (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "ndúbalen"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
 ---
 
 ## dúbalen

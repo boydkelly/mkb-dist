@@ -4,7 +4,7 @@ title: "wili — wili, wíli"
 description: "Forme écrite wili : wili, wíli (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,9 @@ x-surfaces:
   - "wíli"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-32", file: "sources/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
-  - {source: verses, anchor: "v-b62fd5e6", file: "sources/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
-  - {source: verses, anchor: "v-9ebabd29", file: "sources/verses/verses-22.md", line: 1490, dyu: "Ne kɔni bena to n’aw ye loon o loon fɔɔ ka taga diɲɛ wili.—Mat. 28:20.", fr: "Je serai avec vous tous les jours jusqu’à la période finale du monde (Mat. 28:20)."}
+  - {source: proverbs, anchor: "pothers-32", file: "corpus/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
+  - {source: verses, anchor: "v-b62fd5e6", file: "corpus/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
+  - {source: verses, anchor: "v-9ebabd29", file: "corpus/verses/verses-22.md", line: 1490, dyu: "Ne kɔni bena to n’aw ye loon o loon fɔɔ ka taga diɲɛ wili.—Mat. 28:20.", fr: "Je serai avec vous tous les jours jusqu’à la période finale du monde (Mat. 28:20)."}
 ---
 
 ## wíli

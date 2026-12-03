@@ -4,7 +4,7 @@ title: "mugu — mugu, mùgu, mùugu, múgu, nbùgu"
 description: "Forme écrite mugu : mugu, mùgu, mùugu, múgu, nbùgu (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,9 +19,9 @@ x-surfaces:
   - "nbùgu"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-28", file: "sources/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
-  - {source: proverbs, anchor: "p309-16", file: "sources/proverbs/proverbs.md", line: 976, dyu: "I kɛra dɛgɛsusukolonkalan ye, i kun gwɛra, i ma mugu domu.", fr: "Tu es devenu comme le pilon qui a pilé le dégué, ta tête est blanche, mais tu n'as mangé de farine."}
-  - {source: proverbs, anchor: "p307-22", file: "sources/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
+  - {source: proverbs, anchor: "p305-28", file: "corpus/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
+  - {source: proverbs, anchor: "p309-16", file: "corpus/proverbs/proverbs.md", line: 976, dyu: "I kɛra dɛgɛsusukolonkalan ye, i kun gwɛra, i ma mugu domu.", fr: "Tu es devenu comme le pilon qui a pilé le dégué, ta tête est blanche, mais tu n'as mangé de farine."}
+  - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
 ---
 
 ## múgu

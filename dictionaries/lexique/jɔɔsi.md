@@ -4,7 +4,7 @@ title: "jɔɔsi — jɔ̀si, jɔ̀ɔsi"
 description: "Forme écrite jɔɔsi : jɔ̀si, jɔ̀ɔsi (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "jɔ̀ɔsi"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-14", file: "sources/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
+  - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## jɔ̀ɔsi

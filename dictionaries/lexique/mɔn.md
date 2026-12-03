@@ -4,7 +4,7 @@ title: "mɔn — mɔn, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔn : mɔn, mɔ̀n, mɔ́, mɔ́n (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "mɔ́n"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-30", file: "sources/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
+  - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
 ---
 
 ## mɔ́n

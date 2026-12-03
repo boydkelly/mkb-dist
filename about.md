@@ -21,16 +21,16 @@ agents.
 | :------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------- |
 | [`dictionaries/`](dictionaries/index.md)           | Cinq dictionnaires compilés depuis des sources XDXF : `bamadaba`, `youssouf`, `coulibaly`, `sante`, `personal`. Les entrées sont des titres `### vedette` suivis de la glose et d'exemples dyu/fr. | 5 lexiques, environ 17 000 entrées         |
 | [`dictionaries/lexique/`](dictionaries/lexique/) | Un concept par forme écrite repliée, tous dictionnaires confondus.                                                                                                                         | ~11 200 formes                             |
-| [`sources/contes/`](sources/contes/other/)       | Collections de contes traditionnels en dioula et en français, appariés fichier par fichier.                                                                                                        | 24 histoires, 48 fichiers dyu/fr           |
-| [`sources/cours/`](sources/cours/index.md)         | Fiches pédagogiques en cinq modules (`julakankaran`, `kodi`, `kodi_additif`, `soumahoro`, `youssouf`) : leçons, séances, études de texte, lexiques.                                                | plus de 80 fiches                          |
-| [`sources/syllabaire/`](sources/syllabaire/dyu/syllabaire.md) | Syllabaire de lecture en dioula (`Karan N`) avec traduction française (`Leçon N`), aligné par ancres `segment-NN`.                                                                               | 41 leçons (1–20 puis 22–42, sans leçon 21) |
-| [`sources/proverbs/`](sources/proverbs/proverbs.md)   | Proverbes dioula avec traduction et explication en français, dans un fichier unique.                                                                                                               | 692 proverbes                              |
-| [`sources/verses/`](sources/verses/verses-22.md)       | Versets bibliques en dioula avec correspondance française, dans un fichier unique.                                                                                                                 | 303 versets                                |
-| [`sources/udhr/`](sources/udhr/index.md)           | Déclaration universelle des droits de l'homme en trois langues (`fr`, `bm`, `dyu`), alignée article par article.                                                                                   | 31 sections alignées 1:1                   |
-| [`sources/rfi/`](sources/rfi/)             | Titres RFI en bambara classés par date, avec traductions automatiques en français et en anglais. Les traductions sont générées par machine et non fiables.                                         | un fichier par jour                        |
+| [`corpus/contes/`](corpus/contes/other/)       | Collections de contes traditionnels en dioula et en français, appariés fichier par fichier.                                                                                                        | 24 histoires, 48 fichiers dyu/fr           |
+| [`corpus/cours/`](corpus/cours/index.md)         | Fiches pédagogiques en cinq modules (`julakankaran`, `kodi`, `kodi_additif`, `soumahoro`, `youssouf`) : leçons, séances, études de texte, lexiques.                                                | plus de 80 fiches                          |
+| [`corpus/syllabaire/`](corpus/syllabaire/dyu/syllabaire.md) | Syllabaire de lecture en dioula (`Karan N`) avec traduction française (`Leçon N`), aligné par ancres `segment-NN`.                                                                               | 41 leçons (1–20 puis 22–42, sans leçon 21) |
+| [`corpus/proverbs/`](corpus/proverbs/proverbs.md)   | Proverbes dioula avec traduction et explication en français, dans un fichier unique.                                                                                                               | 692 proverbes                              |
+| [`corpus/verses/`](corpus/verses/verses-22.md)       | Versets bibliques en dioula avec correspondance française, dans un fichier unique.                                                                                                                 | 303 versets                                |
+| [`corpus/udhr/`](corpus/udhr/index.md)           | Déclaration universelle des droits de l'homme en trois langues (`fr`, `bm`, `dyu`), alignée article par article.                                                                                   | 31 sections alignées 1:1                   |
+| [`corpus/rfi/`](corpus/rfi/)             | Titres RFI en bambara classés par date, avec traductions automatiques en français et en anglais. Les traductions sont générées par machine et non fiables.                                         | un fichier par jour                        |
 | [`reference/`](reference/index.md)                 | Deux spécifications normatives : le guide de transcription orthographique du dioula et le noyau du Code orthographique du Burkina Faso (1974).                                                     | 2 documents                                |
 
-Les sources vivent sous [`sources/`](sources), les dictionnaires sous
+Les sources vivent sous [`corpus/`](corpus), les dictionnaires sous
 [`dictionaries/`](dictionaries), et `reference/` reste à la racine parce qu'il
 est normatif plutôt que linguistique.
 
@@ -55,7 +55,7 @@ sont définis dans [`languages.md`](languages.md).
 
 ## Alignement des textes parallèles
 
-Les corpus parallèles (`sources/contes/`, `sources/syllabaire/`, `sources/udhr/`) utilisent des ancres
+Les corpus parallèles (`corpus/contes/`, `corpus/syllabaire/`, `corpus/udhr/`) utilisent des ancres
 de segment : `{#segment-NN}` dans les titres, `[segment-NN]` dans le corps, ou
 des identifiants de conte pour les récits non encore segmentés. Un passage n'est
 cité comme parallèle que lorsque les deux fichiers portent la même ancre ; sinon
@@ -141,7 +141,7 @@ fichier et la ligne quand c'est possible.
 - Comprendre les règles de recherche et de citation : [`AGENTS.md`](AGENTS.md).
 - Vérifier une graphie : [`orthography.md`](orthography.md) et
   [`reference/`](reference/index.md).
-- Parcourir les textes : [`sources/contes/`](sources/contes/other/),
-  [`sources/syllabaire/`](sources/syllabaire/dyu/syllabaire.md), [`sources/udhr/`](sources/udhr/index.md),
-  [`sources/proverbs/`](sources/proverbs/proverbs.md), [`sources/verses/`](sources/verses/verses-22.md).
-- Suivre l'actualité en bambara : [`sources/rfi/`](sources/rfi/).
+- Parcourir les textes : [`corpus/contes/`](corpus/contes/other/),
+  [`corpus/syllabaire/`](corpus/syllabaire/dyu/syllabaire.md), [`corpus/udhr/`](corpus/udhr/index.md),
+  [`corpus/proverbs/`](corpus/proverbs/proverbs.md), [`corpus/verses/`](corpus/verses/verses-22.md).
+- Suivre l'actualité en bambara : [`corpus/rfi/`](corpus/rfi/).

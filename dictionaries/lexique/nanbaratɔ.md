@@ -4,7 +4,7 @@ title: "nanbaratɔ"
 description: "Entrée du lexique (personal) : nanbaratɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "nanbarato"
 x-surfaces: ["nanbaratɔ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p295-31", file: "sources/proverbs/proverbs.md", line: 2081, dyu: "Mun le ka di nanbaratɔ ye, « na n b'i ta » kɔ ?", fr: "Qu'est ce que le paralysé aime, si ce n'est « viens que je te prenne !»"}
+  - {source: proverbs, anchor: "p295-31", file: "corpus/proverbs/proverbs.md", line: 2081, dyu: "Mun le ka di nanbaratɔ ye, « na n b'i ta » kɔ ?", fr: "Qu'est ce que le paralysé aime, si ce n'est « viens que je te prenne !»"}
 ---
 
 ## nanbaratɔ

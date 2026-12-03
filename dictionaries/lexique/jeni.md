@@ -4,7 +4,7 @@ title: "jeni — jeni, jèni"
 description: "Forme écrite jeni : jeni, jèni (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jèni"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
 ---
 
 ## jèni

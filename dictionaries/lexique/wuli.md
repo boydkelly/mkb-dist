@@ -4,7 +4,7 @@ title: "wuli — wili, wuli, wuri, wíli, wúli"
 description: "Forme écrite wuli : wili, wuli, wuri, wíli, wúli (personal, sante, bamadaba ; 4 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,14 +19,14 @@ x-surfaces:
   - "wúli"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
-  - {source: proverbs, anchor: "p309-6", file: "sources/proverbs/proverbs.md", line: 916, dyu: "Hali n'i ma fa to ra, n'i ka miiri i sigituma ma, i bɛ wuri.", fr: "Même si tu n'es pas rasasié, quand tu penses depuis le moment où tu manges, tu dois te lever."}
-  - {source: proverbs, anchor: "p300-12", file: "sources/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
-  - {source: proverbs, anchor: "pothers-32", file: "sources/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
-  - {source: proverbs, anchor: "p309-19", file: "sources/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
-  - {source: verses, anchor: "v-b62fd5e6", file: "sources/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
-  - {source: verses, anchor: "v-9ebabd29", file: "sources/verses/verses-22.md", line: 1490, dyu: "Ne kɔni bena to n’aw ye loon o loon fɔɔ ka taga diɲɛ wili.—Mat. 28:20.", fr: "Je serai avec vous tous les jours jusqu’à la période finale du monde (Mat. 28:20)."}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/subagaya.md", line: 27, dyu: "« Wuri ka taga domuni kɛ. »", fr: "Le mari se lèva et trouva le repas déjà prêt."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
+  - {source: proverbs, anchor: "p309-6", file: "corpus/proverbs/proverbs.md", line: 916, dyu: "Hali n'i ma fa to ra, n'i ka miiri i sigituma ma, i bɛ wuri.", fr: "Même si tu n'es pas rasasié, quand tu penses depuis le moment où tu manges, tu dois te lever."}
+  - {source: proverbs, anchor: "p300-12", file: "corpus/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
+  - {source: proverbs, anchor: "pothers-32", file: "corpus/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
+  - {source: proverbs, anchor: "p309-19", file: "corpus/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
+  - {source: verses, anchor: "v-b62fd5e6", file: "corpus/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
+  - {source: verses, anchor: "v-9ebabd29", file: "corpus/verses/verses-22.md", line: 1490, dyu: "Ne kɔni bena to n’aw ye loon o loon fɔɔ ka taga diɲɛ wili.—Mat. 28:20.", fr: "Je serai avec vous tous les jours jusqu’à la période finale du monde (Mat. 28:20)."}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 27, dyu: "« Wuri ka taga domuni kɛ. »", fr: "Le mari se lèva et trouva le repas déjà prêt."}
 ---
 
 ## wúli

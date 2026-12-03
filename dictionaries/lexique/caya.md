@@ -4,7 +4,7 @@ title: "caya — caya, cáya"
 description: "Forme écrite caya : caya, cáya (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "cáya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-5", file: "sources/proverbs/proverbs.md", line: 736, dyu: "Fɛn min ka di mɔgɔ ye i ka kan ka o bla i ɲa fɛ, n'o tɛ a kɔflɛ bɛ caya.", fr: "Ce que tu aimes, mets le devant toi, sinon les coups d'œil par derrière seront nombreux."}
-  - {source: proverbs, anchor: "p299-15", file: "sources/proverbs/proverbs.md", line: 1201, dyu: "Ka segi i cɛkɔrɔ ma o tɛ kojugu ye, nka a bɛ mɔgɔ lɔnbaga caya.", fr: "Retourner chez ton ancien mari, n'est pas grave, mais ça fait que tu seras connue de beaucoup trop de gens."}
+  - {source: proverbs, anchor: "p308-5", file: "corpus/proverbs/proverbs.md", line: 736, dyu: "Fɛn min ka di mɔgɔ ye i ka kan ka o bla i ɲa fɛ, n'o tɛ a kɔflɛ bɛ caya.", fr: "Ce que tu aimes, mets le devant toi, sinon les coups d'œil par derrière seront nombreux."}
+  - {source: proverbs, anchor: "p299-15", file: "corpus/proverbs/proverbs.md", line: 1201, dyu: "Ka segi i cɛkɔrɔ ma o tɛ kojugu ye, nka a bɛ mɔgɔ lɔnbaga caya.", fr: "Retourner chez ton ancien mari, n'est pas grave, mais ça fait que tu seras connue de beaucoup trop de gens."}
 ---
 
 ## caya

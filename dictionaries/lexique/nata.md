@@ -4,7 +4,7 @@ title: "nàta"
 description: "Entrée du lexique (bamadaba) : nàta, 3 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "nata"
 x-surfaces: ["nàta"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-a8bef0db", file: "sources/verses/verses-22.md", line: 1475, dyu: "[Ala ] ye koo nata yira masacɛ Nabukodonozɔri la.—Dan. 2:28.", fr: "[Dieu] a fait connaître au roi Nabuchodonosor ce qui doit arriver (Dan. 2:28)."}
+  - {source: verses, anchor: "v-a8bef0db", file: "corpus/verses/verses-22.md", line: 1475, dyu: "[Ala ] ye koo nata yira masacɛ Nabukodonozɔri la.—Dan. 2:28.", fr: "[Dieu] a fait connaître au roi Nabuchodonosor ce qui doit arriver (Dan. 2:28)."}
 ---
 
 ## nàta

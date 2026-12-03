@@ -4,7 +4,7 @@ title: "baraka — baraka, báraka"
 description: "Forme écrite baraka : baraka, báraka (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "báraka"
 x-dicts: [youssouf]
 x-attestations:
-  - {source: proverbs, anchor: "p295-22", file: "sources/proverbs/proverbs.md", line: 1861, dyu: "Mɔgɔ si t'a fɔ ko : « Ala ye baraka don sama ra !»", fr: "Personne ne dira : « Que Dieu donne de la force à l'éléphant !»"}
+  - {source: proverbs, anchor: "p295-22", file: "corpus/proverbs/proverbs.md", line: 1861, dyu: "Mɔgɔ si t'a fɔ ko : « Ala ye baraka don sama ra !»", fr: "Personne ne dira : « Que Dieu donne de la force à l'éléphant !»"}
 ---
 
 ## báraka

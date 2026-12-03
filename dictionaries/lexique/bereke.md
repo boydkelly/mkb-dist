@@ -4,7 +4,7 @@ title: "bereke — belege, beleke, berege, bereke, bèreke, béreke"
 description: "Forme écrite bereke : belege, beleke, berege, bereke, bèreke, béreke (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "béreke"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-17", file: "sources/syllabaire/dyu/syllabaire.md", line: 115, dyu: "A bɛ na ni ku ye so kɔnɔ k'a belege.", fr: "Elle apporte l'igname à la maison et la fait bouillir."}
+  - {source: syllabaire, anchor: "segment-17", file: "corpus/syllabaire/dyu/syllabaire.md", line: 115, dyu: "A bɛ na ni ku ye so kɔnɔ k'a belege.", fr: "Elle apporte l'igname à la maison et la fait bouillir."}
 ---
 
 ## bèreke

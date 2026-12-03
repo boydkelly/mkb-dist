@@ -4,7 +4,7 @@ title: "cɔ — cɔ, cɔ̀, cɔ́"
 description: "Forme écrite cɔ : cɔ, cɔ̀, cɔ́ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "cɔ́"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
-  - {source: proverbs, anchor: "p291-18", file: "sources/proverbs/proverbs.md", line: 81, dyu: "A flɛ, a flɛ, n'i ma ye, n'a turura i ɲa ra i bena a ye cɔ.", fr: "Regarde ! Regarde ! Si tu ne vois pas, quand l'objet va te piquer dans l'œil tu le verras."}
-  - {source: proverbs, anchor: "p308-14", file: "sources/proverbs/proverbs.md", line: 791, dyu: "Fiyentɔ jusuba, i ɲa yɛlɛlon le fɔra i ye cɔ.", fr: "Un aveugle qui a un gros cœur ? On t'a certainement dit le jour où tes yeux s'ouvriront."}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
+  - {source: proverbs, anchor: "p291-18", file: "corpus/proverbs/proverbs.md", line: 81, dyu: "A flɛ, a flɛ, n'i ma ye, n'a turura i ɲa ra i bena a ye cɔ.", fr: "Regarde ! Regarde ! Si tu ne vois pas, quand l'objet va te piquer dans l'œil tu le verras."}
+  - {source: proverbs, anchor: "p308-14", file: "corpus/proverbs/proverbs.md", line: 791, dyu: "Fiyentɔ jusuba, i ɲa yɛlɛlon le fɔra i ye cɔ.", fr: "Un aveugle qui a un gros cœur ? On t'a certainement dit le jour où tes yeux s'ouvriront."}
 ---
 
 ## cɔ̀

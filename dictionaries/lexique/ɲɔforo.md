@@ -4,7 +4,7 @@ title: "ɲɔforo"
 description: "Entrée du lexique (personal) : ɲɔforo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "nyoforo"
 x-surfaces: ["ɲɔforo"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-27", file: "sources/syllabaire/dyu/syllabaire.md", line: 212, dyu: "San o san, Musa bɛ ɲɔforo sɛnɛ.", fr: "Chaque année, Moussa fait, un champ de mil."}
+  - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 212, dyu: "San o san, Musa bɛ ɲɔforo sɛnɛ.", fr: "Chaque année, Moussa fait, un champ de mil."}
 ---
 
 ## ɲɔforo

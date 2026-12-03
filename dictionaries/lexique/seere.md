@@ -4,7 +4,7 @@ title: "seere — seere, shyéere, syére, séere"
 description: "Forme écrite seere : seere, shyéere, syére, séere (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "séere"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p298-15", file: "sources/proverbs/proverbs.md", line: 671, dyu: "Faninyatigɛbaga le b'a fɔ ko a seere bɛ ba kɔ.", fr: "C'est le menteur qui dit que son témoin est de l'autre côté du fleuve."}
+  - {source: proverbs, anchor: "p298-15", file: "corpus/proverbs/proverbs.md", line: 671, dyu: "Faninyatigɛbaga le b'a fɔ ko a seere bɛ ba kɔ.", fr: "C'est le menteur qui dit que son témoin est de l'autre côté du fleuve."}
 ---
 
 ## seere

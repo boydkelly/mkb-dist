@@ -4,7 +4,7 @@ title: "ɲɛgɛn — nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn"
 description: "Forme écrite ɲɛgɛn : nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn (personal, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "ɲɛ́gɛn"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-08", file: "sources/contes/other/dyu/dimi.md", line: 59, dyu: "Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.", fr: "Le bouc essaya d’entrer par le trou d’un écoulement de douche."}
+  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 59, dyu: "Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.", fr: "Le bouc essaya d’entrer par le trou d’un écoulement de douche."}
 ---
 
 ## ɲɛ́gɛn

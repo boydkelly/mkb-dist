@@ -4,7 +4,7 @@ title: "nyɔgɔn — nyɔgɔn, nyɔ̀gɔn, nyɔ́gɔn"
 description: "Forme écrite nyɔgɔn : nyɔgɔn, nyɔ̀gɔn, nyɔ́gɔn (youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "nyɔ́gɔn"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
 ---
 
 ## nyɔgɔn

@@ -4,7 +4,7 @@ title: "ɲɔgɔnna — ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔ
 description: "Forme écrite ɲɔgɔnna : ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔn na (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,8 @@ x-surfaces:
   - "ɲɔ́ɔn na"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 103, dyu: "1. Mɔgɔ bɛɛ ka kan ni sɔrɔ ye diɲɛnatigɛ la min bɛ kɛnɛya ni hɛɛrɛ sabati i n’i ka denbaya ye, …", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 103, dyu: "1. Mɔgɔ bɛɛ ka kan ni sɔrɔ ye diɲɛnatigɛ la min bɛ kɛnɛya ni hɛɛrɛ sabati i n’i ka denbaya ye, …", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
 ---
 
 ## ɲɔ̀gɔnna

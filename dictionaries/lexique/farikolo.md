@@ -4,7 +4,7 @@ title: "farikolo — farikolo, fàrikolo"
 description: "Forme écrite farikolo : farikolo, fàrikolo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "fàrikolo"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-6a17e44a", file: "sources/verses/verses-22.md", line: 185, dyu: "Ni seen tun y’a fɔ ko ale te bolo ye, o la, ko ale te farikolo yɔrɔ dɔ ye, o be se k’a niin bɔ …", fr: "Si le pied disait\u00a0: «\u00a0Comme je ne suis pas une main, je ne fais pas partie du corps\u00a0», ce n’est pas pour autant qu’il ne ferait pas partie du corps (1\u00a0Cor. 12:15)."}
-  - {source: verses, anchor: "v-4c22ff98", file: "sources/verses/verses-22.md", line: 475, dyu: "Ala ye farikolo yɔrɔ kelen kelen bɛɛ sigi a la, ka kɛɲɛ n’a yɛrɛ sago ye.—1 Kor. 12:18.", fr: "Dieu a placé chaque membre du corps comme il l’a voulu (1\u00a0Cor. 12:18)."}
+  - {source: verses, anchor: "v-6a17e44a", file: "corpus/verses/verses-22.md", line: 185, dyu: "Ni seen tun y’a fɔ ko ale te bolo ye, o la, ko ale te farikolo yɔrɔ dɔ ye, o be se k’a niin bɔ …", fr: "Si le pied disait\u00a0: «\u00a0Comme je ne suis pas une main, je ne fais pas partie du corps\u00a0», ce n’est pas pour autant qu’il ne ferait pas partie du corps (1\u00a0Cor. 12:15)."}
+  - {source: verses, anchor: "v-4c22ff98", file: "corpus/verses/verses-22.md", line: 475, dyu: "Ala ye farikolo yɔrɔ kelen kelen bɛɛ sigi a la, ka kɛɲɛ n’a yɛrɛ sago ye.—1 Kor. 12:18.", fr: "Dieu a placé chaque membre du corps comme il l’a voulu (1\u00a0Cor. 12:18)."}
 ---
 
 ## farikolo

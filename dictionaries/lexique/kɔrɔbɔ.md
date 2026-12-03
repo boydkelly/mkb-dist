@@ -4,7 +4,7 @@ title: "kɔrɔbɔ — kɔrɔbɔ, kɔ̀rɔbɔ, kɔ́rɔbɔ́"
 description: "Forme écrite kɔrɔbɔ : kɔrɔbɔ, kɔ̀rɔbɔ, kɔ́rɔbɔ́ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "kɔ́rɔbɔ́"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-10", file: "sources/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/subagaya.md", line: 13, dyu: "Lon dɔ, o tun b’a fɛ ka ɲɔgɔn kɔrɔbɔ.", fr: "Un jour, ils voulurent se mettre à l’épreuve."}
+  - {source: proverbs, anchor: "p292-10", file: "corpus/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/subagaya.md", line: 13, dyu: "Lon dɔ, o tun b’a fɛ ka ɲɔgɔn kɔrɔbɔ.", fr: "Un jour, ils voulurent se mettre à l’épreuve."}
 ---
 
 ## kɔ̀rɔbɔ

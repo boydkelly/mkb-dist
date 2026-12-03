@@ -4,7 +4,7 @@ title: "doni — doni, dòni"
 description: "Forme écrite doni : doni, dòni (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "dòni"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
-  - {source: proverbs, anchor: "p298-23", file: "sources/proverbs/proverbs.md", line: 2876, dyu: "Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.", fr: "L'œil ne porte pas de bagage, mais il sait reconnaître un bagage lourd."}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
+  - {source: proverbs, anchor: "p298-23", file: "corpus/proverbs/proverbs.md", line: 2876, dyu: "Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.", fr: "L'œil ne porte pas de bagage, mais il sait reconnaître un bagage lourd."}
 ---
 
 ## dòni

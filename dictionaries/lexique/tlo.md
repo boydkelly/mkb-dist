@@ -4,7 +4,7 @@ title: "tlo — tló, toro, tóro"
 description: "Forme écrite tlo : tló, toro, tóro (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,8 @@ x-surfaces:
   - "tóro"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p307-14", file: "sources/proverbs/proverbs.md", line: 566, dyu: "Dudunkan o, balankan o, susurikan ka di lonancɛ toro ra ka tɛmɛ nin bɛɛ kan.", fr: "Le son des tam-tams c'est bien, le son des balafons c'est bien, mais le meilleur son dans l'oreille de l'étranger c'est le bruit des pilons."}
-  - {source: proverbs, anchor: "p299-26", file: "sources/proverbs/proverbs.md", line: 2791, dyu: "Ni so bɛ i ben, i tɛ a toro ye.", fr: "Quand le cheval va te faire tomber, tu ne vois pas ses oreilles."}
+  - {source: proverbs, anchor: "p307-14", file: "corpus/proverbs/proverbs.md", line: 566, dyu: "Dudunkan o, balankan o, susurikan ka di lonancɛ toro ra ka tɛmɛ nin bɛɛ kan.", fr: "Le son des tam-tams c'est bien, le son des balafons c'est bien, mais le meilleur son dans l'oreille de l'étranger c'est le bruit des pilons."}
+  - {source: proverbs, anchor: "p299-26", file: "corpus/proverbs/proverbs.md", line: 2791, dyu: "Ni so bɛ i ben, i tɛ a toro ye.", fr: "Quand le cheval va te faire tomber, tu ne vois pas ses oreilles."}
 ---
 
 ## tló

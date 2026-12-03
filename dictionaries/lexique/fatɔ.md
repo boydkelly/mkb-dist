@@ -4,7 +4,7 @@ title: "fatɔ — fatɔ, fàtɔ"
 description: "Forme écrite fatɔ : fatɔ, fàtɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "fàtɔ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p307-28", file: "sources/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
-  - {source: proverbs, anchor: "p296-1", file: "sources/proverbs/proverbs.md", line: 686, dyu: "Fatɔ laganviyara, nka a man kɛnɛ.", fr: "Le fou est libre, mais il est malade."}
+  - {source: proverbs, anchor: "p307-28", file: "corpus/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
+  - {source: proverbs, anchor: "p296-1", file: "corpus/proverbs/proverbs.md", line: 686, dyu: "Fatɔ laganviyara, nka a man kɛnɛ.", fr: "Le fou est libre, mais il est malade."}
 ---
 
 ## fàtɔ

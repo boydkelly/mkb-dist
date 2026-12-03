@@ -4,7 +4,7 @@ title: "gɛrɛ — gwàra, gwɛ̀rɛ, gàra, gɛ̀rɛ"
 description: "Forme écrite gɛrɛ : gwàra, gwɛ̀rɛ, gàra, gɛ̀rɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "gɛ̀rɛ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-24", file: "sources/proverbs/proverbs.md", line: 2271, dyu: "N'i ka i yɛrɛ kɛ fiyentɔ ta dɔnkirilamɛnabaga ye, a bɛ gwara i ra.", fr: "Si tu te fais répondeur du chant de l'aveugle, c'est de toi qu'il va s'approcher."}
-  - {source: verses, anchor: "v-2d2d45b5", file: "sources/verses/verses-22.md", line: 125, dyu: "Aw ye gwɛrɛ Ala la, ale fana bena gwɛrɛ aw la.—Zaki 4:8.", fr: "Approchez-\u200bvous de Dieu, et il s’approchera de vous (Jacq. 4:8)."}
+  - {source: proverbs, anchor: "p309-24", file: "corpus/proverbs/proverbs.md", line: 2271, dyu: "N'i ka i yɛrɛ kɛ fiyentɔ ta dɔnkirilamɛnabaga ye, a bɛ gwara i ra.", fr: "Si tu te fais répondeur du chant de l'aveugle, c'est de toi qu'il va s'approcher."}
+  - {source: verses, anchor: "v-2d2d45b5", file: "corpus/verses/verses-22.md", line: 125, dyu: "Aw ye gwɛrɛ Ala la, ale fana bena gwɛrɛ aw la.—Zaki 4:8.", fr: "Approchez-\u200bvous de Dieu, et il s’approchera de vous (Jacq. 4:8)."}
 ---
 
 ## gɛ̀rɛ

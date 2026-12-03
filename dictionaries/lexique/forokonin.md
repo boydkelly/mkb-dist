@@ -4,7 +4,7 @@ title: "forokonin — fòrokonin, fórokonin"
 description: "Forme écrite forokonin : fòrokonin, fórokonin (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fórokonin"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-20", file: "sources/proverbs/proverbs.md", line: 816, dyu: "Forokonin tora a logisara ra.", fr: "Le sac a été vendu à son prix de revient, (sans bénéfice)."}
+  - {source: proverbs, anchor: "p308-20", file: "corpus/proverbs/proverbs.md", line: 816, dyu: "Forokonin tora a logisara ra.", fr: "Le sac a été vendu à son prix de revient, (sans bénéfice)."}
 ---
 
 ## fòrokonin

@@ -4,7 +4,7 @@ title: "jídaga"
 description: "Entrée du lexique (bamadaba) : jídaga, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jidaga"
 x-surfaces: ["jídaga"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-19", file: "sources/proverbs/proverbs.md", line: 2626, dyu: "Ni jidaga ni jifiyɛ bɛɛ sera kɔlɔnda ra, foyi wɛrɛ ma to so tugun.", fr: "Si la jarre d'eau et le gobelet à boire sont tous deux au bord du puits, Il n'y a plus rien qui reste à la maison."}
+  - {source: proverbs, anchor: "p310-19", file: "corpus/proverbs/proverbs.md", line: 2626, dyu: "Ni jidaga ni jifiyɛ bɛɛ sera kɔlɔnda ra, foyi wɛrɛ ma to so tugun.", fr: "Si la jarre d'eau et le gobelet à boire sont tous deux au bord du puits, Il n'y a plus rien qui reste à la maison."}
 ---
 
 ## jídaga

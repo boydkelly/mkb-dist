@@ -4,7 +4,7 @@ title: "fitinin — fitinin, fítinin"
 description: "Forme écrite fitinin : fitinin, fítinin (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fítinin"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-7", file: "sources/proverbs/proverbs.md", line: 376, dyu: "Daha kumunin lo kabini a fitinin.", fr: "L'oseille est acide depuis qu'il n'est qu'une petite plante."}
+  - {source: proverbs, anchor: "p306-7", file: "corpus/proverbs/proverbs.md", line: 376, dyu: "Daha kumunin lo kabini a fitinin.", fr: "L'oseille est acide depuis qu'il n'est qu'une petite plante."}
 ---
 
 ## fitinin

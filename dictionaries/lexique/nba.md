@@ -4,7 +4,7 @@ title: "nba — nba, nbá, únba"
 description: "Forme écrite nba : nba, nbá, únba (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "únba"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/dimi.md", line: 32, dyu: "Bakɔrɔni ko : « Nba !»", fr: "Le bouc répondit\u00a0: «\u00a0Salut\u00a0!»"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/dimi.md", line: 44, dyu: "A ko : « Nba. »", fr: "Pour la seconde fois, la hyène le salua\u00a0: «\u00a0Boue-Blanche, bonjour\u00a0!»"}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 32, dyu: "Bakɔrɔni ko : « Nba !»", fr: "Le bouc répondit\u00a0: «\u00a0Salut\u00a0!»"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 44, dyu: "A ko : « Nba. »", fr: "Pour la seconde fois, la hyène le salua\u00a0: «\u00a0Boue-Blanche, bonjour\u00a0!»"}
 ---
 
 ## nbá

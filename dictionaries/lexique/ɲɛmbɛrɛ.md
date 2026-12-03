@@ -4,7 +4,7 @@ title: "ɲɛmbɛrɛ — ɲɛbɛrɛ, ɲɛmbɛrɛ"
 description: "Forme écrite ɲɛmbɛrɛ : ɲɛbɛrɛ, ɲɛmbɛrɛ (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "ɲɛmbɛrɛ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p302-27", file: "sources/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
+  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
 ---
 
 ## ɲɛmbɛrɛ

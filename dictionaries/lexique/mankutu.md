@@ -4,7 +4,7 @@ title: "mànkutu"
 description: "Entrée du lexique (bamadaba) : mànkutu, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "mankutu"
 x-surfaces: ["mànkutu"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-54", file: "sources/proverbs/proverbs.md", line: 1841, dyu: "Mɔgɔ ɲɛ o ɲɛ, i tɛ se k'i mankutu.", fr: "Si bien qu'on soit, on ne peut se louer soi-même."}
+  - {source: proverbs, anchor: "pothers-54", file: "corpus/proverbs/proverbs.md", line: 1841, dyu: "Mɔgɔ ɲɛ o ɲɛ, i tɛ se k'i mankutu.", fr: "Si bien qu'on soit, on ne peut se louer soi-même."}
 ---
 
 ## mànkutu

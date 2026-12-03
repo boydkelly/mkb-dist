@@ -4,7 +4,7 @@ title: "waleya — walaya, waleya, wáleya"
 description: "Forme écrite waleya : walaya, waleya, wáleya (personal, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "wáleya"
 x-dicts: [personal, youssouf, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 11, dyu: "K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 76, dyu: "Bɛɛ b’i yɛrɛ ye miirisira ni taasi ni diinɛko la; o jo b’i yamaruya ka diinɛ n’i dannako falen,…", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 11, dyu: "K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 76, dyu: "Bɛɛ b’i yɛrɛ ye miirisira ni taasi ni diinɛko la; o jo b’i yamaruya ka diinɛ n’i dannako falen,…", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
 ---
 
 ## wáleya

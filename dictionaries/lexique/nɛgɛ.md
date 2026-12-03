@@ -4,7 +4,7 @@ title: "nɛgɛ — nɛgɛ, nɛ̀gɛ"
 description: "Forme écrite nɛgɛ : nɛgɛ, nɛ̀gɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "nɛ̀gɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-9", file: "sources/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
-  - {source: proverbs, anchor: "p296-9", file: "sources/proverbs/proverbs.md", line: 2471, dyu: "Nɛgɛ tigɛyɔrɔ ye numuntogo ye.", fr: "C'est dans la forge qu'on coupe le fer."}
-  - {source: contes, anchor: "segment-11", file: "sources/contes/other/dyu/jaradenw.md", line: 74, dyu: "Ayiwa, ka o to o sɔsɔri ra, Suruku ka nɛgɛ ka bɔ, ka tɛmɛ n’a yɛrɛ ye.", fr: "Elle le trouva très bon."}
+  - {source: proverbs, anchor: "p304-9", file: "corpus/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
+  - {source: proverbs, anchor: "p296-9", file: "corpus/proverbs/proverbs.md", line: 2471, dyu: "Nɛgɛ tigɛyɔrɔ ye numuntogo ye.", fr: "C'est dans la forge qu'on coupe le fer."}
+  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 74, dyu: "Ayiwa, ka o to o sɔsɔri ra, Suruku ka nɛgɛ ka bɔ, ka tɛmɛ n’a yɛrɛ ye.", fr: "Elle le trouva très bon."}
 ---
 
 ## nɛ̀gɛ

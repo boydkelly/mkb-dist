@@ -4,7 +4,7 @@ title: "galon — gwálon, gálon"
 description: "Forme écrite galon : gwálon, gálon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "gálon"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-ba7fa5f0", file: "sources/verses/verses-22.md", line: 890, dyu: "Masacɛ fila nunu bena sigi dumuni kelen kunna. U . . . bena galon tigɛ ɲɔgɔn ye.—Dan. 11:27.", fr: "Ces deux rois […] s’assiéront à une même table, se mentant l’un à l’autre (Dan. 11:27)."}
+  - {source: verses, anchor: "v-ba7fa5f0", file: "corpus/verses/verses-22.md", line: 890, dyu: "Masacɛ fila nunu bena sigi dumuni kelen kunna. U . . . bena galon tigɛ ɲɔgɔn ye.—Dan. 11:27.", fr: "Ces deux rois […] s’assiéront à une même table, se mentant l’un à l’autre (Dan. 11:27)."}
 ---
 
 ## gálon

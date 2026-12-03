@@ -4,7 +4,7 @@ title: "joona — jòona, jóona"
 description: "Forme écrite joona : jòona, jóona (personal, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jóona"
 x-dicts: [personal, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-36", file: "sources/syllabaire/dyu/syllabaire.md", line: 323, dyu: "Jaba sanna joona k'a bɛɛ ban.", fr: "L'oignon fut vite vendu."}
+  - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 323, dyu: "Jaba sanna joona k'a bɛɛ ban.", fr: "L'oignon fut vite vendu."}
 ---
 
 ## jòona

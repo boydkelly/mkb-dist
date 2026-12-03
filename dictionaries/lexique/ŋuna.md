@@ -4,7 +4,7 @@ title: "ŋuna — ŋùna, ŋúna, ŋúnan"
 description: "Forme écrite ŋuna : ŋùna, ŋúna, ŋúnan (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ŋúnan"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-5", file: "sources/proverbs/proverbs.md", line: 1721, dyu: "Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.", fr: "On peut gémir par exprès, mais on ne peut pas transpirer par exprès."}
+  - {source: proverbs, anchor: "p294-5", file: "corpus/proverbs/proverbs.md", line: 1721, dyu: "Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.", fr: "On peut gémir par exprès, mais on ne peut pas transpirer par exprès."}
 ---
 
 ## ŋùna

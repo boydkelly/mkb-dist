@@ -4,7 +4,7 @@ title: "dɔngɔ — dùngɔ, dɔ̀gɔn, dɔ̀ngɔ, dɔ̀ngɔn"
 description: "Forme écrite dɔngɔ : dùngɔ, dɔ̀gɔn, dɔ̀ngɔ, dɔ̀ngɔn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "dɔ̀ngɔn"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
 ---
 
 ## dɔ̀ngɔ

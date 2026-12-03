@@ -4,7 +4,7 @@ title: "kúmanci"
 description: "Entrée du lexique (bamadaba) : kúmanci, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kumanci"
 x-surfaces: ["kúmanci"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-68", file: "sources/proverbs/proverbs.md", line: 1496, dyu: "Kumanci ka ca, walenci le ka dɔgɔ.", fr: "Les beaux parleurs sont nombreux, ce sont les gens efficaces qui manquent."}
+  - {source: proverbs, anchor: "pothers-68", file: "corpus/proverbs/proverbs.md", line: 1496, dyu: "Kumanci ka ca, walenci le ka dɔgɔ.", fr: "Les beaux parleurs sont nombreux, ce sont les gens efficaces qui manquent."}
 ---
 
 ## kúmanci

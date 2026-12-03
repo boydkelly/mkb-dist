@@ -4,7 +4,7 @@ title: "nyini — nyini, nyíni"
 description: "Forme écrite nyini : nyini, nyíni (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "nyíni"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
 ---
 
 ## nyíni

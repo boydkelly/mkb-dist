@@ -4,7 +4,7 @@ title: "lɔgɔkun — lɔgɔkun, lɔ́gɔkun"
 description: "Forme écrite lɔgɔkun : lɔgɔkun, lɔ́gɔkun (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "lɔ́gɔkun"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: verses, anchor: "v-4c9c831e", file: "sources/verses/verses-22.md", line: 210, dyu: "[An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.", fr: "Nous avons trouvé des frères qui ont insisté pour que nous restions avec eux (Actes 28:14)."}
+  - {source: verses, anchor: "v-4c9c831e", file: "corpus/verses/verses-22.md", line: 210, dyu: "[An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.", fr: "Nous avons trouvé des frères qui ont insisté pour que nous restions avec eux (Actes 28:14)."}
 ---
 
 ## lɔ́gɔkun

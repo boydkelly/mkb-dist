@@ -4,7 +4,7 @@ title: "diminin"
 description: "Entrée du lexique (personal) : diminin, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,8 @@ x-form: "diminin"
 x-surfaces: ["diminin"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p297-6", file: "sources/proverbs/proverbs.md", line: 471, dyu: "Dɛgɛminbaga da kurunin lo, nka a diminin tɛ.", fr: "Le buveur de dégué a la bouche bien fermée, mais il n'est fâché."}
-  - {source: proverbs, anchor: "p294-23", file: "sources/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
+  - {source: proverbs, anchor: "p297-6", file: "corpus/proverbs/proverbs.md", line: 471, dyu: "Dɛgɛminbaga da kurunin lo, nka a diminin tɛ.", fr: "Le buveur de dégué a la bouche bien fermée, mais il n'est fâché."}
+  - {source: proverbs, anchor: "p294-23", file: "corpus/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
 ---
 
 ## diminin

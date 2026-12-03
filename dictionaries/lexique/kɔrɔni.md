@@ -4,7 +4,7 @@ title: "kɔrɔni — kɔrɔni, kɔ́rɔni"
 description: "Forme écrite kɔrɔni : kɔrɔni, kɔ́rɔni (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,9 +17,9 @@ x-surfaces:
   - "kɔ́rɔni"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-12", file: "sources/syllabaire/dyu/syllabaire.md", line: 69, dyu: "Musa ka kɔrɔni sɛnɛ.", fr: "Moussa a planté du coton."}
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 166, dyu: "«N b'a fɛ ka kɔrɔni fana sɛnɛ.»", fr: "« Je veux cultiver du coton aussi. »"}
-  - {source: syllabaire, anchor: "segment-34", file: "sources/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
+  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 69, dyu: "Musa ka kɔrɔni sɛnɛ.", fr: "Moussa a planté du coton."}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 166, dyu: "«N b'a fɛ ka kɔrɔni fana sɛnɛ.»", fr: "« Je veux cultiver du coton aussi. »"}
+  - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
 ---
 
 ## kɔrɔni

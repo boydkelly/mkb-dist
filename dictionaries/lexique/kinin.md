@@ -4,7 +4,7 @@ title: "kinin — kinin, kíni(n)"
 description: "Forme écrite kinin : kinin, kíni(n) (coulibaly, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "kíni(n)"
 x-dicts: [coulibaly, sante]
 x-attestations:
-  - {source: proverbs, anchor: "p305-3", file: "sources/proverbs/proverbs.md", line: 141, dyu: "Ba degunin bɛ kinin kɛ.", fr: "Le cabri coincé peut mordre."}
-  - {source: proverbs, anchor: "p307-5", file: "sources/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
+  - {source: proverbs, anchor: "p305-3", file: "corpus/proverbs/proverbs.md", line: 141, dyu: "Ba degunin bɛ kinin kɛ.", fr: "Le cabri coincé peut mordre."}
+  - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
 ---
 
 ## kíni(n)

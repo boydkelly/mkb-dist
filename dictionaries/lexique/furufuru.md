@@ -4,7 +4,7 @@ title: "furufuru — furufuru, fòroforo, fùrufuru, fúrufuru"
 description: "Forme écrite furufuru : furufuru, fòroforo, fùrufuru, fúrufuru (sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

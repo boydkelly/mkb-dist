@@ -4,7 +4,7 @@ title: "bolo — bolo, bólo"
 description: "Forme écrite bolo : bolo, bólo (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,19 +16,19 @@ x-surfaces:
   - "bólo"
 x-dicts: [youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-64", file: "sources/proverbs/proverbs.md", line: 116, dyu: "An bɛ ala bolo.", fr: "Nous sommes dans la main de Dieu."}
-  - {source: proverbs, anchor: "pothers-21", file: "sources/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
-  - {source: proverbs, anchor: "pothers-11", file: "sources/proverbs/proverbs.md", line: 1891, dyu: "Mɔgɔ tɛ bolo jɛgɛ bila a se kɔrɔ jɛgɛ ɲɛ.", fr: "On ne laisse pas le poisson qui se trouve dans le main pour prendre celui qui est entre tes pieds."}
-  - {source: proverbs, anchor: "pothers-32", file: "sources/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
-  - {source: proverbs, anchor: "pothers-18", file: "sources/proverbs/proverbs.md", line: 2531, dyu: "Ni bolo magara daga ra, i b'a lon ka gwanna.", fr: "Il faut toucher la marmite pour savoir qu'elle est chaude."}
-  - {source: proverbs, anchor: "pothers-9", file: "sources/proverbs/proverbs.md", line: 2536, dyu: "Ni bolo ye banba da, a kɛ dɔɔni dɔɔni.", fr: "Si la main est coincée dans la gueule du crocodile, retire la avec délicatesse."}
-  - {source: verses, anchor: "v-6a17e44a", file: "sources/verses/verses-22.md", line: 185, dyu: "Ni seen tun y’a fɔ ko ale te bolo ye, o la, ko ale te farikolo yɔrɔ dɔ ye, o be se k’a niin bɔ …", fr: "Si le pied disait\u00a0: «\u00a0Comme je ne suis pas une main, je ne fais pas partie du corps\u00a0», ce n’est pas pour autant qu’il ne ferait pas partie du corps (1\u00a0Cor. 12:15)."}
-  - {source: verses, anchor: "v-af324dbf", file: "sources/verses/verses-22.md", line: 370, dyu: "E k’i ka koow to Masaba [Jehova] bolo, a bena i dɛmɛ.—Zab. 55:23.", fr: "Jette ton fardeau sur Dieu, et il te soutiendra (Ps. 55:22)."}
-  - {source: verses, anchor: "v-b796e860", file: "sources/verses/verses-22.md", line: 575, dyu: "Masacɛ hakili be i ko jii woyota Masaba bolo. Yɔrɔ min man’a diya, a b’a ɲasin yen.—Talenw 21:1.", fr: "Le cœur d’un roi est comme des ruisseaux d’eau dans la main de Dieu. Il le dirige partout où il veut (Prov. 21:1)."}
-  - {source: verses, anchor: "v-e20f2a27", file: "sources/verses/verses-22.md", line: 985, dyu: "Ne ye tɔɔrɔ . . . sɔrɔ mɔgɔjuguw bolo Efɛzi dugu kɔnɔ.—1 Kor. 15:32.", fr: "J’ai combattu contre des bêtes sauvages à Éphèse (1\u00a0Cor. 15:32)."}
-  - {source: verses, anchor: "v-e77a87b9", file: "sources/verses/verses-22.md", line: 1505, dyu: "Aw k’aw ka haminakow bɛɛ to a bolo, bari a be janto aw la.—1 Piyɛri 5:7.", fr: "Déchargez-\u200bvous sur lui de toute votre inquiétude, parce qu’il se soucie de vous (1\u00a0Pierre 5:7)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: proverbs, anchor: "pothers-64", file: "corpus/proverbs/proverbs.md", line: 116, dyu: "An bɛ ala bolo.", fr: "Nous sommes dans la main de Dieu."}
+  - {source: proverbs, anchor: "pothers-21", file: "corpus/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
+  - {source: proverbs, anchor: "pothers-11", file: "corpus/proverbs/proverbs.md", line: 1891, dyu: "Mɔgɔ tɛ bolo jɛgɛ bila a se kɔrɔ jɛgɛ ɲɛ.", fr: "On ne laisse pas le poisson qui se trouve dans le main pour prendre celui qui est entre tes pieds."}
+  - {source: proverbs, anchor: "pothers-32", file: "corpus/proverbs/proverbs.md", line: 2156, dyu: "N'i bolo kelen wili ko i mako tɛ mɔgɔ ra, i ka tɔkelen kɔrɔta ko mɔgɔ mako tɛ ra.", fr: "Si tu lèves une main en calmant que tu n'as besoin de personne, alors lève l'autre en disant que personne n'a besoin de toi."}
+  - {source: proverbs, anchor: "pothers-18", file: "corpus/proverbs/proverbs.md", line: 2531, dyu: "Ni bolo magara daga ra, i b'a lon ka gwanna.", fr: "Il faut toucher la marmite pour savoir qu'elle est chaude."}
+  - {source: proverbs, anchor: "pothers-9", file: "corpus/proverbs/proverbs.md", line: 2536, dyu: "Ni bolo ye banba da, a kɛ dɔɔni dɔɔni.", fr: "Si la main est coincée dans la gueule du crocodile, retire la avec délicatesse."}
+  - {source: verses, anchor: "v-6a17e44a", file: "corpus/verses/verses-22.md", line: 185, dyu: "Ni seen tun y’a fɔ ko ale te bolo ye, o la, ko ale te farikolo yɔrɔ dɔ ye, o be se k’a niin bɔ …", fr: "Si le pied disait\u00a0: «\u00a0Comme je ne suis pas une main, je ne fais pas partie du corps\u00a0», ce n’est pas pour autant qu’il ne ferait pas partie du corps (1\u00a0Cor. 12:15)."}
+  - {source: verses, anchor: "v-af324dbf", file: "corpus/verses/verses-22.md", line: 370, dyu: "E k’i ka koow to Masaba [Jehova] bolo, a bena i dɛmɛ.—Zab. 55:23.", fr: "Jette ton fardeau sur Dieu, et il te soutiendra (Ps. 55:22)."}
+  - {source: verses, anchor: "v-b796e860", file: "corpus/verses/verses-22.md", line: 575, dyu: "Masacɛ hakili be i ko jii woyota Masaba bolo. Yɔrɔ min man’a diya, a b’a ɲasin yen.—Talenw 21:1.", fr: "Le cœur d’un roi est comme des ruisseaux d’eau dans la main de Dieu. Il le dirige partout où il veut (Prov. 21:1)."}
+  - {source: verses, anchor: "v-e20f2a27", file: "corpus/verses/verses-22.md", line: 985, dyu: "Ne ye tɔɔrɔ . . . sɔrɔ mɔgɔjuguw bolo Efɛzi dugu kɔnɔ.—1 Kor. 15:32.", fr: "J’ai combattu contre des bêtes sauvages à Éphèse (1\u00a0Cor. 15:32)."}
+  - {source: verses, anchor: "v-e77a87b9", file: "corpus/verses/verses-22.md", line: 1505, dyu: "Aw k’aw ka haminakow bɛɛ to a bolo, bari a be janto aw la.—1 Piyɛri 5:7.", fr: "Déchargez-\u200bvous sur lui de toute votre inquiétude, parce qu’il se soucie de vous (1\u00a0Pierre 5:7)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## bólo

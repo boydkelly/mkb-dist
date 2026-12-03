@@ -4,7 +4,7 @@ title: "miiri — miiri, míiri"
 description: "Forme écrite miiri : miiri, míiri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,11 +16,11 @@ x-surfaces:
   - "míiri"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-6", file: "sources/proverbs/proverbs.md", line: 916, dyu: "Hali n'i ma fa to ra, n'i ka miiri i sigituma ma, i bɛ wuri.", fr: "Même si tu n'es pas rasasié, quand tu penses depuis le moment où tu manges, tu dois te lever."}
-  - {source: proverbs, anchor: "pothers-24", file: "sources/proverbs/proverbs.md", line: 1601, dyu: "Miiri le ɲɔ kɛra dɔrɔ ye.", fr: "C'est la réflexion qui transforme le mil en bière."}
-  - {source: proverbs, anchor: "pothers-80", file: "sources/proverbs/proverbs.md", line: 1836, dyu: "mɔgɔ mirila i ma… i miiri mɔgɔ ma.", fr: "Quand quelqu'un pense à toi, pense à eux."}
-  - {source: proverbs, anchor: "p300-1", file: "sources/proverbs/proverbs.md", line: 2691, dyu: "Ni miiri bɔ ra mɔgɔya ra, mɔgɔya banna.", fr: "Si la réflexion manque dans les relations humaines, Il n'y a plus de relations humaines."}
-  - {source: verses, anchor: "v-80bd466c", file: "sources/verses/verses-22.md", line: 500, dyu: "Ni mɔgɔ dɔ be miiri ko ale be se k’a jigi la a yɛrɛ kan, ne fana be se k’a fɔ ko ne be se k’o k…", fr: "J’ai pour ma part plus de raisons que qui que ce soit d’avoir confiance en la chair. Si quelqu’un pense qu’il a des raisons d’avoir confiance en la chair, j’en ai encore plus (Phil. 3:4)."}
+  - {source: proverbs, anchor: "p309-6", file: "corpus/proverbs/proverbs.md", line: 916, dyu: "Hali n'i ma fa to ra, n'i ka miiri i sigituma ma, i bɛ wuri.", fr: "Même si tu n'es pas rasasié, quand tu penses depuis le moment où tu manges, tu dois te lever."}
+  - {source: proverbs, anchor: "pothers-24", file: "corpus/proverbs/proverbs.md", line: 1601, dyu: "Miiri le ɲɔ kɛra dɔrɔ ye.", fr: "C'est la réflexion qui transforme le mil en bière."}
+  - {source: proverbs, anchor: "pothers-80", file: "corpus/proverbs/proverbs.md", line: 1836, dyu: "mɔgɔ mirila i ma… i miiri mɔgɔ ma.", fr: "Quand quelqu'un pense à toi, pense à eux."}
+  - {source: proverbs, anchor: "p300-1", file: "corpus/proverbs/proverbs.md", line: 2691, dyu: "Ni miiri bɔ ra mɔgɔya ra, mɔgɔya banna.", fr: "Si la réflexion manque dans les relations humaines, Il n'y a plus de relations humaines."}
+  - {source: verses, anchor: "v-80bd466c", file: "corpus/verses/verses-22.md", line: 500, dyu: "Ni mɔgɔ dɔ be miiri ko ale be se k’a jigi la a yɛrɛ kan, ne fana be se k’a fɔ ko ne be se k’o k…", fr: "J’ai pour ma part plus de raisons que qui que ce soit d’avoir confiance en la chair. Si quelqu’un pense qu’il a des raisons d’avoir confiance en la chair, j’en ai encore plus (Phil. 3:4)."}
 ---
 
 ## míiri

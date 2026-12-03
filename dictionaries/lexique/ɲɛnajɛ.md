@@ -4,7 +4,7 @@ title: "ɲɛnajɛ — ɲɛnajɛ, ɲɛ́najɛ, ɲɛ́nɛjɛ"
 description: "Forme écrite ɲɛnajɛ : ɲɛnajɛ, ɲɛ́najɛ, ɲɛ́nɛjɛ (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲɛ́nɛjɛ"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## ɲɛnajɛ

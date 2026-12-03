@@ -4,7 +4,7 @@ title: "kɔ̀rɔman"
 description: "Entrée du lexique (bamadaba) : kɔ̀rɔman, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "koroman"
 x-surfaces: ["kɔ̀rɔman"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-9835f811", file: "sources/verses/verses-22.md", line: 1085, dyu: "Diɲɛkura lo, kɔrɔman n’a kɔnɔnafɛnw bɛɛ tununa bugubugu.—Yir. 21:4.", fr: "Les choses anciennes ont disparu (Rév. 21:4)."}
+  - {source: verses, anchor: "v-9835f811", file: "corpus/verses/verses-22.md", line: 1085, dyu: "Diɲɛkura lo, kɔrɔman n’a kɔnɔnafɛnw bɛɛ tununa bugubugu.—Yir. 21:4.", fr: "Les choses anciennes ont disparu (Rév. 21:4)."}
 ---
 
 ## kɔ̀rɔman

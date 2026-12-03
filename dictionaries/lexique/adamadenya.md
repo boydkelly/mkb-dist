@@ -4,7 +4,7 @@ title: "adamadenya — adamadenya, hádamaden ya, ádamadenya"
 description: "Forme écrite adamadenya : adamadenya, hádamaden ya, ádamadenya (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ádamadenya"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-d3080c9d", file: "sources/verses/verses-22.md", line: 165, dyu: "Ne y’u dɛmɛdɛmɛ adamadenya la, kanuya juru barika la.—Oze 11:4.", fr: "J’ai continué de les tirer […] avec les cordons de l’amour (Osée 11:4)."}
+  - {source: verses, anchor: "v-d3080c9d", file: "corpus/verses/verses-22.md", line: 165, dyu: "Ne y’u dɛmɛdɛmɛ adamadenya la, kanuya juru barika la.—Oze 11:4.", fr: "J’ai continué de les tirer […] avec les cordons de l’amour (Osée 11:4)."}
 ---
 
 ## adamadenya

@@ -4,7 +4,7 @@ title: "baro — baro, bàro"
 description: "Forme écrite baro : baro, bàro (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "bàro"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-12", file: "sources/syllabaire/dyu/syllabaire.md", line: 76, dyu: "U ka domuni kɛ, ka baro kɛ kosɛbɛ.", fr: "Ils ont mangé et bien causé."}
-  - {source: proverbs, anchor: "p291-13", file: "sources/proverbs/proverbs.md", line: 3076, dyu: "Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.", fr: "L'oiseau n'a pas de mamelles, mais Dieu nourrit son petit."}
+  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 76, dyu: "U ka domuni kɛ, ka baro kɛ kosɛbɛ.", fr: "Ils ont mangé et bien causé."}
+  - {source: proverbs, anchor: "p291-13", file: "corpus/proverbs/proverbs.md", line: 3076, dyu: "Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.", fr: "L'oiseau n'a pas de mamelles, mais Dieu nourrit son petit."}
 ---
 
 ## bàro

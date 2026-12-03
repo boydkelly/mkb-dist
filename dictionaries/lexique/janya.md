@@ -4,7 +4,7 @@ title: "janya — janya, jànya"
 description: "Forme écrite janya : janya, jànya (personal, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jànya"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-29", file: "sources/proverbs/proverbs.md", line: 846, dyu: "Gban tɛ se ka janya a karibaga ma.", fr: "Le pied de gombo ne peut pas être trop long pour celui qui coupe le gombo."}
+  - {source: proverbs, anchor: "p308-29", file: "corpus/proverbs/proverbs.md", line: 846, dyu: "Gban tɛ se ka janya a karibaga ma.", fr: "Le pied de gombo ne peut pas être trop long pour celui qui coupe le gombo."}
 ---
 
 ## janya

@@ -4,7 +4,7 @@ title: "nɛ — nɛ̀, nɛ̀n"
 description: "Forme écrite nɛ : nɛ̀, nɛ̀n (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "nɛ̀n"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-20", file: "sources/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
-  - {source: proverbs, anchor: "p301-36", file: "sources/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
+  - {source: proverbs, anchor: "p292-20", file: "corpus/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
+  - {source: proverbs, anchor: "p301-36", file: "corpus/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
 ---
 
 ## nɛ̀

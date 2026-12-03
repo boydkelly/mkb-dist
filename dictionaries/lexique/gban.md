@@ -4,7 +4,7 @@ title: "gban — gban, gbàn, gbán"
 description: "Forme écrite gban : gban, gbàn, gbán (youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,10 +17,10 @@ x-surfaces:
   - "gbán"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
-  - {source: proverbs, anchor: "p308-29", file: "sources/proverbs/proverbs.md", line: 846, dyu: "Gban tɛ se ka janya a karibaga ma.", fr: "Le pied de gombo ne peut pas être trop long pour celui qui coupe le gombo."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/dimi.md", line: 23, dyu: "Ayiwa, Suruku wurira ka gban Wuru kɔ k’a gbɛn.", fr: "La hyène se lança à la poursuite du chien."}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
+  - {source: proverbs, anchor: "p308-29", file: "corpus/proverbs/proverbs.md", line: 846, dyu: "Gban tɛ se ka janya a karibaga ma.", fr: "Le pied de gombo ne peut pas être trop long pour celui qui coupe le gombo."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 23, dyu: "Ayiwa, Suruku wurira ka gban Wuru kɔ k’a gbɛn.", fr: "La hyène se lança à la poursuite du chien."}
 ---
 
 ## gbán

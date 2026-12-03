@@ -4,7 +4,7 @@ title: "jesedan — jesedan, jèsedan"
 description: "Forme écrite jesedan : jesedan, jèsedan (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "jèsedan"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 350, dyu: "Ali tericɛ mɛɛnna jesedan na kosɛbɛ.", fr: "Il y a longtemps que l'ami d'Ali tisse."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 350, dyu: "Ali tericɛ mɛɛnna jesedan na kosɛbɛ.", fr: "Il y a longtemps que l'ami d'Ali tisse."}
 ---
 
 ## jèsedan

@@ -4,7 +4,7 @@ title: "dɔgɔya — dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔ
 description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,9 @@ x-surfaces:
   - "ta cadette"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-19", file: "sources/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
-  - {source: proverbs, anchor: "p291-20", file: "sources/proverbs/proverbs.md", line: 2561, dyu: "Ni fɛn ka dɔgɔya yɔrɔ min a bɛ kari o yɔrɔ le ra.", fr: "Là où c'est mince, c'est là que ça se casse."}
-  - {source: verses, anchor: "v-4697b45c", file: "sources/verses/verses-22.md", line: 1025, dyu: "Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…", fr: "Si tu te décourages quand tu traverses des moments difficiles, tu n’auras pas beaucoup de force (Prov. 24:10, note)."}
+  - {source: proverbs, anchor: "p309-19", file: "corpus/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
+  - {source: proverbs, anchor: "p291-20", file: "corpus/proverbs/proverbs.md", line: 2561, dyu: "Ni fɛn ka dɔgɔya yɔrɔ min a bɛ kari o yɔrɔ le ra.", fr: "Là où c'est mince, c'est là que ça se casse."}
+  - {source: verses, anchor: "v-4697b45c", file: "corpus/verses/verses-22.md", line: 1025, dyu: "Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…", fr: "Si tu te décourages quand tu traverses des moments difficiles, tu n’auras pas beaucoup de force (Prov. 24:10, note)."}
 ---
 
 ## dɔ̀gɔya

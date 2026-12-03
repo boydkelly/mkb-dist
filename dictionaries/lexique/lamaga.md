@@ -4,7 +4,7 @@ title: "lamaga — lamaga, lámaga"
 description: "Forme écrite lamaga : lamaga, lámaga (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,9 @@ x-surfaces:
   - "lámaga"
 x-dicts: [personal, youssouf, coulibaly, sante]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
-  - {source: proverbs, anchor: "p393-10", file: "sources/proverbs/proverbs.md", line: 1401, dyu: "Kɔnɔnin kiri lamaga lamaga kojugu b'a ci.", fr: "A force de trop bouger l'œuf de l'oiseau, il finit par se casser."}
-  - {source: verses, anchor: "v-792965a7", file: "sources/verses/verses-22.md", line: 1405, dyu: "Mɔgɔ min be sigasiga, o tigi bɔnin be baji fɛ, fɔɲɔ be min lamaga ka taga n’a ye faan bɛɛ.—Zaki…", fr: "Celui qui doute est comme une vague de la mer que le vent soulève et pousse dans un sens ou un autre (Jacq. 1:6)."}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
+  - {source: proverbs, anchor: "p393-10", file: "corpus/proverbs/proverbs.md", line: 1401, dyu: "Kɔnɔnin kiri lamaga lamaga kojugu b'a ci.", fr: "A force de trop bouger l'œuf de l'oiseau, il finit par se casser."}
+  - {source: verses, anchor: "v-792965a7", file: "corpus/verses/verses-22.md", line: 1405, dyu: "Mɔgɔ min be sigasiga, o tigi bɔnin be baji fɛ, fɔɲɔ be min lamaga ka taga n’a ye faan bɛɛ.—Zaki…", fr: "Celui qui doute est comme une vague de la mer que le vent soulève et pousse dans un sens ou un autre (Jacq. 1:6)."}
 ---
 
 ## lámaga

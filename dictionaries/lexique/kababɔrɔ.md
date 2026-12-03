@@ -4,7 +4,7 @@ title: "kababɔrɔ — kababɔrɔ, kàbabɔrɔ"
 description: "Forme écrite kababɔrɔ : kababɔrɔ, kàbabɔrɔ (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,8 @@ x-surfaces:
   - "kàbabɔrɔ"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-02", file: "sources/syllabaire/dyu/syllabaire.md", line: 10, dyu: "Ali bɛ kababɔrɔ feere.", fr: "Ali vend des sacs de maïs."}
-  - {source: syllabaire, anchor: "segment-04", file: "sources/syllabaire/dyu/syllabaire.md", line: 20, dyu: "Ali bɛ kababɔrɔ feere.", fr: "Ali vend des sacs de maïs."}
+  - {source: syllabaire, anchor: "segment-02", file: "corpus/syllabaire/dyu/syllabaire.md", line: 10, dyu: "Ali bɛ kababɔrɔ feere.", fr: "Ali vend des sacs de maïs."}
+  - {source: syllabaire, anchor: "segment-04", file: "corpus/syllabaire/dyu/syllabaire.md", line: 20, dyu: "Ali bɛ kababɔrɔ feere.", fr: "Ali vend des sacs de maïs."}
 ---
 
 ## kàbabɔrɔ

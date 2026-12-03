@@ -4,7 +4,7 @@ title: "kuna — kuna, kunan, kúna, kúnan"
 description: "Forme écrite kuna : kuna, kunan, kúna, kúnan (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kúnan"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-6", file: "sources/proverbs/proverbs.md", line: 1016, dyu: "Jalayiri ka bon ni jalayiri ye, nka jalayiri man kuna ni jalayiri ye.", fr: "Un cailcédrat peut être plus gros qu'un autre cailcédrat, mais un cailcédrat n'est pas plus amère qu'un autre cailcédrat."}
+  - {source: proverbs, anchor: "p310-6", file: "corpus/proverbs/proverbs.md", line: 1016, dyu: "Jalayiri ka bon ni jalayiri ye, nka jalayiri man kuna ni jalayiri ye.", fr: "Un cailcédrat peut être plus gros qu'un autre cailcédrat, mais un cailcédrat n'est pas plus amère qu'un autre cailcédrat."}
 ---
 
 ## kúna

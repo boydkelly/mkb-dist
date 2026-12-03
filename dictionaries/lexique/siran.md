@@ -4,7 +4,7 @@ title: "siran — siran, síran"
 description: "Forme écrite siran : siran, síran (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "síran"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-10", file: "sources/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
-  - {source: proverbs, anchor: "p298-33", file: "sources/proverbs/proverbs.md", line: 2956, dyu: "Sa bɛ siran, a fagaba bɛ siran.", fr: "Le serpent a peur, celui qui le tue a aussi peur."}
-  - {source: verses, anchor: "v-aed3e3a2", file: "sources/verses/verses-22.md", line: 190, dyu: "Masaba be ni ne ye, ne tena siran foyi ɲa.—Zab. 118:6.", fr: "Dieu est avec moi\u00a0; je n’aurai pas peur (Ps. 118:6)."}
-  - {source: verses, anchor: "v-c9f0c72d", file: "sources/verses/verses-22.md", line: 610, dyu: "Masaba [Jehova] be ni ne ye, ne tena siran foyi ɲa. Adamadenw be se ka mun kɛ ne la?—Zab. 118:6.", fr: "Dieu est avec moi\u00a0; je n’aurai pas peur. Que peut me faire l’homme\u00a0? (Ps. 118:6)."}
-  - {source: verses, anchor: "v-5113d52b", file: "sources/verses/verses-22.md", line: 1210, dyu: "Yezu y’a fɔ u ye ko: “Aw kana siran, aw ye taga fɔ n balimaw ye.”—Mat. 28:10.", fr: "Jésus leur dit\u00a0: «\u00a0N’ayez pas peur. Allez annoncer la nouvelle à mes frères\u00a0» (Mat. 28:10)."}
-  - {source: verses, anchor: "v-e8a49610", file: "sources/verses/verses-22.md", line: 1310, dyu: "Aw [ka] siran nin tɔgɔ nɔɔrɔman ani nin siranyatɔgɔba ɲa.—Deter. 28:58, Biblu Ala ta Kuma.", fr: "Crains […] ce nom glorieux et redoutable, celui de Dieu ton Dieu (Deut. 28:58)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: proverbs, anchor: "p294-10", file: "corpus/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
+  - {source: proverbs, anchor: "p298-33", file: "corpus/proverbs/proverbs.md", line: 2956, dyu: "Sa bɛ siran, a fagaba bɛ siran.", fr: "Le serpent a peur, celui qui le tue a aussi peur."}
+  - {source: verses, anchor: "v-aed3e3a2", file: "corpus/verses/verses-22.md", line: 190, dyu: "Masaba be ni ne ye, ne tena siran foyi ɲa.—Zab. 118:6.", fr: "Dieu est avec moi\u00a0; je n’aurai pas peur (Ps. 118:6)."}
+  - {source: verses, anchor: "v-c9f0c72d", file: "corpus/verses/verses-22.md", line: 610, dyu: "Masaba [Jehova] be ni ne ye, ne tena siran foyi ɲa. Adamadenw be se ka mun kɛ ne la?—Zab. 118:6.", fr: "Dieu est avec moi\u00a0; je n’aurai pas peur. Que peut me faire l’homme\u00a0? (Ps. 118:6)."}
+  - {source: verses, anchor: "v-5113d52b", file: "corpus/verses/verses-22.md", line: 1210, dyu: "Yezu y’a fɔ u ye ko: “Aw kana siran, aw ye taga fɔ n balimaw ye.”—Mat. 28:10.", fr: "Jésus leur dit\u00a0: «\u00a0N’ayez pas peur. Allez annoncer la nouvelle à mes frères\u00a0» (Mat. 28:10)."}
+  - {source: verses, anchor: "v-e8a49610", file: "corpus/verses/verses-22.md", line: 1310, dyu: "Aw [ka] siran nin tɔgɔ nɔɔrɔman ani nin siranyatɔgɔba ɲa.—Deter. 28:58, Biblu Ala ta Kuma.", fr: "Crains […] ce nom glorieux et redoutable, celui de Dieu ton Dieu (Deut. 28:58)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## síran

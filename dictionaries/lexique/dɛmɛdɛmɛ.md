@@ -4,7 +4,7 @@ title: "dɛmɛdɛmɛ — dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀nd
 description: "Forme écrite dɛmɛdɛmɛ : dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀ndɛ, dɛ̀ɛndɛɛn (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,8 @@ x-surfaces:
   - "dɛ̀ɛndɛɛn"
 x-dicts: [youssouf, sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-d3080c9d", file: "sources/verses/verses-22.md", line: 165, dyu: "Ne y’u dɛmɛdɛmɛ adamadenya la, kanuya juru barika la.—Oze 11:4.", fr: "J’ai continué de les tirer […] avec les cordons de l’amour (Osée 11:4)."}
-  - {source: verses, anchor: "v-39dffb77", file: "sources/verses/verses-22.md", line: 665, dyu: "Aw ka yafa ɲɔgɔn ma tuma bɛɛ ka ɲɔgɔn dɛmɛdɛmɛ.—Kɔlɔs. 3:13.", fr: "Continuez à vous supporter les uns les autres et à vous pardonner volontiers les uns aux autres (Col. 3:13)."}
+  - {source: verses, anchor: "v-d3080c9d", file: "corpus/verses/verses-22.md", line: 165, dyu: "Ne y’u dɛmɛdɛmɛ adamadenya la, kanuya juru barika la.—Oze 11:4.", fr: "J’ai continué de les tirer […] avec les cordons de l’amour (Osée 11:4)."}
+  - {source: verses, anchor: "v-39dffb77", file: "corpus/verses/verses-22.md", line: 665, dyu: "Aw ka yafa ɲɔgɔn ma tuma bɛɛ ka ɲɔgɔn dɛmɛdɛmɛ.—Kɔlɔs. 3:13.", fr: "Continuez à vous supporter les uns les autres et à vous pardonner volontiers les uns aux autres (Col. 3:13)."}
 ---
 
 ## dɛ̀mɛdɛ̀mɛ

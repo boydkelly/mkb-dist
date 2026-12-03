@@ -4,7 +4,7 @@ title: "kunbɛn — kùnbɛn, kùnbɛ̀n"
 description: "Forme écrite kunbɛn : kùnbɛn, kùnbɛ̀n (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kùnbɛ̀n"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/dimi.md", line: 42, dyu: "Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.", fr: "Le bouc prit un autre chemin."}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 42, dyu: "Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.", fr: "Le bouc prit un autre chemin."}
 ---
 
 ## kùnbɛn

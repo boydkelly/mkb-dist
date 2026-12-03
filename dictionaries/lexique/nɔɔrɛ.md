@@ -4,7 +4,7 @@ title: "nɔɔrɛ — nɔ̀ɔrɔ, nɔ̀ɔrɛ, nɔ́rɔdi, nɔ́ɔrɔ, nɔ́ɔrɛ"
 description: "Forme écrite nɔɔrɛ : nɔ̀ɔrɔ, nɔ̀ɔrɛ, nɔ́rɔdi, nɔ́ɔrɔ, nɔ́ɔrɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "nɔ́ɔrɛ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-ec7d2afa", file: "sources/verses/verses-22.md", line: 905, dyu: "Aw ye ne tɔgɔba min cɛn siya wɛrɛw cɛma, ne bena nɔɔrɔ la o kan.—Ezek. 36:23.", fr: "Je sanctifierai bel et bien mon grand nom, qui était profané parmi les nations (Ézéch. 36:23)."}
+  - {source: verses, anchor: "v-ec7d2afa", file: "corpus/verses/verses-22.md", line: 905, dyu: "Aw ye ne tɔgɔba min cɛn siya wɛrɛw cɛma, ne bena nɔɔrɔ la o kan.—Ezek. 36:23.", fr: "Je sanctifierai bel et bien mon grand nom, qui était profané parmi les nations (Ézéch. 36:23)."}
 ---
 
 ## nɔ̀ɔrɛ

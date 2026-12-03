@@ -4,7 +4,7 @@ title: "kɔ́kuru"
 description: "Entrée du lexique (bamadaba) : kɔ́kuru, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "kokuru"
 x-surfaces: ["kɔ́kuru"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-9", file: "sources/proverbs/proverbs.md", line: 1526, dyu: "Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.", fr: "Le chameau voudrait bien se coucher sur le dos, mais sa bosse refuse."}
+  - {source: proverbs, anchor: "p310-9", file: "corpus/proverbs/proverbs.md", line: 1526, dyu: "Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.", fr: "Le chameau voudrait bien se coucher sur le dos, mais sa bosse refuse."}
 ---
 
 ## kɔ́kuru

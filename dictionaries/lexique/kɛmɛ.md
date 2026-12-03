@@ -4,7 +4,7 @@ title: "kɛmɛ — kɛmɛ, kɛ̀mɛ"
 description: "Forme écrite kɛmɛ : kɛmɛ, kɛ̀mɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "kɛ̀mɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 239, dyu: "Ali ko, «Jababɔrɔw ye waga kelen ni kɛmɛ saba saba.»", fr: "Ali dit : «Le sac d'oignons coûte 6.500F.»"}
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
-  - {source: verses, anchor: "v-1316cb4a", file: "sources/verses/verses-22.md", line: 700, dyu: "Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…", fr: "[Christ] est apparu à plus de 500\u00a0frères à la fois (1\u00a0Cor. 15:6)."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 239, dyu: "Ali ko, «Jababɔrɔw ye waga kelen ni kɛmɛ saba saba.»", fr: "Ali dit : «Le sac d'oignons coûte 6.500F.»"}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
+  - {source: verses, anchor: "v-1316cb4a", file: "corpus/verses/verses-22.md", line: 700, dyu: "Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…", fr: "[Christ] est apparu à plus de 500\u00a0frères à la fois (1\u00a0Cor. 15:6)."}
 ---
 
 ## kɛ̀mɛ

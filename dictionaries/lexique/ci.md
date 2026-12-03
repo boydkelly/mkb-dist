@@ -4,7 +4,7 @@ title: "ci — ci, cì, cìi, cí"
 description: "Forme écrite ci : ci, cì, cìi, cí (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,27 +18,27 @@ x-surfaces:
   - "cí"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "sources/syllabaire/dyu/syllabaire.md", line: 250, dyu: "Cɛkɔrɔbaw ka dɔnsɔcɛ ci.", fr: "Les vieux envoyèrent un chasseur."}
-  - {source: syllabaire, anchor: "segment-30", file: "sources/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
-  - {source: syllabaire, anchor: "segment-32", file: "sources/syllabaire/dyu/syllabaire.md", line: 271, dyu: "A ta den barara ka kule ci.", fr: "Brusquement, son enfant poussa un cri."}
-  - {source: proverbs, anchor: "p305-24", file: "sources/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
-  - {source: proverbs, anchor: "p307-1", file: "sources/proverbs/proverbs.md", line: 581, dyu: "Dugu o dugu tɔgɔ ye ko bɛndugu, kɛlɛ tɛ o dugu ci.", fr: "Des querelles ne peuvent pas casser un village qui s'appelle « village entente »."}
-  - {source: proverbs, anchor: "p393-10", file: "sources/proverbs/proverbs.md", line: 1401, dyu: "Kɔnɔnin kiri lamaga lamaga kojugu b'a ci.", fr: "A force de trop bouger l'œuf de l'oiseau, il finit par se casser."}
-  - {source: proverbs, anchor: "p302-34", file: "sources/proverbs/proverbs.md", line: 1506, dyu: "Kun tɛ ci kuntigi yɛrɛ kɔ !", fr: "On ne peut pas caser la tête en l'absence de son propriétaire."}
-  - {source: proverbs, anchor: "p294-18", file: "sources/proverbs/proverbs.md", line: 1766, dyu: "Mɔgɔ kelen saya tɛ dugu diman ci, nka a b'a suma.", fr: "La mort d'un seul homme ne détruit pas le village, mais elle refroidit le village."}
-  - {source: proverbs, anchor: "p294-14", file: "sources/proverbs/proverbs.md", line: 1786, dyu: "Mɔgɔ lɔnnin ci ka di.", fr: "Il est plus facile d'envoyer en mission un homme qui est débout."}
-  - {source: proverbs, anchor: "p301-8", file: "sources/proverbs/proverbs.md", line: 2816, dyu: "Ni surugu ka i muso ɲamɔgɔcɛ mina, mɔgɔ ma surugu ci, nka surugu ma kojugu kɛ.", fr: "Si l'hyène attrape l'amant de ta femme, personne n'a demandé ça à l'hyène, mais ce que l'hyène a fait là n'est pas mauvais."}
-  - {source: proverbs, anchor: "p298-5", file: "sources/proverbs/proverbs.md", line: 3326, dyu: "Tiɲɛn bɛ mɔgɔ ɲa wulen, nka a t'a ci.", fr: "La vérité rougit les yeux, mais elle ne les casse pas."}
-  - {source: proverbs, anchor: "p301-26", file: "sources/proverbs/proverbs.md", line: 3386, dyu: "Wara min ko : « a ye n' kun ci !», ɲama tɛ o ra.", fr: "L'animal qui dit lui-même : « Fracassez moi le crâne !» n'a pas de force vengeresse !"}
-  - {source: verses, anchor: "v-e4863329", file: "sources/verses/verses-22.md", line: 65, dyu: "Ne b’aw ci i n’a fɔ sagaw, waraw cɛma.—Mat. 10:16.", fr: "Je vous envoie comme des brebis au milieu des loups (Mat. 10:16)."}
-  - {source: verses, anchor: "v-660b216b", file: "sources/verses/verses-22.md", line: 420, dyu: "Dencɛ kelenpe min be Ala fɛ, a y’o ci diɲɛ na waasa an ka balo ale barika la. Ala y’a ka kanuya…", fr: "Voici comment l’amour de Dieu a été révélé dans notre cas\u00a0: Dieu a envoyé son Fils unique dans le monde pour que nous puissions obtenir la vie par son intermédiaire (1\u00a0Jean 4:9)."}
-  - {source: verses, anchor: "v-2fba9eab", file: "sources/verses/verses-22.md", line: 1020, dyu: "Ne y’a sɛbɛn k’a ci aw kanbelenw ma, ko fanga b’aw la, Ala ka kuma jiidinin be aw dusu la. Ani …", fr: "Je vous écris, jeunes gens, parce que vous êtes forts et que la parole de Dieu reste en vous et que vous avez vaincu le méchant (1\u00a0Jean 2:14)."}
-  - {source: verses, anchor: "v-03af434a", file: "sources/verses/verses-22.md", line: 1295, dyu: "Yesu ka nin ci di anw ma ko an ye mɔgɔw waaju.—Kɛw. 10:42, Biblu Ala ta Kuma.", fr: "Il nous a ordonné de prêcher au peuple (Actes 10:42)."}
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/jaradenw.md", line: 23, dyu: "Suruku ko : « Aa, Sonsani, ele ye kɔn ka i ta kun ci. »", fr: "La hyène dit\u00a0: «\u00a0D’accord. Mais c’est toi qui commences.\u00a0»"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/jaradenw.md", line: 25, dyu: "A ko : « Ne ka n ta kun ci. »", fr: "Il fit cela pour faire croire qu’il cassait la tête de son lionceau."}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/jaradenw.md", line: 26, dyu: "Suruku nalonmanba, k’a ta jaraden bɔ k’a mina a sen fla ma, k’a kun fɛtɛ yiri kan k’a ci.", fr: "La hyène, toute bête, prit son lionceau par les pattes arrières et lui écrasa la tête contre l’arbre."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 119, dyu: "1. I ka hadamadenɲa yiriwali sirilen be maaya jɛkulu min na, o ka ci b’i kan.", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
+  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 250, dyu: "Cɛkɔrɔbaw ka dɔnsɔcɛ ci.", fr: "Les vieux envoyèrent un chasseur."}
+  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
+  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 271, dyu: "A ta den barara ka kule ci.", fr: "Brusquement, son enfant poussa un cri."}
+  - {source: proverbs, anchor: "p305-24", file: "corpus/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
+  - {source: proverbs, anchor: "p307-1", file: "corpus/proverbs/proverbs.md", line: 581, dyu: "Dugu o dugu tɔgɔ ye ko bɛndugu, kɛlɛ tɛ o dugu ci.", fr: "Des querelles ne peuvent pas casser un village qui s'appelle « village entente »."}
+  - {source: proverbs, anchor: "p393-10", file: "corpus/proverbs/proverbs.md", line: 1401, dyu: "Kɔnɔnin kiri lamaga lamaga kojugu b'a ci.", fr: "A force de trop bouger l'œuf de l'oiseau, il finit par se casser."}
+  - {source: proverbs, anchor: "p302-34", file: "corpus/proverbs/proverbs.md", line: 1506, dyu: "Kun tɛ ci kuntigi yɛrɛ kɔ !", fr: "On ne peut pas caser la tête en l'absence de son propriétaire."}
+  - {source: proverbs, anchor: "p294-18", file: "corpus/proverbs/proverbs.md", line: 1766, dyu: "Mɔgɔ kelen saya tɛ dugu diman ci, nka a b'a suma.", fr: "La mort d'un seul homme ne détruit pas le village, mais elle refroidit le village."}
+  - {source: proverbs, anchor: "p294-14", file: "corpus/proverbs/proverbs.md", line: 1786, dyu: "Mɔgɔ lɔnnin ci ka di.", fr: "Il est plus facile d'envoyer en mission un homme qui est débout."}
+  - {source: proverbs, anchor: "p301-8", file: "corpus/proverbs/proverbs.md", line: 2816, dyu: "Ni surugu ka i muso ɲamɔgɔcɛ mina, mɔgɔ ma surugu ci, nka surugu ma kojugu kɛ.", fr: "Si l'hyène attrape l'amant de ta femme, personne n'a demandé ça à l'hyène, mais ce que l'hyène a fait là n'est pas mauvais."}
+  - {source: proverbs, anchor: "p298-5", file: "corpus/proverbs/proverbs.md", line: 3326, dyu: "Tiɲɛn bɛ mɔgɔ ɲa wulen, nka a t'a ci.", fr: "La vérité rougit les yeux, mais elle ne les casse pas."}
+  - {source: proverbs, anchor: "p301-26", file: "corpus/proverbs/proverbs.md", line: 3386, dyu: "Wara min ko : « a ye n' kun ci !», ɲama tɛ o ra.", fr: "L'animal qui dit lui-même : « Fracassez moi le crâne !» n'a pas de force vengeresse !"}
+  - {source: verses, anchor: "v-e4863329", file: "corpus/verses/verses-22.md", line: 65, dyu: "Ne b’aw ci i n’a fɔ sagaw, waraw cɛma.—Mat. 10:16.", fr: "Je vous envoie comme des brebis au milieu des loups (Mat. 10:16)."}
+  - {source: verses, anchor: "v-660b216b", file: "corpus/verses/verses-22.md", line: 420, dyu: "Dencɛ kelenpe min be Ala fɛ, a y’o ci diɲɛ na waasa an ka balo ale barika la. Ala y’a ka kanuya…", fr: "Voici comment l’amour de Dieu a été révélé dans notre cas\u00a0: Dieu a envoyé son Fils unique dans le monde pour que nous puissions obtenir la vie par son intermédiaire (1\u00a0Jean 4:9)."}
+  - {source: verses, anchor: "v-2fba9eab", file: "corpus/verses/verses-22.md", line: 1020, dyu: "Ne y’a sɛbɛn k’a ci aw kanbelenw ma, ko fanga b’aw la, Ala ka kuma jiidinin be aw dusu la. Ani …", fr: "Je vous écris, jeunes gens, parce que vous êtes forts et que la parole de Dieu reste en vous et que vous avez vaincu le méchant (1\u00a0Jean 2:14)."}
+  - {source: verses, anchor: "v-03af434a", file: "corpus/verses/verses-22.md", line: 1295, dyu: "Yesu ka nin ci di anw ma ko an ye mɔgɔw waaju.—Kɛw. 10:42, Biblu Ala ta Kuma.", fr: "Il nous a ordonné de prêcher au peuple (Actes 10:42)."}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 23, dyu: "Suruku ko : « Aa, Sonsani, ele ye kɔn ka i ta kun ci. »", fr: "La hyène dit\u00a0: «\u00a0D’accord. Mais c’est toi qui commences.\u00a0»"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 25, dyu: "A ko : « Ne ka n ta kun ci. »", fr: "Il fit cela pour faire croire qu’il cassait la tête de son lionceau."}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 26, dyu: "Suruku nalonmanba, k’a ta jaraden bɔ k’a mina a sen fla ma, k’a kun fɛtɛ yiri kan k’a ci.", fr: "La hyène, toute bête, prit son lionceau par les pattes arrières et lui écrasa la tête contre l’arbre."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 119, dyu: "1. I ka hadamadenɲa yiriwali sirilen be maaya jɛkulu min na, o ka ci b’i kan.", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
 ---
 
 ## cí

@@ -4,7 +4,7 @@ title: "sisi — sisi, sìsi"
 description: "Forme écrite sisi : sisi, sìsi (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "sìsi"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-6", file: "sources/proverbs/proverbs.md", line: 151, dyu: "Badenyakɛlɛ bɛ sisi bɔ, nka a tɛ mana.", fr: "Une dispute entre frères fait de la fumée mais ne s'enflamme pas."}
-  - {source: proverbs, anchor: "pothers-66", file: "sources/proverbs/proverbs.md", line: 3266, dyu: "Ta ma mɛnɛ, sisi ma bɔ.", fr: "Ni feu, ni fumée."}
+  - {source: proverbs, anchor: "p305-6", file: "corpus/proverbs/proverbs.md", line: 151, dyu: "Badenyakɛlɛ bɛ sisi bɔ, nka a tɛ mana.", fr: "Une dispute entre frères fait de la fumée mais ne s'enflamme pas."}
+  - {source: proverbs, anchor: "pothers-66", file: "corpus/proverbs/proverbs.md", line: 3266, dyu: "Ta ma mɛnɛ, sisi ma bɔ.", fr: "Ni feu, ni fumée."}
 ---
 
 ## sìsi

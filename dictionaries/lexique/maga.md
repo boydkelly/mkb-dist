@@ -4,7 +4,7 @@ title: "maga — maga, màa, màga"
 description: "Forme écrite maga : maga, màa, màga (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "màga"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-30", file: "sources/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
+  - {source: proverbs, anchor: "p294-30", file: "corpus/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
 ---
 
 ## màga

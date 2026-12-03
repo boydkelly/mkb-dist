@@ -4,7 +4,7 @@ title: "dugukolo — dugukolo, dugukoro, dùgukolo"
 description: "Forme écrite dugukolo : dugukolo, dugukoro, dùgukolo (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "dùgukolo"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 163, dyu: "A ko, «Dugutigi,ne nana i fɛ. I bɛ dugukoro dɔ di ne ma.»", fr: "Il dit : « Ô chef de village, je suis venu te voir pour que tu me donnes une terre de culture. »"}
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 167, dyu: "Dugukoro dira Musa ma.", fr: "La terre a été donnée à Moussa."}
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
-  - {source: proverbs, anchor: "p302-5", file: "sources/proverbs/proverbs.md", line: 586, dyu: "Dugukolo ɲuman bɛɛ tɛ sɛnɛkɛyɔrɔ ye.", fr: "Toutes les bonnes terres ne sont pas cultivables."}
-  - {source: verses, anchor: "v-c697a2aa", file: "sources/verses/verses-22.md", line: 765, dyu: "Ala ye sebagaya bɛɛ di ne ma sankolo la ani dugukolo kan.—Mat. 28:18.", fr: "Tout pouvoir m’a été donné dans le ciel et sur la terre (Mat. 28:18)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 21, dyu: "Wa mɔgɔ tɛ minɛ i bɔyɔrɔ ma, o dabolo mana kɛ fɛn o fɛn ye politiki ni sariya la ani diɲɛ kɔnɔ:…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 163, dyu: "A ko, «Dugutigi,ne nana i fɛ. I bɛ dugukoro dɔ di ne ma.»", fr: "Il dit : « Ô chef de village, je suis venu te voir pour que tu me donnes une terre de culture. »"}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 167, dyu: "Dugukoro dira Musa ma.", fr: "La terre a été donnée à Moussa."}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
+  - {source: proverbs, anchor: "p302-5", file: "corpus/proverbs/proverbs.md", line: 586, dyu: "Dugukolo ɲuman bɛɛ tɛ sɛnɛkɛyɔrɔ ye.", fr: "Toutes les bonnes terres ne sont pas cultivables."}
+  - {source: verses, anchor: "v-c697a2aa", file: "corpus/verses/verses-22.md", line: 765, dyu: "Ala ye sebagaya bɛɛ di ne ma sankolo la ani dugukolo kan.—Mat. 28:18.", fr: "Tout pouvoir m’a été donné dans le ciel et sur la terre (Mat. 28:18)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 21, dyu: "Wa mɔgɔ tɛ minɛ i bɔyɔrɔ ma, o dabolo mana kɛ fɛn o fɛn ye politiki ni sariya la ani diɲɛ kɔnɔ:…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
 ---
 
 ## dugukolo

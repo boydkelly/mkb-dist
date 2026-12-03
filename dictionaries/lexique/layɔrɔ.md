@@ -4,7 +4,7 @@ title: "layɔrɔ"
 description: "Entrée du lexique (personal) : layɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "layoro"
 x-surfaces: ["layɔrɔ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p309-18", file: "sources/proverbs/proverbs.md", line: 2296, dyu: "N'i ka mɛn ko : « n ta juru bɛ banbandennin na », i k'a layɔrɔ kelen le lɔn.", fr: "Si tu dis que le petit caïman te doit, c'est que tu sais bien où il se couche."}
+  - {source: proverbs, anchor: "p309-18", file: "corpus/proverbs/proverbs.md", line: 2296, dyu: "N'i ka mɛn ko : « n ta juru bɛ banbandennin na », i k'a layɔrɔ kelen le lɔn.", fr: "Si tu dis que le petit caïman te doit, c'est que tu sais bien où il se couche."}
 ---
 
 ## layɔrɔ

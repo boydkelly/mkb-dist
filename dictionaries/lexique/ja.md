@@ -4,7 +4,7 @@ title: "ja — ja, jà"
 description: "Forme écrite ja : ja, jà (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,9 @@ x-surfaces:
   - "jà"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-13", file: "sources/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
-  - {source: proverbs, anchor: "p302-17", file: "sources/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
-  - {source: verses, anchor: "v-4697b45c", file: "sources/verses/verses-22.md", line: 1025, dyu: "Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…", fr: "Si tu te décourages quand tu traverses des moments difficiles, tu n’auras pas beaucoup de force (Prov. 24:10, note)."}
+  - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
+  - {source: proverbs, anchor: "p302-17", file: "corpus/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
+  - {source: verses, anchor: "v-4697b45c", file: "corpus/verses/verses-22.md", line: 1025, dyu: "Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…", fr: "Si tu te décourages quand tu traverses des moments difficiles, tu n’auras pas beaucoup de force (Prov. 24:10, note)."}
 ---
 
 ## jà

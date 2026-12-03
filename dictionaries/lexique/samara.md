@@ -4,7 +4,7 @@ title: "samara"
 description: "Entrée du lexique (personal, youssouf, coulibaly) : samara, 3 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,8 @@ x-form: "samara"
 x-surfaces: ["samara"]
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 356, dyu: "A ka samara bɔ ka don sɔsɔforo ra.", fr: "Il enleva ses chaussures et entra dans le champ de haricots."}
-  - {source: proverbs, anchor: "pothers-29", file: "sources/proverbs/proverbs.md", line: 1991, dyu: "Mɔgɔ tɛ samara bɔ i ka sokɔnɔ ɲinan kanma.", fr: "On n'enlève pas sa chaussure pour courir après la souris de sa maison."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 356, dyu: "A ka samara bɔ ka don sɔsɔforo ra.", fr: "Il enleva ses chaussures et entra dans le champ de haricots."}
+  - {source: proverbs, anchor: "pothers-29", file: "corpus/proverbs/proverbs.md", line: 1991, dyu: "Mɔgɔ tɛ samara bɔ i ka sokɔnɔ ɲinan kanma.", fr: "On n'enlève pas sa chaussure pour courir après la souris de sa maison."}
 ---
 
 ## samara

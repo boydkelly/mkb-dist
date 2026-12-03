@@ -4,7 +4,7 @@ title: "jun — dún, jún"
 description: "Forme écrite jun : dún, jún (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jún"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-55", file: "sources/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
+  - {source: proverbs, anchor: "pothers-55", file: "corpus/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
 ---
 
 ## jún

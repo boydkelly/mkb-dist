@@ -4,7 +4,7 @@ title: "gwasi — gbasi, gbisi, gbosi, gwàsi"
 description: "Forme écrite gwasi : gbasi, gbisi, gbosi, gwàsi (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,8 +18,8 @@ x-surfaces:
   - "gwàsi"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 348, dyu: "A bɛ o bɛɛ gbasi ɲɔgɔn fɛ ni kafa ye ka tagafe dan.", fr: "Il frappe ensemble les 100 fils et en fait un pagne."}
-  - {source: proverbs, anchor: "p304-28", file: "sources/proverbs/proverbs.md", line: 2831, dyu: "Ni tu ma gwasi a kɔnɔnɔfɛn tɛ lɔn.", fr: "Tant qu'on ne frappe dans le buisson on ne sait pas ce qu'il y a dedans."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 348, dyu: "A bɛ o bɛɛ gbasi ɲɔgɔn fɛ ni kafa ye ka tagafe dan.", fr: "Il frappe ensemble les 100 fils et en fait un pagne."}
+  - {source: proverbs, anchor: "p304-28", file: "corpus/proverbs/proverbs.md", line: 2831, dyu: "Ni tu ma gwasi a kɔnɔnɔfɛn tɛ lɔn.", fr: "Tant qu'on ne frappe dans le buisson on ne sait pas ce qu'il y a dedans."}
 ---
 
 ## gwàsi

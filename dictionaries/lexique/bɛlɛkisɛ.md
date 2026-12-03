@@ -4,7 +4,7 @@ title: "bɛ̀lɛkisɛ"
 description: "Entrée du lexique (bamadaba) : bɛ̀lɛkisɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "belekise"
 x-surfaces: ["bɛ̀lɛkisɛ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-34", file: "sources/proverbs/proverbs.md", line: 281, dyu: "Borokumanden kelen tɛ se ka bɛlɛkisɛ ta.", fr: "Un doigt ne peut pas lever un cailloux."}
+  - {source: proverbs, anchor: "pothers-34", file: "corpus/proverbs/proverbs.md", line: 281, dyu: "Borokumanden kelen tɛ se ka bɛlɛkisɛ ta.", fr: "Un doigt ne peut pas lever un cailloux."}
 ---
 
 ## bɛ̀lɛkisɛ

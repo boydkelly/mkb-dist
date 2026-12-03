@@ -4,7 +4,7 @@ title: "janfa — janfa, janfan, jàanfa, jànfa, jànfan"
 description: "Forme écrite janfa : janfa, janfan, jàanfa, jànfa, jànfan (youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "jànfan"
 x-dicts: [youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-23", file: "sources/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
+  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
 ---
 
 ## jànfa

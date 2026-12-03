@@ -4,7 +4,7 @@ title: "ŋáni"
 description: "Entrée du lexique (bamadaba) : ŋáni, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "ngani"
 x-surfaces: ["ŋáni"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 357, dyu: "Ŋani k'a sɔgɔ a sen na.", fr: "Une épine le piqua au pied."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 357, dyu: "Ŋani k'a sɔgɔ a sen na.", fr: "Une épine le piqua au pied."}
 ---
 
 ## ŋáni

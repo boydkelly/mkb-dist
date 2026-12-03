@@ -4,7 +4,7 @@ title: "seribakaro — seribakalo, seribakaro"
 description: "Forme écrite seribakaro : seribakalo, seribakaro (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "seribakaro"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-20", file: "sources/syllabaire/dyu/syllabaire.md", line: 142, dyu: "Ni seribakaro sera, Ali bɛ saga belebeleba san.", fr: "Au mois de Tabaski, Ali achète un gros mouton."}
+  - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 142, dyu: "Ni seribakaro sera, Ali bɛ saga belebeleba san.", fr: "Au mois de Tabaski, Ali achète un gros mouton."}
 ---
 
 ## seribakaro

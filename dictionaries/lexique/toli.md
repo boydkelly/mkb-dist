@@ -4,7 +4,7 @@ title: "toli — toli, tori, tòli, tòri, tóli"
 description: "Forme écrite toli : toli, tori, tòli, tòri, tóli (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "tóli"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-15", file: "sources/proverbs/proverbs.md", line: 1441, dyu: "Kukala tɛ tori fɛ, nka Ala b'a fifa.", fr: "Le crapaud n'a pas de queue, mais Dieu le souffle."}
+  - {source: proverbs, anchor: "p393-15", file: "corpus/proverbs/proverbs.md", line: 1441, dyu: "Kukala tɛ tori fɛ, nka Ala b'a fifa.", fr: "Le crapaud n'a pas de queue, mais Dieu le souffle."}
 ---
 
 ## tòli

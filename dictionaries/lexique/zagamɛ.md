@@ -4,7 +4,7 @@ title: "zagamɛ"
 description: "Entrée du lexique (personal) : zagamɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "zagame"
 x-surfaces: ["zagamɛ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "sources/syllabaire/dyu/syllabaire.md", line: 373, dyu: "Fatimata tun ka zagamɛ le tobi ka zɔzɔn kɛ a ra.", fr: "Fatimata avait fait du riz au gras aux crevettes."}
+  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 373, dyu: "Fatimata tun ka zagamɛ le tobi ka zɔzɔn kɛ a ra.", fr: "Fatimata avait fait du riz au gras aux crevettes."}
 ---
 
 ## zagamɛ

@@ -4,7 +4,7 @@ title: "kaso — kaso, kasó, kàso"
 description: "Forme écrite kaso : kaso, kasó, kàso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "kàso"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "sources/syllabaire/dyu/syllabaire.md", line: 231, dyu: "O k'a mina ka taga a dɔn kaso ra.", fr: "On l'a pris et on est allé le mettre en prison."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 231, dyu: "O k'a mina ka taga a dɔn kaso ra.", fr: "On l'a pris et on est allé le mettre en prison."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
 ---
 
 ## kasó

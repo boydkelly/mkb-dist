@@ -4,7 +4,7 @@ title: "tɔgɔtiyɛn — twátiyɛn, twátiɲɛ, tɔ́gɔ cɛn, tɔ́gɔ tiɲɛ,
 description: "Forme écrite tɔgɔtiyɛn : twátiyɛn, twátiɲɛ, tɔ́gɔ cɛn, tɔ́gɔ tiɲɛ, tɔ́gɔtiyɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "kɛnɛsigiri"
 description: "Entrée du lexique (personal) : kɛnɛsigiri, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "kenesigiri"
 x-surfaces: ["kɛnɛsigiri"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p296-12", file: "sources/proverbs/proverbs.md", line: 2636, dyu: "Ni kɛnɛsigiri ma bɔ, kɛnɛsigiblan ye sekɔ a tigi ma.", fr: "Si la circoncision n'a plus eu lieu, qu'on retourne le caleçon de circoncision à son propriétaire."}
+  - {source: proverbs, anchor: "p296-12", file: "corpus/proverbs/proverbs.md", line: 2636, dyu: "Ni kɛnɛsigiri ma bɔ, kɛnɛsigiblan ye sekɔ a tigi ma.", fr: "Si la circoncision n'a plus eu lieu, qu'on retourne le caleçon de circoncision à son propriétaire."}
 ---
 
 ## kɛnɛsigiri

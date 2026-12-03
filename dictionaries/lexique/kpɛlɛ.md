@@ -4,7 +4,7 @@ title: "kpɛlɛ"
 description: "Entrée du lexique (personal) : kpɛlɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "kpele"
 x-surfaces: ["kpɛlɛ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 388, dyu: "Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.", fr: "Il y avait un tisserand assis à son métier près de la mosquée."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 388, dyu: "Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.", fr: "Il y avait un tisserand assis à son métier près de la mosquée."}
 ---
 
 ## kpɛlɛ

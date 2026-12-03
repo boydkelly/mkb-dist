@@ -4,7 +4,7 @@ title: "gbɛn — gbɛn, gbɛ́n"
 description: "Forme écrite gbɛn : gbɛn, gbɛ́n (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,15 +17,15 @@ x-surfaces:
   - "gbɛ́n"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 288, dyu: "A ka sagaw gbɛn ka taga.", fr: "Il chassa les moutons et s'en alla."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/dimi.md", line: 23, dyu: "Ayiwa, Suruku wurira ka gban Wuru kɔ k’a gbɛn.", fr: "La hyène se lança à la poursuite du chien."}
-  - {source: contes, anchor: "segment-07", file: "sources/contes/other/dyu/jaradenw.md", line: 40, dyu: "Jara tugura Suruku kɔ tere fɛ ka a gbɛn.", fr: "La lionne se mit à la poursuivre."}
-  - {source: contes, anchor: "segment-07", file: "sources/contes/other/dyu/jaradenw.md", line: 41, dyu: "A ka Suruku gbɛn, k’a gbɛn, k’a gbɛn.", fr: "La lionne le chassa, le chassa, le chassa."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sula.md", line: 16, dyu: "O bɛ ale gbɛn ka bɔ yi.", fr: "Tous lancèrent leurs bâtons… jusqu’au tour du lièvre."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sula.md", line: 18, dyu: "O bɛ ale gbɛn ka bɔ yi."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 288, dyu: "A ka sagaw gbɛn ka taga.", fr: "Il chassa les moutons et s'en alla."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 23, dyu: "Ayiwa, Suruku wurira ka gban Wuru kɔ k’a gbɛn.", fr: "La hyène se lança à la poursuite du chien."}
+  - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 40, dyu: "Jara tugura Suruku kɔ tere fɛ ka a gbɛn.", fr: "La lionne se mit à la poursuivre."}
+  - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 41, dyu: "A ka Suruku gbɛn, k’a gbɛn, k’a gbɛn.", fr: "La lionne le chassa, le chassa, le chassa."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 16, dyu: "O bɛ ale gbɛn ka bɔ yi.", fr: "Tous lancèrent leurs bâtons… jusqu’au tour du lièvre."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 18, dyu: "O bɛ ale gbɛn ka bɔ yi."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## gbɛ́n

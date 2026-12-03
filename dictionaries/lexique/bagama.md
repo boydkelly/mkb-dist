@@ -4,7 +4,7 @@ title: "bagama — bàgama, bágama"
 description: "Forme écrite bagama : bàgama, bágama (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bágama"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-7", file: "sources/proverbs/proverbs.md", line: 156, dyu: "Bagama kɛlɛtigɛbaga mako tɛ jo sɔrɔri ra.", fr: "Celui qui fait palabre juste pour provoquer ne cherche pas de raison."}
+  - {source: proverbs, anchor: "p305-7", file: "corpus/proverbs/proverbs.md", line: 156, dyu: "Bagama kɛlɛtigɛbaga mako tɛ jo sɔrɔri ra.", fr: "Celui qui fait palabre juste pour provoquer ne cherche pas de raison."}
 ---
 
 ## bàgama

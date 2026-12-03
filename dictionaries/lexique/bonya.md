@@ -4,7 +4,7 @@ title: "bonya — bonya, boɲan, bònya, bònyɛ"
 description: "Forme écrite bonya : bonya, boɲan, bònya, bònyɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,13 +18,13 @@ x-surfaces:
   - "bònyɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-3", file: "sources/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
-  - {source: proverbs, anchor: "p309-19", file: "sources/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
-  - {source: proverbs, anchor: "p299-4", file: "sources/proverbs/proverbs.md", line: 2996, dyu: "Sama tɛ bonya kongo ma.", fr: "L'éléphant n'est jamais trop grand pour la forêt."}
-  - {source: verses, anchor: "v-6a64b80a", file: "sources/verses/verses-22.md", line: 1300, dyu: "A tɛna a faaw ka Ala bonya. . . . Nka, a bena dugu barikamanw ka joo dɔ bato u nɔɔ na.—Dan. 11:…", fr: "Il n’aura pas de respect pour le Dieu de ses pères […]. À la place, il rendra gloire au dieu des forteresses (Dan. 11:37, 38)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: proverbs, anchor: "p309-3", file: "corpus/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
+  - {source: proverbs, anchor: "p309-19", file: "corpus/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
+  - {source: proverbs, anchor: "p299-4", file: "corpus/proverbs/proverbs.md", line: 2996, dyu: "Sama tɛ bonya kongo ma.", fr: "L'éléphant n'est jamais trop grand pour la forêt."}
+  - {source: verses, anchor: "v-6a64b80a", file: "corpus/verses/verses-22.md", line: 1300, dyu: "A tɛna a faaw ka Ala bonya. . . . Nka, a bena dugu barikamanw ka joo dɔ bato u nɔɔ na.—Dan. 11:…", fr: "Il n’aura pas de respect pour le Dieu de ses pères […]. À la place, il rendra gloire au dieu des forteresses (Dan. 11:37, 38)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
 ---
 
 ## bònya

@@ -4,7 +4,7 @@ title: "saa"
 description: "Entrée du lexique (personal) : saa, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,8 @@ x-form: "saa"
 x-surfaces: ["saa"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-51", file: "sources/proverbs/proverbs.md", line: 2966, dyu: "Saa bɛ duguma, seen bɛ duguma, o tɛ fɔn ɲɔgɔn kɔ.", fr: "Le serpent est par terre, le pied est à terre, ils ne manqueront pas de se rencontrer."}
-  - {source: proverbs, anchor: "pothers-8", file: "sources/proverbs/proverbs.md", line: 3046, dyu: "Sen ye duguma, saa ye duguma o tɛ fɔ ɲɔgɔn kɔ.", fr: "Le pied est a terre, le serpent est a terre, ils se rencontreront un jour."}
+  - {source: proverbs, anchor: "pothers-51", file: "corpus/proverbs/proverbs.md", line: 2966, dyu: "Saa bɛ duguma, seen bɛ duguma, o tɛ fɔn ɲɔgɔn kɔ.", fr: "Le serpent est par terre, le pied est à terre, ils ne manqueront pas de se rencontrer."}
+  - {source: proverbs, anchor: "pothers-8", file: "corpus/proverbs/proverbs.md", line: 3046, dyu: "Sen ye duguma, saa ye duguma o tɛ fɔ ɲɔgɔn kɔ.", fr: "Le pied est a terre, le serpent est a terre, ils se rencontreront un jour."}
 ---
 
 ## saa

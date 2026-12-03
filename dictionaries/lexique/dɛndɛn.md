@@ -4,7 +4,7 @@ title: "dɛndɛn — dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn"
 description: "Forme écrite dɛndɛn : dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "dɛ̀ndɛn"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "sources/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
-  - {source: proverbs, anchor: "p306-19", file: "sources/proverbs/proverbs.md", line: 486, dyu: "Digiri dan ye dɛndɛn ye.", fr: "Quand on pousse jusqu'au mur, c'est la fin."}
+  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
+  - {source: proverbs, anchor: "p306-19", file: "corpus/proverbs/proverbs.md", line: 486, dyu: "Digiri dan ye dɛndɛn ye.", fr: "Quand on pousse jusqu'au mur, c'est la fin."}
 ---
 
 ## dɛndɛn

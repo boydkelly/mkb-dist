@@ -4,7 +4,7 @@ title: "kɔrɔtɔ — kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ"
 description: "Forme écrite kɔrɔtɔ : kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kɔ́rɔtɔ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-30", file: "sources/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
+  - {source: proverbs, anchor: "p292-30", file: "corpus/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
 ---
 
 ## kɔ̀rɔtɔ

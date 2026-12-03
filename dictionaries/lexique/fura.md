@@ -4,7 +4,7 @@ title: "fura — fura, fùra, fùran, fúra"
 description: "Forme écrite fura : fura, fùra, fùran, fúra (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "fúra"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-8", file: "sources/proverbs/proverbs.md", line: 1726, dyu: "Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.", fr: "Un médicament qu'on coupe en courant, (s'agissant des feuilles) on n'a pas le temps de le préparer dans un canari."}
+  - {source: proverbs, anchor: "p294-8", file: "corpus/proverbs/proverbs.md", line: 1726, dyu: "Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.", fr: "Un médicament qu'on coupe en courant, (s'agissant des feuilles) on n'a pas le temps de le préparer dans un canari."}
 ---
 
 ## fura

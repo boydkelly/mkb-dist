@@ -4,7 +4,7 @@ title: "dun — dun, dùn, dún"
 description: "Forme écrite dun : dun, dùn, dún (personal, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dún"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-55", file: "sources/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
+  - {source: proverbs, anchor: "pothers-55", file: "corpus/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
 ---
 
 ## dun

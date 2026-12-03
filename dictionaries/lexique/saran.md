@@ -4,7 +4,7 @@ title: "sáran"
 description: "Entrée du lexique (bamadaba) : sáran, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "saran"
 x-surfaces: ["sáran"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-11", file: "sources/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
+  - {source: proverbs, anchor: "p305-11", file: "corpus/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
 ---
 
 ## sáran

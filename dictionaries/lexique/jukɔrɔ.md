@@ -4,7 +4,7 @@ title: "jukɔrɔ — jukɔrɔ, jùkɔrɔ"
 description: "Forme écrite jukɔrɔ : jukɔrɔ, jùkɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "jùkɔrɔ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-13", file: "sources/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
-  - {source: proverbs, anchor: "pothers-21", file: "sources/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
-  - {source: proverbs, anchor: "p298-25", file: "sources/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
-  - {source: proverbs, anchor: "p302-14", file: "sources/proverbs/proverbs.md", line: 3411, dyu: "Wɔsi tɛ lɔn sanji jukɔrɔ.", fr: "Si tu transpires sous la pluie, on ne le saura pas."}
+  - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
+  - {source: proverbs, anchor: "pothers-21", file: "corpus/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
+  - {source: proverbs, anchor: "p298-25", file: "corpus/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
+  - {source: proverbs, anchor: "p302-14", file: "corpus/proverbs/proverbs.md", line: 3411, dyu: "Wɔsi tɛ lɔn sanji jukɔrɔ.", fr: "Si tu transpires sous la pluie, on ne le saura pas."}
 ---
 
 ## jùkɔrɔ

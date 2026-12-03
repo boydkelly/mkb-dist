@@ -4,7 +4,7 @@ title: "nàtaba"
 description: "Entrée du lexique (bamadaba) : nàtaba, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "nataba"
 x-surfaces: ["nàtaba"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p296-4", file: "sources/proverbs/proverbs.md", line: 2461, dyu: "Nataba ni lɔgɔlamini.", fr: "Qui veut beaucoup en payant moins, fera plusieurs tours dans le marché."}
+  - {source: proverbs, anchor: "p296-4", file: "corpus/proverbs/proverbs.md", line: 2461, dyu: "Nataba ni lɔgɔlamini.", fr: "Qui veut beaucoup en payant moins, fera plusieurs tours dans le marché."}
 ---
 
 ## nàtaba

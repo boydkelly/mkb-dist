@@ -4,7 +4,7 @@ title: "galama — galama, gàlama"
 description: "Forme écrite galama : galama, gàlama (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "gàlama"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-12", file: "sources/proverbs/proverbs.md", line: 176, dyu: "Bɛɛ k'a lɔn ko galama tɛ kongosɔgɔw minyɔrɔ ra.", fr: "Tout le monde sait que là où les animaux boivent il n'y a de louche."}
+  - {source: proverbs, anchor: "p305-12", file: "corpus/proverbs/proverbs.md", line: 176, dyu: "Bɛɛ k'a lɔn ko galama tɛ kongosɔgɔw minyɔrɔ ra.", fr: "Tout le monde sait que là où les animaux boivent il n'y a de louche."}
 ---
 
 ## galama

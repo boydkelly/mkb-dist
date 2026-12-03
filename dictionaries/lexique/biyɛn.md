@@ -4,7 +4,7 @@ title: "biyɛn — biyɛn, bìyɛn, bìɲɛ"
 description: "Forme écrite biyɛn : biyɛn, bìyɛn, bìɲɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "bìɲɛ"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-10", file: "sources/proverbs/proverbs.md", line: 2526, dyu: "Ni biɲɛ ɲinibaga yɛrɛ sen lanin bɛ biɲɛnkala kan, o biɲɛ tɛ se ka ye.", fr: "Si celui qui cherche l'aiguille a lui-même son pied dessus, on ne verra jamais cetta aiguille."}
+  - {source: proverbs, anchor: "p304-10", file: "corpus/proverbs/proverbs.md", line: 2526, dyu: "Ni biɲɛ ɲinibaga yɛrɛ sen lanin bɛ biɲɛnkala kan, o biɲɛ tɛ se ka ye.", fr: "Si celui qui cherche l'aiguille a lui-même son pied dessus, on ne verra jamais cetta aiguille."}
 ---
 
 ## biyɛn

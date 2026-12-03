@@ -4,7 +4,7 @@ title: "tɛgɛ — tɛgɛ, tɛ́gɛ"
 description: "Forme écrite tɛgɛ : tɛgɛ, tɛ́gɛ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "tɛ́gɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-14", file: "sources/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
+  - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## tɛ́gɛ

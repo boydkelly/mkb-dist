@@ -4,7 +4,7 @@ title: "suman"
 description: "Entrée du lexique (sante) : suman, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,8 @@ x-form: "suman"
 x-surfaces: ["suman"]
 x-dicts: [sante]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-4", file: "sources/proverbs/proverbs.md", line: 1111, dyu: "Ji min ye bɔ ra man nɔgɔ da o le suman.", fr: "L'eau qui sort de la gueule du silure est fraiche."}
-  - {source: verses, anchor: "v-baffcfd1", file: "sources/verses/verses-22.md", line: 480, dyu: "Min be siga sanji la, o tena suman tigɛ.—Waaj. 11:4.", fr: "Celui qui regarde les nuages ne moissonnera pas (Eccl. 11:4)."}
+  - {source: proverbs, anchor: "pothers-4", file: "corpus/proverbs/proverbs.md", line: 1111, dyu: "Ji min ye bɔ ra man nɔgɔ da o le suman.", fr: "L'eau qui sort de la gueule du silure est fraiche."}
+  - {source: verses, anchor: "v-baffcfd1", file: "corpus/verses/verses-22.md", line: 480, dyu: "Min be siga sanji la, o tena suman tigɛ.—Waaj. 11:4.", fr: "Celui qui regarde les nuages ne moissonnera pas (Eccl. 11:4)."}
 ---
 
 ## suman

@@ -4,7 +4,7 @@ title: "jàtigiya"
 description: "Entrée du lexique (bamadaba) : jàtigiya, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jatigiya"
 x-surfaces: ["jàtigiya"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-4", file: "sources/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
+  - {source: proverbs, anchor: "p300-4", file: "corpus/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
 ---
 
 ## jàtigiya

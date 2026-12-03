@@ -4,7 +4,7 @@ title: "hakilitigi — hakilitigi, hákilitigi"
 description: "Forme écrite hakilitigi : hakilitigi, hákilitigi (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "hákilitigi"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-6b23d472", file: "sources/verses/verses-22.md", line: 670, dyu: "Hakilitigi mana kojugu natɔ ye, a be dogo.—Talenw 22:3.", fr: "L’homme prudent voit le danger et se cache (Prov. 22:3)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: verses, anchor: "v-6b23d472", file: "corpus/verses/verses-22.md", line: 670, dyu: "Hakilitigi mana kojugu natɔ ye, a be dogo.—Talenw 22:3.", fr: "L’homme prudent voit le danger et se cache (Prov. 22:3)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
 ---
 
 ## hakilitigi

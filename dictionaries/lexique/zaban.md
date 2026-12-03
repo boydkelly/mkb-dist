@@ -4,7 +4,7 @@ title: "zaban — zaban, zában"
 description: "Forme écrite zaban : zaban, zában (personal, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "zában"
 x-dicts: [personal, youssouf]
 x-attestations:
-  - {source: proverbs, anchor: "p302-22", file: "sources/proverbs/proverbs.md", line: 2801, dyu: "Ni sula boro dɛsɛra zaban min ma, a b'a fɔ ko o kumunin lo.", fr: "Quand le singe ne peut pas atteindre la côcôta il dit que ce fruit-là est acide."}
+  - {source: proverbs, anchor: "p302-22", file: "corpus/proverbs/proverbs.md", line: 2801, dyu: "Ni sula boro dɛsɛra zaban min ma, a b'a fɔ ko o kumunin lo.", fr: "Quand le singe ne peut pas atteindre la côcôta il dit que ce fruit-là est acide."}
 ---
 
 ## zaban

@@ -4,7 +4,7 @@ title: "sabali — sabali, sàbali, sábali"
 description: "Forme écrite sabali : sabali, sàbali, sábali (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "sábali"
 x-dicts: [youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-b69fef3e", file: "sources/verses/verses-22.md", line: 870, dyu: "Cɛɛ nin ye Poli daali kosɔbɛ ko a ka sabali ka na bɔ olu fɛ Maseduwani ka olu dɛmɛ.—Kɛw. 16:9.", fr: "Passe en Macédoine et aide-\u200bnous\u00a0! (Actes 16:9)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: verses, anchor: "v-b69fef3e", file: "corpus/verses/verses-22.md", line: 870, dyu: "Cɛɛ nin ye Poli daali kosɔbɛ ko a ka sabali ka na bɔ olu fɛ Maseduwani ka olu dɛmɛ.—Kɛw. 16:9.", fr: "Passe en Macédoine et aide-\u200bnous\u00a0! (Actes 16:9)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
 ---
 
 ## sábali

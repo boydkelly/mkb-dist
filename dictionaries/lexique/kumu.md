@@ -4,7 +4,7 @@ title: "kumu — kumu, kùmu, kùmun, kúmu"
 description: "Forme écrite kumu : kumu, kùmu, kùmun, kúmu (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "kúmu"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p296-18", file: "sources/proverbs/proverbs.md", line: 2216, dyu: "N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.", fr: "Si tu enlèves l'acidité de l'oseille, ça devient une simple feuille."}
-  - {source: proverbs, anchor: "p296-25", file: "sources/proverbs/proverbs.md", line: 2301, dyu: "N'i ka mɛn ko « n' bɛ n ta dɛgɛ bla a ye kumu, » i bɛ dɔ ta kɛnɛ le kan.", fr: "Si tu dis que tu vas laisser ton dégué se fermenter bien, c'est que tu es en train de boire le dégué frais d'un autre."}
+  - {source: proverbs, anchor: "p296-18", file: "corpus/proverbs/proverbs.md", line: 2216, dyu: "N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.", fr: "Si tu enlèves l'acidité de l'oseille, ça devient une simple feuille."}
+  - {source: proverbs, anchor: "p296-25", file: "corpus/proverbs/proverbs.md", line: 2301, dyu: "N'i ka mɛn ko « n' bɛ n ta dɛgɛ bla a ye kumu, » i bɛ dɔ ta kɛnɛ le kan.", fr: "Si tu dis que tu vas laisser ton dégué se fermenter bien, c'est que tu es en train de boire le dégué frais d'un autre."}
 ---
 
 ## kùmu

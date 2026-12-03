@@ -4,7 +4,7 @@ title: "jakuma — jakuma, jàkuma"
 description: "Forme écrite jakuma : jakuma, jàkuma (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jàkuma"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p295-9", file: "sources/proverbs/proverbs.md", line: 1941, dyu: "Mɔgɔ tɛ jakuma lɔgɔ girinwagati lɔn.", fr: "On ne sait pas à quel moment un marché de chats sera troublé."}
+  - {source: proverbs, anchor: "p295-9", file: "corpus/proverbs/proverbs.md", line: 1941, dyu: "Mɔgɔ tɛ jakuma lɔgɔ girinwagati lɔn.", fr: "On ne sait pas à quel moment un marché de chats sera troublé."}
 ---
 
 ## jàkuma

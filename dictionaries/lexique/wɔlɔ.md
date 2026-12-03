@@ -4,7 +4,7 @@ title: "wɔlɔ — wɔlɔ, wɔ̀lɔ, wɔ́lɔ"
 description: "Forme écrite wɔlɔ : wɔlɔ, wɔ̀lɔ, wɔ́lɔ (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "wɔ́lɔ"
 x-dicts: [youssouf, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
 ---
 
 ## wɔ̀lɔ

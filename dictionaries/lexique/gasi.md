@@ -4,7 +4,7 @@ title: "gasi — basi, gasi, gàasi, gàsi"
 description: "Forme écrite gasi : basi, gasi, gàasi, gàsi (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,11 +18,11 @@ x-surfaces:
   - "gàsi"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-23", file: "sources/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
-  - {source: proverbs, anchor: "pothers-30", file: "sources/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
-  - {source: proverbs, anchor: "p305-11", file: "sources/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
-  - {source: proverbs, anchor: "p298-25", file: "sources/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: proverbs, anchor: "p304-23", file: "corpus/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
+  - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
+  - {source: proverbs, anchor: "p305-11", file: "corpus/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
+  - {source: proverbs, anchor: "p298-25", file: "corpus/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
 ---
 
 ## gasi

@@ -4,7 +4,7 @@ title: "niyɔrɔ — niyɔrɔ, nìyɔrɔ, níyɔrɔ"
 description: "Forme écrite niyɔrɔ : niyɔrɔ, nìyɔrɔ, níyɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "níyɔrɔ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
 ---
 
 ## níyɔrɔ

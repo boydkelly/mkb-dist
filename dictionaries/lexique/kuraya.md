@@ -4,7 +4,7 @@ title: "kuraya — kuraya, kúraya"
 description: "Forme écrite kuraya : kuraya, kúraya (personal, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kúraya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p308-23", file: "sources/proverbs/proverbs.md", line: 821, dyu: "Foyi tɛ to kuraya ra.", fr: "Rien ne reste toujours à l'état neuf."}
+  - {source: proverbs, anchor: "p308-23", file: "corpus/proverbs/proverbs.md", line: 821, dyu: "Foyi tɛ to kuraya ra.", fr: "Rien ne reste toujours à l'état neuf."}
 ---
 
 ## kuraya

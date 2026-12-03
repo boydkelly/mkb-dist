@@ -4,7 +4,7 @@ title: "lápan"
 description: "Entrée du lexique (bamadaba) : lápan, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "lapan"
 x-surfaces: ["lápan"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-73", file: "sources/proverbs/proverbs.md", line: 391, dyu: "Dege dege le bɛ kɔnɔnnin lapan.", fr: "Apprendre peu à peu fait voler l'oiseau."}
+  - {source: proverbs, anchor: "pothers-73", file: "corpus/proverbs/proverbs.md", line: 391, dyu: "Dege dege le bɛ kɔnɔnnin lapan.", fr: "Apprendre peu à peu fait voler l'oiseau."}
 ---
 
 ## lápan

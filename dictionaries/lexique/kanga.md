@@ -4,7 +4,7 @@ title: "kanga — kàan, kàgan, kànga"
 description: "Forme écrite kanga : kàan, kàgan, kànga (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kànga"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-63aa0428", file: "sources/verses/verses-22.md", line: 230, dyu: "Ne ye jamaba dɔ ye . . . U tun be to k’u kaan kɔrɔta k’a fɔ ko: “An ka Ala . . . anw kisira ale…", fr: "J’ai vu […] une grande foule […]. Et sans cesse ils criaient d’une voix forte\u00a0: «\u00a0Le salut, nous le devons à notre Dieu […] et à l’Agneau\u00a0» (Rév. 7:9, 10)."}
+  - {source: verses, anchor: "v-63aa0428", file: "corpus/verses/verses-22.md", line: 230, dyu: "Ne ye jamaba dɔ ye . . . U tun be to k’u kaan kɔrɔta k’a fɔ ko: “An ka Ala . . . anw kisira ale…", fr: "J’ai vu […] une grande foule […]. Et sans cesse ils criaient d’une voix forte\u00a0: «\u00a0Le salut, nous le devons à notre Dieu […] et à l’Agneau\u00a0» (Rév. 7:9, 10)."}
 ---
 
 ## kànga

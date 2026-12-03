@@ -4,7 +4,7 @@ title: "fɛti"
 description: "Entrée du lexique (personal) : fɛti, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,8 @@ x-form-loose: "feti"
 x-surfaces: ["fɛti"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-22", file: "sources/syllabaire/dyu/syllabaire.md", line: 150, dyu: "Fɛti sera.", fr: "La fête est arrivée."}
-  - {source: syllabaire, anchor: "segment-22", file: "sources/syllabaire/dyu/syllabaire.md", line: 158, dyu: "Fatimata ka fani siri ka taga fɛti kɛnɛ kan.", fr: "Fatimata a attaché le pagne pour aller à la place des fêtes."}
+  - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 150, dyu: "Fɛti sera.", fr: "La fête est arrivée."}
+  - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 158, dyu: "Fatimata ka fani siri ka taga fɛti kɛnɛ kan.", fr: "Fatimata a attaché le pagne pour aller à la place des fêtes."}
 ---
 
 ## fɛti

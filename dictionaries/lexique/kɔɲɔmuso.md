@@ -4,7 +4,7 @@ title: "kɔ́ɲɔmuso"
 description: "Entrée du lexique (bamadaba) : kɔ́ɲɔmuso, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "konyomuso"
 x-surfaces: ["kɔ́ɲɔmuso"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-29", file: "sources/proverbs/proverbs.md", line: 1416, dyu: "Kɔɲɔmuso nakun ye cɛko ye.", fr: "La mariée vient pour son mari."}
+  - {source: proverbs, anchor: "p292-29", file: "corpus/proverbs/proverbs.md", line: 1416, dyu: "Kɔɲɔmuso nakun ye cɛko ye.", fr: "La mariée vient pour son mari."}
 ---
 
 ## kɔ́ɲɔmuso

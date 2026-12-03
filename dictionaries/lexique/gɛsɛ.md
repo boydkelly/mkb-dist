@@ -4,7 +4,7 @@ title: "gɛsɛ — gwɛ́sɛ, gɛ́sɛ"
 description: "Forme écrite gɛsɛ : gwɛ́sɛ, gɛ́sɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "gɛ́sɛ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-6", file: "sources/proverbs/proverbs.md", line: 1476, dyu: "Kuma man kan ka kɛ gwɛsɛ ye k'a bɛn mɔgɔ kelen da ma.", fr: "La prole ne doit pas être un cure-dent pour la laisser dans la bouche d'une seule personne."}
+  - {source: proverbs, anchor: "p393-6", file: "corpus/proverbs/proverbs.md", line: 1476, dyu: "Kuma man kan ka kɛ gwɛsɛ ye k'a bɛn mɔgɔ kelen da ma.", fr: "La prole ne doit pas être un cure-dent pour la laisser dans la bouche d'une seule personne."}
 ---
 
 ## gɛ́sɛ

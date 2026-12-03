@@ -17,7 +17,7 @@ repository is and what it is not.
 ```
 index.md  about.md  AGENTS.md  languages.md  orthography.md
 dictionaries/   five lexicons + lexique/ (one file per written form)
-sources/        contes, cours, proverbs, rfi, syllabaire, udhr, verses
+corpus/         contes, cours, proverbs, rfi, syllabaire, udhr, verses
 reference/      two normative specifications (Dyula transcription, 1974 ortho code)
 ```
 
@@ -41,7 +41,7 @@ whole point of `lexique/`.
 This is the redistributable subset. Two tale collections (Contes africains,
 Youssouf), their illustrations, two stories that duplicate that text, and two
 course files built on it may be used privately but **not redistributed**; they
-exist only in the private source tree. `sources/` therefore carries the `other`
+exist only in the private source tree. `corpus/` therefore carries the `other`
 collection only. The raw `ssot/` sources the bundle is rendered from are also
 private.
 

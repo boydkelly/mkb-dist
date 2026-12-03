@@ -4,7 +4,7 @@ title: "zɔzɔn — zɔzɔn, zɔ̀zɔn"
 description: "Forme écrite zɔzɔn : zɔzɔn, zɔ̀zɔn (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "zɔ̀zɔn"
 x-dicts: [youssouf]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "sources/syllabaire/dyu/syllabaire.md", line: 373, dyu: "Fatimata tun ka zagamɛ le tobi ka zɔzɔn kɛ a ra.", fr: "Fatimata avait fait du riz au gras aux crevettes."}
+  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 373, dyu: "Fatimata tun ka zagamɛ le tobi ka zɔzɔn kɛ a ra.", fr: "Fatimata avait fait du riz au gras aux crevettes."}
 ---
 
 ## zɔ̀zɔn

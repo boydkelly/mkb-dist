@@ -4,7 +4,7 @@ title: "kúdayi"
 description: "Entrée du lexique (bamadaba) : kúdayi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kudayi"
 x-surfaces: ["kúdayi"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-407ff615", file: "sources/verses/verses-22.md", line: 660, dyu: "Masaba, e tɔgɔ be yen kudayi.—Zab. 135:13.", fr: "Ô Dieu, ton nom demeure pour l’éternité (Ps. 135:13)."}
+  - {source: verses, anchor: "v-407ff615", file: "corpus/verses/verses-22.md", line: 660, dyu: "Masaba, e tɔgɔ be yen kudayi.—Zab. 135:13.", fr: "Ô Dieu, ton nom demeure pour l’éternité (Ps. 135:13)."}
 ---
 
 ## kúdayi

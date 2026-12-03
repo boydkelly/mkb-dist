@@ -4,7 +4,7 @@ title: "bɔn — bɔn, bɔ̀n, bɔ́n"
 description: "Forme écrite bɔn : bɔn, bɔ̀n, bɔ́n (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,10 @@ x-surfaces:
   - "bɔ́n"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "sources/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
-  - {source: syllabaire, anchor: "segment-31", file: "sources/syllabaire/dyu/syllabaire.md", line: 263, dyu: "A borira ka dɔn bɔn kɔnɔ ka den ta.", fr: "Elle entra en courant dans la maison et prit l'enfant."}
-  - {source: proverbs, anchor: "p393-29", file: "sources/proverbs/proverbs.md", line: 1621, dyu: "Minan dɔ bɛ jɛngɛ nka a kɔnɔfɛn tɛ bɔn.", fr: "Un panier peut se pencher sans que son contenu ne verse."}
-  - {source: proverbs, anchor: "p304-14", file: "sources/proverbs/proverbs.md", line: 1771, dyu: "Mɔgɔ koji bɛɛ tɛ bɔn i kan.", fr: "Quand on se lave, toutes les goûtes d'eau ne touche pas le corps."}
+  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
+  - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 263, dyu: "A borira ka dɔn bɔn kɔnɔ ka den ta.", fr: "Elle entra en courant dans la maison et prit l'enfant."}
+  - {source: proverbs, anchor: "p393-29", file: "corpus/proverbs/proverbs.md", line: 1621, dyu: "Minan dɔ bɛ jɛngɛ nka a kɔnɔfɛn tɛ bɔn.", fr: "Un panier peut se pencher sans que son contenu ne verse."}
+  - {source: proverbs, anchor: "p304-14", file: "corpus/proverbs/proverbs.md", line: 1771, dyu: "Mɔgɔ koji bɛɛ tɛ bɔn i kan.", fr: "Quand on se lave, toutes les goûtes d'eau ne touche pas le corps."}
 ---
 
 ## bɔ̀n

@@ -4,7 +4,7 @@ title: "banakisɛ — banakisɛ, bànakisɛ"
 description: "Forme écrite banakisɛ : banakisɛ, bànakisɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bànakisɛ"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
 ---
 
 ## banakisɛ

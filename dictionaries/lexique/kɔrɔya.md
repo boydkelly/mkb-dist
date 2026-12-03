@@ -4,7 +4,7 @@ title: "kɔrɔya — kɔrɔya, kɔ̀rɔya"
 description: "Forme écrite kɔrɔya : kɔrɔya, kɔ̀rɔya (personal, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kɔ̀rɔya"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-25", file: "sources/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
+  - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
 ---
 
 ## kɔrɔya

@@ -4,7 +4,7 @@ title: "misiden — misiden, mìsiden"
 description: "Forme écrite misiden : misiden, mìsiden (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "mìsiden"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-32", file: "sources/proverbs/proverbs.md", line: 1631, dyu: "Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.", fr: "Le veau ne connait pas le lion, mais son père le connait."}
+  - {source: proverbs, anchor: "p393-32", file: "corpus/proverbs/proverbs.md", line: 1631, dyu: "Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.", fr: "Le veau ne connait pas le lion, mais son père le connait."}
 ---
 
 ## misiden

@@ -4,7 +4,7 @@ title: "degi — degi, dègi"
 description: "Forme écrite degi : degi, dègi (personal, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,8 @@ x-surfaces:
   - "dègi"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p295-1", file: "sources/proverbs/proverbs.md", line: 1916, dyu: "Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.", fr: "On n'apprend pas au vieux singe à décortiquer les arachides."}
-  - {source: proverbs, anchor: "p301-7", file: "sources/proverbs/proverbs.md", line: 3241, dyu: "Surugu ko, ko mɔgɔ ka kan k'i yɛrɛ degi sensabatagama ra, lon dɔ kosɔn.", fr: "L'hyène dit qu'il est bon d'apprendre à marcher à trois pattes, en prévision de certains jours."}
+  - {source: proverbs, anchor: "p295-1", file: "corpus/proverbs/proverbs.md", line: 1916, dyu: "Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.", fr: "On n'apprend pas au vieux singe à décortiquer les arachides."}
+  - {source: proverbs, anchor: "p301-7", file: "corpus/proverbs/proverbs.md", line: 3241, dyu: "Surugu ko, ko mɔgɔ ka kan k'i yɛrɛ degi sensabatagama ra, lon dɔ kosɔn.", fr: "L'hyène dit qu'il est bon d'apprendre à marcher à trois pattes, en prévision de certains jours."}
 ---
 
 ## dègi

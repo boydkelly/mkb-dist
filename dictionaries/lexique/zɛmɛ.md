@@ -4,7 +4,7 @@ title: "zɛmɛ — sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn"
 description: "Forme écrite zɛmɛ : sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn (personal, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,7 @@ x-surfaces:
   - "zɛ́mɛn"
 x-dicts: [personal, youssouf]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "sources/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
+  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## zɛmɛ

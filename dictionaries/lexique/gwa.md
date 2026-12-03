@@ -4,7 +4,7 @@ title: "gwa — gba, gwa, gwà"
 description: "Forme écrite gwa : gba, gwa, gwà (personal ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "gwà"
 x-dicts: [personal]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
 ---
 
 ## gwà

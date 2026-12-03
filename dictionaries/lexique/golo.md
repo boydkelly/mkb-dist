@@ -4,7 +4,7 @@ title: "gòlo"
 description: "Entrée du lexique (bamadaba) : gòlo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "golo"
 x-surfaces: ["gòlo"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-23", file: "sources/proverbs/proverbs.md", line: 1056, dyu: "Jɛgɛ bɔra Zan ta jɔ ra, ka don N'Golo ta jɔ ra, a bɛɛ ye kelen ye.", fr: "Le poisson a quitté le filet de Jean, pour entrer dans celui de Paul, tout est pareil."}
+  - {source: proverbs, anchor: "p297-23", file: "corpus/proverbs/proverbs.md", line: 1056, dyu: "Jɛgɛ bɔra Zan ta jɔ ra, ka don N'Golo ta jɔ ra, a bɛɛ ye kelen ye.", fr: "Le poisson a quitté le filet de Jean, pour entrer dans celui de Paul, tout est pareil."}
 ---
 
 ## gòlo

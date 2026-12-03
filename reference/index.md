@@ -49,8 +49,8 @@ du corpus (dictionnaires, contes, cours, proverbes, UDHR, etc.).
 >   définies dans [`../orthography.md`](../orthography.md) ; ce répertoire décrit la
 >   norme, pas les règles de requête.
 > - **Citation :** ces documents ne contiennent pas d'exemples parallèles. Pour un
->   exemple dyu/fr, chercher dans `sources/contes/`, `sources/syllabaire/`,
->   `sources/proverbs/`, `sources/verses/` ou `sources/udhr/`.
+>   exemple dyu/fr, chercher dans `corpus/contes/`, `corpus/syllabaire/`,
+>   `corpus/proverbs/`, `corpus/verses/` ou `corpus/udhr/`.
 
 ---
 
@@ -59,4 +59,4 @@ du corpus (dictionnaires, contes, cours, proverbes, UDHR, etc.).
 > - **Retour à l'index racine :** [Index Principal du Dépôt](../index.md)
 > - **Registre des langues :** [Codes ISO et noms des langues](../languages.md)
 > - **Registre orthographique (requêtes) :** [Normalisation à la recherche](../orthography.md)
-> - **Application pédagogique :** [Module de Cours Dioula (Youssouf)](../sources/cours/youssouf/index.md)
+> - **Application pédagogique :** [Module de Cours Dioula (Youssouf)](../corpus/cours/youssouf/index.md)

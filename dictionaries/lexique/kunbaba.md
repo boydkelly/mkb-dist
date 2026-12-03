@@ -4,7 +4,7 @@ title: "kùnbaba"
 description: "Entrée du lexique (bamadaba) : kùnbaba, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kunbaba"
 x-surfaces: ["kùnbaba"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/dimi.md", line: 17, dyu: "Wuru ka flɛri kɛ, ka ma nɔgɔ den kelen ta, o min ye jɛgɛw ra kunbaba ye, ka bori damina."}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 17, dyu: "Wuru ka flɛri kɛ, ka ma nɔgɔ den kelen ta, o min ye jɛgɛw ra kunbaba ye, ka bori damina."}
 ---
 
 ## kùnbaba

@@ -4,7 +4,7 @@ title: "gbanforo"
 description: "Entrée du lexique (personal) : gbanforo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "gbanforo"
 x-surfaces: ["gbanforo"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "sources/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
+  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
 ---
 
 ## gbanforo

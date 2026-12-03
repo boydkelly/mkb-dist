@@ -4,7 +4,7 @@ title: "kpako"
 description: "Entrée du lexique (personal) : kpako, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kpako"
 x-surfaces: ["kpako"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
 ---
 
 ## kpako

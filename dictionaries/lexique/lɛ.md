@@ -4,7 +4,7 @@ title: "lɛ — jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́"
 description: "Forme écrite lɛ : jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "siko — siko, sugo"
 description: "Forme écrite siko : siko, sugo (personal ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "sugo"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p305-21", file: "sources/proverbs/proverbs.md", line: 241, dyu: "Bobo bɛ siko, ni dugu gwɛra a ɲafɔko b'a kɔnɔgwan.", fr: "Le muet fait un rêve la nuit, le matin il ne sait comment le raconter."}
+  - {source: proverbs, anchor: "p305-21", file: "corpus/proverbs/proverbs.md", line: 241, dyu: "Bobo bɛ siko, ni dugu gwɛra a ɲafɔko b'a kɔnɔgwan.", fr: "Le muet fait un rêve la nuit, le matin il ne sait comment le raconter."}
 ---
 
 ## siko

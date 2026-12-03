@@ -4,7 +4,7 @@ title: "datugu — datugu, dátugu"
 description: "Forme écrite datugu : datugu, dátugu (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "dátugu"
 x-dicts: [youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-16", file: "sources/proverbs/proverbs.md", line: 1301, dyu: "Ko sonzannin ta ye lo ye, ni lo ka bɔ ko sonzannin y'a ɲa datugu !", fr: "On dit que le masque appartient au lièvre, mais quand le masque sort, on dit au lièvre de se fermer les yeux !"}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: proverbs, anchor: "p292-16", file: "corpus/proverbs/proverbs.md", line: 1301, dyu: "Ko sonzannin ta ye lo ye, ni lo ka bɔ ko sonzannin y'a ɲa datugu !", fr: "On dit que le masque appartient au lièvre, mais quand le masque sort, on dit au lièvre de se fermer les yeux !"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
 ---
 
 ## dátugu

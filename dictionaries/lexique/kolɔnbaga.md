@@ -4,7 +4,7 @@ title: "kolɔnbaga — kolɔnbaga, kólɔnbaga"
 description: "Forme écrite kolɔnbaga : kolɔnbaga, kólɔnbaga (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "kólɔnbaga"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p294-20", file: "sources/proverbs/proverbs.md", line: 1711, dyu: "Mɔgɔ bɛ se ka kɛ kolɔnbaga ye, nka i tɛ se ka kɛ ko bɛɛ lɔnbaga ye.", fr: "On peut être un savant, mais on ne peut pas tout savoir."}
+  - {source: proverbs, anchor: "p294-20", file: "corpus/proverbs/proverbs.md", line: 1711, dyu: "Mɔgɔ bɛ se ka kɛ kolɔnbaga ye, nka i tɛ se ka kɛ ko bɛɛ lɔnbaga ye.", fr: "On peut être un savant, mais on ne peut pas tout savoir."}
 ---
 
 ## kólɔnbaga

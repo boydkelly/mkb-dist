@@ -4,7 +4,7 @@ title: "kánbɔ́"
 description: "Entrée du lexique (bamadaba) : kánbɔ́, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "kanbo"
 x-surfaces: ["kánbɔ́"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 13, dyu: "Tɔn ɲɛjama y’a kanbɔ", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 13, dyu: "Tɔn ɲɛjama y’a kanbɔ", fr: "L’Assemblée générale"}
 ---
 
 ## kánbɔ́

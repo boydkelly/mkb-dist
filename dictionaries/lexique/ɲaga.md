@@ -4,7 +4,7 @@ title: "ɲaga — ɲàga, ɲága, ɲáka"
 description: "Forme écrite ɲaga : ɲàga, ɲága, ɲáka (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲáka"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-72", file: "sources/proverbs/proverbs.md", line: 551, dyu: "Dɔɔni dɔɔni, kɔnɔ b'a ɲaga dan.", fr: "Petit à petit, l'oiseaux fait son nid."}
+  - {source: proverbs, anchor: "pothers-72", file: "corpus/proverbs/proverbs.md", line: 551, dyu: "Dɔɔni dɔɔni, kɔnɔ b'a ɲaga dan.", fr: "Petit à petit, l'oiseaux fait son nid."}
 ---
 
 ## ɲàga

@@ -4,7 +4,7 @@ title: "ɲanabɔ — nyanabɔ, ɲanabɔ, ɲánabɔ"
 description: "Forme écrite ɲanabɔ : nyanabɔ, ɲanabɔ, ɲánabɔ (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲánabɔ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p393-8", file: "sources/proverbs/proverbs.md", line: 2671, dyu: "Ni kuma o kuma ɲagaminna, cɛkɔrɔbaw le b'a ɲanabɔ.", fr: "Quand la parole est mélangée, c'est les vieux qui l'arrangent."}
+  - {source: proverbs, anchor: "p393-8", file: "corpus/proverbs/proverbs.md", line: 2671, dyu: "Ni kuma o kuma ɲagaminna, cɛkɔrɔbaw le b'a ɲanabɔ.", fr: "Quand la parole est mélangée, c'est les vieux qui l'arrangent."}
 ---
 
 ## ɲánabɔ

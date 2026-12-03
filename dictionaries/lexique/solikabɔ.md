@@ -4,7 +4,7 @@ title: "sòlikabɔ"
 description: "Entrée du lexique (bamadaba) : sòlikabɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "solikabo"
 x-surfaces: ["sòlikabɔ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p299-28", file: "sources/proverbs/proverbs.md", line: 3141, dyu: "Solikabɔ fila tɛ se ka kɛ sɔgɔmada kelen na.", fr: "On ne peut se lever tôt deux fois dans la même matinée."}
+  - {source: proverbs, anchor: "p299-28", file: "corpus/proverbs/proverbs.md", line: 3141, dyu: "Solikabɔ fila tɛ se ka kɛ sɔgɔmada kelen na.", fr: "On ne peut se lever tôt deux fois dans la même matinée."}
 ---
 
 ## sòlikabɔ

@@ -4,7 +4,7 @@ title: "tɛmɛnin — timinin, tɛmɛnin"
 description: "Forme écrite tɛmɛnin : timinin, tɛmɛnin (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,8 @@ x-surfaces:
   - "tɛmɛnin"
 x-dicts: [personal]
 x-attestations:
-  - {source: verses, anchor: "v-7a963595", file: "sources/verses/verses-22.md", line: 1040, dyu: "O tɛmɛnin kɔ, ne bena n ka Nii di bɛɛ ma.—Zowɛli 3:1.", fr: "Après cela je répandrai mon esprit sur toutes sortes d’humains (Joël 2:28)."}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
+  - {source: verses, anchor: "v-7a963595", file: "corpus/verses/verses-22.md", line: 1040, dyu: "O tɛmɛnin kɔ, ne bena n ka Nii di bɛɛ ma.—Zowɛli 3:1.", fr: "Après cela je répandrai mon esprit sur toutes sortes d’humains (Joël 2:28)."}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
 ---
 
 ## tɛmɛnin

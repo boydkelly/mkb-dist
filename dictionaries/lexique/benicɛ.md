@@ -4,7 +4,7 @@ title: "benicɛ — belencɛ, belincɛ, benicɛ, benɔgɔcɛ, bénicɛ"
 description: "Forme écrite benicɛ : belencɛ, belincɛ, benicɛ, benɔgɔcɛ, bénicɛ (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,7 @@ x-surfaces:
   - "bénicɛ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p305-5", file: "sources/proverbs/proverbs.md", line: 2496, dyu: "Ni ba nɔnɔ ka diya i da cogo o cogo, i tɛ sɔn ka bakɔrɔnin wele ko i belencɛ.", fr: "Tu as beau aimer le lait de cabri, tu ne vas pas quand même appeler le bouc ton oncle."}
+  - {source: proverbs, anchor: "p305-5", file: "corpus/proverbs/proverbs.md", line: 2496, dyu: "Ni ba nɔnɔ ka diya i da cogo o cogo, i tɛ sɔn ka bakɔrɔnin wele ko i belencɛ.", fr: "Tu as beau aimer le lait de cabri, tu ne vas pas quand même appeler le bouc ton oncle."}
 ---
 
 ## bénicɛ

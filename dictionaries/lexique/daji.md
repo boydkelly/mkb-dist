@@ -4,7 +4,7 @@ title: "daji — daji, dáji"
 description: "Forme écrite daji : daji, dáji (youssouf, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dáji"
 x-dicts: [youssouf, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-25", file: "sources/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
+  - {source: proverbs, anchor: "p297-25", file: "corpus/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
 ---
 
 ## dáji

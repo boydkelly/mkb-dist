@@ -4,7 +4,7 @@ title: "bo — bo, bò"
 description: "Forme écrite bo : bo, bò (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,9 @@ x-surfaces:
   - "bò"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-7", file: "sources/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
-  - {source: proverbs, anchor: "p310-4", file: "sources/proverbs/proverbs.md", line: 1001, dyu: "I tɛna ɲa bo min cɛ kɔ, i kana to sisɛw y'a yɛrɛgɛ.", fr: "Les excréments que tu devras ramasser à tout prix, ne laisse les poules l'éparpiller."}
-  - {source: proverbs, anchor: "p304-4", file: "sources/proverbs/proverbs.md", line: 2051, dyu: "Mɔgɔkɔrɔbakuma ye surugu bo le ye, n'a kɔrɔra a bɛ gwɛ.", fr: "Les paroles des anciens c'est les excréments de l'hyène, avec le temps, elles blanchissent."}
+  - {source: proverbs, anchor: "pothers-7", file: "corpus/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
+  - {source: proverbs, anchor: "p310-4", file: "corpus/proverbs/proverbs.md", line: 1001, dyu: "I tɛna ɲa bo min cɛ kɔ, i kana to sisɛw y'a yɛrɛgɛ.", fr: "Les excréments que tu devras ramasser à tout prix, ne laisse les poules l'éparpiller."}
+  - {source: proverbs, anchor: "p304-4", file: "corpus/proverbs/proverbs.md", line: 2051, dyu: "Mɔgɔkɔrɔbakuma ye surugu bo le ye, n'a kɔrɔra a bɛ gwɛ.", fr: "Les paroles des anciens c'est les excréments de l'hyène, avec le temps, elles blanchissent."}
 ---
 
 ## bò

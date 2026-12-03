@@ -4,7 +4,7 @@ title: "danfara — danfara, dànfara"
 description: "Forme écrite danfara : danfara, dànfara (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dànfara"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-fa7ad5ad", file: "sources/verses/verses-22.md", line: 910, dyu: "Danfara te siya wɛrɛ ni zuwifu cɛ, kɛnɛkɛnɛninw ni kɛnɛkɛnɛbaliw cɛ, lonanw ni siyajuguw cɛ, jɔ…", fr: "Il n’y a plus ni Grec ni Juif, ni circoncision ni incirconcision, ni étranger, ni Scythe, ni esclave, ni homme libre\u00a0; mais Christ est toutes choses et en tout (Col. 3:11)."}
+  - {source: verses, anchor: "v-fa7ad5ad", file: "corpus/verses/verses-22.md", line: 910, dyu: "Danfara te siya wɛrɛ ni zuwifu cɛ, kɛnɛkɛnɛninw ni kɛnɛkɛnɛbaliw cɛ, lonanw ni siyajuguw cɛ, jɔ…", fr: "Il n’y a plus ni Grec ni Juif, ni circoncision ni incirconcision, ni étranger, ni Scythe, ni esclave, ni homme libre\u00a0; mais Christ est toutes choses et en tout (Col. 3:11)."}
 ---
 
 ## danfara

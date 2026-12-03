@@ -4,7 +4,7 @@ title: "malo — malo, màlo"
 description: "Forme écrite malo : malo, màlo (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,11 +16,11 @@ x-surfaces:
   - "màlo"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-14", file: "sources/syllabaire/dyu/syllabaire.md", line: 89, dyu: "A ka malo sɛnɛ.", fr: "Il a cultivé du riz."}
-  - {source: syllabaire, anchor: "segment-14", file: "sources/syllabaire/dyu/syllabaire.md", line: 90, dyu: "Misi nana malo ra.", fr: "Une vache est entrée dans le riz."}
-  - {source: syllabaire, anchor: "segment-14", file: "sources/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
-  - {source: proverbs, anchor: "p310-14", file: "sources/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
-  - {source: proverbs, anchor: "p294-10", file: "sources/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
+  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 89, dyu: "A ka malo sɛnɛ.", fr: "Il a cultivé du riz."}
+  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 90, dyu: "Misi nana malo ra.", fr: "Une vache est entrée dans le riz."}
+  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
+  - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
+  - {source: proverbs, anchor: "p294-10", file: "corpus/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
 ---
 
 ## màlo

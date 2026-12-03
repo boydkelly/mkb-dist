@@ -4,7 +4,7 @@ title: "jèliya"
 description: "Entrée du lexique (bamadaba) : jèliya, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jeliya"
 x-surfaces: ["jèliya"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p291-21", file: "sources/proverbs/proverbs.md", line: 2606, dyu: "Ni jeliya diyara jeli min na, o b' a yɛrɛ kɛ Kuyate ye.", fr: "Le Griot qui a bien réussi, se fait appeler Kouyaté."}
+  - {source: proverbs, anchor: "p291-21", file: "corpus/proverbs/proverbs.md", line: 2606, dyu: "Ni jeliya diyara jeli min na, o b' a yɛrɛ kɛ Kuyate ye.", fr: "Le Griot qui a bien réussi, se fait appeler Kouyaté."}
 ---
 
 ## jèliya

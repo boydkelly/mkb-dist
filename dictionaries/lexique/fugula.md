@@ -4,7 +4,7 @@ title: "fugula — fugula, fúgula, fúgulan"
 description: "Forme écrite fugula : fugula, fúgula, fúgulan (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "fúgulan"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-9", file: "sources/proverbs/proverbs.md", line: 2591, dyu: "Ni fugula fiyeerera k'a wari don kɔgɔ ra, o bɛɛ ye kunkolo ta nafa le ye.", fr: "Quand on vend le chapeau pour acheter du sel, tout est à l'avantage de la tête."}
+  - {source: proverbs, anchor: "p305-9", file: "corpus/proverbs/proverbs.md", line: 2591, dyu: "Ni fugula fiyeerera k'a wari don kɔgɔ ra, o bɛɛ ye kunkolo ta nafa le ye.", fr: "Quand on vend le chapeau pour acheter du sel, tout est à l'avantage de la tête."}
 ---
 
 ## fúgula

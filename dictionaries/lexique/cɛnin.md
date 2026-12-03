@@ -4,7 +4,7 @@ title: "cɛ̀nin"
 description: "Entrée du lexique (bamadaba) : cɛ̀nin, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "cenin"
 x-surfaces: ["cɛ̀nin"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-4", file: "sources/proverbs/proverbs.md", line: 336, dyu: "Cɛnin min ka so lɔn, ani so ka cɛnin min faga, o bɛɛ ye o cɛnin kelen le ye.", fr: "Le garçon qui savait bien monter à cheval, et le garçon que le cheval a tué, C'est bien le même garçon."}
+  - {source: proverbs, anchor: "p306-4", file: "corpus/proverbs/proverbs.md", line: 336, dyu: "Cɛnin min ka so lɔn, ani so ka cɛnin min faga, o bɛɛ ye o cɛnin kelen le ye.", fr: "Le garçon qui savait bien monter à cheval, et le garçon que le cheval a tué, C'est bien le même garçon."}
 ---
 
 ## cɛ̀nin

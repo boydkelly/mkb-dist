@@ -4,7 +4,7 @@ title: "dondon — dondo, dondon, dòndon"
 description: "Forme écrite dondon : dondo, dondon, dòndon (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,8 @@ x-surfaces:
   - "dòndon"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p307-7", file: "sources/proverbs/proverbs.md", line: 596, dyu: "Dugutaraman kasi bɛnna dondo kɔrɔnin ma.", fr: "Chanter tard la nuit convient bien au vieux coq."}
-  - {source: proverbs, anchor: "p302-27", file: "sources/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
+  - {source: proverbs, anchor: "p307-7", file: "corpus/proverbs/proverbs.md", line: 596, dyu: "Dugutaraman kasi bɛnna dondo kɔrɔnin ma.", fr: "Chanter tard la nuit convient bien au vieux coq."}
+  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
 ---
 
 ## dòndon

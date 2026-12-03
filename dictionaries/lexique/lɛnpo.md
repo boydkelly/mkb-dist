@@ -4,7 +4,7 @@ title: "lɛ̀npo"
 description: "Entrée du lexique (bamadaba) : lɛ̀npo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "lenpo"
 x-surfaces: ["lɛ̀npo"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-12", file: "sources/proverbs/proverbs.md", line: 2251, dyu: "N'i ka i den tɔgɔ la ko « baba kumandan », i bena lɛnpo sara a ye.", fr: "Si tu nommes ton fils « Monsieur le commandant » tu vas toi-même lui payer l'impôt."}
+  - {source: proverbs, anchor: "p297-12", file: "corpus/proverbs/proverbs.md", line: 2251, dyu: "N'i ka i den tɔgɔ la ko « baba kumandan », i bena lɛnpo sara a ye.", fr: "Si tu nommes ton fils « Monsieur le commandant » tu vas toi-même lui payer l'impôt."}
 ---
 
 ## lɛ̀npo

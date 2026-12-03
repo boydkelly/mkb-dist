@@ -4,7 +4,7 @@ title: "bilakoro — bilakoro, blàkoro, blàkòró, bìlakoro"
 description: "Forme écrite bilakoro : bilakoro, blàkoro, blàkòró, bìlakoro (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "bìlakoro"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-18", file: "sources/proverbs/proverbs.md", line: 221, dyu: "Bilakoro facɛ bɛ se a ra, bilakoro bɛ se basa ra, basa bɛ se liden na, liden bɛ se bilakoro n'a…", fr: "Le père du garçon est plus fort que lui, le garçon est plus fort que le margouillat, le margouillat est plus fort que l'abeille, l'abeille est plus fort que le garçon et son père."}
+  - {source: proverbs, anchor: "p305-18", file: "corpus/proverbs/proverbs.md", line: 221, dyu: "Bilakoro facɛ bɛ se a ra, bilakoro bɛ se basa ra, basa bɛ se liden na, liden bɛ se bilakoro n'a…", fr: "Le père du garçon est plus fort que lui, le garçon est plus fort que le margouillat, le margouillat est plus fort que l'abeille, l'abeille est plus fort que le garçon et son père."}
 ---
 
 ## bilakoro

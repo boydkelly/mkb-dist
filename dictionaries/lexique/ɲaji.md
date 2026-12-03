@@ -4,7 +4,7 @@ title: "ɲaji — nyaji, ɲaji, ɲáji"
 description: "Forme écrite ɲaji : nyaji, ɲaji, ɲáji (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲáji"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p302-13", file: "sources/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
+  - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
 ---
 
 ## ɲáji

@@ -4,7 +4,7 @@ title: "dɔgɔmuso — dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso"
 description: "Forme écrite dɔgɔmuso : dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "jwá muso"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-e3328b49", file: "sources/verses/verses-22.md", line: 955, dyu: "Marita, n’a dɔgɔmuso, ni Lazari koo tun ka di Yezu ye.—Zan 11:5.", fr: "Jésus aimait Marthe et sa sœur et Lazare (Jean 11:5)."}
+  - {source: verses, anchor: "v-e3328b49", file: "corpus/verses/verses-22.md", line: 955, dyu: "Marita, n’a dɔgɔmuso, ni Lazari koo tun ka di Yezu ye.—Zan 11:5.", fr: "Jésus aimait Marthe et sa sœur et Lazare (Jean 11:5)."}
 ---
 
 ## dɔgɔmuso

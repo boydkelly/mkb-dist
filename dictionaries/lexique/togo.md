@@ -4,7 +4,7 @@ title: "tógo"
 description: "Entrée du lexique (bamadaba) : tógo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,8 @@ x-form: "togo"
 x-surfaces: ["tógo"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p298-10", file: "sources/proverbs/proverbs.md", line: 2776, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
-  - {source: proverbs, anchor: "p298-11", file: "sources/proverbs/proverbs.md", line: 2781, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
+  - {source: proverbs, anchor: "p298-10", file: "corpus/proverbs/proverbs.md", line: 2776, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
+  - {source: proverbs, anchor: "p298-11", file: "corpus/proverbs/proverbs.md", line: 2781, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
 ---
 
 ## tógo

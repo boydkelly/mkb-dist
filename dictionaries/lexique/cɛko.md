@@ -4,7 +4,7 @@ title: "cɛko — cɛko, cɛ̀ko"
 description: "Forme écrite cɛko : cɛko, cɛ̀ko (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "cɛ̀ko"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-29", file: "sources/proverbs/proverbs.md", line: 1416, dyu: "Kɔɲɔmuso nakun ye cɛko ye.", fr: "La mariée vient pour son mari."}
+  - {source: proverbs, anchor: "p292-29", file: "corpus/proverbs/proverbs.md", line: 1416, dyu: "Kɔɲɔmuso nakun ye cɛko ye.", fr: "La mariée vient pour son mari."}
 ---
 
 ## cɛko

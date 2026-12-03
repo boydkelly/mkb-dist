@@ -4,7 +4,7 @@ title: "tando — tando, tano, tàndo, tàno"
 description: "Forme écrite tando : tando, tano, tàndo, tàno (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "tàno"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: verses, anchor: "v-1ae3cd7b", file: "sources/verses/verses-22.md", line: 630, dyu: "Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.", fr: "Que tout ce qui respire loue Jah\u00a0! (Ps. 150:6)."}
+  - {source: verses, anchor: "v-1ae3cd7b", file: "corpus/verses/verses-22.md", line: 630, dyu: "Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.", fr: "Que tout ce qui respire loue Jah\u00a0! (Ps. 150:6)."}
 ---
 
 ## tàndo

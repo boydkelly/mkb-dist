@@ -4,7 +4,7 @@ title: "jɛngɛn — jɛ̀ngɛ, jɛ̀ngɛn"
 description: "Forme écrite jɛngɛn : jɛ̀ngɛ, jɛ̀ngɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "jɛ̀ngɛn"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-29", file: "sources/proverbs/proverbs.md", line: 1621, dyu: "Minan dɔ bɛ jɛngɛ nka a kɔnɔfɛn tɛ bɔn.", fr: "Un panier peut se pencher sans que son contenu ne verse."}
+  - {source: proverbs, anchor: "p393-29", file: "corpus/proverbs/proverbs.md", line: 1621, dyu: "Minan dɔ bɛ jɛngɛ nka a kɔnɔfɛn tɛ bɔn.", fr: "Un panier peut se pencher sans que son contenu ne verse."}
 ---
 
 ## jɛ̀ngɛn

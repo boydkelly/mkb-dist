@@ -4,7 +4,7 @@ title: "ɲɛ̀bɛrɛ"
 description: "Entrée du lexique (bamadaba) : ɲɛ̀bɛrɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "nyebere"
 x-surfaces: ["ɲɛ̀bɛrɛ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-27", file: "sources/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
+  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
 ---
 
 ## ɲɛ̀bɛrɛ

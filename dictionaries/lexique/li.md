@@ -4,7 +4,7 @@ title: "li — li, lì, lí"
 description: "Forme écrite li : li, lì, lí (personal, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "lí"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-09", file: "sources/syllabaire/dyu/syllabaire.md", line: 50, dyu: "Ali bɛ li ni lɔgɔ san.", fr: "Ali vend du miel et du bois."}
-  - {source: proverbs, anchor: "p393-20", file: "sources/proverbs/proverbs.md", line: 1501, dyu: "Kun bɛ li nka kunnadiya tɛ li.", fr: "On peut raser la tête, mais on ne peut pas raser le chance (qui est dans la tête)."}
-  - {source: proverbs, anchor: "p393-21", file: "sources/proverbs/proverbs.md", line: 1511, dyu: "Kun tɛ li a tigi kɔ.", fr: "On ne peut pas raser la tête sans son propriétaire."}
-  - {source: proverbs, anchor: "p291-3", file: "sources/proverbs/proverbs.md", line: 2066, dyu: "Mɔgɔw k'i lɔn ni turunin min ye n'i ka o li, mɔgɔw bɛ firi i ma.", fr: "La coupe de cheveux avec laquelle on te connaît, si tu l'enlèves, les gens ne te reconnaîtront plus."}
-  - {source: proverbs, anchor: "p301-36", file: "sources/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
-  - {source: proverbs, anchor: "pothers-55", file: "sources/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
+  - {source: syllabaire, anchor: "segment-09", file: "corpus/syllabaire/dyu/syllabaire.md", line: 50, dyu: "Ali bɛ li ni lɔgɔ san.", fr: "Ali vend du miel et du bois."}
+  - {source: proverbs, anchor: "p393-20", file: "corpus/proverbs/proverbs.md", line: 1501, dyu: "Kun bɛ li nka kunnadiya tɛ li.", fr: "On peut raser la tête, mais on ne peut pas raser le chance (qui est dans la tête)."}
+  - {source: proverbs, anchor: "p393-21", file: "corpus/proverbs/proverbs.md", line: 1511, dyu: "Kun tɛ li a tigi kɔ.", fr: "On ne peut pas raser la tête sans son propriétaire."}
+  - {source: proverbs, anchor: "p291-3", file: "corpus/proverbs/proverbs.md", line: 2066, dyu: "Mɔgɔw k'i lɔn ni turunin min ye n'i ka o li, mɔgɔw bɛ firi i ma.", fr: "La coupe de cheveux avec laquelle on te connaît, si tu l'enlèves, les gens ne te reconnaîtront plus."}
+  - {source: proverbs, anchor: "p301-36", file: "corpus/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
+  - {source: proverbs, anchor: "pothers-55", file: "corpus/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
 ---
 
 ## lí

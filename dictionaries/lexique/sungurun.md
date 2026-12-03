@@ -4,7 +4,7 @@ title: "sungurun — sungurun, súnguru, súngurun"
 description: "Forme écrite sungurun : sungurun, súnguru, súngurun (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,17 +17,17 @@ x-surfaces:
   - "súngurun"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/sunguru.md", line: 5, dyu: "fani san ka don sunguru ra. » O tagara yaala yaala.", fr: "en gagnerons, nous achèterons des pagnes pour notre jeune femme.\u00a0» Les"}
-  - {source: contes, anchor: "segment-03", file: "sources/contes/other/dyu/sunguru.md", line: 13, dyu: "na. » A ka flɛri kɛ ka a ye ko sunguru sara. A ko : « Eee ! Sunguru sara !»", fr: "vais regarder dans mon miroir.\u00a0» Il regarda et vit que la jeune femme"}
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/sunguru.md", line: 21, dyu: "sanbara kɔnɔ. O yɔrɔnin bɛɛ, o sera sunguru ta dugu ra. Flatigi ka", fr: "la ressusciterai.\u00a0»"}
-  - {source: contes, anchor: "segment-05", file: "sources/contes/other/dyu/sunguru.md", line: 22, dyu: "sunguru lakunu. A nyanamayara kokura ka kɛ mɔgɔ ye.", fr: "Ils mirent ensemble leurs pieds dans la chaussure et aussitôt ils furent"}
-  - {source: contes, anchor: "segment-06", file: "sources/contes/other/dyu/sunguru.md", line: 25, dyu: "Dubalentigi ko : « Ne ta le ye sunguru ye. » Sanbaratigi ko : « Ne ta le ye", fr: "Le porteur du miroir dit\u00a0: «\u00a0C’est ma femme\u00a0!» Le propriétaire de la"}
-  - {source: contes, anchor: "segment-06", file: "sources/contes/other/dyu/sunguru.md", line: 26, dyu: "sunguru ye. » Flatigi ko : « Ne ta le ye sunguru ye. »", fr: "chaussure dit\u00a0: «\u00a0C’est ma femme\u00a0!» Celui qui avait les médicaments dit la"}
-  - {source: contes, anchor: "segment-07", file: "sources/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
-  - {source: contes, anchor: "segment-08", file: "sources/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
-  - {source: contes, anchor: "segment-08", file: "sources/contes/other/dyu/sunguru.md", line: 35, dyu: "2. Mun kosɔn kanbelen saba bɛɛ b’a fɛ ka sunguru sɔrɔ o dan na sisan ?", fr: "2. Les trois jeunes gens partageaient la jeune femme avant leur aventure."}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 5, dyu: "fani san ka don sunguru ra. » O tagara yaala yaala.", fr: "en gagnerons, nous achèterons des pagnes pour notre jeune femme.\u00a0» Les"}
+  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 13, dyu: "na. » A ka flɛri kɛ ka a ye ko sunguru sara. A ko : « Eee ! Sunguru sara !»", fr: "vais regarder dans mon miroir.\u00a0» Il regarda et vit que la jeune femme"}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 21, dyu: "sanbara kɔnɔ. O yɔrɔnin bɛɛ, o sera sunguru ta dugu ra. Flatigi ka", fr: "la ressusciterai.\u00a0»"}
+  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 22, dyu: "sunguru lakunu. A nyanamayara kokura ka kɛ mɔgɔ ye.", fr: "Ils mirent ensemble leurs pieds dans la chaussure et aussitôt ils furent"}
+  - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/sunguru.md", line: 25, dyu: "Dubalentigi ko : « Ne ta le ye sunguru ye. » Sanbaratigi ko : « Ne ta le ye", fr: "Le porteur du miroir dit\u00a0: «\u00a0C’est ma femme\u00a0!» Le propriétaire de la"}
+  - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/sunguru.md", line: 26, dyu: "sunguru ye. » Flatigi ko : « Ne ta le ye sunguru ye. »", fr: "chaussure dit\u00a0: «\u00a0C’est ma femme\u00a0!» Celui qui avait les médicaments dit la"}
+  - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
+  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
+  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 35, dyu: "2. Mun kosɔn kanbelen saba bɛɛ b’a fɛ ka sunguru sɔrɔ o dan na sisan ?", fr: "2. Les trois jeunes gens partageaient la jeune femme avant leur aventure."}
 ---
 
 ## sungurun

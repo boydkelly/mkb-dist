@@ -4,7 +4,7 @@ title: "kabamugu"
 description: "Entrée du lexique (personal) : kabamugu, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kabamugu"
 x-surfaces: ["kabamugu"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 106, dyu: "Fatimata ka kabamugu bɔ k'a kɛ baga ye.", fr: "Fatimata a réduit le maïs en farine et en a fait de la bouillie."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 106, dyu: "Fatimata ka kabamugu bɔ k'a kɛ baga ye.", fr: "Fatimata a réduit le maïs en farine et en a fait de la bouillie."}
 ---
 
 ## kabamugu

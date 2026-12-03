@@ -4,7 +4,7 @@ title: "bíi"
 description: "Entrée du lexique (bamadaba) : bíi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "bii"
 x-surfaces: ["bíi"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-c6bc0779", file: "sources/verses/verses-22.md", line: 525, dyu: "Aw kana aw yɛrɛ kɛɲɛ ni bii diɲɛ ye.—Ɔrɔm. 12:2.", fr: "Ne vous laissez plus modeler par ce monde (Rom. 12:2)."}
+  - {source: verses, anchor: "v-c6bc0779", file: "corpus/verses/verses-22.md", line: 525, dyu: "Aw kana aw yɛrɛ kɛɲɛ ni bii diɲɛ ye.—Ɔrɔm. 12:2.", fr: "Ne vous laissez plus modeler par ce monde (Rom. 12:2)."}
 ---
 
 ## bíi

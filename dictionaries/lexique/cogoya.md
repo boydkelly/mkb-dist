@@ -4,7 +4,7 @@ title: "cogoya — cogoya, cógoya, cóko ya"
 description: "Forme écrite cogoya : cogoya, cógoya, cóko ya (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "cóko ya"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
 ---
 
 ## cógoya

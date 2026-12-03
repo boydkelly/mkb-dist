@@ -4,7 +4,7 @@ title: "sini — sini, sìni, síni, sínin"
 description: "Forme écrite sini : sini, sìni, síni, sínin (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "sínin"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-1", file: "sources/proverbs/proverbs.md", line: 1716, dyu: "Mɔgɔ bɛ tagama bi, sini i bɛ ŋunuma, i bɛ ŋunuma bi, sini i bɛ tagama.", fr: "L'homme marche aujourd'hui sur deux pieds, demain à quatre pattes ; il va à quatre pattes aujourd'hui, demain il marche sur deux pieds."}
-  - {source: verses, anchor: "v-fa0dfada", file: "sources/verses/verses-22.md", line: 1140, dyu: "Ni suuw tena kunun, o tuma na: “An ka dumuni kɛ ka minni kɛ, bari sini an bena sa.”—1 Kor. 15:3…", fr: "Si les morts ne doivent pas être ressuscités, «\u00a0mangeons et buvons, car demain il nous faudra mourir\u00a0» (1\u00a0Cor. 15:32)."}
+  - {source: proverbs, anchor: "p294-1", file: "corpus/proverbs/proverbs.md", line: 1716, dyu: "Mɔgɔ bɛ tagama bi, sini i bɛ ŋunuma, i bɛ ŋunuma bi, sini i bɛ tagama.", fr: "L'homme marche aujourd'hui sur deux pieds, demain à quatre pattes ; il va à quatre pattes aujourd'hui, demain il marche sur deux pieds."}
+  - {source: verses, anchor: "v-fa0dfada", file: "corpus/verses/verses-22.md", line: 1140, dyu: "Ni suuw tena kunun, o tuma na: “An ka dumuni kɛ ka minni kɛ, bari sini an bena sa.”—1 Kor. 15:3…", fr: "Si les morts ne doivent pas être ressuscités, «\u00a0mangeons et buvons, car demain il nous faudra mourir\u00a0» (1\u00a0Cor. 15:32)."}
 ---
 
 ## síni

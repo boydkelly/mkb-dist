@@ -4,7 +4,7 @@ title: "flakɛ — flakɛ, flákɛ"
 description: "Forme écrite flakɛ : flakɛ, flákɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "flákɛ"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "sources/syllabaire/dyu/syllabaire.md", line: 273, dyu: "Ali nana ko, «An ye taga n'a ye dɔkɔtɔrɔso ra ka taga a flakɛ.»", fr: "Ali est venu et a dit : « Allons avec elle au dispensaire pour la soigner. »"}
+  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 273, dyu: "Ali nana ko, «An ye taga n'a ye dɔkɔtɔrɔso ra ka taga a flakɛ.»", fr: "Ali est venu et a dit : « Allons avec elle au dispensaire pour la soigner. »"}
 ---
 
 ## flákɛ

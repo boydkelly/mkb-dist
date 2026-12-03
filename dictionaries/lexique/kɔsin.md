@@ -4,7 +4,7 @@ title: "kɔ́sin"
 description: "Entrée du lexique (bamadaba) : kɔ́sin, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "kosin"
 x-surfaces: ["kɔ́sin"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p294-29", file: "sources/proverbs/proverbs.md", line: 1901, dyu: "Mɔgɔ tɛ den dɔn, k'a kɔsin i yɛrɛ ma.", fr: "On ne fait pas danser un bébé (sur les genoux) en ayant son dos vers soi-même."}
+  - {source: proverbs, anchor: "p294-29", file: "corpus/proverbs/proverbs.md", line: 1901, dyu: "Mɔgɔ tɛ den dɔn, k'a kɔsin i yɛrɛ ma.", fr: "On ne fait pas danser un bébé (sur les genoux) en ayant son dos vers soi-même."}
 ---
 
 ## kɔ́sin

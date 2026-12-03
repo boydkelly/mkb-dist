@@ -4,7 +4,7 @@ title: "numutogo"
 description: "Entrée du lexique (personal) : numutogo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "numutogo"
 x-surfaces: ["numutogo"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 396, dyu: "Ali tericɛ dɔ bɛ numutogo ra.", fr: "Ali a un ami au campement des forgerons."}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 396, dyu: "Ali tericɛ dɔ bɛ numutogo ra.", fr: "Ali a un ami au campement des forgerons."}
 ---
 
 ## numutogo

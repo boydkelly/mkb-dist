@@ -4,7 +4,7 @@ title: "dabla — dabila, dabla, dábla"
 description: "Forme écrite dabla : dabila, dabla, dábla (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,8 @@ x-surfaces:
   - "dábla"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p305-22", file: "sources/proverbs/proverbs.md", line: 256, dyu: "Bori min tɛ dabla k'a ye, n'i sen ka di cogo o cogo i bɛ mina o ra.", fr: "Tu as beau être bon coureur, dans une course qui n'en finit pas, tu seras un jour rattrapé."}
-  - {source: proverbs, anchor: "p302-16", file: "sources/proverbs/proverbs.md", line: 1961, dyu: "Mɔgɔ tɛ ko diman dabla gwansan.", fr: "Quand on arrête de faire quelque chose qu'on aimait, il y a une raison."}
+  - {source: proverbs, anchor: "p305-22", file: "corpus/proverbs/proverbs.md", line: 256, dyu: "Bori min tɛ dabla k'a ye, n'i sen ka di cogo o cogo i bɛ mina o ra.", fr: "Tu as beau être bon coureur, dans une course qui n'en finit pas, tu seras un jour rattrapé."}
+  - {source: proverbs, anchor: "p302-16", file: "corpus/proverbs/proverbs.md", line: 1961, dyu: "Mɔgɔ tɛ ko diman dabla gwansan.", fr: "Quand on arrête de faire quelque chose qu'on aimait, il y a une raison."}
 ---
 
 ## dábla

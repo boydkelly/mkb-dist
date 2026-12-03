@@ -4,7 +4,7 @@ title: "lase — lase, láse"
 description: "Forme écrite lase : lase, láse (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "láse"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p309-20", file: "sources/proverbs/proverbs.md", line: 2221, dyu: "N'i ka daga ta k'a lase i kunbirikun na, Ala b'a lase i kun na.", fr: "Si tu prends la marmite et la mets sur les genoux, Dieu t'aidera à la mettre sur la tête."}
-  - {source: proverbs, anchor: "p306-10", file: "sources/proverbs/proverbs.md", line: 2541, dyu: "Ni dalateriya ka kungo min lase mɔgɔ ma, sennateriya tɛ se ka o bɔ i kunna.", fr: "Un problème que tu as créé en parlant trop vite, tu ne peux pas t'en défaire même en courant vite."}
+  - {source: proverbs, anchor: "p309-20", file: "corpus/proverbs/proverbs.md", line: 2221, dyu: "N'i ka daga ta k'a lase i kunbirikun na, Ala b'a lase i kun na.", fr: "Si tu prends la marmite et la mets sur les genoux, Dieu t'aidera à la mettre sur la tête."}
+  - {source: proverbs, anchor: "p306-10", file: "corpus/proverbs/proverbs.md", line: 2541, dyu: "Ni dalateriya ka kungo min lase mɔgɔ ma, sennateriya tɛ se ka o bɔ i kunna.", fr: "Un problème que tu as créé en parlant trop vite, tu ne peux pas t'en défaire même en courant vite."}
 ---
 
 ## láse

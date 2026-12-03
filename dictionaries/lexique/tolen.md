@@ -4,7 +4,7 @@ title: "tolen"
 description: "Entrée du lexique (personal) : tolen, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "tolen"
 x-surfaces: ["tolen"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p301-17", file: "sources/proverbs/proverbs.md", line: 3331, dyu: "Tolen ko : « ne bɛ n' dulonyɔrɔ le ɲini, ne tɛ kotigiya ɲinina. »", fr: "La chauve-souris dit : « je cherche tout juste un coin pour m'accrocher, je ne cherche pas un grand nom. »"}
+  - {source: proverbs, anchor: "p301-17", file: "corpus/proverbs/proverbs.md", line: 3331, dyu: "Tolen ko : « ne bɛ n' dulonyɔrɔ le ɲini, ne tɛ kotigiya ɲinina. »", fr: "La chauve-souris dit : « je cherche tout juste un coin pour m'accrocher, je ne cherche pas un grand nom. »"}
 ---
 
 ## tolen

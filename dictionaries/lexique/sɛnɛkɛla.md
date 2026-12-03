@@ -4,7 +4,7 @@ title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla"
 description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "sɛ̀nɛkɛla"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-11", file: "sources/syllabaire/dyu/syllabaire.md", line: 60, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
-  - {source: syllabaire, anchor: "segment-14", file: "sources/syllabaire/dyu/syllabaire.md", line: 88, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
+  - {source: syllabaire, anchor: "segment-11", file: "corpus/syllabaire/dyu/syllabaire.md", line: 60, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
+  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 88, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
 ---
 
 ## sɛnɛkɛla

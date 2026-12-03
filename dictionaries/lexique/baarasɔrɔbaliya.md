@@ -4,7 +4,7 @@ title: "baarasɔrɔbaliya — baarasɔrɔbaliya, báarasɔrɔbaliya"
 description: "Forme écrite baarasɔrɔbaliya : baarasɔrɔbaliya, báarasɔrɔbaliya (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "báarasɔrɔbaliya"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
 ---
 
 ## baarasɔrɔbaliya

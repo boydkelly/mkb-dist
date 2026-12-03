@@ -4,7 +4,7 @@ title: "dɔrɔn — dɔrɔn, dɔ̀rɔn, dɔ́rɔn, null"
 description: "Forme écrite dɔrɔn : dɔrɔn, dɔ̀rɔn, dɔ́rɔn, null (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "null"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-de0e2693", file: "sources/verses/verses-22.md", line: 300, dyu: "Ne deenw, an kan’a fɔ an daa la dɔrɔn ko an tɔɲɔgɔn koo ka di an ye. Nga an k’a yira tiɲɛ na n’…", fr: "Petits enfants, nous devons aimer, non seulement en paroles ou par des discours, mais par des actes et avec sincérité (1\u00a0Jean 3:18)."}
+  - {source: verses, anchor: "v-de0e2693", file: "corpus/verses/verses-22.md", line: 300, dyu: "Ne deenw, an kan’a fɔ an daa la dɔrɔn ko an tɔɲɔgɔn koo ka di an ye. Nga an k’a yira tiɲɛ na n’…", fr: "Petits enfants, nous devons aimer, non seulement en paroles ou par des discours, mais par des actes et avec sincérité (1\u00a0Jean 3:18)."}
 ---
 
 ## dɔ̀rɔn

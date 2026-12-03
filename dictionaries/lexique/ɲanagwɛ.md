@@ -4,7 +4,7 @@ title: "ɲanagwɛ — nyanagbɛ, ɲanagbɛ, ɲánagwɛ"
 description: "Forme écrite ɲanagwɛ : nyanagbɛ, ɲanagbɛ, ɲánagwɛ (personal ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲánagwɛ"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p393-9", file: "sources/proverbs/proverbs.md", line: 1396, dyu: "Kɔnɔnin kelen tɛ denminsɛnnin fila ɲanagwɛ.", fr: "Un seul oiseau ne peut pas amuser deux enfants."}
+  - {source: proverbs, anchor: "p393-9", file: "corpus/proverbs/proverbs.md", line: 1396, dyu: "Kɔnɔnin kelen tɛ denminsɛnnin fila ɲanagwɛ.", fr: "Un seul oiseau ne peut pas amuser deux enfants."}
 ---
 
 ## ɲánagwɛ

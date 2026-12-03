@@ -4,7 +4,7 @@ title: "sɛmɛ — nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ"
 description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-surfaces:
   - "sɛ́mɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "sources/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
+  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## sɛ̀mɛ

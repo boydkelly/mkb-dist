@@ -4,7 +4,7 @@ title: "torogwɛrɛn — torogwɛlɛ, torogwɛrɛn"
 description: "Forme écrite torogwɛrɛn : torogwɛlɛ, torogwɛrɛn (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "torogwɛrɛn"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p301-21", file: "sources/proverbs/proverbs.md", line: 3336, dyu: "Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.", fr: "Le sourd n'entend pas le ciel gronder, mais quand il pleut il le sait."}
+  - {source: proverbs, anchor: "p301-21", file: "corpus/proverbs/proverbs.md", line: 3336, dyu: "Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.", fr: "Le sourd n'entend pas le ciel gronder, mais quand il pleut il le sait."}
 ---
 
 ## torogwɛrɛn

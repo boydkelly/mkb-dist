@@ -4,7 +4,7 @@ title: "selidaga"
 description: "Entrée du lexique (personal) : selidaga, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "selidaga"
 x-surfaces: ["selidaga"]
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-7", file: "sources/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
+  - {source: proverbs, anchor: "pothers-7", file: "corpus/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
 ---
 
 ## selidaga

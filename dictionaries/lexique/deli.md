@@ -4,7 +4,7 @@ title: "deli — dèli, déli, dɛ̀li, dɛ́li"
 description: "Forme écrite deli : dèli, déli, dɛ̀li, dɛ́li (coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dɛ́li"
 x-dicts: [coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-79", file: "sources/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
+  - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
 ---
 
 ## dèli

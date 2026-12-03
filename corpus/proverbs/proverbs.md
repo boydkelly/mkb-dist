@@ -4,7 +4,7 @@ title: Recueil de Proverbes Mandings
 description: A collection of traditional Dioula proverbs paired with French translations and meanings.
 generated:
   by: process:scripts/render-proverbs.mjs
-  at: "2026-12-03T08:40:27Z"
+  at: "2026-12-03T13:14:25Z"
 tags: [culture, proverbs, oral-tradition]
 ---
 
@@ -2362,7 +2362,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### 304-5 {#p304-5}
 
-> N'i ko i cɛkaɲi su fɛ, ni dugu gwɛra i bɛ ye.\
+> N'i ko i cɛ ka ɲi su fɛ, ni dugu gwɛra i bɛ ye.\
 > | Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra.
 
 ### 304-1 {#p304-1}
@@ -3237,7 +3237,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### 301-6 {#p301-6}
 
-> Surugu ko : « serilon na muso bɛɛ cɛ kaɲi. »\
+> Surugu ko : « serilon na muso bɛɛ cɛ ka ɲi. »\
 > | L'hyène dit « le jour de la fête toutes les femmes sont belles. »
 
 ### 301-13 {#p301-13}
@@ -3452,7 +3452,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### others-38 {#pothers-38}
 
-> Yirikurun mana mɛɛ ji ra, cogo o cogo a tɛ kɛ banba ye.\
+> Yirikurun mana mɛɛn ji ra, cogo o cogo a tɛ kɛ banba ye.\
 > | Même si la bûche reste longtemps dans l'eau, elle ne deviendra pas un crocodile.
 
 ### 310-25 {#p310-25}

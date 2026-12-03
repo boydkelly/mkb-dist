@@ -4,7 +4,7 @@ title: "tulo — tló, tulo, túlo"
 description: "Forme écrite tulo : tló, tulo, túlo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "túlo"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p298-21", file: "sources/proverbs/proverbs.md", line: 2866, dyu: "Ɲa bɛ ko dɔ ye, da tɛ o fɔ, tulo bɛ ko dɔ mɛn, da tɛ o fɔ.", fr: "Les yeux voient certaines choses que la bouche ne dit pas, l'oreille entend certaines choses que la bouche ne dit pas."}
+  - {source: proverbs, anchor: "p298-21", file: "corpus/proverbs/proverbs.md", line: 2866, dyu: "Ɲa bɛ ko dɔ ye, da tɛ o fɔ, tulo bɛ ko dɔ mɛn, da tɛ o fɔ.", fr: "Les yeux voient certaines choses que la bouche ne dit pas, l'oreille entend certaines choses que la bouche ne dit pas."}
 ---
 
 ## tulo

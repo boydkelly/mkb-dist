@@ -4,7 +4,7 @@ title: "bonbonsi — bonbonsi, bònbonsi, bòon si"
 description: "Forme écrite bonbonsi : bonbonsi, bònbonsi, bòon si (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bòon si"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p297-19", file: "sources/proverbs/proverbs.md", line: 2176, dyu: "N'i k'a mɛn ko : « n' bonbonsi ka jan tasumafiyɛ ma », a fiyɛbaga le bɛ i boro.", fr: "Quand tu dis que ta barbe est trop longue pour souffler sur le feu, c'est que tu as quelqu'un d'autre pour le souffler."}
+  - {source: proverbs, anchor: "p297-19", file: "corpus/proverbs/proverbs.md", line: 2176, dyu: "N'i k'a mɛn ko : « n' bonbonsi ka jan tasumafiyɛ ma », a fiyɛbaga le bɛ i boro.", fr: "Quand tu dis que ta barbe est trop longue pour souffler sur le feu, c'est que tu as quelqu'un d'autre pour le souffler."}
 ---
 
 ## bonbonsi

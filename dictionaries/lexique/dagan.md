@@ -4,7 +4,7 @@ title: "dagan — dà gwan, dàgan, dànga"
 description: "Forme écrite dagan : dà gwan, dàgan, dànga (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "dànga"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-7", file: "sources/proverbs/proverbs.md", line: 1021, dyu: "Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.", fr: "La malédiction d'une seule personne ne va rien lui faire à l'homme que toute la foule a béni ensemble."}
-  - {source: proverbs, anchor: "pothers-82", file: "sources/proverbs/proverbs.md", line: 2546, dyu: "Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.", fr: "Quand la malédiction guette un poulet, il devient vendeur de couteau."}
+  - {source: proverbs, anchor: "p310-7", file: "corpus/proverbs/proverbs.md", line: 1021, dyu: "Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.", fr: "La malédiction d'une seule personne ne va rien lui faire à l'homme que toute la foule a béni ensemble."}
+  - {source: proverbs, anchor: "pothers-82", file: "corpus/proverbs/proverbs.md", line: 2546, dyu: "Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.", fr: "Quand la malédiction guette un poulet, il devient vendeur de couteau."}
 ---
 
 ## dàgan

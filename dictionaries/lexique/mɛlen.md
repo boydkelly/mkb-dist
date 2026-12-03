@@ -4,7 +4,7 @@ title: "mɛlen — mɛ̀len, mɛ̀ɛn"
 description: "Forme écrite mɛlen : mɛ̀len, mɛ̀ɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "mɛ̀ɛn"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-17", file: "sources/proverbs/proverbs.md", line: 1311, dyu: "Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.", fr: "Quand les habitants de la case se soumettent les uns aux autres, ça donne longue vie à la case."}
-  - {source: proverbs, anchor: "p297-9", file: "sources/proverbs/proverbs.md", line: 2596, dyu: "Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.", fr: "Si l'offense tarde à être punie, c'est qu'elle est allée chercher un bâton frais."}
-  - {source: proverbs, anchor: "pothers-58", file: "sources/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
-  - {source: proverbs, anchor: "pothers-23", file: "sources/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+  - {source: proverbs, anchor: "p292-17", file: "corpus/proverbs/proverbs.md", line: 1311, dyu: "Ko to ɲɔgɔn ta ra, o bɛ karatabugu mɛɛn si ra.", fr: "Quand les habitants de la case se soumettent les uns aux autres, ça donne longue vie à la case."}
+  - {source: proverbs, anchor: "p297-9", file: "corpus/proverbs/proverbs.md", line: 2596, dyu: "Ni hakɛ mɛɛn na, i b'a sɔrɔ a tagara bere kɛnɛ le tigɛ.", fr: "Si l'offense tarde à être punie, c'est qu'elle est allée chercher un bâton frais."}
+  - {source: proverbs, anchor: "pothers-58", file: "corpus/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
+  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
 ---
 
 ## mɛ̀len

@@ -4,7 +4,7 @@ title: "dusukun — dusukun, dùsukun"
 description: "Forme écrite dusukun : dusukun, dùsukun (personal, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dùsukun"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-09bc9f31", file: "sources/verses/verses-22.md", line: 1105, dyu: "Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…", fr: "Je louerai Dieu de tout mon cœur dans le groupe des hommes droits et dans l’assemblée (Ps. 111:1)."}
+  - {source: verses, anchor: "v-09bc9f31", file: "corpus/verses/verses-22.md", line: 1105, dyu: "Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…", fr: "Je louerai Dieu de tout mon cœur dans le groupe des hommes droits et dans l’assemblée (Ps. 111:1)."}
 ---
 
 ## dusukun

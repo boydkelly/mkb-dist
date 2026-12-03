@@ -4,7 +4,7 @@ title: "kili — kili, kiliden, kíli"
 description: "Forme écrite kili : kili, kiliden, kíli (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kíli"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
 ---
 
 ## kili

@@ -4,7 +4,7 @@ title: "lalɔ — lalɔ, lálɔ"
 description: "Forme écrite lalɔ : lalɔ, lálɔ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "lálɔ"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p393-5", file: "sources/proverbs/proverbs.md", line: 1481, dyu: "Kuma tɛ ban, a bɛ lalɔ le.", fr: "La parole ne finit pas, on l'arrête."}
+  - {source: proverbs, anchor: "p393-5", file: "corpus/proverbs/proverbs.md", line: 1481, dyu: "Kuma tɛ ban, a bɛ lalɔ le.", fr: "La parole ne finit pas, on l'arrête."}
 ---
 
 ## lálɔ

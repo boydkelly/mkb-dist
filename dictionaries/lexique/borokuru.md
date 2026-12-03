@@ -4,7 +4,7 @@ title: "borokuru — bolokuru, bórokuru"
 description: "Forme écrite borokuru : bolokuru, bórokuru (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "bórokuru"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p309-3", file: "sources/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
+  - {source: proverbs, anchor: "p309-3", file: "corpus/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
 ---
 
 ## bórokuru

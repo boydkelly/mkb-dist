@@ -4,7 +4,7 @@ title: "wòyo"
 description: "Entrée du lexique (bamadaba) : wòyo, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "woyo"
 x-surfaces: ["wòyo"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-efe66647", file: "sources/verses/verses-22.md", line: 1055, dyu: "Kɔɔw be woyo ka taga u taayɔrɔ kɔrɔ le la.—Waaj.1:7.", fr: "Les cours d’eau retournent au lieu d’où ils coulent (Eccl. 1:7)."}
+  - {source: verses, anchor: "v-efe66647", file: "corpus/verses/verses-22.md", line: 1055, dyu: "Kɔɔw be woyo ka taga u taayɔrɔ kɔrɔ le la.—Waaj.1:7.", fr: "Les cours d’eau retournent au lieu d’où ils coulent (Eccl. 1:7)."}
 ---
 
 ## wòyo

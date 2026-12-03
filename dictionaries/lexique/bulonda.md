@@ -4,7 +4,7 @@ title: "bulonda — bulonda, bùlonda"
 description: "Forme écrite bulonda : bulonda, bùlonda (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bùlonda"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-14", file: "sources/proverbs/proverbs.md", line: 3276, dyu: "Tagayɔrɔjan tɛ se ka mɔgɔ firi i facɛ ta bulonda ma.", fr: "On a beau voyager pour aller loin, on ne peut pas ne pas reconnaître la porte de la maison paternelle."}
+  - {source: proverbs, anchor: "p300-14", file: "corpus/proverbs/proverbs.md", line: 3276, dyu: "Tagayɔrɔjan tɛ se ka mɔgɔ firi i facɛ ta bulonda ma.", fr: "On a beau voyager pour aller loin, on ne peut pas ne pas reconnaître la porte de la maison paternelle."}
 ---
 
 ## bulonda

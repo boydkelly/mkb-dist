@@ -4,7 +4,7 @@ title: "fali — fali, fàli"
 description: "Forme écrite fali : fali, fàli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,11 +16,11 @@ x-surfaces:
   - "fàli"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-25", file: "sources/proverbs/proverbs.md", line: 1361, dyu: "Kɔgɔ bɛ fali kɔ ra, a lɔgɔ b'a ra.", fr: "L'âne porte le sel sur son dos, et il en a envie."}
-  - {source: proverbs, anchor: "p302-23", file: "sources/proverbs/proverbs.md", line: 2631, dyu: "Ni juru bɛ so sen na, fali b'a dan bori ra.", fr: "Si le cheval a la corde au pied, même l'âne peut courir plus vite que lui."}
-  - {source: proverbs, anchor: "p298-24", file: "sources/proverbs/proverbs.md", line: 2891, dyu: "Ɲanafin bɛ fali faga.", fr: "L'ennui tue l'âne."}
-  - {source: proverbs, anchor: "pothers-22", file: "sources/proverbs/proverbs.md", line: 3146, dyu: "Sonzannin bɔnin bɛ fali ma nga a den tɛ.", fr: "Le lièvre ressemble a l'âne mais ce n'est pas son petit"}
-  - {source: proverbs, anchor: "p302-33", file: "sources/proverbs/proverbs.md", line: 3151, dyu: "Sonzannin bɔra fali fɛ, nka a den tɛ.", fr: "Le lièvre ressemble à l'âne, mais il n'est pas son fils."}
+  - {source: proverbs, anchor: "p292-25", file: "corpus/proverbs/proverbs.md", line: 1361, dyu: "Kɔgɔ bɛ fali kɔ ra, a lɔgɔ b'a ra.", fr: "L'âne porte le sel sur son dos, et il en a envie."}
+  - {source: proverbs, anchor: "p302-23", file: "corpus/proverbs/proverbs.md", line: 2631, dyu: "Ni juru bɛ so sen na, fali b'a dan bori ra.", fr: "Si le cheval a la corde au pied, même l'âne peut courir plus vite que lui."}
+  - {source: proverbs, anchor: "p298-24", file: "corpus/proverbs/proverbs.md", line: 2891, dyu: "Ɲanafin bɛ fali faga.", fr: "L'ennui tue l'âne."}
+  - {source: proverbs, anchor: "pothers-22", file: "corpus/proverbs/proverbs.md", line: 3146, dyu: "Sonzannin bɔnin bɛ fali ma nga a den tɛ.", fr: "Le lièvre ressemble a l'âne mais ce n'est pas son petit"}
+  - {source: proverbs, anchor: "p302-33", file: "corpus/proverbs/proverbs.md", line: 3151, dyu: "Sonzannin bɔra fali fɛ, nka a den tɛ.", fr: "Le lièvre ressemble à l'âne, mais il n'est pas son fils."}
 ---
 
 ## fàli

@@ -4,7 +4,7 @@ title: "baramuso — baramuso, báramuso"
 description: "Forme écrite baramuso : baramuso, báramuso (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "báramuso"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-35", file: "sources/syllabaire/dyu/syllabaire.md", line: 304, dyu: "Musa tericɛ ka kɔɲɔnmuso furu ka o kɛ a ta baramuso ye.", fr: "L'ami de Moussa prit une nouvelle épouse dont il fit sa favorite."}
+  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 304, dyu: "Musa tericɛ ka kɔɲɔnmuso furu ka o kɛ a ta baramuso ye.", fr: "L'ami de Moussa prit une nouvelle épouse dont il fit sa favorite."}
 ---
 
 ## báramuso

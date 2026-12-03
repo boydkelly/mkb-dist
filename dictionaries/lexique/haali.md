@@ -4,7 +4,7 @@ title: "haali — haali, háali"
 description: "Forme écrite haali : haali, háali (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "háali"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-b62fd5e6", file: "sources/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
+  - {source: verses, anchor: "v-b62fd5e6", file: "corpus/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
 ---
 
 ## háali

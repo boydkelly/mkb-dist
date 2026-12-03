@@ -4,7 +4,7 @@ title: "sɔsɔforo"
 description: "Entrée du lexique (personal) : sɔsɔforo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "sosoforo"
 x-surfaces: ["sɔsɔforo"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 356, dyu: "A ka samara bɔ ka don sɔsɔforo ra.", fr: "Il enleva ses chaussures et entra dans le champ de haricots."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 356, dyu: "A ka samara bɔ ka don sɔsɔforo ra.", fr: "Il enleva ses chaussures et entra dans le champ de haricots."}
 ---
 
 ## sɔsɔforo

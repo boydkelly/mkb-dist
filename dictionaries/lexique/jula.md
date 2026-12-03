@@ -4,7 +4,7 @@ title: "jula — jula, jura, jùla, jùra"
 description: "Forme écrite jula : jula, jura, jùla, jùra (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,8 @@ x-surfaces:
   - "jùra"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 236, dyu: "Ali ye jura le ye.", fr: "Ali est commerçant."}
-  - {source: proverbs, anchor: "p294-11", file: "sources/proverbs/proverbs.md", line: 961, dyu: "I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.", fr: "L'arbre dans lequel ton père montait, même si tu ne peux pas monter à cet arbre, tu dois pouvoir au moins poser ta main sur son tronc."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 236, dyu: "Ali ye jura le ye.", fr: "Ali est commerçant."}
+  - {source: proverbs, anchor: "p294-11", file: "corpus/proverbs/proverbs.md", line: 961, dyu: "I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.", fr: "L'arbre dans lequel ton père montait, même si tu ne peux pas monter à cet arbre, tu dois pouvoir au moins poser ta main sur son tronc."}
 ---
 
 ## jula

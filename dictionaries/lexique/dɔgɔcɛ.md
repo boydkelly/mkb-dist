@@ -4,7 +4,7 @@ title: "dɔgɔcɛ"
 description: "Entrée du lexique (personal) : dɔgɔcɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "dogoce"
 x-surfaces: ["dɔgɔcɛ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 398, dyu: "A ta dɔgɔcɛ tɔgɔ ye Vali.", fr: "Son frère s'appelle Vali."}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 398, dyu: "A ta dɔgɔcɛ tɔgɔ ye Vali.", fr: "Son frère s'appelle Vali."}
 ---
 
 ## dɔgɔcɛ

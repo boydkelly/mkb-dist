@@ -4,7 +4,7 @@ title: "labɛn — labɛn, làbɛn, lábɛn, lábɛ̀n, rɔ́ bɛ̀n"
 description: "Forme écrite labɛn : labɛn, làbɛn, lábɛn, lábɛ̀n, rɔ́ bɛ̀n (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,8 @@ x-surfaces:
   - "rɔ́ bɛ̀n"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
 ---
 
 ## lábɛn

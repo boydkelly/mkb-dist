@@ -4,7 +4,7 @@ title: "bɔ̀rɔtɔ"
 description: "Entrée du lexique (bamadaba) : bɔ̀rɔtɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "boroto"
 x-surfaces: ["bɔ̀rɔtɔ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-3", file: "sources/proverbs/proverbs.md", line: 316, dyu: "Cɛ tan bɛ fani min karan, cɛ tan b'a bɔrɔtɔ, o fani tɛ karan ka ban ka ye.", fr: "Un habit cousu par dix hommes, et à nouveau déchiré par dix autres, on aura jamais fini de coudre cet habit."}
+  - {source: proverbs, anchor: "p302-3", file: "corpus/proverbs/proverbs.md", line: 316, dyu: "Cɛ tan bɛ fani min karan, cɛ tan b'a bɔrɔtɔ, o fani tɛ karan ka ban ka ye.", fr: "Un habit cousu par dix hommes, et à nouveau déchiré par dix autres, on aura jamais fini de coudre cet habit."}
 ---
 
 ## bɔ̀rɔtɔ

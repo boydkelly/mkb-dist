@@ -4,7 +4,7 @@ title: "sɛgɛsɛgɛ — sɛgɛsɛgɛ, sɛ́gɛsɛgɛ"
 description: "Forme écrite sɛgɛsɛgɛ : sɛgɛsɛgɛ, sɛ́gɛsɛgɛ (personal, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sɛ́gɛsɛgɛ"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-eaa07693", file: "sources/verses/verses-22.md", line: 310, dyu: "Mɔgɔ kelen kelen bɛɛ k’a yɛrɛ sɛgɛsɛgɛ, . . . mɔgɔ si kan’a ta kɛɲɛ n’a tɔɲɔgɔn ta ye.—Gal. 6:4.", fr: "Que chacun examine ses propres actions, [mais] non en se comparant à quelqu’un d’autre (Gal. 6:4)."}
+  - {source: verses, anchor: "v-eaa07693", file: "corpus/verses/verses-22.md", line: 310, dyu: "Mɔgɔ kelen kelen bɛɛ k’a yɛrɛ sɛgɛsɛgɛ, . . . mɔgɔ si kan’a ta kɛɲɛ n’a tɔɲɔgɔn ta ye.—Gal. 6:4.", fr: "Que chacun examine ses propres actions, [mais] non en se comparant à quelqu’un d’autre (Gal. 6:4)."}
 ---
 
 ## sɛgɛsɛgɛ

@@ -4,7 +4,7 @@ title: "vɔnɔgɔ"
 description: "Entrée du lexique (personal) : vɔnɔgɔ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "vonogo"
 x-surfaces: ["vɔnɔgɔ"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "sources/syllabaire/dyu/syllabaire.md", line: 401, dyu: "Muso ko, «N bɛna vɔnɔgɔ le kɛ na ye.»", fr: "La femme dit : « Je vais faire de la sauce aux feuilles vonogo. »"}
+  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 401, dyu: "Muso ko, «N bɛna vɔnɔgɔ le kɛ na ye.»", fr: "La femme dit : « Je vais faire de la sauce aux feuilles vonogo. »"}
 ---
 
 ## vɔnɔgɔ

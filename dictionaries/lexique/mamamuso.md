@@ -4,7 +4,7 @@ title: "mamamuso — mamamuso, màmamuso"
 description: "Forme écrite mamamuso : mamamuso, màmamuso (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "màmamuso"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-29", file: "sources/proverbs/proverbs.md", line: 2501, dyu: "Ni ba tɛ mɔgɔ min fɛ, i b'i mamamuso sin min.", fr: "Celui qui n'as plus de mère, tête le sein de sa grand-mère."}
+  - {source: proverbs, anchor: "p302-29", file: "corpus/proverbs/proverbs.md", line: 2501, dyu: "Ni ba tɛ mɔgɔ min fɛ, i b'i mamamuso sin min.", fr: "Celui qui n'as plus de mère, tête le sein de sa grand-mère."}
 ---
 
 ## màmamuso

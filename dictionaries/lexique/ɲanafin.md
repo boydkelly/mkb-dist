@@ -4,7 +4,7 @@ title: "ɲanafin — nyanafin, ɲanafin, ɲànafin"
 description: "Forme écrite ɲanafin : nyanafin, ɲanafin, ɲànafin (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -18,8 +18,8 @@ x-surfaces:
   - "ɲànafin"
 x-dicts: [personal]
 x-attestations:
-  - {source: proverbs, anchor: "p393-34", file: "sources/proverbs/proverbs.md", line: 1671, dyu: "Mɔgɔ bɛ baroda dɔ ra, nka ɲanafin bɛ i ra.", fr: "On peut être dans une compagnie, et s'ennuyer."}
-  - {source: proverbs, anchor: "p298-24", file: "sources/proverbs/proverbs.md", line: 2891, dyu: "Ɲanafin bɛ fali faga.", fr: "L'ennui tue l'âne."}
+  - {source: proverbs, anchor: "p393-34", file: "corpus/proverbs/proverbs.md", line: 1671, dyu: "Mɔgɔ bɛ baroda dɔ ra, nka ɲanafin bɛ i ra.", fr: "On peut être dans une compagnie, et s'ennuyer."}
+  - {source: proverbs, anchor: "p298-24", file: "corpus/proverbs/proverbs.md", line: 2891, dyu: "Ɲanafin bɛ fali faga.", fr: "L'ennui tue l'âne."}
 ---
 
 ## ɲànafin

@@ -4,7 +4,7 @@ title: "nakan — dakan, nakan, nàkan"
 description: "Forme écrite nakan : dakan, nakan, nàkan (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "nàkan"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-12", file: "sources/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
-  - {source: proverbs, anchor: "p295-25", file: "sources/proverbs/proverbs.md", line: 2061, dyu: "Mɔgɔtigi nakan tɛ firi.", fr: "Quand le célébrité arrive on le sait."}
+  - {source: proverbs, anchor: "p300-12", file: "corpus/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
+  - {source: proverbs, anchor: "p295-25", file: "corpus/proverbs/proverbs.md", line: 2061, dyu: "Mɔgɔtigi nakan tɛ firi.", fr: "Quand le célébrité arrive on le sait."}
 ---
 
 ## nàkan

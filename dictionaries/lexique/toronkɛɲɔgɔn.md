@@ -4,7 +4,7 @@ title: "toronkɛɲɔgɔn"
 description: "Entrée du lexique (personal) : toronkɛɲɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "toronkenyogon"
 x-surfaces: ["toronkɛɲɔgɔn"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
 ---
 
 ## toronkɛɲɔgɔn

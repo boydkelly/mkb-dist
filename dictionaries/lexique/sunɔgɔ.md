@@ -4,7 +4,7 @@ title: "sunɔgɔ — sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ"
 description: "Forme écrite sunɔgɔ : sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,10 +20,10 @@ x-surfaces:
   - "sùnɔgɔ"
 x-dicts: [personal, youssouf, coulibaly, sante]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "sources/syllabaire/dyu/syllabaire.md", line: 109, dyu: "O kɔ, a lara ka sunɔgɔ.", fr: "Ensuite il s'est couché et s'est endormi."}
-  - {source: syllabaire, anchor: "segment-19", file: "sources/syllabaire/dyu/syllabaire.md", line: 138, dyu: "A ka domuni kɛ ka la ka sunɔgɔ.", fr: "Il a mangé, puis il s'est endormi."}
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
-  - {source: proverbs, anchor: "p298-22", file: "sources/proverbs/proverbs.md", line: 2871, dyu: "Ɲa jiginta tɛ sunɔgɔ.", fr: "Des yeux sans espoir ne dorment point."}
+  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 109, dyu: "O kɔ, a lara ka sunɔgɔ.", fr: "Ensuite il s'est couché et s'est endormi."}
+  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 138, dyu: "A ka domuni kɛ ka la ka sunɔgɔ.", fr: "Il a mangé, puis il s'est endormi."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
+  - {source: proverbs, anchor: "p298-22", file: "corpus/proverbs/proverbs.md", line: 2871, dyu: "Ɲa jiginta tɛ sunɔgɔ.", fr: "Des yeux sans espoir ne dorment point."}
 ---
 
 ## sùnɔgɔ

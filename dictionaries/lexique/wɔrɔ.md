@@ -4,7 +4,7 @@ title: "wɔrɔ — wɔrɔ, wɔrɔn, wɔ́rɔ, wɔ́rɔn"
 description: "Forme écrite wɔrɔ : wɔrɔ, wɔrɔn, wɔ́rɔ, wɔ́rɔn (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "wɔ́rɔn"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-18", file: "sources/proverbs/proverbs.md", line: 1216, dyu: "Ka tiga wɔrɔ ɲɔgɔn kɔ, a fara ka ca.", fr: "Décortiquer les arachides les uns après les autres les coques s'éparpillent et deviennent trop nombreuses."}
+  - {source: proverbs, anchor: "p300-18", file: "corpus/proverbs/proverbs.md", line: 1216, dyu: "Ka tiga wɔrɔ ɲɔgɔn kɔ, a fara ka ca.", fr: "Décortiquer les arachides les uns après les autres les coques s'éparpillent et deviennent trop nombreuses."}
 ---
 
 ## wɔrɔ

@@ -4,7 +4,7 @@ title: "mɔgɔfagala — màa faa la, mɔ̀gɔfagala"
 description: "Forme écrite mɔgɔfagala : màa faa la, mɔ̀gɔfagala (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "mɔ̀gɔfagala"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-e3fcd4b8", file: "sources/verses/verses-22.md", line: 1250, dyu: "Mɔgɔ o mɔgɔ b’a mɔgɔɲɔgɔn kɔniya, o tigi ye mɔgɔfagala le ye. Aw b’a lɔn ko mɔgɔfagala si te se…", fr: "Si quelqu’un déteste son frère, c’est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle restant en lui (1\u00a0Jean 3:15)."}
+  - {source: verses, anchor: "v-e3fcd4b8", file: "corpus/verses/verses-22.md", line: 1250, dyu: "Mɔgɔ o mɔgɔ b’a mɔgɔɲɔgɔn kɔniya, o tigi ye mɔgɔfagala le ye. Aw b’a lɔn ko mɔgɔfagala si te se…", fr: "Si quelqu’un déteste son frère, c’est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle restant en lui (1\u00a0Jean 3:15)."}
 ---
 
 ## mɔ̀gɔfagala

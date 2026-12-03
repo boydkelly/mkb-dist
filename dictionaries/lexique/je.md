@@ -4,7 +4,7 @@ title: "je — je, jee, jè, jé, jée"
 description: "Forme écrite je : je, jee, jè, jé, jée (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "jée"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p306-14", file: "sources/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
-  - {source: proverbs, anchor: "p294-13", file: "sources/proverbs/proverbs.md", line: 1061, dyu: "Jɛgɛ jigi je ji ye, sogo jigi ye kongo ye, mɔgɔ jigi ye mɔgɔ ye.", fr: "L'espoir du poisson c'est l'eau, l'espoir du gibier c'est la forêt, l'espoir de l'homme, c'est l'homme."}
+  - {source: proverbs, anchor: "p306-14", file: "corpus/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
+  - {source: proverbs, anchor: "p294-13", file: "corpus/proverbs/proverbs.md", line: 1061, dyu: "Jɛgɛ jigi je ji ye, sogo jigi ye kongo ye, mɔgɔ jigi ye mɔgɔ ye.", fr: "L'espoir du poisson c'est l'eau, l'espoir du gibier c'est la forêt, l'espoir de l'homme, c'est l'homme."}
 ---
 
 ## jé

@@ -4,7 +4,7 @@ title: "fɔlɔfɔlɔ — fɔlɔfɔlɔ, fɔ́lɔfɔlɔ"
 description: "Forme écrite fɔlɔfɔlɔ : fɔlɔfɔlɔ, fɔ́lɔfɔlɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,10 @@ x-surfaces:
   - "fɔ́lɔfɔlɔ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 382, dyu: "Fɔlɔfɔlɔ, Kpɔn tun ye duguba ye.", fr: "Dans l'ancien temps, Kong était une grande ville."}
-  - {source: verses, anchor: "v-80c5feae", file: "sources/verses/verses-22.md", line: 380, dyu: "Koo minw bɛɛ tun fɔra Ala ka kuma na kabini fɔlɔfɔlɔ, o fɔra ka hakili d’an ma.—Ɔrɔm. 15:4.", fr: "Toutes les choses qui ont été écrites autrefois ont été écrites pour nous instruire (Rom. 15:4)."}
-  - {source: verses, anchor: "v-c21060f8", file: "sources/verses/verses-22.md", line: 1305, dyu: "Ne hakili b’i ka kɛtaw la, Masaba, ne hakili be i ka fɔlɔfɔlɔ kabakow la.—Zab. 77:12.", fr: "Je me souviendrai des œuvres de Jah\u00a0; je me souviendrai de tes actes prodigieux d’autrefois (Ps. 77:11)."}
-  - {source: verses, anchor: "v-d172667b", file: "sources/verses/verses-22.md", line: 1365, dyu: "Kan’a fɔ ko: “Mun na fɔlɔfɔlɔ tile ka fisa ni sisan ta ye?”—Waaj. 7:10.", fr: "Ne dis pas\u00a0: «\u00a0Pourquoi les jours d’autrefois étaient-\u200bils meilleurs que ceux-ci\u00a0?\u00a0» (Eccl. 7:10)."}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 382, dyu: "Fɔlɔfɔlɔ, Kpɔn tun ye duguba ye.", fr: "Dans l'ancien temps, Kong était une grande ville."}
+  - {source: verses, anchor: "v-80c5feae", file: "corpus/verses/verses-22.md", line: 380, dyu: "Koo minw bɛɛ tun fɔra Ala ka kuma na kabini fɔlɔfɔlɔ, o fɔra ka hakili d’an ma.—Ɔrɔm. 15:4.", fr: "Toutes les choses qui ont été écrites autrefois ont été écrites pour nous instruire (Rom. 15:4)."}
+  - {source: verses, anchor: "v-c21060f8", file: "corpus/verses/verses-22.md", line: 1305, dyu: "Ne hakili b’i ka kɛtaw la, Masaba, ne hakili be i ka fɔlɔfɔlɔ kabakow la.—Zab. 77:12.", fr: "Je me souviendrai des œuvres de Jah\u00a0; je me souviendrai de tes actes prodigieux d’autrefois (Ps. 77:11)."}
+  - {source: verses, anchor: "v-d172667b", file: "corpus/verses/verses-22.md", line: 1365, dyu: "Kan’a fɔ ko: “Mun na fɔlɔfɔlɔ tile ka fisa ni sisan ta ye?”—Waaj. 7:10.", fr: "Ne dis pas\u00a0: «\u00a0Pourquoi les jours d’autrefois étaient-\u200bils meilleurs que ceux-ci\u00a0?\u00a0» (Eccl. 7:10)."}
 ---
 
 ## fɔ́lɔfɔlɔ

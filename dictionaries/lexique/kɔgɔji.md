@@ -4,7 +4,7 @@ title: "kɔgɔji — kɔgɔji, kɔ̀gɔji"
 description: "Forme écrite kɔgɔji : kɔgɔji, kɔ̀gɔji (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kɔ̀gɔji"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-79a59880", file: "sources/verses/verses-22.md", line: 855, dyu: "Ne tun be jamanadennin dɔ la kɔgɔji cɛma min tɔgɔ ko Patimɔsi, Ala ka kuma ni Yezu seereya kama…", fr: "J’étais sur l’île appelée Patmos pour avoir parlé de Dieu et témoigné au sujet de Jésus (Rév. 1:9)."}
+  - {source: verses, anchor: "v-79a59880", file: "corpus/verses/verses-22.md", line: 855, dyu: "Ne tun be jamanadennin dɔ la kɔgɔji cɛma min tɔgɔ ko Patimɔsi, Ala ka kuma ni Yezu seereya kama…", fr: "J’étais sur l’île appelée Patmos pour avoir parlé de Dieu et témoigné au sujet de Jésus (Rév. 1:9)."}
 ---
 
 ## kɔ̀gɔji

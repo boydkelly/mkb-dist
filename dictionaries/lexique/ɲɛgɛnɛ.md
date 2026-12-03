@@ -4,7 +4,7 @@ title: "ɲɛgɛnɛ — nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ"
 description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (personal, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "ɲɛ́gɛnɛ"
 x-dicts: [personal, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p295-16", file: "sources/proverbs/proverbs.md", line: 1986, dyu: "Mɔgɔ tɛ ɲɛgɛnɛ kɛ, banba ye bɔ o ra ka i mina.", fr: "On ne peut pas uriner et qu'un crocodile en sort pour vous attraper."}
+  - {source: proverbs, anchor: "p295-16", file: "corpus/proverbs/proverbs.md", line: 1986, dyu: "Mɔgɔ tɛ ɲɛgɛnɛ kɛ, banba ye bɔ o ra ka i mina.", fr: "On ne peut pas uriner et qu'un crocodile en sort pour vous attraper."}
 ---
 
 ## ɲɛ́gɛnɛ

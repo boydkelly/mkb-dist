@@ -4,7 +4,7 @@ title: "dubabu — dùbabu, dùgawu"
 description: "Forme écrite dubabu : dùbabu, dùgawu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "dùgawu"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 208, dyu: "Mɔgɔw ka dugawu kɛ Ali ta den ye.", fr: "Les gens bénirent l'enfant d'Ali."}
-  - {source: proverbs, anchor: "p310-7", file: "sources/proverbs/proverbs.md", line: 1021, dyu: "Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.", fr: "La malédiction d'une seule personne ne va rien lui faire à l'homme que toute la foule a béni ensemble."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 208, dyu: "Mɔgɔw ka dugawu kɛ Ali ta den ye.", fr: "Les gens bénirent l'enfant d'Ali."}
+  - {source: proverbs, anchor: "p310-7", file: "corpus/proverbs/proverbs.md", line: 1021, dyu: "Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.", fr: "La malédiction d'une seule personne ne va rien lui faire à l'homme que toute la foule a béni ensemble."}
 ---
 
 ## dùbabu

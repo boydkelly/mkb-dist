@@ -4,7 +4,7 @@ title: "ziirin — siirin, ziirin, zìirin"
 description: "Forme écrite ziirin : siirin, ziirin, zìirin (personal, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "zìirin"
 x-dicts: [personal, youssouf]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-45", file: "sources/proverbs/proverbs.md", line: 3461, dyu: "Ziirin bɛɛ n'a zaana.", fr: "Chaque histoire contient un proverbe."}
+  - {source: proverbs, anchor: "pothers-45", file: "corpus/proverbs/proverbs.md", line: 3461, dyu: "Ziirin bɛɛ n'a zaana.", fr: "Chaque histoire contient un proverbe."}
 ---
 
 ## ziirin

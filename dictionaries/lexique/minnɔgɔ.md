@@ -4,7 +4,7 @@ title: "minnɔgɔ — minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ"
 description: "Forme écrite minnɔgɔ : minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,8 @@ x-surfaces:
   - "mìnnɔgɔ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "sources/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
-  - {source: proverbs, anchor: "p305-4", file: "sources/proverbs/proverbs.md", line: 146, dyu: "Ba min bɛ kasi, minlɔgɔ tɛ o ra.", fr: "Le cabri qui bêle n'a pas soif."}
+  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
+  - {source: proverbs, anchor: "p305-4", file: "corpus/proverbs/proverbs.md", line: 146, dyu: "Ba min bɛ kasi, minlɔgɔ tɛ o ra.", fr: "Le cabri qui bêle n'a pas soif."}
 ---
 
 ## mìnnɔgɔ

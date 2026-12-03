@@ -4,7 +4,7 @@ title: "bilankɔrɔ — blà ń kɔ́rɔ, bìlańkɔ́rɔ"
 description: "Forme écrite bilankɔrɔ : blà ń kɔ́rɔ, bìlańkɔ́rɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bìlańkɔ́rɔ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-46", file: "sources/proverbs/proverbs.md", line: 226, dyu: "Bilankɔrɔ tɛ mɔgɔ ɲa gwan.", fr: "Epargner ne fait souffrir personne."}
+  - {source: proverbs, anchor: "pothers-46", file: "corpus/proverbs/proverbs.md", line: 226, dyu: "Bilankɔrɔ tɛ mɔgɔ ɲa gwan.", fr: "Epargner ne fait souffrir personne."}
 ---
 
 ## bìlańkɔ́rɔ

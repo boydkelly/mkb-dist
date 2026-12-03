@@ -4,7 +4,7 @@ title: "yɛrɛyɛrɛ — yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ"
 description: "Forme écrite yɛrɛyɛrɛ : yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "yɛ́rɛyɛrɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 180, dyu: "Ali dimina fo a bɛ yɛrɛyɛrɛ.", fr: "Ali s'est fâché au point qu'il tremblait."}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 180, dyu: "Ali dimina fo a bɛ yɛrɛyɛrɛ.", fr: "Ali s'est fâché au point qu'il tremblait."}
 ---
 
 ## yɛ́rɛyɛrɛ

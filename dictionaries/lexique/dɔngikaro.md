@@ -4,7 +4,7 @@ title: "dɔngikaro — dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro"
 description: "Forme écrite dɔngikaro : dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -19,7 +19,7 @@ x-surfaces:
   - "dɔngikaro"
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
 ---
 
 ## dɔngikaro

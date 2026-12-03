@@ -4,7 +4,7 @@ title: "gɔsi — gòsi, gɔ̀si"
 description: "Forme écrite gɔsi : gòsi, gɔ̀si (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "gɔ̀si"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-52", file: "sources/proverbs/proverbs.md", line: 2726, dyu: "Ni mɔgɔ ma tuu gosi i t'a kɔnɔna koo lɔn.", fr: "Si tu ne secoues pas le buisson, tu ne sais pas ce qu'il y a à l'intérieur."}
+  - {source: proverbs, anchor: "pothers-52", file: "corpus/proverbs/proverbs.md", line: 2726, dyu: "Ni mɔgɔ ma tuu gosi i t'a kɔnɔna koo lɔn.", fr: "Si tu ne secoues pas le buisson, tu ne sais pas ce qu'il y a à l'intérieur."}
 ---
 
 ## gɔ̀si

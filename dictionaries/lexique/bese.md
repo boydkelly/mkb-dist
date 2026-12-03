@@ -4,7 +4,7 @@ title: "bese — bese, bèse"
 description: "Forme écrite bese : bese, bèse (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "bèse"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 175, dyu: "Ali ka bese ta ko a bɛna yiri tigɛ.", fr: "Ali a pris la machette dans l'intention de couper le bois."}
-  - {source: syllabaire, anchor: "segment-24", file: "sources/syllabaire/dyu/syllabaire.md", line: 176, dyu: "Musa ko, «I yɛrɛ kɔrɔsi o ! Bese da ka di dɛ !»", fr: "Moussa dit : «Fais bien attention ! La machette est très tranchante.»"}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 175, dyu: "Ali ka bese ta ko a bɛna yiri tigɛ.", fr: "Ali a pris la machette dans l'intention de couper le bois."}
+  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 176, dyu: "Musa ko, «I yɛrɛ kɔrɔsi o ! Bese da ka di dɛ !»", fr: "Moussa dit : «Fais bien attention ! La machette est très tranchante.»"}
 ---
 
 ## bèse

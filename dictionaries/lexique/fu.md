@@ -4,7 +4,7 @@ title: "fu — fu, fù, fú"
 description: "Forme écrite fu : fu, fù, fú (personal, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "fú"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/sula.md", line: 27, dyu: "O ka muso belebele nin ta k’a di Sonsani ma ten fu.", fr: "Ainsi, l’éléphant donna cette énorme femme au lièvre."}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 27, dyu: "O ka muso belebele nin ta k’a di Sonsani ma ten fu.", fr: "Ainsi, l’éléphant donna cette énorme femme au lièvre."}
 ---
 
 ## fú

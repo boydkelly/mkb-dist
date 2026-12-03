@@ -4,7 +4,7 @@ title: "siri — siri, sìri, síi, síri"
 description: "Forme écrite siri : siri, sìri, síi, síri (personal, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,17 +18,17 @@ x-surfaces:
   - "síri"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-20", file: "sources/syllabaire/dyu/syllabaire.md", line: 144, dyu: "Ni seri banna, a bɛ saga mina k'a siri k'a kanna tigɛ ni muru ye k'a sogo tigɛ tigɛ k'a di Fati…", fr: "A la fin de la prière, il prend le mouton, l'attache et l'égorge avec un couteau. Ensuite il découpe la viande et la donne à Fatimata."}
-  - {source: syllabaire, anchor: "segment-22", file: "sources/syllabaire/dyu/syllabaire.md", line: 158, dyu: "Fatimata ka fani siri ka taga fɛti kɛnɛ kan.", fr: "Fatimata a attaché le pagne pour aller à la place des fêtes."}
-  - {source: syllabaire, anchor: "segment-35", file: "sources/syllabaire/dyu/syllabaire.md", line: 312, dyu: "A ka o tere wɔɔrɔ wari sɔrɔ minkɛ, a ka a ta minanw siri ka so sira mina ka taga daba ta ka sɛn…", fr: "Quand il eut le salaire de ces six jours, il fit ses bagages et prit le chemin du retour. Il alla prendre la daba et alla cultiver."}
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
-  - {source: proverbs, anchor: "pothers-65", file: "sources/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
-  - {source: proverbs, anchor: "p309-7", file: "sources/proverbs/proverbs.md", line: 2416, dyu: "N'i woroden kɛra sa ye, i b'a siri i yɛrɛ cɛ ra le.", fr: "Si ton fils est un serpent, il faut en faire une ceinture autour de toi."}
-  - {source: verses, anchor: "v-cfbde0e5", file: "sources/verses/verses-22.md", line: 900, dyu: "[Ala] lo be nii, ani sii . . . di adamaden ma.—Kɛw. 17:24, 25.", fr: "Dieu […] donne à tous la vie et le souffle (Actes 17:24, 25)."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 144, dyu: "Ni seri banna, a bɛ saga mina k'a siri k'a kanna tigɛ ni muru ye k'a sogo tigɛ tigɛ k'a di Fati…", fr: "A la fin de la prière, il prend le mouton, l'attache et l'égorge avec un couteau. Ensuite il découpe la viande et la donne à Fatimata."}
+  - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 158, dyu: "Fatimata ka fani siri ka taga fɛti kɛnɛ kan.", fr: "Fatimata a attaché le pagne pour aller à la place des fêtes."}
+  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 312, dyu: "A ka o tere wɔɔrɔ wari sɔrɔ minkɛ, a ka a ta minanw siri ka so sira mina ka taga daba ta ka sɛn…", fr: "Quand il eut le salaire de ces six jours, il fit ses bagages et prit le chemin du retour. Il alla prendre la daba et alla cultiver."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
+  - {source: proverbs, anchor: "pothers-65", file: "corpus/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
+  - {source: proverbs, anchor: "p309-7", file: "corpus/proverbs/proverbs.md", line: 2416, dyu: "N'i woroden kɛra sa ye, i b'a siri i yɛrɛ cɛ ra le.", fr: "Si ton fils est un serpent, il faut en faire une ceinture autour de toi."}
+  - {source: verses, anchor: "v-cfbde0e5", file: "corpus/verses/verses-22.md", line: 900, dyu: "[Ala] lo be nii, ani sii . . . di adamaden ma.—Kɛw. 17:24, 25.", fr: "Dieu […] donne à tous la vie et le souffle (Actes 17:24, 25)."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## síri

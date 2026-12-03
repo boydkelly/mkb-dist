@@ -4,7 +4,7 @@ title: "saliya — saliya, sàliya"
 description: "Forme écrite saliya : saliya, sàliya (personal, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "sàliya"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: verses, anchor: "v-4a9a12fc", file: "sources/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
+  - {source: verses, anchor: "v-4a9a12fc", file: "corpus/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
 ---
 
 ## sàliya

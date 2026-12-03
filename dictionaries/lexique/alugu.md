@@ -4,7 +4,7 @@ title: "alugu — alugu, álugu"
 description: "Forme écrite alugu : alugu, álugu (personal ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "álugu"
 x-dicts: [personal]
 x-attestations:
-  - {source: contes, anchor: "segment-02", file: "sources/contes/other/dyu/dimi.md", line: 14, dyu: "Suruku ko : « Alugu fla si tɛ se jɛgɛ taran cogo ra !»"}
+  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 14, dyu: "Suruku ko : « Alugu fla si tɛ se jɛgɛ taran cogo ra !»"}
 ---
 
 ## álugu

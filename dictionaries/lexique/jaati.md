@@ -4,7 +4,7 @@ title: "jaati — jaati, jáati"
 description: "Forme écrite jaati : jaati, jáati (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jáati"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 60, dyu: "2. I man kan n’o josira ye n’i nɔminɛkun ye ko jugu kɛli de ye jaati forobasariya la walima kɛw…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 60, dyu: "2. I man kan n’o josira ye n’i nɔminɛkun ye ko jugu kɛli de ye jaati forobasariya la walima kɛw…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
 ---
 
 ## jáati

@@ -4,7 +4,7 @@ title: "màsasigilan"
 description: "Entrée du lexique (bamadaba) : màsasigilan, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "masasigilan"
 x-surfaces: ["màsasigilan"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-72e1b1e7", file: "sources/verses/verses-22.md", line: 410, dyu: "An ka Ala min be masasigilan kan, anw kisira ale ni Sagaden sababu la.—Yir. 7:10.", fr: "Le salut, nous le devons à notre Dieu, qui est assis sur le trône, et à l’Agneau (Rév. 7:10)."}
+  - {source: verses, anchor: "v-72e1b1e7", file: "corpus/verses/verses-22.md", line: 410, dyu: "An ka Ala min be masasigilan kan, anw kisira ale ni Sagaden sababu la.—Yir. 7:10.", fr: "Le salut, nous le devons à notre Dieu, qui est assis sur le trône, et à l’Agneau (Rév. 7:10)."}
 ---
 
 ## màsasigilan

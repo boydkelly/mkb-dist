@@ -4,7 +4,7 @@ title: "hɛrɛba"
 description: "Entrée du lexique (personal) : hɛrɛba, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "hereba"
 x-surfaces: ["hɛrɛba"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "sources/syllabaire/dyu/syllabaire.md", line: 341, dyu: "O kɛra hɛrɛba ye lu kɔnɔ.", fr: "Cela fut un grand bonheur dans la famille."}
+  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 341, dyu: "O kɛra hɛrɛba ye lu kɔnɔ.", fr: "Cela fut un grand bonheur dans la famille."}
 ---
 
 ## hɛrɛba

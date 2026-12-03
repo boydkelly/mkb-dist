@@ -4,7 +4,7 @@ title: "tlon — tlón, toron, tóron"
 description: "Forme écrite tlon : tlón, toron, tóron (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -17,9 +17,9 @@ x-surfaces:
   - "tóron"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: proverbs, anchor: "p294-30", file: "sources/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
-  - {source: proverbs, anchor: "p301-22", file: "sources/proverbs/proverbs.md", line: 3341, dyu: "Toron ni yɛrɛko le bɛ dugu diya.", fr: "C'est les jeux et le rire qui rendent le village intéressant."}
-  - {source: proverbs, anchor: "p301-23", file: "sources/proverbs/proverbs.md", line: 3346, dyu: "Toron tɛ sɔbɛ sa.", fr: "Le jeux n'empêche pas d'être sérieux."}
+  - {source: proverbs, anchor: "p294-30", file: "corpus/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
+  - {source: proverbs, anchor: "p301-22", file: "corpus/proverbs/proverbs.md", line: 3341, dyu: "Toron ni yɛrɛko le bɛ dugu diya.", fr: "C'est les jeux et le rire qui rendent le village intéressant."}
+  - {source: proverbs, anchor: "p301-23", file: "corpus/proverbs/proverbs.md", line: 3346, dyu: "Toron tɛ sɔbɛ sa.", fr: "Le jeux n'empêche pas d'être sérieux."}
 ---
 
 ## tlón

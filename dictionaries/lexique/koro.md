@@ -4,7 +4,7 @@ title: "koro — kòro, kóoro, kóro"
 description: "Forme écrite koro : kòro, kóoro, kóro (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,8 @@ x-surfaces:
   - "kóro"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
-  - {source: proverbs, anchor: "p301-3", file: "sources/proverbs/proverbs.md", line: 3206, dyu: "Surugu dɛsɛra koro min na, wuru tɛ se ka o ta.", fr: "L'os que l'hyène n'a pas pu croquer, le chien ne peut pas le prendre."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
+  - {source: proverbs, anchor: "p301-3", file: "corpus/proverbs/proverbs.md", line: 3206, dyu: "Surugu dɛsɛra koro min na, wuru tɛ se ka o ta.", fr: "L'os que l'hyène n'a pas pu croquer, le chien ne peut pas le prendre."}
 ---
 
 ## kòro

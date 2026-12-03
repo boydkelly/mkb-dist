@@ -4,7 +4,7 @@ title: "lajaba — lajaba, lájaba, lájɛbɛ"
 description: "Forme écrite lajaba : lajaba, lájaba, lájɛbɛ (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "lájɛbɛ"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 29, dyu: "A mán kán mɔgɔ sí ye jàngáta, wálima kà làjába, wálima kà à ní tɔrɔ, níjuguya’ dànmátɛmɛ’ fɛ, f…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 29, dyu: "A mán kán mɔgɔ sí ye jàngáta, wálima kà làjába, wálima kà à ní tɔrɔ, níjuguya’ dànmátɛmɛ’ fɛ, f…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
 ---
 
 ## lajaba

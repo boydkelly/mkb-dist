@@ -4,7 +4,7 @@ title: "múnumunu"
 description: "Entrée du lexique (bamadaba) : múnumunu, 2 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "munumunu"
 x-surfaces: ["múnumunu"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-59", file: "sources/proverbs/proverbs.md", line: 1211, dyu: "Ka sin kɔɔ ra, o ka fisa kɔda ra munumunu ye.", fr: "Aller directement au marigot est mieux qu tourner autour."}
+  - {source: proverbs, anchor: "pothers-59", file: "corpus/proverbs/proverbs.md", line: 1211, dyu: "Ka sin kɔɔ ra, o ka fisa kɔda ra munumunu ye.", fr: "Aller directement au marigot est mieux qu tourner autour."}
 ---
 
 ## múnumunu

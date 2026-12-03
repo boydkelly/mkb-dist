@@ -4,7 +4,7 @@ title: "ɲagan — ɲàgan, ɲàgwan, ɲɛ̀gan"
 description: "Forme écrite ɲagan : ɲàgan, ɲàgwan, ɲɛ̀gan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲɛ̀gan"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-60", file: "sources/proverbs/proverbs.md", line: 3081, dyu: "Sira fara nugunin lo, nga a den bɛ ɲagan.", fr: "L'écorce du baobab est lisse, mais son fruit provoque des démangeaisons."}
+  - {source: proverbs, anchor: "pothers-60", file: "corpus/proverbs/proverbs.md", line: 3081, dyu: "Sira fara nugunin lo, nga a den bɛ ɲagan.", fr: "L'écorce du baobab est lisse, mais son fruit provoque des démangeaisons."}
 ---
 
 ## ɲàgan

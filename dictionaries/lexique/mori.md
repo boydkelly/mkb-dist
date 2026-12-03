@@ -4,7 +4,7 @@ title: "mori — mori, móri, mɔ́ri"
 description: "Forme écrite mori : mori, móri, mɔ́ri (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "mɔ́ri"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p295-28", file: "sources/proverbs/proverbs.md", line: 1641, dyu: "Mori bɛɛ n'a lɔyɔrɔ lo misiri ra.", fr: "Chaque maître religieux a sa place dans la mosquée."}
+  - {source: proverbs, anchor: "p295-28", file: "corpus/proverbs/proverbs.md", line: 1641, dyu: "Mori bɛɛ n'a lɔyɔrɔ lo misiri ra.", fr: "Chaque maître religieux a sa place dans la mosquée."}
 ---
 
 ## móri

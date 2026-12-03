@@ -4,7 +4,7 @@ title: "nɔɔrɔ — nɔ̀rɔ, nɔ̀ɔrɔ, nɔ́ɔrɔ"
 description: "Forme écrite nɔɔrɔ : nɔ̀rɔ, nɔ̀ɔrɔ, nɔ́ɔrɔ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "nɔ́ɔrɔ"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-ec7d2afa", file: "sources/verses/verses-22.md", line: 905, dyu: "Aw ye ne tɔgɔba min cɛn siya wɛrɛw cɛma, ne bena nɔɔrɔ la o kan.—Ezek. 36:23.", fr: "Je sanctifierai bel et bien mon grand nom, qui était profané parmi les nations (Ézéch. 36:23)."}
-  - {source: verses, anchor: "v-c29a36b3", file: "sources/verses/verses-22.md", line: 915, dyu: "Mɔgɔ damani lara Yezu la, ka nɔrɔ Pɔli la.—Kɛw. 17:34.", fr: "Quelques-uns se joignirent à lui et devinrent croyants (Actes 17:34)."}
-  - {source: verses, anchor: "v-c2639ffc", file: "sources/verses/verses-22.md", line: 1205, dyu: "[Yezu] ni Ala cogo bɛɛ tun ka kan. Nka a ma o ko ta ka nɔrɔ a ra, ko a bɛ a yɛrɛ kaɲa ni Ala ye…", fr: "[Jésus] n’a pas songé à une usurpation, c’est-à-dire à être égal à Dieu (Phil. 2:6)."}
+  - {source: verses, anchor: "v-ec7d2afa", file: "corpus/verses/verses-22.md", line: 905, dyu: "Aw ye ne tɔgɔba min cɛn siya wɛrɛw cɛma, ne bena nɔɔrɔ la o kan.—Ezek. 36:23.", fr: "Je sanctifierai bel et bien mon grand nom, qui était profané parmi les nations (Ézéch. 36:23)."}
+  - {source: verses, anchor: "v-c29a36b3", file: "corpus/verses/verses-22.md", line: 915, dyu: "Mɔgɔ damani lara Yezu la, ka nɔrɔ Pɔli la.—Kɛw. 17:34.", fr: "Quelques-uns se joignirent à lui et devinrent croyants (Actes 17:34)."}
+  - {source: verses, anchor: "v-c2639ffc", file: "corpus/verses/verses-22.md", line: 1205, dyu: "[Yezu] ni Ala cogo bɛɛ tun ka kan. Nka a ma o ko ta ka nɔrɔ a ra, ko a bɛ a yɛrɛ kaɲa ni Ala ye…", fr: "[Jésus] n’a pas songé à une usurpation, c’est-à-dire à être égal à Dieu (Phil. 2:6)."}
 ---
 
 ## nɔ̀ɔrɔ

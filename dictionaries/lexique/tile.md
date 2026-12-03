@@ -4,7 +4,7 @@ title: "tile — tile, tlè, tìle"
 description: "Forme écrite tile : tile, tlè, tìle (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "tìle"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-39ae3de0", file: "sources/verses/verses-22.md", line: 1095, dyu: "Masaba ka kuma kɛra ne lɔgɔbɔ sababu ni ne kɔrɔfɔkun ye tile mumɛ kɔnɔ.—Zer. 20:8.", fr: "À cause de la parole de Dieu, je subis des insultes et des sarcasmes à longueur de journée (Jér. 20:8)."}
-  - {source: verses, anchor: "v-d172667b", file: "sources/verses/verses-22.md", line: 1365, dyu: "Kan’a fɔ ko: “Mun na fɔlɔfɔlɔ tile ka fisa ni sisan ta ye?”—Waaj. 7:10.", fr: "Ne dis pas\u00a0: «\u00a0Pourquoi les jours d’autrefois étaient-\u200bils meilleurs que ceux-ci\u00a0?\u00a0» (Eccl. 7:10)."}
-  - {source: verses, anchor: "v-293d6b32", file: "sources/verses/verses-22.md", line: 1450, dyu: "Ne be barika la Ala ye . . . Ne be to ka Ala daali i ye suu ni tile.—2 Tim. 1:3.", fr: "Je suis reconnaissant à Dieu […], et je me souviens sans cesse de toi dans mes supplications, nuit et jour (2\u00a0Tim. 1:3)."}
+  - {source: verses, anchor: "v-39ae3de0", file: "corpus/verses/verses-22.md", line: 1095, dyu: "Masaba ka kuma kɛra ne lɔgɔbɔ sababu ni ne kɔrɔfɔkun ye tile mumɛ kɔnɔ.—Zer. 20:8.", fr: "À cause de la parole de Dieu, je subis des insultes et des sarcasmes à longueur de journée (Jér. 20:8)."}
+  - {source: verses, anchor: "v-d172667b", file: "corpus/verses/verses-22.md", line: 1365, dyu: "Kan’a fɔ ko: “Mun na fɔlɔfɔlɔ tile ka fisa ni sisan ta ye?”—Waaj. 7:10.", fr: "Ne dis pas\u00a0: «\u00a0Pourquoi les jours d’autrefois étaient-\u200bils meilleurs que ceux-ci\u00a0?\u00a0» (Eccl. 7:10)."}
+  - {source: verses, anchor: "v-293d6b32", file: "corpus/verses/verses-22.md", line: 1450, dyu: "Ne be barika la Ala ye . . . Ne be to ka Ala daali i ye suu ni tile.—2 Tim. 1:3.", fr: "Je suis reconnaissant à Dieu […], et je me souviens sans cesse de toi dans mes supplications, nuit et jour (2\u00a0Tim. 1:3)."}
 ---
 
 ## tile

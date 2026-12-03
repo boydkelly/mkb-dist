@@ -4,7 +4,7 @@ title: "dimi — dimi, dimiya, dìmi, dími, dímin"
 description: "Forme écrite dimi : dimi, dimiya, dìmi, dími, dímin (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -19,10 +19,10 @@ x-surfaces:
   - "dímin"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-3", file: "sources/proverbs/proverbs.md", line: 491, dyu: "Dimi le bɛ dimi sa.", fr: "C'est le mal qui guérit le mal."}
-  - {source: proverbs, anchor: "p297-25", file: "sources/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
-  - {source: contes, anchor: "segment-09", file: "sources/contes/other/dyu/dimi.md", line: 67, dyu: "Suruku sekɔra ni a ta dimi ye.", fr: "«\u00a0Ah, c’est mon pied que tu tenais mais maintenant c’est un caillou que tu as dans la main\u00a0!»"}
-  - {source: contes, anchor: "segment-11", file: "sources/contes/other/dyu/dimi.md", line: 77, dyu: "3. Mun kosɔn dimi tora Suruku ra ?", fr: "3. Pourquoi la hyène est-elle pleine de regret\u00a0?"}
+  - {source: proverbs, anchor: "pothers-3", file: "corpus/proverbs/proverbs.md", line: 491, dyu: "Dimi le bɛ dimi sa.", fr: "C'est le mal qui guérit le mal."}
+  - {source: proverbs, anchor: "p297-25", file: "corpus/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
+  - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/dimi.md", line: 67, dyu: "Suruku sekɔra ni a ta dimi ye.", fr: "«\u00a0Ah, c’est mon pied que tu tenais mais maintenant c’est un caillou que tu as dans la main\u00a0!»"}
+  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 77, dyu: "3. Mun kosɔn dimi tora Suruku ra ?", fr: "3. Pourquoi la hyène est-elle pleine de regret\u00a0?"}
 ---
 
 ## dìmi

@@ -4,7 +4,7 @@ title: "kpororo"
 description: "Entrée du lexique (personal) : kpororo, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kpororo"
 x-surfaces: ["kpororo"]
 x-dicts: [personal]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "sources/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
+  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
 ---
 
 ## kpororo

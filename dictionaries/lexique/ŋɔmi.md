@@ -4,7 +4,7 @@ title: "ŋɔ̀mi"
 description: "Entrée du lexique (bamadaba) : ŋɔ̀mi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "ngomi"
 x-surfaces: ["ŋɔ̀mi"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p301-35", file: "sources/proverbs/proverbs.md", line: 3431, dyu: "Yɛlɛmayɛlɛma le bɛ ŋɔmi ɲa.", fr: "C'est à force de tourner et de retourner que la galette cuit bien."}
+  - {source: proverbs, anchor: "p301-35", file: "corpus/proverbs/proverbs.md", line: 3431, dyu: "Yɛlɛmayɛlɛma le bɛ ŋɔmi ɲa.", fr: "C'est à force de tourner et de retourner que la galette cuit bien."}
 ---
 
 ## ŋɔ̀mi

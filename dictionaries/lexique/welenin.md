@@ -4,7 +4,7 @@ title: "welenin — wélenin, ŋéle nin"
 description: "Forme écrite welenin : wélenin, ŋéle nin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "ŋéle nin"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p301-32", file: "sources/proverbs/proverbs.md", line: 3416, dyu: "Wuru welenin le bugɔ ka di.", fr: "C'est le chien appelé qui est facile à frapper."}
+  - {source: proverbs, anchor: "p301-32", file: "corpus/proverbs/proverbs.md", line: 3416, dyu: "Wuru welenin le bugɔ ka di.", fr: "C'est le chien appelé qui est facile à frapper."}
 ---
 
 ## wélenin

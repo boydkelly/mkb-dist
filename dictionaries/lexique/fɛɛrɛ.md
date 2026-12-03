@@ -4,7 +4,7 @@ title: "fɛɛrɛ — fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ
 description: "Forme écrite fɛɛrɛ : fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ́ɛrɛ (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,8 @@ x-surfaces:
   - "fɛ́ɛrɛ"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "sources/syllabaire/dyu/syllabaire.md", line: 351, dyu: "A bɛ fani ɲuman caman dan, a bɛ se fɛɛrɛ ra kosɛbɛ.", fr: "Il fait beaucoup de beaux pagnes. C'est un homme d'une grande adresse."}
-  - {source: udhr, anchor: "", file: "sources/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
+  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 351, dyu: "A bɛ fani ɲuman caman dan, a bɛ se fɛɛrɛ ra kosɛbɛ.", fr: "Il fait beaucoup de beaux pagnes. C'est un homme d'une grande adresse."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
 ---
 
 ## fɛ́ɛrɛ

@@ -4,7 +4,7 @@ title: "cin — cin, cín, kín"
 description: "Forme écrite cin : cin, cín, kín (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,9 @@ x-surfaces:
   - "kín"
 x-dicts: [youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-13", file: "sources/syllabaire/dyu/syllabaire.md", line: 80, dyu: "Soso ka Ali kin.", fr: "Les moustiques ont piqué Ali.."}
-  - {source: proverbs, anchor: "p304-7", file: "sources/proverbs/proverbs.md", line: 1811, dyu: "Mɔgɔ man kan ka bere to i boro, k'a to wuru ye i kin.", fr: "Il ne faut pas laisser le chien te mordre alors que tu as un bâton en main."}
-  - {source: proverbs, anchor: "p297-13", file: "sources/proverbs/proverbs.md", line: 2261, dyu: "N'i ka i ta wurujugu faga, dɔ ta b'i kin.", fr: "Si tu tues ton chien méchant, celui d'un autre va te mordre."}
+  - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 80, dyu: "Soso ka Ali kin.", fr: "Les moustiques ont piqué Ali.."}
+  - {source: proverbs, anchor: "p304-7", file: "corpus/proverbs/proverbs.md", line: 1811, dyu: "Mɔgɔ man kan ka bere to i boro, k'a to wuru ye i kin.", fr: "Il ne faut pas laisser le chien te mordre alors que tu as un bâton en main."}
+  - {source: proverbs, anchor: "p297-13", file: "corpus/proverbs/proverbs.md", line: 2261, dyu: "N'i ka i ta wurujugu faga, dɔ ta b'i kin.", fr: "Si tu tues ton chien méchant, celui d'un autre va te mordre."}
 ---
 
 ## cín

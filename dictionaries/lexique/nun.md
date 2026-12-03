@@ -4,7 +4,7 @@ title: "nun — nu, nun, nún"
 description: "Forme écrite nun : nu, nun, nún (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm

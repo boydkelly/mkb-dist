@@ -4,7 +4,7 @@ title: "su — shù, su, sù, sú"
 description: "Forme écrite su : shù, su, sù, sú (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 17 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,22 +18,22 @@ x-surfaces:
   - "sú"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "sources/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
-  - {source: syllabaire, anchor: "segment-39", file: "sources/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
-  - {source: proverbs, anchor: "p291-29", file: "sources/proverbs/proverbs.md", line: 96, dyu: "Ala ka sula lɔn kojugukɛbaga ye, k'a to a kana yeri kɛ su fɛ.", fr: "Dieu sait que le singe est mauvais, c'est pourquoi il ne lui a pas permis de voir la nuit."}
-  - {source: proverbs, anchor: "p292-30", file: "sources/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
-  - {source: proverbs, anchor: "p302-26", file: "sources/proverbs/proverbs.md", line: 1606, dyu: "Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.", fr: "C'est qu'on dit près du cadavre du lion on ne peut pas dire cela près de son vivant."}
-  - {source: proverbs, anchor: "p302-10", file: "sources/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
-  - {source: proverbs, anchor: "p297-4", file: "sources/proverbs/proverbs.md", line: 2206, dyu: "N'i ka basa jannin ye, a su lo.", fr: "Dès que tu vois le margouillat sur le dos, c'est qu'il est mort."}
-  - {source: proverbs, anchor: "p309-21", file: "sources/proverbs/proverbs.md", line: 2246, dyu: "N'i ka fɛn min ye a bɛ tagama surugu kɔ fɛ su fɛ, a den lo.", fr: "Ce que tu vois marcher derrière l'hyène la nuit, c'est son petit."}
-  - {source: proverbs, anchor: "p304-5", file: "sources/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛkaɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
-  - {source: proverbs, anchor: "p298-36", file: "sources/proverbs/proverbs.md", line: 2961, dyu: "Sa ɲa ka misɛn, nka boro tɛ su a ra.", fr: "Le serpent a des petits yeux, mais on ne peut y mettre le doigt (en signe de mépris)."}
-  - {source: proverbs, anchor: "p299-9", file: "sources/proverbs/proverbs.md", line: 3021, dyu: "Sani i ye jɛgɛjalan kɛ ka su fifa, i tun ye o kɛ nanji ye k'a di a ɲanaman ma.", fr: "Au lieu de souffler le mort avec le poisson séché, il aurait fallu lui en faire un bouillon de son vivant."}
-  - {source: proverbs, anchor: "p300-10", file: "sources/proverbs/proverbs.md", line: 3166, dyu: "Su fɛ yirikurun finman, a tɛ mɔgɔ mina, nka a b'i lasiran.", fr: "Morceau de bois noir la nuit, ça n'attrape pas l'homme, mais ça fait peur."}
-  - {source: proverbs, anchor: "p301-15", file: "sources/proverbs/proverbs.md", line: 3171, dyu: "Su min bɛ diya, o bɛ lɔn kabini a wulada.", fr: "Quand la nuit va être bonne on le reconnait dans la soirée."}
-  - {source: proverbs, anchor: "pothers-35", file: "sources/proverbs/proverbs.md", line: 3296, dyu: "Tigi wɛrɛ bɛ sogo su la min ni duga tɛ kelen ye.", fr: "Le cadavre a un autre propriétaire que le vautour."}
-  - {source: contes, anchor: "segment-07", file: "sources/contes/other/dyu/jaradenw.md", line: 39, dyu: "Suruku k’a ta su bɔ ka a firi Jara kan.", fr: "Elle le sortit, le jeta sur la lionne et s’enfuit."}
-  - {source: contes, anchor: "segment-04", file: "sources/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
+  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
+  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
+  - {source: proverbs, anchor: "p291-29", file: "corpus/proverbs/proverbs.md", line: 96, dyu: "Ala ka sula lɔn kojugukɛbaga ye, k'a to a kana yeri kɛ su fɛ.", fr: "Dieu sait que le singe est mauvais, c'est pourquoi il ne lui a pas permis de voir la nuit."}
+  - {source: proverbs, anchor: "p292-30", file: "corpus/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
+  - {source: proverbs, anchor: "p302-26", file: "corpus/proverbs/proverbs.md", line: 1606, dyu: "Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.", fr: "C'est qu'on dit près du cadavre du lion on ne peut pas dire cela près de son vivant."}
+  - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
+  - {source: proverbs, anchor: "p297-4", file: "corpus/proverbs/proverbs.md", line: 2206, dyu: "N'i ka basa jannin ye, a su lo.", fr: "Dès que tu vois le margouillat sur le dos, c'est qu'il est mort."}
+  - {source: proverbs, anchor: "p309-21", file: "corpus/proverbs/proverbs.md", line: 2246, dyu: "N'i ka fɛn min ye a bɛ tagama surugu kɔ fɛ su fɛ, a den lo.", fr: "Ce que tu vois marcher derrière l'hyène la nuit, c'est son petit."}
+  - {source: proverbs, anchor: "p304-5", file: "corpus/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛkaɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
+  - {source: proverbs, anchor: "p298-36", file: "corpus/proverbs/proverbs.md", line: 2961, dyu: "Sa ɲa ka misɛn, nka boro tɛ su a ra.", fr: "Le serpent a des petits yeux, mais on ne peut y mettre le doigt (en signe de mépris)."}
+  - {source: proverbs, anchor: "p299-9", file: "corpus/proverbs/proverbs.md", line: 3021, dyu: "Sani i ye jɛgɛjalan kɛ ka su fifa, i tun ye o kɛ nanji ye k'a di a ɲanaman ma.", fr: "Au lieu de souffler le mort avec le poisson séché, il aurait fallu lui en faire un bouillon de son vivant."}
+  - {source: proverbs, anchor: "p300-10", file: "corpus/proverbs/proverbs.md", line: 3166, dyu: "Su fɛ yirikurun finman, a tɛ mɔgɔ mina, nka a b'i lasiran.", fr: "Morceau de bois noir la nuit, ça n'attrape pas l'homme, mais ça fait peur."}
+  - {source: proverbs, anchor: "p301-15", file: "corpus/proverbs/proverbs.md", line: 3171, dyu: "Su min bɛ diya, o bɛ lɔn kabini a wulada.", fr: "Quand la nuit va être bonne on le reconnait dans la soirée."}
+  - {source: proverbs, anchor: "pothers-35", file: "corpus/proverbs/proverbs.md", line: 3296, dyu: "Tigi wɛrɛ bɛ sogo su la min ni duga tɛ kelen ye.", fr: "Le cadavre a un autre propriétaire que le vautour."}
+  - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 39, dyu: "Suruku k’a ta su bɔ ka a firi Jara kan.", fr: "Elle le sortit, le jeta sur la lionne et s’enfuit."}
+  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
 ---
 
 ## sú

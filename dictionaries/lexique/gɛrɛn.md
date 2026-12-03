@@ -4,7 +4,7 @@ title: "gɛrɛn — gwɛ̀rɛn, gwɛ́rɛ, gwɛ́rɛn, gɛ̀rɛn, gɛ́rɛ, gɛ�
 description: "Forme écrite gɛrɛn : gwɛ̀rɛn, gwɛ́rɛ, gwɛ́rɛn, gɛ̀rɛn, gɛ́rɛ, gɛ́rɛn (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,8 @@ x-surfaces:
   - "gɛ́rɛn"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-23", file: "sources/proverbs/proverbs.md", line: 3441, dyu: "Yiriden gwɛrɛn bɛ se ka ben yiriden mɔnin ɲa.", fr: "Le fruit vert peut tomber avant le fruit mûr."}
-  - {source: verses, anchor: "v-2d2d45b5", file: "sources/verses/verses-22.md", line: 125, dyu: "Aw ye gwɛrɛ Ala la, ale fana bena gwɛrɛ aw la.—Zaki 4:8.", fr: "Approchez-\u200bvous de Dieu, et il s’approchera de vous (Jacq. 4:8)."}
+  - {source: proverbs, anchor: "p310-23", file: "corpus/proverbs/proverbs.md", line: 3441, dyu: "Yiriden gwɛrɛn bɛ se ka ben yiriden mɔnin ɲa.", fr: "Le fruit vert peut tomber avant le fruit mûr."}
+  - {source: verses, anchor: "v-2d2d45b5", file: "corpus/verses/verses-22.md", line: 125, dyu: "Aw ye gwɛrɛ Ala la, ale fana bena gwɛrɛ aw la.—Zaki 4:8.", fr: "Approchez-\u200bvous de Dieu, et il s’approchera de vous (Jacq. 4:8)."}
 ---
 
 ## gɛ̀rɛn

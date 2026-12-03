@@ -4,7 +4,7 @@ title: "yɛlɛma — yɛlɛma, yɛ̀lɛma, yɛ̀lɛmɛ"
 description: "Forme écrite yɛlɛma : yɛlɛma, yɛ̀lɛma, yɛ̀lɛmɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "yɛ̀lɛmɛ"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p300-4", file: "sources/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
-  - {source: proverbs, anchor: "p292-20", file: "sources/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
-  - {source: proverbs, anchor: "p296-8", file: "sources/proverbs/proverbs.md", line: 2391, dyu: "N'i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ.", fr: "Si tu ne veux plus voir des hommes, déménages en brousse."}
+  - {source: proverbs, anchor: "p300-4", file: "corpus/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
+  - {source: proverbs, anchor: "p292-20", file: "corpus/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
+  - {source: proverbs, anchor: "p296-8", file: "corpus/proverbs/proverbs.md", line: 2391, dyu: "N'i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ.", fr: "Si tu ne veux plus voir des hommes, déménages en brousse."}
 ---
 
 ## yɛ̀lɛma

@@ -4,7 +4,7 @@ title: "kàtuguni"
 description: "Entrée du lexique (bamadaba) : kàtuguni, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,8 @@ x-form: "katuguni"
 x-surfaces: ["kàtuguni"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "sources/syllabaire/dyu/syllabaire.md", line: 188, dyu: "Ali ni Musa ka sun don, katuguni o ye silamaw ye.", fr: "Ali et Moussa ont jeûné car ils sont musulmans."}
-  - {source: syllabaire, anchor: "segment-29", file: "sources/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
+  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 188, dyu: "Ali ni Musa ka sun don, katuguni o ye silamaw ye.", fr: "Ali et Moussa ont jeûné car ils sont musulmans."}
+  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
 ---
 
 ## kàtuguni

@@ -4,7 +4,7 @@ title: "bùlonkɔnɔsi"
 description: "Entrée du lexique (bamadaba) : bùlonkɔnɔsi, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "bulonkonosi"
 x-surfaces: ["bùlonkɔnɔsi"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p305-19", file: "sources/proverbs/proverbs.md", line: 296, dyu: "Bulonkɔnɔsi tɛ se ka den n'a fa kɛ flan ye.", fr: "Dormir dans le même vestibule ne fait pas que l'enfant et son père soient des camarades d'âge."}
+  - {source: proverbs, anchor: "p305-19", file: "corpus/proverbs/proverbs.md", line: 296, dyu: "Bulonkɔnɔsi tɛ se ka den n'a fa kɛ flan ye.", fr: "Dormir dans le même vestibule ne fait pas que l'enfant et son père soient des camarades d'âge."}
 ---
 
 ## bùlonkɔnɔsi

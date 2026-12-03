@@ -4,7 +4,7 @@ title: "denkunli — denkunli, dénkunli"
 description: "Forme écrite denkunli : denkunli, dénkunli (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,8 @@ x-surfaces:
   - "dénkunli"
 x-dicts: [personal, youssouf, coulibaly]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
-  - {source: syllabaire, anchor: "segment-26", file: "sources/syllabaire/dyu/syllabaire.md", line: 206, dyu: "Mɔgɔ bɛɛ nana tuma min na, o ka denkunli kɛ.", fr: "Quand toute la foule fut rassemblée, ils baptisèrent l'enfant."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
+  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 206, dyu: "Mɔgɔ bɛɛ nana tuma min na, o ka denkunli kɛ.", fr: "Quand toute la foule fut rassemblée, ils baptisèrent l'enfant."}
 ---
 
 ## dénkunli

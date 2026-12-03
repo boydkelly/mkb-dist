@@ -4,7 +4,7 @@ title: "dalamaga — dá la maa, dálamaga, dálamàga"
 description: "Forme écrite dalamaga : dá la maa, dálamaga, dálamàga (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dálamàga"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p393-19", file: "sources/proverbs/proverbs.md", line: 1206, dyu: "Ka segi kumakɔrɔ kan, o ye dalamaga le ye.", fr: "Retourner à la même parole déjà dites, revient à remuer simplement les lèvres."}
+  - {source: proverbs, anchor: "p393-19", file: "corpus/proverbs/proverbs.md", line: 1206, dyu: "Ka segi kumakɔrɔ kan, o ye dalamaga le ye.", fr: "Retourner à la même parole déjà dites, revient à remuer simplement les lèvres."}
 ---
 
 ## dálamaga

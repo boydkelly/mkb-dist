@@ -4,7 +4,7 @@ title: "dumuni — dumuni, dúmuni"
 description: "Forme écrite dumuni : dumuni, dúmuni (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,8 @@ x-surfaces:
   - "dúmuni"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-ba7fa5f0", file: "sources/verses/verses-22.md", line: 890, dyu: "Masacɛ fila nunu bena sigi dumuni kelen kunna. U . . . bena galon tigɛ ɲɔgɔn ye.—Dan. 11:27.", fr: "Ces deux rois […] s’assiéront à une même table, se mentant l’un à l’autre (Dan. 11:27)."}
-  - {source: verses, anchor: "v-fa0dfada", file: "sources/verses/verses-22.md", line: 1140, dyu: "Ni suuw tena kunun, o tuma na: “An ka dumuni kɛ ka minni kɛ, bari sini an bena sa.”—1 Kor. 15:3…", fr: "Si les morts ne doivent pas être ressuscités, «\u00a0mangeons et buvons, car demain il nous faudra mourir\u00a0» (1\u00a0Cor. 15:32)."}
+  - {source: verses, anchor: "v-ba7fa5f0", file: "corpus/verses/verses-22.md", line: 890, dyu: "Masacɛ fila nunu bena sigi dumuni kelen kunna. U . . . bena galon tigɛ ɲɔgɔn ye.—Dan. 11:27.", fr: "Ces deux rois […] s’assiéront à une même table, se mentant l’un à l’autre (Dan. 11:27)."}
+  - {source: verses, anchor: "v-fa0dfada", file: "corpus/verses/verses-22.md", line: 1140, dyu: "Ni suuw tena kunun, o tuma na: “An ka dumuni kɛ ka minni kɛ, bari sini an bena sa.”—1 Kor. 15:3…", fr: "Si les morts ne doivent pas être ressuscités, «\u00a0mangeons et buvons, car demain il nous faudra mourir\u00a0» (1\u00a0Cor. 15:32)."}
 ---
 
 ## dumuni

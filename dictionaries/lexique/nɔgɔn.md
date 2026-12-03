@@ -4,7 +4,7 @@ title: "nɔgɔn"
 description: "Entrée du lexique (sante) : nɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,8 @@ x-form-loose: "nogon"
 x-surfaces: ["nɔgɔn"]
 x-dicts: [sante]
 x-attestations:
-  - {source: syllabaire, anchor: "segment-31", file: "sources/syllabaire/dyu/syllabaire.md", line: 266, dyu: "Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»", fr: "Fatimata dit : «Non, je ne ferai plus une chose pareille. »"}
-  - {source: proverbs, anchor: "pothers-55", file: "sources/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
+  - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 266, dyu: "Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»", fr: "Fatimata dit : «Non, je ne ferai plus une chose pareille. »"}
+  - {source: proverbs, anchor: "pothers-55", file: "corpus/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
 ---
 
 ## nɔgɔn

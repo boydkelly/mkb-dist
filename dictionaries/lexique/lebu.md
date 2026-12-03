@@ -4,7 +4,7 @@ title: "lebu — lebu, lèbu"
 description: "Forme écrite lebu : lebu, lèbu (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "lèbu"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p310-31", file: "sources/proverbs/proverbs.md", line: 2731, dyu: "Ni mɔgɔ saba ka jɛn kurusi kelen na, dɔ ta lebu le b'a ra.", fr: "Si trois personnes partagent une culotte, l'un court le danger de rester tout nu un jour."}
+  - {source: proverbs, anchor: "p310-31", file: "corpus/proverbs/proverbs.md", line: 2731, dyu: "Ni mɔgɔ saba ka jɛn kurusi kelen na, dɔ ta lebu le b'a ra.", fr: "Si trois personnes partagent une culotte, l'un court le danger de rester tout nu un jour."}
 ---
 
 ## lebu

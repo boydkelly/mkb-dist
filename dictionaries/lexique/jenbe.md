@@ -4,7 +4,7 @@ title: "jenbe — jenbe, jènbe, jùme, jùnbe"
 description: "Forme écrite jenbe : jenbe, jènbe, jùme, jùnbe (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,9 @@ x-surfaces:
   - "jùnbe"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "pothers-96", file: "sources/proverbs/proverbs.md", line: 1041, dyu: "Jenbe tɛ a yɛrɛ fɔ", fr: "On ne vante pas ses propres mérites (On laisse le soin aux autres)"}
-  - {source: proverbs, anchor: "pothers-1", file: "sources/proverbs/proverbs.md", line: 1046, dyu: "Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le b'a fɔ.", fr: "Ce n'est pas le tam-tam qui parle mais celui qui le joue."}
-  - {source: proverbs, anchor: "pothers-15", file: "sources/proverbs/proverbs.md", line: 1051, dyu: "Jenbe tɛ a yɛrɛ fɔ.", fr: "Le tam-tam ne résonne pas seul."}
+  - {source: proverbs, anchor: "pothers-96", file: "corpus/proverbs/proverbs.md", line: 1041, dyu: "Jenbe tɛ a yɛrɛ fɔ", fr: "On ne vante pas ses propres mérites (On laisse le soin aux autres)"}
+  - {source: proverbs, anchor: "pothers-1", file: "corpus/proverbs/proverbs.md", line: 1046, dyu: "Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le b'a fɔ.", fr: "Ce n'est pas le tam-tam qui parle mais celui qui le joue."}
+  - {source: proverbs, anchor: "pothers-15", file: "corpus/proverbs/proverbs.md", line: 1051, dyu: "Jenbe tɛ a yɛrɛ fɔ.", fr: "Le tam-tam ne résonne pas seul."}
 ---
 
 ## jenbe

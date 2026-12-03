@@ -4,7 +4,7 @@ title: "wasa — wasa, wàsa"
 description: "Forme écrite wasa : wasa, wàsa (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "wàsa"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "sources/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
+  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
 ---
 
 ## wàsa

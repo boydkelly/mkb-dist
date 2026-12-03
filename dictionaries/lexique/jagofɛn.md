@@ -4,7 +4,7 @@ title: "jàgofɛn"
 description: "Entrée du lexique (bamadaba) : jàgofɛn, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "jagofen"
 x-surfaces: ["jàgofɛn"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p304-29", file: "sources/proverbs/proverbs.md", line: 1011, dyu: "Jagofɛn ɲuman le bɛ a yɛrɛ fiyeere.", fr: "La bonne marchandise se vend d'elle-même."}
+  - {source: proverbs, anchor: "p304-29", file: "corpus/proverbs/proverbs.md", line: 1011, dyu: "Jagofɛn ɲuman le bɛ a yɛrɛ fiyeere.", fr: "La bonne marchandise se vend d'elle-même."}
 ---
 
 ## jàgofɛn

@@ -4,7 +4,7 @@ title: "kogo — kogo, kógo, kóko"
 description: "Forme écrite kogo : kogo, kógo, kóko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kóko"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p292-18", file: "sources/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
+  - {source: proverbs, anchor: "p292-18", file: "corpus/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
 ---
 
 ## kógo

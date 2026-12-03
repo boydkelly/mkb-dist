@@ -4,7 +4,7 @@ title: "tu — tu, tù, tùu, tú, túu, túuu"
 description: "Forme écrite tu : tu, tù, tùu, tú, túu, túuu (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,9 @@ x-surfaces:
   - "túuu"
 x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p302-31", file: "sources/proverbs/proverbs.md", line: 1691, dyu: "Mɔgɔ bɛ jɔn tu dɔ ra, nka i sirifu bɛ bɔ a ra.", fr: "Tu peux mépriser une forêt, mais il y aura suffisamment de lianes dedans pour t'attacher."}
-  - {source: proverbs, anchor: "pothers-52", file: "sources/proverbs/proverbs.md", line: 2726, dyu: "Ni mɔgɔ ma tuu gosi i t'a kɔnɔna koo lɔn.", fr: "Si tu ne secoues pas le buisson, tu ne sais pas ce qu'il y a à l'intérieur."}
-  - {source: proverbs, anchor: "p304-28", file: "sources/proverbs/proverbs.md", line: 2831, dyu: "Ni tu ma gwasi a kɔnɔnɔfɛn tɛ lɔn.", fr: "Tant qu'on ne frappe dans le buisson on ne sait pas ce qu'il y a dedans."}
+  - {source: proverbs, anchor: "p302-31", file: "corpus/proverbs/proverbs.md", line: 1691, dyu: "Mɔgɔ bɛ jɔn tu dɔ ra, nka i sirifu bɛ bɔ a ra.", fr: "Tu peux mépriser une forêt, mais il y aura suffisamment de lianes dedans pour t'attacher."}
+  - {source: proverbs, anchor: "pothers-52", file: "corpus/proverbs/proverbs.md", line: 2726, dyu: "Ni mɔgɔ ma tuu gosi i t'a kɔnɔna koo lɔn.", fr: "Si tu ne secoues pas le buisson, tu ne sais pas ce qu'il y a à l'intérieur."}
+  - {source: proverbs, anchor: "p304-28", file: "corpus/proverbs/proverbs.md", line: 2831, dyu: "Ni tu ma gwasi a kɔnɔnɔfɛn tɛ lɔn.", fr: "Tant qu'on ne frappe dans le buisson on ne sait pas ce qu'il y a dedans."}
 ---
 
 ## tú

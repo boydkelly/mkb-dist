@@ -4,7 +4,7 @@ title: "jùrukisɛ"
 description: "Entrée du lexique (bamadaba) : jùrukisɛ, 1 sens."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "jurukise"
 x-surfaces: ["jùrukisɛ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p298-34", file: "sources/proverbs/proverbs.md", line: 2756, dyu: "Ni sa kunkolo tigɛra, a tɔ kɛra jurukisɛ ye.", fr: "Quand la tête du serpent est coupée, il n'est plus qu'un corde."}
+  - {source: proverbs, anchor: "p298-34", file: "corpus/proverbs/proverbs.md", line: 2756, dyu: "Ni sa kunkolo tigɛra, a tɔ kɛra jurukisɛ ye.", fr: "Quand la tête du serpent est coupée, il n'est plus qu'un corde."}
 ---
 
 ## jùrukisɛ

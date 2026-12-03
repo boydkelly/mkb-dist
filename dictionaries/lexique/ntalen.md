@@ -4,7 +4,7 @@ title: "ntalen — ntalen, ntàlen, ntàlon, talen"
 description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,10 @@ x-surfaces:
   - "talen"
 x-dicts: [personal, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/dimi.md", line: 3, dyu: "Ntalen kelen ye ! N k’a tigɛ k’a bla."}
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/jaradenw.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/subagaya.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
-  - {source: contes, anchor: "segment-01", file: "sources/contes/other/dyu/sula.md", line: 3, dyu: "Ntalen ! Ntalen ! N k’a sɔrɔ Sula ni Sonsani le ra.", fr: "Il était une fois un singe et un lièvre."}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/dimi.md", line: 3, dyu: "Ntalen kelen ye ! N k’a tigɛ k’a bla."}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/jaradenw.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/subagaya.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
+  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sula.md", line: 3, dyu: "Ntalen ! Ntalen ! N k’a sɔrɔ Sula ni Sonsani le ra.", fr: "Il était une fois un singe et un lièvre."}
 ---
 
 ## ntàlen

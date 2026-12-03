@@ -4,7 +4,7 @@ title: "kɔfɛ — kɔfɛ, kɔ́fɛ, kɔ́fɛ̀"
 description: "Forme écrite kɔfɛ : kɔfɛ, kɔ́fɛ, kɔ́fɛ̀ (personal, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kɔ́fɛ̀"
 x-dicts: [personal, bamadaba]
 x-attestations:
-  - {source: verses, anchor: "v-edc9c91a", file: "sources/verses/verses-22.md", line: 350, dyu: "Piyɛri hakili jigira Yezu ka kuma na . . . Piyɛri bɔra luu kɔfɛ ka kasi kosɔbɛ.—Mat. 26:75.", fr: "Pierre se souvint que Jésus avait dit\u00a0: «\u00a0[…] Tu me renieras trois fois.\u00a0» Et il sortit et pleura amèrement (Mat. 26:75)."}
+  - {source: verses, anchor: "v-edc9c91a", file: "corpus/verses/verses-22.md", line: 350, dyu: "Piyɛri hakili jigira Yezu ka kuma na . . . Piyɛri bɔra luu kɔfɛ ka kasi kosɔbɛ.—Mat. 26:75.", fr: "Pierre se souvint que Jésus avait dit\u00a0: «\u00a0[…] Tu me renieras trois fois.\u00a0» Et il sortit et pleura amèrement (Mat. 26:75)."}
 ---
 
 ## kɔ́fɛ

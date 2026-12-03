@@ -4,7 +4,7 @@ title: "kaburu — kaburu, kábru, káburu"
 description: "Forme écrite kaburu : kaburu, kábru, káburu (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique
-  at: "2026-12-03T09:52:18Z"
+  at: "2026-12-03T12:43:57Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "káburu"
 x-dicts: [sante, bamadaba]
 x-attestations:
-  - {source: proverbs, anchor: "p307-31", file: "sources/proverbs/proverbs.md", line: 696, dyu: "Fɛn bɛɛ kura cɛ ka ɲi, fɔ kaburu kura.", fr: "Tout nouveau tout beau, sauf la tombe."}
+  - {source: proverbs, anchor: "p307-31", file: "corpus/proverbs/proverbs.md", line: 696, dyu: "Fɛn bɛɛ kura cɛ ka ɲi, fɔ kaburu kura.", fr: "Tout nouveau tout beau, sauf la tombe."}
 ---
 
 ## kaburu
