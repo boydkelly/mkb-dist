@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɔɔnin — dɔɔni, dɔɔnin, dɔ́ɔnin"
 description: "Forme écrite dɔɔnin : dɔɔni, dɔɔnin, dɔ́ɔnin (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

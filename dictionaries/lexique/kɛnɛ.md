@@ -3,8 +3,8 @@ type: Lexeme
 title: "kɛnɛ — kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ"
 description: "Forme écrite kɛnɛ : kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

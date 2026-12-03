@@ -3,8 +3,8 @@ type: Lexeme
 title: "balima — balima, bá den ma, bádema, bádima, bálema, bálima, bárama"
 description: "Forme écrite balima : balima, bá den ma, bádema, bádima, bálema, bálima, bárama (personal, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

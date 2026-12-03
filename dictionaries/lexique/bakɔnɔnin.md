@@ -3,8 +3,8 @@ type: Lexeme
 title: "bakɔnɔnin — bá la kɔnɔ nin fin, bá la kɔ̀nɔ nin, bákɔnɔnin"
 description: "Forme écrite bakɔnɔnin : bá la kɔnɔ nin fin, bá la kɔ̀nɔ nin, bákɔnɔnin (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

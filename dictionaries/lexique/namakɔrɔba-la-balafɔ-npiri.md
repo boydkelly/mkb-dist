@@ -3,8 +3,8 @@ type: Lexeme
 title: "nàmakɔrɔba-lá-bálafɔ-npíri"
 description: "Entrée du lexique (bamadaba) : nàmakɔrɔba-lá-bálafɔ-npíri, 1 sens."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

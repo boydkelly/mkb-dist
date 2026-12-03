@@ -3,8 +3,8 @@ type: Lexeme
 title: "sangaci — sàn ci, sàngaci"
 description: "Forme écrite sangaci : sàn ci, sàngaci (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

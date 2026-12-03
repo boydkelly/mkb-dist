@@ -3,8 +3,8 @@ type: Lexeme
 title: "mɔɲɔnkɔ — mɔnyɔngɔ, mɔnyɔnkɔ, mɔɲɔnkɔ, mɔ̀ɲɔnkɔ"
 description: "Forme écrite mɔɲɔnkɔ : mɔnyɔngɔ, mɔnyɔnkɔ, mɔɲɔnkɔ, mɔ̀ɲɔnkɔ (personal, sante ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

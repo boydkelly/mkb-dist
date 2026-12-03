@@ -3,8 +3,8 @@ type: Lexeme
 title: "nkɛlɛnnkɛlɛn — kɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnnkɛlɛn"
 description: "Forme écrite nkɛlɛnnkɛlɛn : kɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnnkɛlɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

@@ -3,8 +3,8 @@ type: Lexeme
 title: "tasari — tàsali, tàsari, tɛ̀sɛyin"
 description: "Forme écrite tasari : tàsali, tàsari, tɛ̀sɛyin (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

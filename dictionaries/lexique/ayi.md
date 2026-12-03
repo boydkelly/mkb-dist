@@ -3,8 +3,8 @@ type: Lexeme
 title: "ayi — ayi, àyi"
 description: "Forme écrite ayi : ayi, àyi (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

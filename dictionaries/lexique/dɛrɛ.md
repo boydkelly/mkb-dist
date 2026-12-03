@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɛrɛ — dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ"
 description: "Forme écrite dɛrɛ : dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

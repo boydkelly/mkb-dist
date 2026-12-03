@@ -3,8 +3,8 @@ type: Lexeme
 title: "syɛminawara — shɛ̀minawara, syɛ̀minawara, sɛ̀minawara"
 description: "Forme écrite syɛminawara : shɛ̀minawara, syɛ̀minawara, sɛ̀minawara (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

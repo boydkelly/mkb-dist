@@ -3,8 +3,8 @@ type: Lexeme
 title: "kɔrɔ — kɔrɔ, kɔ̀rɔ, kɔ́rɔ"
 description: "Forme écrite kɔrɔ : kɔrɔ, kɔ̀rɔ, kɔ́rɔ (personal, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 17 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

@@ -3,8 +3,8 @@ type: Lexeme
 title: "tilebiyanfan — tlè bi yàn fan, tìlebiyànfan"
 description: "Forme écrite tilebiyanfan : tlè bi yàn fan, tìlebiyànfan (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

@@ -3,8 +3,8 @@ type: Lexeme
 title: "bɛɛnkɛ — bélen kɛ, béren kɛ, bɛɛnkɛ, bɛ́n kɛ, bɛ́rɛn kɛ, bɛ́ɛnkɛ"
 description: "Forme écrite bɛɛnkɛ : bélen kɛ, béren kɛ, bɛɛnkɛ, bɛ́n kɛ, bɛ́rɛn kɛ, bɛ́ɛnkɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

@@ -3,8 +3,8 @@ type: Lexeme
 title: "fɔri — fɔri, fɔrin, fɔ̀ri, fɔ́ri"
 description: "Forme écrite fɔri : fɔri, fɔrin, fɔ̀ri, fɔ́ri (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

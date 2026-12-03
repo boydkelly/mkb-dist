@@ -3,8 +3,8 @@ type: Lexeme
 title: "tɛntɛn — tɛntɛn, tɛ́ntɛn"
 description: "Forme écrite tɛntɛn : tɛntɛn, tɛ́ntɛn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

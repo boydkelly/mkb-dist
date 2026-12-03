@@ -3,8 +3,8 @@ type: Lexeme
 title: "fiɲɛ — finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn"
 description: "Forme écrite fiɲɛ : finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn (personal, bamadaba ; 5 entrées, 6 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

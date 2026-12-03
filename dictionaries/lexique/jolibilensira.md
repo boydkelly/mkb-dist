@@ -3,8 +3,8 @@ type: Lexeme
 title: "jolibilensira — jolibilensira, jòli blen sira, jòlibilensira"
 description: "Forme écrite jolibilensira : jolibilensira, jòli blen sira, jòlibilensira (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

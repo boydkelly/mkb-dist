@@ -3,8 +3,8 @@ type: Lexeme
 title: "sinaya — sinaya, sìnaya"
 description: "Forme écrite sinaya : sinaya, sìnaya (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

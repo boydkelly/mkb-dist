@@ -3,8 +3,8 @@ type: Lexeme
 title: "dala — bìla, dlà, dàla, dá rɔ, dála"
 description: "Forme écrite dala : bìla, dlà, dàla, dá rɔ, dála (bamadaba ; 3 entrées, 3 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

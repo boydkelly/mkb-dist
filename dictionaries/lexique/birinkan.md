@@ -3,8 +3,8 @@ type: Lexeme
 title: "birinkan — brí n kan, bírinkan"
 description: "Forme écrite birinkan : brí n kan, bírinkan (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

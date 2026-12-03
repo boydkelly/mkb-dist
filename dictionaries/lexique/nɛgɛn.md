@@ -3,8 +3,8 @@ type: Lexeme
 title: "nɛgɛn — nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn"
 description: "Forme écrite nɛgɛn : nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

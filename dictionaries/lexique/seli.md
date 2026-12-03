@@ -3,8 +3,8 @@ type: Lexeme
 title: "seli — seli, seri, sáli, séli, séri, sɛ́li"
 description: "Forme écrite seli : seli, seri, sáli, séli, séri, sɛ́li (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

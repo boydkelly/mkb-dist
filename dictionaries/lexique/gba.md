@@ -3,8 +3,8 @@ type: Lexeme
 title: "gba — gba, gbabugu, gbà"
 description: "Forme écrite gba : gba, gbabugu, gbà (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

@@ -3,8 +3,8 @@ type: Lexeme
 title: "samiya — samiya, sàmiya, sàmiyɛ"
 description: "Forme écrite samiya : samiya, sàmiya, sàmiyɛ (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

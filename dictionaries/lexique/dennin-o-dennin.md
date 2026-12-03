@@ -3,8 +3,8 @@ type: Lexeme
 title: "dénnin-ó-dénnin"
 description: "Entrée du lexique (bamadaba) : dénnin-ó-dénnin, 1 sens."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

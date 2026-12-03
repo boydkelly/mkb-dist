@@ -3,8 +3,8 @@ type: Lexeme
 title: "tiɲɛ — ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn"
 description: "Forme écrite tiɲɛ : ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn (personal, bamadaba ; 3 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

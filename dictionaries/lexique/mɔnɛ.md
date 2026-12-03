@@ -3,8 +3,8 @@ type: Lexeme
 title: "mɔnɛ — múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ"
 description: "Forme écrite mɔnɛ : múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

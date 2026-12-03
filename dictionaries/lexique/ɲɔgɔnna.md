@@ -3,8 +3,8 @@ type: Lexeme
 title: "ɲɔgɔnna — ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔn na"
 description: "Forme écrite ɲɔgɔnna : ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔn na (bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

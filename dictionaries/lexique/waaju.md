@@ -3,8 +3,8 @@ type: Lexeme
 title: "waaju — waaju, waju, wàaju, wàga ju, wáaju"
 description: "Forme écrite waaju : waaju, waju, wàaju, wàga ju, wáaju (sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

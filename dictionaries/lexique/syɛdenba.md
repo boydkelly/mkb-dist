@@ -3,8 +3,8 @@ type: Lexeme
 title: "syɛdenba — shyɛ̀ den ba, shɛ̀ den ba, syɛ̀denba, sɛ̀ den ba"
 description: "Forme écrite syɛdenba : shyɛ̀ den ba, shɛ̀ den ba, syɛ̀denba, sɛ̀ den ba (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

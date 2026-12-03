@@ -3,8 +3,8 @@ type: Lexeme
 title: "gɛrɛngɛrɛn — gwɛ̀rɛngwɛrɛn, gɛ̀rɛngɛrɛn"
 description: "Forme écrite gɛrɛngɛrɛn : gwɛ̀rɛngwɛrɛn, gɛ̀rɛngɛrɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

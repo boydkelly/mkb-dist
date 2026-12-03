@@ -3,8 +3,8 @@ type: Lexeme
 title: "bala — bala, balan, bàla, bála"
 description: "Forme écrite bala : bala, balan, bàla, bála (personal, youssouf, coulibaly, bamadaba ; 12 entrées, 12 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

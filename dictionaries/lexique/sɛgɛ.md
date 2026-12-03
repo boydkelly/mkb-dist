@@ -3,8 +3,8 @@ type: Lexeme
 title: "sɛgɛ — sɛgɛ, sɛ̀gɛ, sɛ́gɛ, sɛ́gɛn"
 description: "Forme écrite sɛgɛ : sɛgɛ, sɛ̀gɛ, sɛ́gɛ, sɛ́gɛn (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

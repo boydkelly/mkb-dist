@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɛbɛ — dɛbɛ, dɛ̀bɛ, dɛ́bɛ"
 description: "Forme écrite dɛbɛ : dɛbɛ, dɛ̀bɛ, dɛ́bɛ (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

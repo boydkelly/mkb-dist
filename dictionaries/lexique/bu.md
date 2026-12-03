@@ -3,8 +3,8 @@ type: Lexeme
 title: "bu — bu, bù, bú"
 description: "Forme écrite bu : bu, bù, bú (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

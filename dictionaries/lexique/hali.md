@@ -3,8 +3,8 @@ type: Lexeme
 title: "hali — hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ"
 description: "Forme écrite hali : hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

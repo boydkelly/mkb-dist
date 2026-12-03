@@ -3,8 +3,8 @@ type: Lexeme
 title: "ɲɔgɔn — nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn"
 description: "Forme écrite ɲɔgɔn : nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn (personal, bamadaba ; 3 entrées, 3 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

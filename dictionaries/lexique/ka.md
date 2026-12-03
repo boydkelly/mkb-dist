@@ -3,8 +3,8 @@ type: Lexeme
 title: "ka — k', ka, kà, ká"
 description: "Forme écrite ka : k', ka, kà, ká (personal, youssouf, coulibaly, bamadaba ; 14 entrées, 16 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

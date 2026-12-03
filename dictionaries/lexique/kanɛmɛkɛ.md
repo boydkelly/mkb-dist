@@ -3,8 +3,8 @@ type: Lexeme
 title: "kanɛmɛkɛ — kàlimɛ kɛ, kànimɛ kɛ, kànumɛ kɛ, kànɛmɛkɛ"
 description: "Forme écrite kanɛmɛkɛ : kàlimɛ kɛ, kànimɛ kɛ, kànumɛ kɛ, kànɛmɛkɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

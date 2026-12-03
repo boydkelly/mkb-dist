@@ -3,8 +3,8 @@ type: Lexeme
 title: "firi — fili, firi, frí, fìri, fíri"
 description: "Forme écrite firi : fili, firi, frí, fìri, fíri (personal, bamadaba ; 5 entrées, 6 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

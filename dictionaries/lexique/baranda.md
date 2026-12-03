@@ -3,8 +3,8 @@ type: Lexeme
 title: "baranda — baranda, bàranda"
 description: "Forme écrite baranda : baranda, bàranda (personal, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

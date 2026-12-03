@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɛsɛ — dɛsɛ, dɛ̀sɛ, dɛ́sɛ, dɛ́sɛn"
 description: "Forme écrite dɛsɛ : dɛsɛ, dɛ̀sɛ, dɛ́sɛ, dɛ́sɛn (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

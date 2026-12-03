@@ -3,8 +3,8 @@ type: Lexeme
 title: "nɔgɔsi — nàasi, nɔ̀gɔsi, nɔ̀gɔ̀si, nɔ̀nsi"
 description: "Forme écrite nɔgɔsi : nàasi, nɔ̀gɔsi, nɔ̀gɔ̀si, nɔ̀nsi (bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

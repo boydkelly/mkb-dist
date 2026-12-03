@@ -3,8 +3,8 @@ type: Lexeme
 title: "daari — daari, dari, deeli, dáari"
 description: "Forme écrite daari : daari, dari, deeli, dáari (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

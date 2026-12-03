@@ -3,8 +3,8 @@ type: Lexeme
 title: "boro — bolo, boro, bóro"
 description: "Forme écrite boro : bolo, boro, bóro (personal ; 1 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

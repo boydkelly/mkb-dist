@@ -3,8 +3,8 @@ type: Lexeme
 title: "hakɛlama — hákɛ rɔma, hákɛlama"
 description: "Forme écrite hakɛlama : hákɛ rɔma, hákɛlama (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

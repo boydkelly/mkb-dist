@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-03T13:56:17Z"
+  at: "2026-12-03T14:21:43Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]

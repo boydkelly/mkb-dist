@@ -3,8 +3,8 @@ type: Lexeme
 title: "jɔn — jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n"
 description: "Forme écrite jɔn : jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

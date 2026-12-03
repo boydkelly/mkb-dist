@@ -3,8 +3,8 @@ type: Lexeme
 title: "bɛɛ — byɛ́, bɛɛ, bɛ́ɛ"
 description: "Forme écrite bɛɛ : byɛ́, bɛɛ, bɛ́ɛ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

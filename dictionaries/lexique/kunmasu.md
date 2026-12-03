@@ -3,8 +3,8 @@ type: Lexeme
 title: "kunmasu — kunmasu, null"
 description: "Forme écrite kunmasu : kunmasu, null (youssouf ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

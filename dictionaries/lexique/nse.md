@@ -3,8 +3,8 @@ type: Lexeme
 title: "nse — nse, nsè, nsé, nsɛ́, únse"
 description: "Forme écrite nse : nse, nsè, nsé, nsɛ́, únse (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

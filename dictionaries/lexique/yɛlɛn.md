@@ -3,8 +3,8 @@ type: Lexeme
 title: "yɛlɛn — yɛlɛn, yɛ̀lɛ(n), yɛ̀lɛn"
 description: "Forme écrite yɛlɛn : yɛlɛn, yɛ̀lɛ(n), yɛ̀lɛn (personal, coulibaly, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

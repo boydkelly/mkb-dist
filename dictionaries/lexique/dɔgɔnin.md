@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɔgɔnin — dwá nin, dɔ́gɔnin, jwá nin"
 description: "Forme écrite dɔgɔnin : dwá nin, dɔ́gɔnin, jwá nin (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

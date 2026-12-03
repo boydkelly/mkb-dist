@@ -3,8 +3,8 @@ type: Lexeme
 title: "hami — hami, hámi"
 description: "Forme écrite hami : hami, hámi (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

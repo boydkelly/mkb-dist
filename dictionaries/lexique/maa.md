@@ -3,8 +3,8 @@ type: Lexeme
 title: "maa — m', maa, mà, màa"
 description: "Forme écrite maa : m', maa, mà, màa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

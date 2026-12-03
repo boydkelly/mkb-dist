@@ -3,8 +3,8 @@ type: Lexeme
 title: "nii — ni, nii, nìi, ní(i), níi"
 description: "Forme écrite nii : ni, nii, nìi, ní(i), níi (personal, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

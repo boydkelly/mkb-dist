@@ -3,8 +3,8 @@ type: Lexeme
 title: "kùnkɔrɔtasɛbɛn"
 description: "Entrée du lexique (bamadaba) : kùnkɔrɔtasɛbɛn, 1 sens."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

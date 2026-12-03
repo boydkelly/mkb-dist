@@ -3,8 +3,8 @@ type: Lexeme
 title: "sinyɛ — sinyɛ, sìnyɛ"
 description: "Forme écrite sinyɛ : sinyɛ, sìnyɛ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

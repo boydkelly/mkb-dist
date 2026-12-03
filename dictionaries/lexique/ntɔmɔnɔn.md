@@ -3,8 +3,8 @@ type: Lexeme
 title: "ntɔmɔnɔn — ntɔ́mɔlɔn, ntɔ́mɔnɔn, ntɔ́mɔ̀lɔ́n, ntɔ́mɔ̀nɔ́n"
 description: "Forme écrite ntɔmɔnɔn : ntɔ́mɔlɔn, ntɔ́mɔnɔn, ntɔ́mɔ̀lɔ́n, ntɔ́mɔ̀nɔ́n (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

@@ -3,8 +3,8 @@ type: Lexeme
 title: "wɔ̀ri"
 description: "Entrée du lexique (bamadaba) : wɔ̀ri, 1 sens."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

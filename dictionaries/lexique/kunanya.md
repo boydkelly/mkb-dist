@@ -3,8 +3,8 @@ type: Lexeme
 title: "kunanya — kunanya, kunaya"
 description: "Forme écrite kunanya : kunanya, kunaya (sante ; 1 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

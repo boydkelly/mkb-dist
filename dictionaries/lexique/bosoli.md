@@ -3,8 +3,8 @@ type: Lexeme
 title: "bósoli"
 description: "Entrée du lexique (bamadaba) : bósoli, 1 sens."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

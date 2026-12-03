@@ -3,8 +3,8 @@ type: Lexeme
 title: "flanin — flacɛ, flanin, flànin, flácɛ, flánin"
 description: "Forme écrite flanin : flacɛ, flanin, flànin, flácɛ, flánin (personal, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - dyu

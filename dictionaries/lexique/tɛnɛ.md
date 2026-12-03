@@ -3,8 +3,8 @@ type: Lexeme
 title: "tɛnɛ — tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, tɛ́nɛn"
 description: "Forme écrite tɛnɛ : tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, tɛ́nɛn (youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

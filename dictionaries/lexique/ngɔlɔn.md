@@ -3,8 +3,8 @@ type: Lexeme
 title: "ngɔlɔn — gwɔ̀lɔn, gɔ̀lɔn, ngwɔ̀lɔn, ngɔ̀lɔ, ngɔ̀lɔn, wɔ̀lɔn"
 description: "Forme écrite ngɔlɔn : gwɔ̀lɔn, gɔ̀lɔn, ngwɔ̀lɔn, ngɔ̀lɔ, ngɔ̀lɔn, wɔ̀lɔn (bamadaba ; 2 entrées, 2 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

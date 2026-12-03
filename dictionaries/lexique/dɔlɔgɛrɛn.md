@@ -3,8 +3,8 @@ type: Lexeme
 title: "dɔlɔgɛrɛn — dlɔ̀ gwɛrɛn, dlɔ̀ gɛrɛn, dɔ̀lɔ gwɛrɛn, dɔ̀lɔgɛrɛn"
 description: "Forme écrite dɔlɔgɛrɛn : dlɔ̀ gwɛrɛn, dlɔ̀ gɛrɛn, dɔ̀lɔ gwɛrɛn, dɔ̀lɔgɛrɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

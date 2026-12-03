@@ -3,8 +3,8 @@ type: Lexeme
 title: "fiyɛnmayɔrɔ — fyɛ̀n ma yɔrɔ, fìyɛnmayɔrɔ, fìɲɛ ma yɔrɔ"
 description: "Forme écrite fiyɛnmayɔrɔ : fyɛ̀n ma yɔrɔ, fìyɛnmayɔrɔ, fìɲɛ ma yɔrɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

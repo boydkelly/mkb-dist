@@ -3,8 +3,8 @@ type: Lexeme
 title: "bɔgɔ — bwà, bɔgɔ, bɔ̀gɔ"
 description: "Forme écrite bɔgɔ : bwà, bɔgɔ, bɔ̀gɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

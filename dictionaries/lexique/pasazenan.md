@@ -3,8 +3,8 @@ type: Lexeme
 title: "pasazenan — fasa, fasabana, fasazenan, pasani, pasazenan"
 description: "Forme écrite pasazenan : fasa, fasabana, fasazenan, pasani, pasazenan (sante ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

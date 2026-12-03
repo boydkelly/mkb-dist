@@ -3,8 +3,8 @@ type: Lexeme
 title: "tan — ntàn, tan, tàn, tán"
 description: "Forme écrite tan : ntàn, tan, tàn, tán (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

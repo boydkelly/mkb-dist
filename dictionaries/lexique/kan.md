@@ -3,8 +3,8 @@ type: Lexeme
 title: "kan — kaan, kan, kàn, kán, kɛ́n"
 description: "Forme écrite kan : kaan, kan, kàn, kán, kɛ́n (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 19 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

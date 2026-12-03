@@ -3,8 +3,8 @@ type: Lexeme
 title: "labila — lábìla, rɔ́ bìla"
 description: "Forme écrite labila : lábìla, rɔ́ bìla (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm

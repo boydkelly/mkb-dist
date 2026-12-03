@@ -3,8 +3,8 @@ type: Lexeme
 title: "kɔnɔɲɛ — kɔ́nɔ ɲa, kɔ́nɔɲɛ, kɔ́ɔɲa"
 description: "Forme écrite kɔnɔɲɛ : kɔ́nɔ ɲa, kɔ́nɔɲɛ, kɔ́ɔɲa (bamadaba ; 1 entrées, 1 sens)."
 generated:
-  by: process:cmd/lexique
-  at: "2026-12-03T13:56:17Z"
+  by: process:cmd/lexique-build
+  at: "2026-12-03T14:21:43Z"
 tags:
   - lexique
   - bm
