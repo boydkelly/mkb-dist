@@ -4,7 +4,7 @@ title: "kɛlɛ — kɛlɛ, kɛrɛ, kɛ̀lɛ, kɛ́lɛ"
 description: "Forme écrite kɛlɛ : kɛlɛ, kɛrɛ, kɛ̀lɛ, kɛ́lɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

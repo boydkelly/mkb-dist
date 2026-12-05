@@ -4,7 +4,7 @@ title: "na — dán, n', na, nan, nà, nàn, ná, nán"
 description: "Forme écrite na : dán, n', na, nan, nà, nàn, ná, nán (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

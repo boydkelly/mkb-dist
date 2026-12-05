@@ -4,7 +4,7 @@ title: "wɔ̀(ɔ)si"
 description: "Entrée du lexique (coulibaly) : wɔ̀(ɔ)si, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

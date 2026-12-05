@@ -4,7 +4,7 @@ title: "walayi — walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi"
 description: "Forme écrite walayi : walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

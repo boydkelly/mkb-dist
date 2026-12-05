@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sonsanin — sonsanin, sònsanin"
-description: "Forme écrite sonsanin : sonsanin, sònsanin (youssouf, coulibaly ; 2 entrées, 2 sens)."
+title: "sonsanin — sonsanin, sonzani, sonzanni, sozani, sònsanin"
+description: "Forme écrite sonsanin : sonsanin, sonzani, sonzanni, sozani, sònsanin (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu
@@ -13,9 +13,20 @@ x-langs: [dyu]
 x-form: "sonsanin"
 x-surfaces:
   - "sonsanin"
+  - "sonzani"
+  - "sonzanni"
+  - "sozani"
   - "sònsanin"
-x-dicts: [youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
+
+## sònsanin
+
+*julakan (dyu)*
+
+- lièvre, lapin
+    - *ex.* mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na. — On ne gaspille pas sa cartouche pour éléphant sur un lapin.
+    - *cf. syn.* saningɔrɔni, kɔrɔsani
 
 ## sònsanin
 

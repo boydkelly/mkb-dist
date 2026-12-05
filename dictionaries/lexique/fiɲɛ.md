@@ -4,7 +4,7 @@ title: "fiɲɛ — finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, 
 description: "Forme écrite fiɲɛ : finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn (julakan, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

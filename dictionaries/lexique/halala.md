@@ -4,7 +4,7 @@ title: "halala — halala, hàlala, hálala"
 description: "Forme écrite halala : halala, hàlala, hálala (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

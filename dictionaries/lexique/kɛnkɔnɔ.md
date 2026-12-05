@@ -4,7 +4,7 @@ title: "kɛnkɔnɔ — kɛnkɔnɔ, kɛ́nkɔnɔ"
 description: "Forme écrite kɛnkɔnɔ : kɛnkɔnɔ, kɛ́nkɔnɔ (sante, bamadaba ; 2 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

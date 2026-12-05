@@ -4,7 +4,7 @@ title: "nɔnkɔnma — nɔ̀ngɔnma, nɔ̀ngɔnmasa, nɔ̀nkɔnma"
 description: "Forme écrite nɔnkɔnma : nɔ̀ngɔnma, nɔ̀ngɔnmasa, nɔ̀nkɔnma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

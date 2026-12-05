@@ -4,7 +4,7 @@ title: "lafiya — lafiya, lafɔnyɔn, làfiya, làfya, láfiya, láfyɛn, láf�
 description: "Forme écrite lafiya : lafiya, lafɔnyɔn, làfiya, làfya, láfiya, láfyɛn, láfɔnyɔ, láfɔnyɔn (youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

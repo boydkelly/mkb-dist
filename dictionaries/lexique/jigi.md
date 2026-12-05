@@ -4,7 +4,7 @@ title: "jigi — jigi, jìgi, jígi"
 description: "Forme écrite jigi : jigi, jìgi, jígi (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

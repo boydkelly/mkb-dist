@@ -4,7 +4,7 @@ title: "si — si, sii, sì, sí, síi"
 description: "Forme écrite si : si, sii, sì, sí, síi (julakan, youssouf, coulibaly, sante, bamadaba ; 18 entrées, 21 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "sin — si, sin, sìn, sí(n), sín"
 description: "Forme écrite sin : si, sin, sìn, sí(n), sín (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

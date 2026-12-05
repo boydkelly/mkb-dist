@@ -4,7 +4,7 @@ title: "kala — kala, kalan, karan, kàla, kàlan, kála, kálan, káran"
 description: "Forme écrite kala : kala, kalan, karan, kàla, kàlan, kála, kálan, káran (julakan, youssouf, coulibaly, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

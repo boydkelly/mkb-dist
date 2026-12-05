@@ -4,7 +4,7 @@ title: "ncɔrɔkɔ — ncɔ́rɔkɔ, nsɔ́rɔkɔ"
 description: "Forme écrite ncɔrɔkɔ : ncɔ́rɔkɔ, nsɔ́rɔkɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

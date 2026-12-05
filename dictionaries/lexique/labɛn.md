@@ -4,7 +4,7 @@ title: "labɛn — labɛn, làbɛn, lábɛn, lábɛ̀n, rɔ́ bɛ̀n"
 description: "Forme écrite labɛn : labɛn, làbɛn, lábɛn, lábɛ̀n, rɔ́ bɛ̀n (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

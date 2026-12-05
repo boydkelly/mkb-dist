@@ -4,7 +4,7 @@ title: "jɔ — dɔ̀, jɔ, jɔ̀, jɔ́, jɔ́n"
 description: "Forme écrite jɔ : dɔ̀, jɔ, jɔ̀, jɔ́, jɔ́n (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

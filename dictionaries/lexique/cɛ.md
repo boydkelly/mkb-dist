@@ -4,7 +4,7 @@ title: "cɛ — cɛ, cɛɛ, cɛ̀, cɛ́, kɛ̀"
 description: "Forme écrite cɛ : cɛ, cɛɛ, cɛ̀, cɛ́, kɛ̀ (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

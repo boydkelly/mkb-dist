@@ -4,7 +4,7 @@ title: "kaan file file"
 description: "Entrée du lexique (julakan) : kaan file file, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

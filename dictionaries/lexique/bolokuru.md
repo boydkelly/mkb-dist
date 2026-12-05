@@ -4,7 +4,7 @@ title: "bolokuru — bolokuru, bólo kuru nin, bólokuru"
 description: "Forme écrite bolokuru : bolokuru, bólo kuru nin, bólokuru (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

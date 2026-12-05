@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]
@@ -10872,6 +10872,12 @@ pos: n
 > *Exemple :* sonw nan na kunu su fɛ.\
 > | Les voleurs sont venus hier nuit.
 
+### sònsanin | sonsanin | sonzanni | sozani | sonzani
+* lièvre, lapin
+> *Exemple :* mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na.\
+> | On ne gaspille pas sa cartouche pour éléphant sur un lapin.
+ - *cf. syn.* saningɔrɔni, kɔrɔsani
+
 ### sònsoro | sonsoro | sonsori
 * s'accroupir
 > *Exemple :* a sonsorora ka domuni kɛ.\
@@ -10884,12 +10890,6 @@ pos: n
 
 > *Exemple :* n i t’a fε ka kaso kε, i ma kan ka sonyali kε.\
 > | Si tu ne veux pas faire la prison, il ne faut pas voler.
-
-### sònzannin | sonzanni | sozani | sonsanin | sonzani
-* lièvre, lapin
-> *Exemple :* mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na.\
-> | On ne gaspille pas sa cartouche pour éléphant sur un lapin.
- - *cf. syn.* saningɔrɔni, kɔrɔsani
 
 ### sòso | soso
 * moustique
@@ -11507,7 +11507,7 @@ pos: n
 * destination, solution
 
 ### tagbusi
-* langue dioula populaire (dénaturée)
+* langue dioula populaire
 
 ### taji
 * pétrole

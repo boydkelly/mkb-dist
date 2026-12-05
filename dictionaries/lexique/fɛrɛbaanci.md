@@ -4,7 +4,7 @@ title: "fɛrɛbaanci — fɛrɛbaanci, fɛ́rɛ baga nci, fɛ́rɛbaanci"
 description: "Forme écrite fɛrɛbaanci : fɛrɛbaanci, fɛ́rɛ baga nci, fɛ́rɛbaanci (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

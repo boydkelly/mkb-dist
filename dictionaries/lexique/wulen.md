@@ -4,7 +4,7 @@ title: "wulen — wulen, wulenman, wùlen"
 description: "Forme écrite wulen : wulen, wulenman, wùlen (julakan, youssouf, coulibaly ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

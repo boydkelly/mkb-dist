@@ -4,7 +4,7 @@ title: "kɛnɛ — kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ"
 description: "Forme écrite kɛnɛ : kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "galomajira — gwàlo ma jira, gwàlo ma yira, gàlo ma yira, gàlomajir
 description: "Forme écrite galomajira : gwàlo ma jira, gwàlo ma yira, gàlo ma yira, gàlomajira (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

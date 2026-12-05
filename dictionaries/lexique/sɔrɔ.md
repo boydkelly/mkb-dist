@@ -4,7 +4,7 @@ title: "sɔrɔ — sɔrɔ, sɔ̀rɔ, sɔ́rɔ"
 description: "Forme écrite sɔrɔ : sɔrɔ, sɔ̀rɔ, sɔ́rɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

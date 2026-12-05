@@ -4,7 +4,7 @@ title: "kunɲɔgɔn — kunnyɔgɔn, kùnɲwan, kùnɲɔgɔn"
 description: "Forme écrite kunɲɔgɔn : kunnyɔgɔn, kùnɲwan, kùnɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

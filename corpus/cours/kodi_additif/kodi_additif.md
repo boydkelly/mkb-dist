@@ -4,9 +4,9 @@ title: "ADDITIF À KÓ DÌ COURS DE DIOULA"
 x-id: ""
 x-author: "BAMBA M. DERIVE M. J."
 x-date: "2026-03-05"
-x-keywords: "Julakan, Language, Leçons"
-tags: "Julakan, Language, Leçons"
-description: ""
+x-keywords: ["Julakan","Language","Leçons"]
+tags: ["Julakan","Language","Leçons"]
+description: "ADDITIF À KÓ DÌ COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
   at: "2026-12-04T06:38:29Z"
@@ -21,461 +21,462 @@ x-category: "Julakan"
 **[glossary]**
 <!-- okf:glossary -->
 
-- **n ma mɛn dɛ** :: Mais je ne comprends pas.
-- **kuma dɔɔni dɔɔni** :: Parle lentement.
-- **i lɔ i lɔ** :: Arrête, attends.
-- **i bɛ julakan fɔ wa?** :: Est-ce que tu parles le dioula?
-- **ɔnhɔn n bɛ julakan fɔ dɔɔni** :: Oui je parle un peu.
-- **sabali, n ma mɛn kɔsɔbɛ** :: Pardon je n'ai pas bien entendu.
-- **kuma nin a kɔrɔ bɛ di ?** :: Que veut dire ce mot?
-- **o bɛ nin wele di tubabukan na?** :: Comment appelle-t-on ça en français?
-- **kuma nin a fɔko bɔra n kɔnɔ ra.** :: J'ai oublié ce que veut dire ce mot.
-- **an ka fɛn min kɛ lɔgɔkun tɛmɛnen na a b i kɔnɔ wa?** :: Est-ce que tu te souviens de ce que nous avons fait la semaine dernière?
-- **ɔnhɔn a tɛ n kɔnɔ** :: Non je m'en souviens pas.
+- **ń má mɛ́n dɛ** :: Mais je ne comprends pas.
+- **kúma dɔ́ɔni dɔ́ɔni** :: Parle lentement.
+- **í lɔ̀ í lɔ̀** :: Arrête, attends.
+- **í bé jùlakan fɔ́ wà?** :: Est-ce que tu parles le dioula?
+- **ɔ̀nhɔ́n ń bé jùlakan fɔ́ dɔ́ɔni** :: Oui je parle un peu.
+- **sábali, ń má mɛ́́n kɔ́sɔbɛ** :: Pardon je n’ai pas bien entendu.
+- **kúma nìn à kɔ́rɔ bé di ?** :: Que veut dire ce mot?
+- **ò bé nìn wéle dì tùbabukan ná?** :: Comment appelle-t-on ça en français?
+- **kúma nin a fɔ́ko bɔ́ra n kɔ́nɔ rá.** :: J’ai oublié ce que veut dire ce mot.
+- **án kà fɛ́n mín kɛ́ lɔ́gɔkun tɛ̀mɛnen ná a b í kɔ́nɔ wà?** :: Est-ce que tu te souviens de ce que nous avons fait la semaine dernière?
+- **ɔ́nhɔ̀n à tɛ́ n kɔ́nɔ** :: Non je m’en souviens pas.
 
-## Baro fɔlɔ
+## Bàro fɔ́lɔ
 
 Dialogue 1
 
-### Seku ni Musa bɛ folila sɔgɔma
+### Seku ní Musa bɛ́ fòlila sɔ̀gɔma
 
 Sekou et Moussa se saluent le matin
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : i ni sɔgɔma. — *Bonjour Moussa !*
-- **Musa** : nba..[1] hɛrɛ sira wa ? — *Bonjour, bien dormi ?*
-- **Seku** : hɛrɛ dɔrɔn, i ka kɛnɛ wa ? — *oui, tu vas bien ?*
-- **Musa** : ɔnhɔn n ka kɛnɛ. ile don ? — *oui ça va et toi ?*
-- **Seku** : n ka kɛnɛ kosobɛ. — *je vais très bien.*
+- **Seku** : í ní sɔ̀gɔma.
+- **Musa** : nbà..<sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup> hɛ́rɛ sìra wà ?
+- **Seku** : hɛ́rɛ drɔ́n, í ká kɛ́nɛ wà ?
+- **Musa** : ɔ̀nhɔ́n ń ká kɛ́nɛ. íle dòn ?
+- **Seku** : ń ká kɛ́nɛ kósobɛ.
 
-## Baro flanan
+## Bàro flànan
 
 Dialogue 2
 
-### Seku ni Musa bɛ folila tere fɛ
+### Seku ní Musa bɛ́ fòlila tèle fɛ̀
 
 Sekou et Moussa se saluent à Midi
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : Musa, i ni tere! — *bonjour Moussa !*
-- **Musa** : nba. (nse) hɛrɛ terenna. — *bonjour, bonne journée ?*
-- **Seku** : hɛrɛ dɔrɔn. i ka kɛnɛ wa? — *oui, tu vas bien ?*
-- **Musa** : ɔnhɔn n ka kɛnɛ. ile don ? — *oui ça va, et toi ?*
-- **Seku** : n ka kɛnɛ kosobɛ. — *je vais très bien.*
+- **Seku** : Musa, í ní tlè!
+- **Musa** : nbà. (nsè) hɛ́rɛ tlènna.
+- **Seku** : hɛ́rɛ drɔ́n. í ká kɛ́nɛ wà?
+- **Musa** : ɔ̀nhɔ́n ń ká kɛ́nɛ. íle dòn ?
+- **Seku** : ń ká kɛ́nɛ kósobɛ.
 
-## Baro sabanan
+## Bàro sabànan
 
 Dialogue 3
 
-### Seku ni Musa bɛ folila wula fɛ
+### Seku ní Musa bɛ́ fòlila wúla fɛ̀
 
 Sekou et Moussa se saluent l'après-midi.
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : Musa, i ni wula ! — *bonjour, Moussa !*
-- **Musa** : nba. (nse) hɛrɛ terenna? — *bonjour, bon arès-midi ?*
-- **Seku** : hɛrɛ dɔrɔn. i ka kɛnɛ wa? — *oui, tu vas bien ?*
-- **Musa** : ɔnhɔn n ka kɛnɛ. ile don ? — *oui, ça va et toi ?*
-- **Seku** : n ka kɛnɛ dɔɔni. — *ça va un peu.*
+- **Seku** : Musa, í ní wúla !
+- **Musa** : nbà. (nsè) hɛ́rɛ tlènna?
+- **Seku** : hɛ́rɛ drɔ́n. í ká kɛ́nɛ wà?
+- **Musa** : ɔ̀nhɔ́n ń ká kɛ́nɛ. íle dòn ?
+- **Seku** : ń ká kɛ́nɛ dɔ́ɔni.
 
-## Baro naaninan
+## Bàro nàaninan
 
 Dialog 4
 
-### Seku ni Musa bɛ folila su fɛ
+### Seku ní Musa bɛ́ fòlila sú fɛ̀
 
 Sekou et Moussa se saluent la nuit
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : Musa, i ni su ! — *bonsoir Moussa !*
-- **Musa** : nba. (nse) hɛrɛ terenna? — *bonsoir, bonne soirée ?*
-- **Seku** : hɛrɛ dɔrɔn. i ka kɛnɛ wa? — *oui, tu vas bien ?*
-- **Musa** : ɔnhɔn n ka kɛnɛ. ile don ? — *oui, ça va et toi ?*
-- **Seku** : n ka kɛnɛ kosobɛ; n bɛ tagala, an bɛ sɔgɔma! — *je vais très bien ; je m'en vais, à demain !*
-- **Musa** : an bɛ sɔgɔma Seku, k'an si ! — *À demain, bonne nuit !*
-- **Seku** : Amiina — *adieu*
+- **Seku** : Musa, í ní sú !
+- **Musa** : nbà. (nsè) hɛ́rɛ tlènna?
+- **Seku** : hɛ́rɛ drɔ́n. í ká kɛ́nɛ wà?
+- **Musa** : ɔ̀nhɔ́n ń ká kɛ́nɛ. íle dòn ?
+- **Seku** : ń ká kɛ́nɛ kósobɛ; ń bé táala, án bɛ́ sɔ̀gɔma!
+- **Musa** : án bɛ́ sɔ̀gɔma Seku, k’àn sí !
+- **Seku** : Amiina
 
-## Baro lɔɔrunan
+## Bàro lɔ́ɔrunan
 
 Dialogue 5
 
-### Seku bɛ Musa ɲinikala so cogoya ma
+### Seku bɛ́ Musa ɲìnikala só cógoya mà
 
 Sekou demande à Moussa des nouvelles de sa famille
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : Musa, i ni sɔgɔma ! — *bonjour Moussa !*
-- **Musa** : nba. hɛrɛ sira. — *bonjour bien dormi ?*
-- **Seku** : hɛrɛ dɔrɔn. i ka kɛnɛ wa? — *oui, tu vas bien ?*
-- **Musa** : ɔnhɔn n ka kɛnɛ. ile don ? — *oui ça va et toi ?*
-- **Seku** : n ka kɛnɛ kosobɛ; somɔgɔw don? — *je vais très bien ; et chez toi ?*
-- **Musa** : tɔɔrɔ si tɛ. — *tout va bien.*
-- **Seku** : i muso don — *et ta femme ?*
-- **Musa** : tɔɔrɔ si tɛ a la. — *elle va bien.*
-- **Seku** : denmisɛnw don? — *et tes enfants ?*
-- **Musa** : tɔɔrɔ si tɛ; somɔgɔw don? — *ils vont bien et chez toi ?*
-- **Seku** : tɔɔrɔ si tɛ. — *tout va bien.*
+- **Seku** : Musa, í ní sɔ̀gɔma !
+- **Musa** : nbà. hɛ́rɛ síra.
+- **Seku** : hɛ́rɛ drɔ́n. í ká kɛ́nɛ wà?
+- **Musa** : ɔ̀nhɔ́n ń ká kɛ́nɛ. íle dòn ?
+- **Seku** : ń ká kɛ́nɛ kósobɛ; sómɔgɔw dòn?
+- **Musa** : tɔ́ɔrɔ sí tɛ́.
+- **Seku** : í mùso dòn
+- **Musa** : tɔ́ɔrɔ sí tɛ́ à lá.
+- **Seku** : dénmisɛnw dòn?
+- **Musa** : tɔ́ɔrɔ sí tɛ́; sómɔgɔw dòn?
+- **Seku** : tɔ́ɔrɔ sí tɛ́.
 
-## Baro wɔɔrɔnan
+## Bàro wɔ́ɔrɔnan
 
 Dialogue 6
 
-### mɔgɔ bɛ da la
+### mɔ̀gɔ bɛ́ dá lá
 
 quelqu'un frappe à la porte
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Musa** : kɔ kɔ ! — *toc-toc !*
-- **Seku** : jɔn lo ? — *qui est-ce ?*
-- **Musa** : Musa — *Moussa*
-- **Seku** : don ! — *Entre !*
-- **Musa** : i ni sɔgɔma ! — *Bonjour !*
-- **Seku** : nba, hɛrɛ sira wa ? — *Bonjour, bien dormi ?*
-- **Musa** : hɛrɛ dɔrɔn, n ka kɛnɛ. — *oui, ça va ?*
-- **Seku** : tɔɔrɔ si tɛ, ile don ? — *tout va bien. et toi ?*
-- **Musa** : tɔɔrɔ si tɛ. — *tout va bien.*
-- **Seku** : i dan se ! — *bonne arrivée !*
-- **Musa** : nba (nse), i ni cɛ. — *merci.*
-- **Seku** : dɔ di ? — *quelles nouvelles ?*
-- **Musa** : juguman tɛ, foli lo. — *rien de grave. c'est pour te saluer.*
-- **Seku** : ayiwa, o di yara n ye, i ni cɛ. — *bon, ça me fait plaisir, merci.*
+- **Musa** : kɔ́ kɔ́ !
+- **Seku** : jɔ̀n lò ?
+- **Musa** : Musa
+- **Seku** : dòn !
+- **Musa** : í ní sɔ̀gɔma !
+- **Seku** : nbà, hɛ́rɛ síra wà ?
+- **Musa** : hɛ́rɛ drɔ́n, ń ká kɛ́nɛ.
+- **Seku** : tɔ́ɔrɔ sí tɛ́, íle dòn ?
+- **Musa** : tɔ́ɔrɔ sí tɛ.
+- **Seku** : í dán sé !
+- **Musa** : nbà (nsè), í ní cé.
+- **Seku** : dɔ́ dì ?
+- **Musa** : júguman tɛ́, fòli lò.
+- **Seku** : àyiwa, ò dì yara ń yé, í ní cé.
 
-## Baro woronflanan
+## Bàro wóronflanan
 
 Dialogue 7
 
-### Seku ni Musa bɛ farala
+### Seku ní Musa bɛ́ fárala
 
 Sekou et Moussa se quittent
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : ayiwa, baara banna, n sɛgɛra, ile don ? — *bon, le travail est fini, je suis fatigué, et toi ?*
-- **Musa** : ne fana sɛgɛra bi dɛ ! n ka baara caman kɛ ; i bɛ mun kɛ sisan ? — *moi aussi je suis fatigué aujourd'hui ! J'ai beaucoup travaillé ; qu'est-ce que tu fais maintenant ?*
-- **Seku** : n bɛ taga so kɔnɔ ka lafyɛn; i tɛ na wa? — *je pars à la maison me reposer ; tu ne viens pas ?*
-- **Musa** : n bɛ n ta bisi ta ka taga so. mɔgɔ bɛ na caya kɔ fɛ. — *je vais prendre mon bus pour aller chez moi, parce qu'après il y aura beaucoup de monde.*
-- **Seku** : i bɛ i yɛrɛ kɔlɔsi dɛli kana to o bɛ i sonya. — *fais attention a ne pas te faire voler.*
-- **Musa** : n ka a lɔn. n bɛ n ta wari dogɔ n ta sosɛtiba lo fɛ. — *je sais, je cahe mon argent dans les chaussettes.*
-- **Seku** : ni i tagala, i bɛ i ta denbaya fo. — *quand tu seras parti, salue ta famille !*
-- **Musa** : u na mɛn! i bɛ somɔgɔw fo. — *qu'ils t'entendent ! salue les tiens !*
-- **Seku** : u na mɛn! an bɛ sogɔma! — *qu'ils t'endenent ! à demain !*
+- **Seku** : àyiwa, báara bánna, ń sɛ̀gɛra,  íle dòn ?
+- **Musa** : né fána sɛ̀gɛra bì dɛ́ ! ń kà báara cáman kɛ́ ; í bé mùn kɛ́ sísan ?
+- **Seku** : ń bé táa só kɔ́nɔ kà láfyɛn; í tɛ́ nà wà?
+- **Musa** : ń bɛ́ ń tá bísi tà kà tàa só. mɔ̀gɔ bɛ́ nà cáya kɔ́ fɛ̀.
+- **Seku** : í bé í yɛ̀rɛ kɔ̀lɔsi dɛ́lí kána tó ò bɛ́ í sònya.
+- **Musa** : ǹ kà à lɔ́n. ń bɛ́ ń tá wári dògɔ ń tá sósɛtiba lò fɛ̀.
+- **Seku** : ní í táala, í bɛ́ í tá dénbaya fò.
+- **Musa** : ù nà mɛ́n! í bɛ́  sómɔgɔw fò.
+- **Seku** : ù nà mɛ́n! àn bɛ́ sògɔ̀ma!
 
-## Baro seeginnan
+## Bàro séeginnan
 
 Dialogue 8
 
-### Seku ni Musa, o ka ɲɔgɔn lɔn
+### Seku ní Musa, ò kà nyɔ́gɔn lɔ́n
 
 Sekou et Moussa font connaissance
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : i ni sɔgɔma ! — *bonjour !*
-- **Musa** : nba, hɛrɛ sira ! — *bonjour, bien dormi !*
-- **Seku** : nba. — *bonjour*
-- **Musa** : ile tɔgɔ di ? — *comment t'appelles tu ?*
-- **Seku** : ne tɔgɔ ko Seku. ile don ? — *je m'appelle Sekou, et toi ?*
-- **Musa** : ne tɔgɔ Musa, ile bɛ bɔ min ? — *je m'appelle Moussa, d'ou es-tu ?*
-- **Seku** : n bɛ bɔ Bouake. — *je suis de Bouaké*
-- **Musa** : Bouake karce juman na ? — *dans quel quartier de Bouaké ?*
-- **Seku** : n bɛ bɔ Bouake kɔkɔ..[1] — *je suis du quartier "Derrière le marigot" à Bouaké et toi ?*
-- **Musa** : ne fana bɛ bɔ Bouake, ne kɔni bɛ bɔ karce kura la ; i bɛ mun kɛ ? — *moi aussi je suis de Bouaké, je suis dans les nouveaux quartiers; que fais tu?*
-- **Seku** : n bɛ feere kɛ Abidjan, ile don ? — *je jais le commerce à Abidjan, et toi?*
-- **Musa** : n bɛ kalan kɛ. — *je fais des études.*
-- **Seku** : yɔrɔ juman ? — *à quel endroit?*
-- **Musa** : Adjame kolɛsi la. — *au collège d'Adjamé.*
-- **Seku** : i ni cɛ. — *merci.*
-- **Musa** : an bɛ lon wɛrɛ ! — *à un de ces jours!*
+- **Seku** : í ní sɔ̀gɔma !
+- **Musa** : nbà, hɛ́rɛ sìra  !
+- **Seku** : nbà.
+- **Musa** : íle tɔ́gɔ dì ?
+- **Seku** : né tɔ́gɔ kó Seku. íle dòn ?
+- **Musa** : né tɔ́gɔ Musa, íle bé bɔ́ mìn ?
+- **Seku** : ń bɛ́ bɔ́ Bouaké.
+- **Musa** : Bouake kárce jùman ná ?
+- **Seku** : ń bɛ́ bɔ́ Bouaké kɔ̀kɔ́..<sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup>
+- **Musa** : né fána bɛ́ bɔ́ Bouake, né kɔ̀ni bɛ́ bɔ kárce kúra lá ; í bɛ́ mùn kɛ́ ?
+- **Seku** : ń bɛ́ fèere kɛ́ Abidjan, íle dòn ?
+- **Musa** : ń bɛ́ kàlan kɛ́.
+- **Seku** : yɔ́rɔ jùman ?
+- **Musa** : Adjame kólɛsi lá.
+- **Seku** : í ní cé.
+- **Musa** : án bɛ́ lón wɛ́rɛ !
 
-## Baro konɔntɔnan
+## Bàro kònɔntɔnan
 
 Dialogue 9
 
-### Seku ni Musa bɛ lɔgɔfɛ sira la
+### Seku ní Musa bɛ lɔ́gɔfɛ síra lá
 
 Sekou et Moussa sont sur le chemin du marché
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Musa** : i bɛ taga min ? — *ou vas tu?*
-- **Seku** : n bɛ taga lɔgɔfɛ la, na a bɛ taga ɲɔgɔn fɛ. — *je vais au marché, viens, allons-y ensemble.*
-- **Musa** : i bɛ taga mun san yen ? — *qu'est-ce que tu vas acheter ?*
-- **Seku** : n bɛ taga fani lo san, o ko fani ɲuman bɛ feere yen. — *je vais acheter des pagnes,(car) on m'a di qu'il y avait de beaux pagnes à vendre là-bas.*
-- **Musa** : ɔn ka fɔ i ye ? — *qui t'a dit ça?*
-- **Seku** : n teri dɔ lo nana fɔ n ye kunu. — *c'est mon ami qui est venu hier qui me l'a dit.*
-- **Musa** : wari b'i fɔ wa ? — *tu as de l'argent ?*
-- **Seku** : ɔnhɔn dɔ bɛ n fɛ, caman tɛ, ni n tɛ se k'a san, n bɛ juru ta. — *oui, j'en ai un peu, pas beaucoup. si je ne peux pas acheter, j'emprunterai.*
-- **Musa** : i bɛ taga di ? — *tu vas comment?*
-- **Seku** : n bɛ taga sen na. — *je vais à pied.*
-- **Musa** : ɛɛ ! ne kɔni n sɛgɛla dɛ, n tɛ se ka tagama. an ye mobili ta. — *hé! moi je suis fatigué, moi. je ne peux pas marcher, prenons la voiture.*
-- **Seku** : ayiwa an ye taga, ile don i bɛ fani dɔ san wa ? — *bon, allons-y, est-ce que tu veux acheter des pagnes.*
-- **Musa** : n tɛ a lɔn, n bɛ faniw flɛ dɔrɔn. — *je ne sais pas, je vais seulement les regarder.*
+- **Musa** : í bé táa mìn ?
+- **Seku** : ń bé táa lɔ́gɔfɛ lá, ná à bɛ́ táa nyɔ̀gɔn fɛ̀.
+- **Musa** : í bé táa mùn sàn yèn ?
+- **Seku** : ń bé táa fàni lò sàn, ò kó fàni nyùman bɛ́ féere yèn.
+- **Musa** : ɔ́n kà fɔ́ í yé ?
+- **Seku** : ń téri dɔ́ lò nàna fɔ́ ń yé kúnu.
+- **Musa** : wári b’í fɔ̀ wà ?
+- **Seku** : ɔ̀nhɔ́n dɔ́ bɛ́ ń fɛ̀, cáman tɛ́, ní ń tɛ́ sé k’à sàn, ń bé jùru tá.
+- **Musa** : í bé táa dì ?
+- **Seku** : ń bé táa sèn ná.
+- **Musa** : ɛ́ɛ ! né kɔ̀ni ń sɛ̀gɛla dɛ́, ń tɛ́ sé kà táama. án yé móbili tà.
+- **Seku** : àyiwa án yé táa, íle dòn í bé fàni dɔ́ sàn wà ?
+- **Musa** : ń tɛ́ à lɔ́n, ń bɛ́ fàniw flɛ́ drɔ́n.
 
-## Baro tanan
+## Bàro tánan
 
 Dialogue 10
 
-### Musa bɛ baranda san
+### Musa bɛ́ bàranda sàn
 
 Moussa achète des bananes
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : barandatigi, i ka kɛnɛ wa ? baranda bɛ joli joli ? — *monsieur ça va? cest combien le tas de bananes?*
-- **Musa** : saba dɔrɔmɛ fla. — *trois pour 10 francs.*
-- **Seku** : lemuru don ? — *et les oranges?*
-- **Musa** : fla fla a ka di kosobɛ, i bɛ joli ta san ? — *une à 10 francs, elles sont tès bonnes. tu en veux pour combien?*
-- **Seku** : baranda wɔɔrɔ ta di ni lemuru naani ta. — *donne-moi des bananes pour 30 francs et des oranges pour 20 francs.*
-- **Musa** : o bɛɛ bɛ dɔrɔmɛ tan. — *ça fait 50 francs le tout.*
-- **Seku** : hɔn ! ka lɔgɔ diya ! — *oui. que tes affaires marchent bien!*
-- **Musa** : i ni cɛ ! — *merci*
+- **Seku** : bàrandatigi, í ká kɛ́nɛ wà ? bàranda bɛ́ jòli jòli ?
+- **Musa** : sàba dɔ̀rɔmɛ flà.
+- **Seku** : lèmuru dòn ?
+- **Musa** : flà flà à ká dí kósobɛ, í bé jòli tá sàn ?
+- **Seku** : bàranda wɔ́ɔrɔ tá dí ní lèmuru náani tá.
+- **Musa** : ò bɛ́ɛ bɛ́ dɔ̀rɔmɛ tán.
+- **Seku** : hɔ̀n ! ká lɔ́gɔ díya !
+- **Musa** : í ní cé !
 
-## Baro tannikelenan
+## Bàro tánnikelenan
 
 Dialogue 11
 
-### Musa bɛ sigarɛti san
+### Musa bɛ́ sígarɛti sàn
 
 Moussa achète des cigarettes
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : tabalitigi, i sɔgɔma ! — *bonjour monsieur !*
-- **Musa** : nba, i ni cɛ i bɛ mun fɛ ? — *merci ; que veux-tu ?*
-- **Seku** : n bɛ goluwasi kɔ. — *je veux des gauloises.*
-- **Musa** : goluwasi tɛ yan zob bɛ yan ani zitan o fana ka ɲi. — *il n'y a plus gauloises ; il n'y a que des « Job » et des gitanes c'est aussi bon.*
-- **Seku** : zitan looru ta di ! — *donne moi pour 25 francs de gitanes.*
-- **Musa** : a y nin ye. — *les voici.*
-- **Seku** : wari flɛ. — *voilà l'argent.*
-- **Musa** : i ni cɛ. — *merci.*
-- **Seku** : an bɛ lon wɛrɛ ! — *à un de ces jours!*
-- **Musa** : nba. — *bon.*
+- **Seku** : tábalitigi, í sɔ̀gɔma !
+- **Musa** : nbà, í ní cé í bé mùn fɛ̀ ?
+- **Seku** : ń bɛ́ góluwasi kɔ́.
+- **Musa** : góluwasi tɛ́ yàn zòb bɛ́ yàn àni zítan ò fána ká nyì.
+- **Seku** : zítan lóoru tá dí  !
+- **Musa** : à y nìn yé.
+- **Seku** : wári flɛ́.
+- **Musa** : í ní cé.
+- **Seku** : án bɛ́ lón wɛ́rɛ !
+- **Musa** : nbà.
 
-## Baro tanniflanan
+## Bàro tánniflanan
 
 Dialogue 12
 
-### Musa bɛ fani san
+### Musa bɛ́ fàni sàn
 
 Moussa achète des pagnes
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Musa** : i ni lɔgɔ ! — *bonjour!*
-- **fànitigi** : nba. i ka kɛnɛ wa ? i ye gbɛrɛ yan ; fani ɲuman bɛ yan, a sɔngɔ man gbɛlɛ ; na n bɛ a yira i la. — *bonjour, ça va? Approche ici, il y a de beaux pagnes pas chers; viens, je vais te les montrer.*
-- **Musa** : n bɛ fani dɔ lo ɲinina, a ye min ye, a di, n bɛ a flɛ. — *c'est un pagne que je cherche; en voici un, donne le moi, que je regarde.*
-- **fànitigi** : ɛɛ ! nin ye fani ɲuman ye dɛ ! a ɲɔgɔn tɛ sɔrɔ lɔgɔfɛ bɛɛ la, ni dron lo bɛ a feere yan. — *hé! c'est un beau pagne, hein? il n'y a en pas pareil sur tout le marché; il n'y a que moi qui en vende ici.*
-- **Musa** : joli lo ? — *c'est combien?*
-- **fànitigi** : kɛmɛ seegi. — *4000 frs!*
-- **Musa** : ɛɛ ! a sɔngɔ ka gbɛlɛ barka ! dɔ bɔ a la, n bɛ a san. — *hé! c'est cher! pardon! baisse un peu, j'achèterai.*
-- **fànitigi** : a sɔngɔ lo. i ma a ye faniw sɔngɔ ka gbɛlɛ sisan, o tɛ sɔrɔ. — *c'est le prix, tu ne vois pas que le prix despagnes a augmenté en ce moment, on n'en trouve pas.*
-- **Musa** : n bɛ a san kɛmɛ woronfla. — *j'achète à 3500 Frs.*
-- **fànitigi** : ɔnhɔn, o tɛ a sɔrɔ. — *ce n'est pas possible.*
-- **Musa** : n teri, sabali ! — *pardon, mon ami!*
-- **fànitigi** : a san kɛmɛ woronfla ni bi looru ! — *achète à 3 750.*
-- **Musa** : ɔnhɔn n bɛ a sa kɛmɛ woronfla ni i bɛ sɔn wari ye ! — *non. j'achete a 3 500 Frs, si tu es d'accord; voici l'argent!*
-- **fànitigi** : a di. ile lo o lo koson, ni o tɛ. n tɛ sɔn. — *donne, c'est parce que c'est toi sinon je n'accepterai pas.*
-- **Musa** : i ni cɛ ! an bɛ lon wɛre ! — *merci à un des ces jours!*
+- **Musa** : í ní lɔ̀gɔ !
+- **fànitigi** : nbà.  í ká kɛ́nɛ wà ?  í yé gbɛ̀rɛ yàn ; fàni nyùman bɛ́ yàn, à sɔ̀ngɔ mán gbɛ̀lɛ ; nà ń bɛ́ à yìra í lá.
+- **Musa** : ń bɛ́ fàni dɔ̀ lò nyínina, à yé mìn yé, à dí, ń bɛ́ à flɛ́.
+- **fànitigi** : ɛɛ ! nìn yé fàni nyùman yé dɛ́ ! à nyɔ̀gɔn tɛ́ sɔ̀rɔ lɔ́gɔfɛ bɛ́ɛ lá, ní drón lò bɛ́ à féere yàn.
+- **Musa** : jòli lò ?
+- **fànitigi** : kɛ̀mɛ séegi.
+- **Musa** : ɛɛ ! à sɔ̀ngɔ ká gbɛ̀lɛ bárka ! dɔ́ bɔ́ à lá, ń bɛ́ à sàn.
+- **fànitigi** : à sɔ̀ngɔ lò.  í má à yé fàniw sɔ̀ngɔ ká gbɛ́lɛ sísan, ò tɛ́ sɔ̀rɔ.
+- **Musa** : ń bɛ́ à sàn kɛ̀mɛ wóronfla.
+- **fànitigi** : ɔ́nhɔ̀n, ò tɛ̀ à sɔ̀rɔ.
+- **Musa** : ń téri, sàbali !
+- **fànitigi** : à sàn kɛ̀mɛ wóronfla ní bí lóoru !
+- **Musa** : ɔ́nhɔ̀n ǹ bɛ́ à sà kɛ̀mɛ wóronfla ní í bɛ́ sɔ̀n wàri yé !
+- **fànitigi** : à dí.  ìle lò ò lò kósòn, ní ò tɛ́. ǹ tɛ́ sɔ̀n.
+- **Musa** : í ní cé ! án bɛ́ lón wɛ́re  !
 
-## Baro tannisabanan
+## Bàro tánnisabanan
 
 Dialogue 13
 
-### Seku bɛ livuru singa Musa fɛ
+### Seku bɛ́ lívuru sínga Musa fɛ́
 
 Sekou emprunte un livre à Moussa
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : Musa, n bɛ a fɛ i bɛ i ta livuru singa na ma ; n bɛ fen dɔ fɛlɛa la. — *Moussa, je veux qu tu me prêtes ton livre ; j'ai quelque chose à voir dedans.*
-- **Musa** : n ta livuru tɛ yan ; n ɲinɛna a la so kɔnɔ. — *mon livre n'est pas là ; je l'ai oublié à la maison.*
-- **Seku** : i ta lakle di n ma. n bɛ taga a ta. — *donne moi ta clé, je vais le prendre.*
-- **Musa** : hɔn ! ni i tagara, i bɛ bonda yɛlɛ ; ka lanpa mɛnɛ ; iivuru bɛ tabali kan, i bɛ a ta. — *bon ! quand tu seras arrivé, ouvre la porte, allume la lampe ; le livre est sur la table prends le.*
-- **Seku** : ni n banna, n bɛ i sɔrɔ min ? — *quand j'aurai fini, où je te retrouverai ?*
-- **Musa** : ni i banna, kana ɲinɛ ka lanpa faga ka bonda tugu ka sɔkɔ ni lakle ye. i bɛ na n sɔrɔ yan. — *quand tu auras fini, n'oublie pas d'éteindre la lumière, de fermer la porte, et de revenir avec la clé, tu me retrouveras ici.*
-- **Seku** : n ka a mɛn. — *j'ai compris.*
+- **Seku** : Musa, ń bɛ́ à fɛ̀ í bɛ́ i tá lívuru sínga ńa mà ; ń bɛ́ fén dɔ́ fɛ́lɛà lá.
+- **Musa** : ǹ tá lívuru tɛ́ yàn ; ń nyìnɛna à lá só kɔ́nɔ.
+- **Seku** : í tá lákle dí ń mà. ń bɛ́ táa à tà.
+- **Musa** : hɔ́n ! ní í táara, í bɛ́ bónda yɛ̀lɛ ; kà lánpa mɛ́nɛ ; iívuru bɛ́ tábali kàn, í bɛ́ à tà.
+- **Seku** : ní ń bánna, ń bɛ́ í sɔ̀rɔ mìn ?
+- **Musa** : ní í bánna, kánà nyìnɛ kà lánpa fàga kà bónda tùgu kà sɔ̀kɔ ní lákle yé. í bé nà ń sɔ̀rɔ yàn.
+- **Seku** : ǹ kà à mɛ́n.
 
-## Baro tanninaaninan
+## Bàro tánninaaninan
 
 Dialogue 14
 
-### Seku ni Musa bɛ baro kɛla.
+### Seku ní Musa bɛ́ bàro kɛ́la.
 
 Sekou et Moussa discutent
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : i bɛ sigarɛti min wa ? — *est-ce que tu fumes des cigarettes ?*
-- **Musa** : fɔlɔ fɔlɔ, n tun bɛ a min ; sisan n tɛ a min. — *avant, j'en fumais ; mainteant je n'en fume plus.*
-- **Seku** : mun kosɔn i tɛ a min sisan ? — *pourquoi tu n'en fumes plus ?*
-- **Musa** : dɔkɔtɔrɔcɛ ko sigarɛti man ɲi. — *le docteur a dit que les cigarettes n'étaient pas bonnes et que je ne devais plus en fumer.*
-- **Seku** : fɔlɔ fɔlɔ i tun bɛ sigarɛti juman lo min ? — *avant, quelles cigarettes fumais-tu ?*
-- **Musa** : n tun bɛ goluwasi lo min. — *je fumais des gauloises.*
+- **Seku** : í bɛ́ sígarɛti mìn wà ?
+- **Musa** : fɔ́lɔ fɔ́lɔ, ń tùn bɛ́ à mìn ; sísan ǹ tɛ̀ à mìn.
+- **Seku** : mùn kósɔ̀n í tɛ́ à mìn sísan ?
+- **Musa** : dɔ́kɔtɔrɔcɛ kó sígarɛti mán nyì.
+- **Seku** : fɔ́lɔ fɔ́lɔ í tùn bɛ́ sígarɛti jùman lò mìn ?
+- **Musa** : ń tùn bɛ́ góluwasi lò mìn.
 
-## Baro tanniloorunan
+## Bàro tánniloorunan
 
 Dialogue 15
 
-### Seku bɛ dɔkɔtɔrɔso sira ɲininkala
+### Seku bɛ́ dɔ́kɔtɔrɔso síra nyìninkala
 
 Sekou demande le chemin du dispensaire
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : n teri, i ka dɔkɔtɔrɔso yɔrɔ lon wa ? — *mon ami, sais-tu où se trouve le dispensaire ?*
-- **cɛ̀ dɔ́** : i bɛ tagama ka taga, ni i tɛmɛna lɔgɔfɛ la, sira dɔ bɛ i numanbolo fɛ. — *tu marches, un peu, quand tu auras dépassé le marché, il y a une route sur ta gauche.*
-- **Seku** : yan fɛ wa ? — *ici là ?*
-- **cɛ̀ dɔ́** : i bɛ ta ka taga, i bɛ na dɔkɔtɔrɔso ye i kinibolo fɛ. — *tu pla prends et tu marches, tu verras le dispensaire sur ta droite.*
-- **Seku** : i ni cɛ, an bɛ ! — *merci, au revoir !*
+- **Seku** : ń téri, í kà dɔ́kɔtɔrɔso yɔ́rɔ lón wà ?
+- **cɛ̀ dɔ́** : í bɛ́ táama kà táa, ní í tɛ̀mɛna lɔ́gɔfɛ lá, síra dɔ́ bɛ́ í númanbolo fɛ̀.
+- **Seku** : yàn fɛ̀ wà ?
+- **cɛ̀ dɔ́** : í bɛ́ tà kà táa, í bɛ́ nà dɔ́kɔtɔrɔso yé í kínibolo fɛ̀.
+- **Seku** : í ní cɛ́, án bɛ́ !
 
-## Baro tanniwɔɔrɔnan
+## Bàro tánniwɔɔrɔnan
 
 Dialogue 16
 
-### Seku bɛ dɔkɔtɔrɔso la
+### Seku bɛ́ dɔ́kɔtɔrɔso lá
 
 Sekou au dispensaire
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : dɔkɔtɔrɔcɛ, i ni sɔgɔma ! — *bonjour docteur !*
-- **dɔ́kɔtɔrɔcɛ** : hɛrɛ sira, a kɛra di ? — *bonjour, comment ça va ?*
-- **Seku** : n fari bɛ n dimi. — *j'ai mal dans tout le corps.*
-- **dɔ́kɔtɔrɔcɛ** : i sen le bɛ i dimi wa ? — *est-ce que tu as mal au pied ?*
-- **Seku** : ɔnhɔn, n sen tɛ n dimi. — *non, je n'ai pas mal.*
-- **dɔ́kɔtɔrɔcɛ** : i kɔnɔ lɛ bɛ i dimi wa ? — *est-ce que tu a mal au ventre ?*
-- **Seku** : ɔnhɔn, n kɔnɔ tɛ n dimi. — *non. je n'ai pas mal.*
-- **dɔ́kɔtɔrɔcɛ** : yɔrɔ juman ? — *à quel endroit (as tu mal) ?*
-- **Seku** : n kun le bɛ n dimi. — *c'est à la tête que j'ai mal.*
-- **dɔ́kɔtɔrɔcɛ́** : a mɛɛnna ? — *ça fait longtemps ?*
-- **Seku** : ɔnhɔn a ma mɛɛn, a tere kelen le bɛ bi. — *non, ça ne fait pas longtemps, ça fait un jour aujourd'hui.*
-- **dɔ́kɔtɔrɔcɛ̀** : i bɛ taga farmasi na i bɛ nivakini san ka kelen ta sɔgɔma ka kelen ta tere fɛ ; i bɛ kelen ta sula fɛ ; ni i banna, i bɛ na n ye. — *va à la pharmacie, achète de la nivaquine, et prends un comprimé le matin, un le midi et un le soir, quand ce sera fini, tu viendras me voir.*
-- **Seku** : n bɛ taga farmasi la ni tere saba tɛmɛna, n bɛ na ; i ni cɛ o, dɔkɔtɔrɔcɛ ! — *je vais aller à la pharmacie ; dans trois jour je reviendrai ; merci docteur.*
-- **dɔ́kɔtɔrɔcɛ** : i ni cɛ, ka nɔgɔya kɛ ! — *merci, meilleur santé !*
+- **Seku** : dɔ́kɔtɔrɔcɛ, í ní sɔ̀gɔma !
+- **dɔ́kɔtɔrɔcɛ** : hɛ́rɛ sìra, à kɛ́ra dì ?
+- **Seku** : ń fàri bɛ́ ń dími.
+- **dɔ́kɔtɔrɔcɛ** : í sén lè bé í dími wà ?
+- **Seku** : ɔ́nhɔ̀n, ń sèn tɛ́ ń dími.
+- **dɔ́kɔtɔrɔcɛ** : í kɔ́nɔ lɛ bɛ́ í dími wà ?
+- **Seku** : ɔ́nhɔ̀n, ǹ kɔ́nɔ tɛ́ ń dími.
+- **dɔ́kɔtɔrɔcɛ** : yɔ́rɔ jùman ?
+- **Seku** : ń kùn lè bɛ́ ń dími.
+- **dɔ́kɔtɔrɔcɛ́** : à mɛ́ɛnna ?
+- **Seku** : ɔ́nhɔ̀n à má mɛ́ɛn, à télé kélen lè bɛ́ bì.
+- **dɔ́kɔtɔrɔcɛ̀** : í bé táa fármasi ná í bɛ́ nívakini sàn kà kélen tà sɔgɔma kà kélen tà téle fɛ̀ ;
+í bɛ́ kélen tà súla fɛ̀ ; ní í bánna, í bɛ́ nà ń yé.
+- **Seku** : ǹ bɛ́ tága fármasi lá ní téle sàba tɛ̀mɛna, ń bé nà ;  í ní cé ó, dɔ́kɔtɔrɔcɛ !
+- **dɔ́kɔtɔrɔcɛ** : í ní cé, kà nɔ̀gɔya kɛ́ !
 
-## Baro tanniworonflanan
+## Bàro tánniworonflanan
 
 Dialogue 17
 
-### Seku nana ni a dɔgɔcɛ ye dɔkɔtɔrɔso la
+### Seku nàna ní à dɔ́gɔcɛ yé dɔ́kɔtɔrɔso lá
 
 Sekou avec son petit frère chez le docteur
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : dɔkɔtɔrɔcɛ, i ni sɔgɔma ! — *bonjour docteur !*
-- **dɔ́kɔtɔrɔcɛ** : hɛrɛ sira mun lo bɛ i la ? — *bonjour, qu'est ce que tu as ?*
-- **Seku** : n nana ni n dɔgɔcɛ la ye. — *je suis venu avec mon petit frère.*
-- **dɔ́kɔtɔrɔcɛ** : mun bɛ a la ? — *qu'est-ce qu'il a ?*
-- **Seku** : a kɔnɔ bɛ boli. — *il a la colique.*
-- **dɔ́kɔtɔrɔcɛ** : a tere joli le bɛ bi ye ? — *ça fait combien de jour, aujourd'hui.*
-- **Seku** : a tere fla le bɛ bi ye. — *ça fait deux jours, aujourd'hui.*
-- **dɔ́kɔtɔrɔcɛ** : a bɛ fɔnɔ wa ? — *est-ce qu'il vomit ?*
-- **Seku** : ɔnhɔn a bɛ fɔnɔ. a fari gbanna. — *oui, il vomit, il a la fièvre.*
-- **dɔ́kɔtɔrɔcɛ** : cɛ ! na ka i pike, ni a banna, i bɛ taga farmasi na ka taga ganidan san. — *jeune homme, viens te faire piquer, quand ce sera fini, va à la pharmacie, va acheter du ganidan.*
-- **Seku** : a bɛ ta cɔgo di ? — *comment ça se prend ?*
-- **dɔ́kɔgɔrɔcɛ** : a bɛ fura ta sisan ka kelen ta wula fɛ. — *prends-en deux tout de suite et un autre cette après-midi.*
-- **Seku** : dɔkɔtɔrɔcɛ, i ni cɛ o ! an bɛ ! — *merci, docteur ! au revoir !*
-- **dɔ́kɔtɔrɔcɛ** : peti ! ka nɔgɔya kɛ, o ! — *petit ! meilleur santé !*
+- **Seku** : dɔ́kɔtɔrɔcɛ, í ní sɔ̀gɔma !
+- **dɔ́kɔtɔrɔcɛ** : hɛ́rɛ sìra mùn lò bé í là ?
+- **Seku** : ń nàna ní ń dɔ́gɔcɛ là yé.
+- **dɔ́kɔtɔrɔcɛ** : mùn bɛ́ à lá ?
+- **Seku** : à kɔ́nɔ bɛ́ bòli.
+- **dɔ́kɔtɔrɔcɛ** : à téle jòli lè bɛ́ bí yé ?
+- **Seku** : à téle flà lè bɛ́ bí yé.
+- **dɔ́kɔtɔrɔcɛ** : à bɛ́ fɔ́nɔ wà ?
+- **Seku** : ɔ̀nhɔ́n à bɛ́ fɔ́nɔ. à fàri gbànna.
+- **dɔ́kɔtɔrɔcɛ** : cɛ̀ ! nà kà í píke, ní à bànna, í bɛ́ tága fármasi ná kà táa gànidan sàn.
+- **Seku** : à bɛ́ tà cɔ́go dì ?
+- **dɔ́kɔgɔrɔcɛ** : à bɛ́ furà tà sísan kà kélen tà wúla fɛ̀.
+- **Seku** : dɔ́kɔtɔrɔcɛ, í ní cé o ! ân bɛ́ !
+- **dɔ́kɔtɔrɔcɛ** : peti ! ká nɔ̀gɔya kɛ́, ó !
 
-## Baro tanniseeginan
+## Bàro tánniseeginan
 
 Dialogue 18
 
-### Seku bɛ farmasi la
+### Seku bɛ́ fármasi lá
 
 Sekou à la pharmacie
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : farmasitigi, i ni sɔgɔma ! — *bonjour, monsieur !*
-- **fármasitigi** : nba, hɛrɛ sira. i bɛ mun lo fɛ ? — *bonjour, que veux tu ?*
-- **Seku** : n bɛ fla lo fɛ. — *je veux des médicaments.*
-- **fármasitigi** : fla sugu juman ? — *quelle sorte de médicament ?*
-- **Seku** : n bɛ sivakin ani ganidan le fɛ. — *je veux de la nivaquine et du ganidan.*
-- **fármasitigi** : nivakin ani ganidan, sɛbɛ b'i fɛ wa ? — *de la nivaquine et du ganidan ; as-tu une ordonnance ?*
-- **Seku** : ɔnhɔn. sɛbɛ bɛ n bolo, a flɛ nin ye. — *oui j'ai une ; regarde, la voici.*
-- **fármasitigi** : a ka ɲi, fla fle nin ye. — *c'est bien, voici les médicaments.*
-- **Seku** : i ni cɛ, joli lo ? — *merci ; c'est combien ?*
-- **fármasitigi** : kɛmɛ fla ani bi seegi. — *1 400 francs.*
-- **Seku** : e ! a sɔngɔ ka gwɛlɛ dɛ ! — *hé ! c'est vraiment cher !*
-- **fármasitigi** : a sɔngɔ lo. — *c'est le prix.*
-- **Seku** : basi tɛ, wari flɛ ! — *ce n'est rien, voici l'argent.*
-- **fármasitigi** : i ni cɛ, an bɛ ! — *merci, au revoir !*
+- **Seku** : fármasitigi, í ní sɔ́gɔma  !
+- **fármasitigi** : nbà, hɛ́rɛ sìra. í bɛ́ mùn lò fɛ ?
+- **Seku** : ń bé flá lò fɛ̀.
+- **fármasitigi** : flá súgu jùman ?
+- **Seku** : ń bɛ́ sívakin àni gánidan lè fɛ̀.
+- **fármasitigi** : nívakin àni gánidan, sɛ́bɛ b’í fɛ̀ wà ?
+- **Seku** : ɔ̀nhɔ́n. sɛ́bɛ bɛ́ ń bólo, à flɛ́ nìn yé.
+- **fármasitigi** : à ká nyì, flá flé nìn yé.
+- **Seku** : í ní cé, jòli lò ?
+- **fármasitigi** : kɛ́mɛ flà àni bí séegi.
+- **Seku** : é ! à sɔ̀ngɔ ká gwɛ̀lɛ dɛ́ !
+- **fármasitigi** : à sɔ̀ngɔ lò.
+- **Seku** : bàsi tɛ́, wári flɛ́ !
+- **fármasitigi** : í ní cé, án bɛ́ !
 
-## Baro tannikɔnɔntɔnan
+## Bàro tánnikɔnɔntɔnan
 
 Dialogue 19
 
-### Seku bɛ taga a ta mobili lalaga
+### Seku bɛ́ tága à tá móbili lálaga
 
 Sekou va faire réparer sa voiture
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Seku** : mɛkanisiɛncɛ i ni sɔgɔma ! — *bonjour, monsieur !*
-- **mékanisiɛncɛ** : hɛra sira mun kɛra ? — *bonjour, qu'est-ce qui est cassée ?*
-- **Seku** : a, n ya mobili lo tiɲɛnna. — *ah ! c'est ma voiture qui est cassée.*
-- **mékanisiɛncɛ** : a tere joli le bɛ bi ? — *depuis combien de jours ?*
-- **Seku** : a tere fla ye nin ye. — *cela fait deux jours.*
-- **mékanisiɛncɛ** : a yɔrɔ juman lo tiɲɛnna ? — *à quel endroit est-elle cassée ?*
-- **Seku** : a motɛri lo bɛ mankan bɔ. — *c'est le moteur qui fait du bruit.*
-- **mékanisiɛncɛ** : o lɔ ka taga. i bɛ na sinin. — *arrête-le et pars, reviens demain.*
-- **Seku** : a ! a bɛ na mɛɛn wa ? — *ah ! est-ce que ça va durer longtemps ?*
-- **mékanisiɛncɛ** : n ma a lɔn. n bɛ na a flɛ sinin — *je ne sais pas, je vais la regarder demain.*
-- **seku** : i bɛ a kɛ joli ? — *tu vas faire ça pour combien ?*
-- **mékanisiɛncɛ** : n tɛ se ka a lɔn ni n ka na a baara. n bɛ na a fɔ i ye. — *je ne peux pas le savoir, quand je l'aurai réparée, je te le dirai.*
-- **Seku** : i ni cɛ, n bɛ taga ka na. — *merci je m'en vais et je reviendrai.*
-- **mékanisiɛncɛ** : basi tɛ, an bɛ kɔ la ! — *c'est pas grave, à plus tard !*
+- **Seku** : mɛ́kanisiɛncɛ í ní sɔ̀gɔma !
+- **mékanisiɛncɛ** : hɛ́ra sìra mùn kɛ́ra ?
+- **Seku** : a, ń yá móbili lò tyɛ́nna.
+- **mékanisiɛncɛ** : à télé jòli lè bɛ́ bí ?
+- **Seku** : à téle flà yé nìn yé.
+- **mékanisiɛncɛ** : à yɔ́rɔ jùman lò tyɛ́nna ?
+- **Seku** : à mótɛri lò bɛ́ mankan bɔ́.
+- **mékanisiɛncɛ** : ò lɔ̀ kà táa. i bɛ́ nà sínin.
+- **Seku** : a ! à bɛ́ nà mɛ́ɛn wà ?
+- **mékanisiɛncɛ** : ń má à lɔ́n. ń bé nà à flɛ́ sínin
+- **seku** : í bɛ́ à kɛ́ jòli ?
+- **mékanisiɛncɛ** : ń tɛ́ sé kà à lɔ́n ní ń kà nà à báara.  ń bé nà à fɔ́ í yé.
+- **Seku** : í ní cé, ń bé táa kà nà.
+- **mékanisiɛncɛ** : bàsi tɛ́, àn bɛ́ kɔ́ lá !
 
-## Baro mugannan
+## Bàro mùgannan
 
-### lonan donna dugu la
+### lónan dònna dùgu lá
 
 Un étranger est arrivé au village
 
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **lónan** : n dɔgɔ i ni wula ! — *bonjour, mon petit !*
-- **dénin** : nba lonancɛ, mun ko bɛ ye ! — *bonjour monsieur, qu'est-ce qu'il y a ?*
-- **lónan** : juguman tɛ, dugutigi ta so bɛ min ? — *il n'y a rien de grave ; où est la maison du chef de village ?*
-- **dénin** : an taga, n bɛ taga a yɔrɔ yira i la. — *allons y, je vais te montrer où c'est.*
-- **lónan** : i ni cɛ an taga ! — *merci, allons y ! '''*
-- **lónan** : dugutigi, i ni wula ! — *bonjour, monsieur !*
-- **dúgutigi** : nba, lonancɛ i ni wula ! dɔ di ? — *bonjour, monsieur ! Quelles nouvelles ?*
-- **lónan** : juguman tɛ foli lo. — *il n'y a rein de grave, je viens te saluer.*
-- **dúgutigi** : a diyara n ye, mun lo ? — *cela me fait plaisir, qu'y a-t-il ?*
-- **lónan** : n bɛ a fɛ ka si yan. — *je voudrais dormir ici.*
-- **dúgutigi** : o man gbɛlɛ. — *c'est facile.*
-- **lónan** : bon bɛ yan wa ? — *est-ce qu'il y a une maison ici ?*
-- **dúgutigi** : ɔnhɔn lonantigi bon bɛ ye. — *oui, il y a une maison pour les étrangers.*
-- **lónan** : n bɛ se ka ji sɔrɔ ? — *je pourrai avoir de l'eau ?*
-- **dúgutigi** : ɔnhɔn muso bɛ na taga ji di i ma. — *oui les femmes vont venir t'en donner.*
-- **lónan** : i ni cɛ, an bɛ sɔgɔma ! — *merci, à demain matin !*
-- **dúgutigi** : ka an si ! — *bonne nuit !*
+- **lónan** : ń dɔ́gɔ í ní wúla !
+- **dénin** : nbà lónancɛ, mùn kó bɛ́ yé !
+- **lónan** : júguman tɛ́, dúgutigi tá só bɛ́ mín ?
+- **dénin** : án táa, ń bɛ́ táa à yɔ́rɔ yìra í lá.
+- **lónan** : í ní cé án tága !
+- **lónan** : dúgutigi, í ní wúla !
+- **dúgutigi** : nbà, lónancɛ í ní wúla ! dɔ́ dì ?
+- **lónan** : júguman tɛ́ fòli lò.
+- **dúgutigi** : à díyara ń yé, mùn lò ?
+- **lónan** : ń bɛ́ à fɛ̀ kà sì yàn.
+- **dúgutigi** : ò mán gbɛ́lɛ.
+- **lónan** : bòn bɛ́ yàn wà ?
+- **dúgutigi** : ɔ̀nhɔ́n lónantigi bòn bɛ́ yé.
+- **lónan** : ń bé sé kà jí sɔ̀rɔ ?
+- **dúgutigi** : ɔ̀nhɔ́n mùso bɛ́ nà tága jí dí í mà.
+- **lónan** : í ní cé, án bé sɔ̀gɔma !
+- **dúgutigi** : ká án sì !

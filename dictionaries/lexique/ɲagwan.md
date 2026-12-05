@@ -4,7 +4,7 @@ title: "ɲagwan — nyagban, ɲagban, ɲagwan, ɲágwan, ɲɛgan"
 description: "Forme écrite ɲagwan : nyagban, ɲagban, ɲagwan, ɲágwan, ɲɛgan (julakan, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

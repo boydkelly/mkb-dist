@@ -4,7 +4,7 @@ title: "Dictionnaire Mandenkan"
 description: "Dictionaire de dioula de Côte d'Ivoire"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 x-author: "Diarrassouba Youssouf"
 x-lang: dyu
 x-langs: [dyu, fr]

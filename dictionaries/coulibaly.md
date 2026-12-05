@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 x-author: "COULIBALY Moussa, HARAGUCHI Takehiko"
 x-lang: dyu
 x-langs: [dyu, fr]

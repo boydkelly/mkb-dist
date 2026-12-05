@@ -4,7 +4,7 @@ title: "bere — bere, bère, bèri, bére"
 description: "Forme écrite bere : bere, bère, bèri, bére (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "sɔgɔsɔgɔ —  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ,
 description: "Forme écrite sɔgɔsɔgɔ :  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ (julakan, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "yɔgɔyɔgɔ — yìgiyɔgɔ, yɔ̀gɔyɔgɔ"
 description: "Forme écrite yɔgɔyɔgɔ : yìgiyɔgɔ, yɔ̀gɔyɔgɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

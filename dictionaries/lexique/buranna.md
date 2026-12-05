@@ -4,7 +4,7 @@ title: "buranna — buranna, búranna"
 description: "Forme écrite buranna : buranna, búranna (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

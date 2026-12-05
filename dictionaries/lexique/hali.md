@@ -4,7 +4,7 @@ title: "hali — hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ"
 description: "Forme écrite hali : hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

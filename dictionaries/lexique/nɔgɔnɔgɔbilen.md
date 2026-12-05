@@ -4,7 +4,7 @@ title: "nɔgɔnɔgɔbilen — nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, 
 description: "Forme écrite nɔgɔnɔgɔbilen : nwánaa bilen, nwánaa blen, nɔ́gɔnɔgɔ blen, nɔ́gɔnɔgɔbilen (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

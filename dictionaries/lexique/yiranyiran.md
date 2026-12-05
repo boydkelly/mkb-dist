@@ -4,7 +4,7 @@ title: "yiranyiran — yáranyaran, yíranyiran"
 description: "Forme écrite yiranyiran : yáranyaran, yíranyiran (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

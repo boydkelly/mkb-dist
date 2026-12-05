@@ -4,7 +4,7 @@ title: "kɔrɔɲɔ — kɔ́ ra ɲɔ, kɔ́rɔɲɔ, kɔ́rɔɲɔ́"
 description: "Forme écrite kɔrɔɲɔ : kɔ́ ra ɲɔ, kɔ́rɔɲɔ, kɔ́rɔɲɔ́ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

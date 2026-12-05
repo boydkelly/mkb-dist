@@ -4,7 +4,7 @@ title: "mɔ — mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔ : mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "baranda — baranda, bàranda"
 description: "Forme écrite baranda : baranda, bàranda (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

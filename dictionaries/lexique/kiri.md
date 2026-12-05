@@ -4,7 +4,7 @@ title: "kiri — kili, kiri, kíiri, kíli, kíri, kíti"
 description: "Forme écrite kiri : kili, kiri, kíiri, kíli, kíri, kíti (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

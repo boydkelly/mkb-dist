@@ -4,7 +4,7 @@ title: "hɛra — hɛ́ra, hɛ́rɛ, hɛ́ɛra, hɛ́ɛrɛ"
 description: "Forme écrite hɛra : hɛ́ra, hɛ́rɛ, hɛ́ɛra, hɛ́ɛrɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

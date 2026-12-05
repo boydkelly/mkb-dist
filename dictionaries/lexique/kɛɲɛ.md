@@ -4,7 +4,7 @@ title: "kɛɲɛ — cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́
 description: "Forme écrite kɛɲɛ : cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́ɲɛ (julakan, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

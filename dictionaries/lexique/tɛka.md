@@ -4,7 +4,7 @@ title: "tɛka — tɛ́ga, tɛ́k', tɛ́ka, tɛ́kà"
 description: "Forme écrite tɛka : tɛ́ga, tɛ́k', tɛ́ka, tɛ́kà (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

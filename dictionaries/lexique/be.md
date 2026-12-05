@@ -4,7 +4,7 @@ title: "be — be, bé, bɛ"
 description: "Forme écrite be : be, bé, bɛ (julakan, youssouf, coulibaly ; 3 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

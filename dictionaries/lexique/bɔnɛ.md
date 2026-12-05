@@ -4,7 +4,7 @@ title: "bɔnɛ — bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ"
 description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (julakan, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

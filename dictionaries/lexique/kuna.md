@@ -4,7 +4,7 @@ title: "kuna — kuna, kunan, kúna, kúnan"
 description: "Forme écrite kuna : kuna, kunan, kúna, kúnan (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

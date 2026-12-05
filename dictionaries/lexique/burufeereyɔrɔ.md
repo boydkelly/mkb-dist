@@ -4,7 +4,7 @@ title: "burufeereyɔrɔ — búru fyere yɔrɔ, búrufeereyɔrɔ"
 description: "Forme écrite burufeereyɔrɔ : búru fyere yɔrɔ, búrufeereyɔrɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

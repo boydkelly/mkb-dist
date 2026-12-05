@@ -4,7 +4,7 @@ title: "senenkunya — sènankun ya, sènenkunya, sìnankun ya"
 description: "Forme écrite senenkunya : sènankun ya, sènenkunya, sìnankun ya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "kabakuru — kabakuru, kabakurun, kába kurun, kábakuru, kábakurun"
 description: "Forme écrite kabakuru : kabakuru, kabakurun, kába kurun, kábakuru, kábakurun (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

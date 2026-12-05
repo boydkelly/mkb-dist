@@ -4,7 +4,7 @@ title: "di — d', di, dì, dí, li"
 description: "Forme écrite di : d', di, dì, dí, li (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

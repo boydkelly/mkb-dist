@@ -4,7 +4,7 @@ title: "yɛ̀rɛ-yé-yɛ̀rɛ-bólo"
 description: "Entrée du lexique (bamadaba) : yɛ̀rɛ-yé-yɛ̀rɛ-bólo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

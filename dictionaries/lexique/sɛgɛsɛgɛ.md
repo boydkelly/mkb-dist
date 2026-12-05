@@ -4,7 +4,7 @@ title: "sɛgɛsɛgɛ — sɛgɛsɛgɛ, sɛ́gɛsɛgɛ"
 description: "Forme écrite sɛgɛsɛgɛ : sɛgɛsɛgɛ, sɛ́gɛsɛgɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

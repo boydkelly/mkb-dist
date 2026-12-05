@@ -4,7 +4,7 @@ title: "sàkɛ̀nɛ́"
 description: "Entrée du lexique (bamadaba) : sàkɛ̀nɛ́, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

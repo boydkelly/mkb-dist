@@ -4,7 +4,7 @@ title: "jɔn — jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n
 description: "Forme écrite jɔn : jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

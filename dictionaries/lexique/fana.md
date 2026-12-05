@@ -4,7 +4,7 @@ title: "fana — fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ"
 description: "Forme écrite fana : fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

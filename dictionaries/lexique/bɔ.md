@@ -4,7 +4,7 @@ title: "bɔ — bwɔ̀, bɔ, bɔ̀, bɔ́"
 description: "Forme écrite bɔ : bwɔ̀, bɔ, bɔ̀, bɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

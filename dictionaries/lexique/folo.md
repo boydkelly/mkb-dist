@@ -4,7 +4,7 @@ title: "folo — folo, fòfo, fòlo, fòlofolo, fòndo, fònfo, fònfon, fólo"
 description: "Forme écrite folo : folo, fòfo, fòlo, fòlofolo, fòndo, fònfo, fònfon, fólo (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "tigɛlima — tìgɛlima, tìgɛ̀li, tìgɛ̀lu, tìgɛ̀lùma"
 description: "Forme écrite tigɛlima : tìgɛlima, tìgɛ̀li, tìgɛ̀lu, tìgɛ̀lùma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

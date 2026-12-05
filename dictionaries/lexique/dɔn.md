@@ -4,7 +4,7 @@ title: "dɔn — dɔn, dɔ̀n, dɔ́n"
 description: "Forme écrite dɔn : dɔn, dɔ̀n, dɔ́n (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

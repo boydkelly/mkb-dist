@@ -4,7 +4,7 @@ title: "sɛbɛ — sɔ̀bɛ, sɛbɛ, sɛ̀bɛ, sɛ́bɛ"
 description: "Forme écrite sɛbɛ : sɔ̀bɛ, sɛbɛ, sɛ̀bɛ, sɛ́bɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

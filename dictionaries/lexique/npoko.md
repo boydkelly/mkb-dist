@@ -4,7 +4,7 @@ title: "npoko — nfúku, npóko"
 description: "Forme écrite npoko : nfúku, npóko (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

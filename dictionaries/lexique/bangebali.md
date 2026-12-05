@@ -4,7 +4,7 @@ title: "bangebali — bangebali, bángebali"
 description: "Forme écrite bangebali : bangebali, bángebali (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

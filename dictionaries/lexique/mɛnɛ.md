@@ -4,7 +4,7 @@ title: "mɛnɛ — mána, mɛnɛ, mɛnɛn, mɛ̀nɛ, mɛ́nɛ, mɛ́nɛn"
 description: "Forme écrite mɛnɛ : mána, mɛnɛ, mɛnɛn, mɛ̀nɛ, mɛ́nɛ, mɛ́nɛn (youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

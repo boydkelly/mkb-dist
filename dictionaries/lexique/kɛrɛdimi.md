@@ -4,7 +4,7 @@ title: "kɛrɛdimi — fankeledimi, kɛrɛdimi, kɛ̀rɛdimi"
 description: "Forme écrite kɛrɛdimi : fankeledimi, kɛrɛdimi, kɛ̀rɛdimi (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

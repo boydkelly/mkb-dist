@@ -4,7 +4,7 @@ title: "fɔ — f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ"
 description: "Forme écrite fɔ : f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

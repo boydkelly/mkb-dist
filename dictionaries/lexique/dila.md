@@ -4,7 +4,7 @@ title: "dila — bíla, dila, dilan, dilá, dilán, diá, dián, dla, dlan, dlá
 description: "Forme écrite dila : bíla, dila, dilan, dilá, dilán, diá, dián, dla, dlan, dlá, dlán, díla, dílan (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

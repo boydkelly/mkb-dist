@@ -4,7 +4,7 @@ title: "ngòlo-bòli-kà-bìn"
 description: "Entrée du lexique (bamadaba) : ngòlo-bòli-kà-bìn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

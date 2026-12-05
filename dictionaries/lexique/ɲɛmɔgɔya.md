@@ -4,7 +4,7 @@ title: "ɲɛmɔgɔya — ɲɛ́ maa ya, ɲɛ́mɔgɔya"
 description: "Forme écrite ɲɛmɔgɔya : ɲɛ́ maa ya, ɲɛ́mɔgɔya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

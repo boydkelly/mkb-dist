@@ -4,7 +4,7 @@ title: "ntan — ntan, ntàma, ntàn, ntán, tan, tán"
 description: "Forme écrite ntan : ntan, ntàma, ntàn, ntán, tan, tán (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

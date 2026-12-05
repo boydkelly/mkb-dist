@@ -4,7 +4,7 @@ title: "sugu — sugu, suguya, súgu"
 description: "Forme écrite sugu : sugu, suguya, súgu (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

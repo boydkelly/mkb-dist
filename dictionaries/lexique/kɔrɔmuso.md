@@ -4,7 +4,7 @@ title: "kɔrɔmuso — kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso"
 description: "Forme écrite kɔrɔmuso : kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

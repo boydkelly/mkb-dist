@@ -4,7 +4,7 @@ title: "dakala — dakala, dá kala ma, dákala"
 description: "Forme écrite dakala : dakala, dá kala ma, dákala (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

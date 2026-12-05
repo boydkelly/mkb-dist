@@ -4,7 +4,7 @@ title: "fu — fu, fù, fú"
 description: "Forme écrite fu : fu, fù, fú (julakan, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

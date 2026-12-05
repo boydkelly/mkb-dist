@@ -4,7 +4,7 @@ title: "latilen — lá tlen, látilen"
 description: "Forme écrite latilen : lá tlen, látilen (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

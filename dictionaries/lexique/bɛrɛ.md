@@ -4,7 +4,7 @@ title: "bɛrɛ — bɛlɛ, bɛrɛ, bɛ̀rɛ, bɛ́rɛ"
 description: "Forme écrite bɛrɛ : bɛlɛ, bɛrɛ, bɛ̀rɛ, bɛ́rɛ (julakan, youssouf, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

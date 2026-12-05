@@ -4,7 +4,7 @@ title: "farimasyan — fàri ma san, fàri ma syɛn, fàrimasyan"
 description: "Forme écrite farimasyan : fàri ma san, fàri ma syɛn, fàrimasyan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

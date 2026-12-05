@@ -4,7 +4,7 @@ title: "numan — numan, núman"
 description: "Forme écrite numan : numan, núman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

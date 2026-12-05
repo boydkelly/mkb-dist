@@ -4,7 +4,7 @@ title: "banbaanci — banbaanci, bàn baga nci, bànbaanci"
 description: "Forme écrite banbaanci : banbaanci, bàn baga nci, bànbaanci (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

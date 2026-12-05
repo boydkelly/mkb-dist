@@ -4,7 +4,7 @@ title: "olu — olu, olugu, òlu, òlugu, òlú"
 description: "Forme écrite olu : olu, olugu, òlu, òlugu, òlú (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

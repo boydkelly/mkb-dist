@@ -4,7 +4,7 @@ title: "dɔgɔ — dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ"
 description: "Forme écrite dɔgɔ : dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

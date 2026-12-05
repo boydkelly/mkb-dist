@@ -4,7 +4,7 @@ title: "denmisɛnya — denmisɛnya, dénmisɛnya"
 description: "Forme écrite denmisɛnya : denmisɛnya, dénmisɛnya (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

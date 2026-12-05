@@ -4,7 +4,7 @@ title: "fagantan — faantan, fagantan, fàantan, fàgantan"
 description: "Forme écrite fagantan : faantan, fagantan, fàantan, fàgantan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

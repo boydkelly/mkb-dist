@@ -4,7 +4,7 @@ title: "faga — faga, fwá, fàa, fàga, fáa, fága"
 description: "Forme écrite faga : faga, fwá, fàa, fàga, fáa, fága (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "dɔnkɔri — dòngari, dònkari, dɔ̀ngari, dɔ̀nkari, dɔ̀nkɔri"
 description: "Forme écrite dɔnkɔri : dòngari, dònkari, dɔ̀ngari, dɔ̀nkari, dɔ̀nkɔri (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

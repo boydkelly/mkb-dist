@@ -4,7 +4,7 @@ title: "nɔgɔ — nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ"
 description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

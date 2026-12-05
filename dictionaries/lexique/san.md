@@ -4,7 +4,7 @@ title: "san — san, sanji, sankolo, sàn, sànga, sán, sánkolo"
 description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 14 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

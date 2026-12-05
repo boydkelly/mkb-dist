@@ -4,7 +4,7 @@ title: "taaramuso — taaramuso, tàaramuso, tàra muso"
 description: "Forme écrite taaramuso : taaramuso, tàaramuso, tàra muso (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

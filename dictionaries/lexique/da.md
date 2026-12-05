@@ -4,7 +4,7 @@ title: "da — d', da, dà, dá, dán"
 description: "Forme écrite da : d', da, dà, dá, dán (julakan, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "li — li, lì, lí"
 description: "Forme écrite li : li, lì, lí (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

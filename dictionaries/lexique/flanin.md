@@ -4,7 +4,7 @@ title: "flanin — flacɛ, flanin, flànin, flácɛ, flánin"
 description: "Forme écrite flanin : flacɛ, flanin, flànin, flácɛ, flánin (julakan, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - dyu

@@ -4,7 +4,7 @@ title: "kɔ — kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́"
 description: "Forme écrite kɔ : kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

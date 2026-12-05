@@ -4,7 +4,7 @@ title: "cɛtigɛ — cɛ̀tigɛ, cɛ́tigɛ, cɛ́tìgɛ"
 description: "Forme écrite cɛtigɛ : cɛ̀tigɛ, cɛ́tigɛ, cɛ́tìgɛ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

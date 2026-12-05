@@ -4,7 +4,7 @@ title: "nkɔsɔnbara — ngɔ́sɔnbara, nkósonbara, nkúsunbara, nkɔ́sɔkɔ,
 description: "Forme écrite nkɔsɔnbara : ngɔ́sɔnbara, nkósonbara, nkúsunbara, nkɔ́sɔkɔ, nkɔ́sɔnbara (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

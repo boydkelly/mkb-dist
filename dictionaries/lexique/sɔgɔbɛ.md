@@ -4,7 +4,7 @@ title: "sɔgɔbɛ — sɔ́gɔbɛ, sɔ́gɔmɛ, sɔ́gɔnbɛ"
 description: "Forme écrite sɔgɔbɛ : sɔ́gɔbɛ, sɔ́gɔmɛ, sɔ́gɔnbɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm

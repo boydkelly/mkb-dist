@@ -4,7 +4,7 @@ title: "mɔɲɔmɔɲɔ — mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, m
 description: "Forme écrite mɔɲɔmɔɲɔ : mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ (julakan, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:15:24Z"
+  at: "2026-12-05T12:54:07Z"
 tags:
   - lexique
   - bm
