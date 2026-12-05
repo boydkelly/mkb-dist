@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ben — ben, bèn"
-description: "Forme écrite ben : ben, bèn (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite ben : ben, bèn (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "ben"
 x-surfaces:
   - "ben"
   - "bèn"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 260, dyu: "Den bɔra ka ben fɛn dɔ kan.", fr: "Il tomba sur quelque chose."}
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 404, dyu: "Vivan dɔ nana ben vɔnɔgɔna ra.", fr: "Une grosse mouche tomba dans la sauce vonogo."}
@@ -39,14 +39,14 @@ x-attestations:
   - {source: verses, anchor: "v-7aaef149", file: "corpus/verses/verses-22.md", line: 1325, dyu: "Aw kalanbaga ten’a yɛrɛ dogo aw la tugu, aw ɲaa ben’a ye.—Ezayi 30:20.", fr: "Tu verras ton Grand Instructeur (Is. 30:20)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
 ---
 
 ## bèn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tomber
     - *ex.* sanji bɛ ben. — La pluie tombe.

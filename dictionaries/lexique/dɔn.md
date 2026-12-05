@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔn — dɔn, dɔ̀n, dɔ́n"
-description: "Forme écrite dɔn : dɔn, dɔ̀n, dɔ́n (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 10 sens)."
+description: "Forme écrite dɔn : dɔn, dɔ̀n, dɔ́n (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dɔn"
   - "dɔ̀n"
   - "dɔ́n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 231, dyu: "O k'a mina ka taga a dɔn kaso ra.", fr: "On l'a pris et on est allé le mettre en prison."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## dɔ̀n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (part.) et… / qu'en est-il
     - *ex.* i bamuso dɔn ? — Et ta mère ?

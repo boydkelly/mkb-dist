@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔmɔtɔmɔ — tɔmɔtɔmɔ, tɔ̀mɔtɔmɔ"
-description: "Forme écrite tɔmɔtɔmɔ : tɔmɔtɔmɔ, tɔ̀mɔtɔmɔ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite tɔmɔtɔmɔ : tɔmɔtɔmɔ, tɔ̀mɔtɔmɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "tomotomo"
 x-surfaces:
   - "tɔmɔtɔmɔ"
   - "tɔ̀mɔtɔmɔ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## tɔ̀mɔtɔmɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ramasser
     - *ex.* a ka flaburu tɔmɔtɔmɔ. — Il a ramassé les feuilles à plusieurs reprises.

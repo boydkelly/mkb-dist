@@ -4,7 +4,7 @@ title: "dana — dana, danan, dána"
 description: "Forme écrite dana : dana, danan, dána (youssouf, sante, bamadaba ; 3 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,7 @@ x-attestations:
 
 *sante (bm)*
 
-- chancre , syphilis (dolonòn qu’on fait à une femme pour la punir de ses infidélités.
+- chancre , syphilis (dolonɔn qu’on fait à une femme pour la punir de ses infidélités.
 - A partir de ce moment elle ne peut plus coucher avec les autres hommes.
 - On fait le travail
 - sur une tige de paille que l’on enterre sous le seuil de la porte.

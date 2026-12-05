@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwoya — gboya, gwoya, gwòya"
-description: "Forme écrite gwoya : gboya, gwoya, gwòya (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite gwoya : gboya, gwoya, gwòya (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "gboya"
   - "gwoya"
   - "gwòya"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p294-26", file: "corpus/proverbs/proverbs.md", line: 1871, dyu: "Mɔgɔ sɔnkɔrɔ bɛ kiti gwoya i ra.", fr: "Ton ancien caractère peut te faire perdre le procès."}
   - {source: proverbs, anchor: "p393-18", file: "corpus/proverbs/proverbs.md", line: 2666, dyu: "Ni kuma ma gwoya mɔgɔ min ɲana, a tɛ diya o tigi ɲana.", fr: "Il faut que la parole soit dure en ta présence, pour qu'elle devienne douce en ta présence."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## gwòya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - déplaire
     - *ex.* a gwoyara ne ye. — Cela m'a déplu.

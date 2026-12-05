@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "le — le, lo, lè"
-description: "Forme écrite le : le, lo, lè (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite le : le, lo, lè (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "le"
   - "lo"
   - "lè"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 153, dyu: "A ko, «I bɛ mun le fɛ ?»", fr: "Il a dit : « Que veux-tu ? »"}
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 154, dyu: "Ali ko, «N bɛ fani le fɛ.»", fr: "Ali dit : « Je veux un pagne. »"}
@@ -40,7 +40,7 @@ x-attestations:
   - {source: proverbs, anchor: "p291-15", file: "corpus/proverbs/proverbs.md", line: 76, dyu: "A bɛ fɛntigiw ɲana ko fangantanw bɛ tugura le.", fr: "Le riches pensent que les pauvres font exprès."}
   - {source: proverbs, anchor: "p291-27", file: "corpus/proverbs/proverbs.md", line: 101, dyu: "Ala le bɛ ji di bagabaga ma, k'a ta so lɔ.", fr: "C'est Dieu qui donne l'eau aux termites pour construire leur maison."}
   - {source: proverbs, anchor: "p291-26", file: "corpus/proverbs/proverbs.md", line: 136, dyu: "Aw ye Julaw mina ! aw ye Julaw bla ! Nin bɛɛ bɛ nankɔgɔ le ɲinina.", fr: "« Saisissez les commerçants ! Laissez les commerçants !» Tous ceux-là cherchent du sel à acheter."}
-  - {source: proverbs, anchor: "p305-17", file: "corpus/proverbs/proverbs.md", line: 196, dyu: "Bɛɛ sobɛ ye i sobɛ le ye.", fr: "Le sérieux de chacun est son sérieux."}
+  - {source: proverbs, anchor: "p305-17", file: "corpus/proverbs/proverbs.md", line: 196, dyu: "Bɛɛ sɔbɛ ye i sɔbɛ le ye.", fr: "Le sérieux de chacun est son sérieux."}
   - {source: proverbs, anchor: "pothers-7", file: "corpus/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
   - {source: proverbs, anchor: "p291-5", file: "corpus/proverbs/proverbs.md", line: 271, dyu: "Boro fila le bɛ ɲɔgɔn ko.", fr: "Les deux mains se lavent mutuellement."}
   - {source: proverbs, anchor: "p306-2", file: "corpus/proverbs/proverbs.md", line: 331, dyu: "Cɛkɔrɔba siginin le bɛ siyɛnta ɲalɔn, n'a wurira ka lɔ a bɛ bɔ a kɔnɔ.", fr: "Le vieux sait bien lutter quand il reste assis, dès qu'il se lève, il ne sait plus rien."}
@@ -205,15 +205,15 @@ x-attestations:
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/sunguru.md", line: 26, dyu: "sunguru ye. » Flatigi ko : « Ne ta le ye sunguru ye. »", fr: "chaussure dit\u00a0: «\u00a0C’est ma femme\u00a0!» Celui qui avait les médicaments dit la"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 6, dyu: "K’à mìna à mà kó dúnya’ mànton’ bɛɛ ká kan ni bònya ye, àni kó bɛɛ ká kan sàriya’ la làkika’ la…", fr: "Considérant que la reconnaissance de la dignité inhérente à tous les membres de la famille humaine et de leurs droits égaux et inaliénables constitue le fondement de la liberté, de la justice et de la paix dans le monde,"}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## lè
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (part. emph.) c'est
     - *ex.* cɛw taga ra sogo ɲini n face le fɛ. — C'est chez mon père que les gens sont allés chercher de la viande.

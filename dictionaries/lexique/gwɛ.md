@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwɛ — gbɛ, gwɛ̀"
-description: "Forme écrite gwɛ : gbɛ, gwɛ̀ (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite gwɛ : gbɛ, gwɛ̀ (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "gwe"
 x-surfaces:
   - "gbɛ"
   - "gwɛ̀"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p304-4", file: "corpus/proverbs/proverbs.md", line: 2051, dyu: "Mɔgɔkɔrɔbakuma ye surugu bo le ye, n'a kɔrɔra a bɛ gwɛ.", fr: "Les paroles des anciens c'est les excréments de l'hyène, avec le temps, elles blanchissent."}
   - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## gwɛ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) propre
     - *ex.* fani ma gwɛ. — Le pagne n'est pas propre.

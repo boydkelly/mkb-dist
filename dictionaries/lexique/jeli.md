@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jeli — jeli, jèli"
-description: "Forme écrite jeli : jeli, jèli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jeli : jeli, jèli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jeli"
 x-surfaces:
   - "jeli"
   - "jèli"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
   - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## jèli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - griot
     - *ex.* jelimɔgɔ — de la famille d'un griot

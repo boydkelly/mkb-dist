@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "worodugu — worodugu, wòrodugu"
-description: "Forme écrite worodugu : worodugu, wòrodugu (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite worodugu : worodugu, wòrodugu (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "worodugu"
 x-surfaces:
   - "worodugu"
   - "wòrodugu"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-b62fd5e6", file: "corpus/verses/verses-22.md", line: 1050, dyu: "[Worodugu yanfan fɛ masacɛ] fana bena wili ni kɛlɛboloba ye min jama ka ca haali, barika b’u la…", fr: "Le roi du Sud se préparera à la guerre avec une armée extrêmement grande et puissante (Dan. 11:25)."}
   - {source: verses, anchor: "v-8d5f49a4", file: "corpus/verses/verses-22.md", line: 1240, dyu: "Ni laban waati sera, worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ [ni saheli ɲafan fɛ masacɛ] ye.—…", fr: "Au temps de la fin, le roi du Sud engagera le combat avec lui [le roi du Nord] par une poussée (Dan. 11:40)."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## worodugu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sud
     - *ex.* woro ni saramugu d’a ma. — Donne lui le cola et le tabac.

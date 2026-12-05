@@ -4,7 +4,7 @@ title: "ɲama — kɔnɔɲama, nkolonkolonbaɲama, nkɔbɔɲama, ntoriɲama, sog
 description: "Forme écrite ɲama : kɔnɔɲama, nkolonkolonbaɲama, nkɔbɔɲama, ntoriɲama, sogoɲama, ɲama, ɲamani, ɲàma, ɲàman, ɲáma (sante, bamadaba ; 4 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -33,15 +33,15 @@ x-attestations:
 *sante (bm)*
 
 - différentes maladies de la peau
-    - *ex.* sogoɲama — “nyama “ du gibier
-    - *ex.* kɔnɔɲama — “nyama” d’un oiseau
-    - *ex.* mɔgɔɲama — “nyama “ d’une personne
-    - *ex.* jiriɲama — “nyama” des plantes
+    - *ex.* sogoɲama — “ɲama “ du gibier
+    - *ex.* kɔnɔɲama — “ɲama” d’un oiseau
+    - *ex.* mɔgɔɲama — “ɲama “ d’une personne
+    - *ex.* jiriɲama — “ɲama” des plantes
 - force maléfique et vengeresse possédée par des hommes, des animaux ou des plantes contre laquelle il faut se protéger
 - tétanos néonatal
 - accès pernicieux
 - autres états convulsifs.
-    - *cf. syn.* jalibana, janyònyini, kònò, kòkuruni
+    - *cf. syn.* jalibana, jaɲɔɲini, kɔnɔ, kɔkuruni
 
 ## ɲàma
 

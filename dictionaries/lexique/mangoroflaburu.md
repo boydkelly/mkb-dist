@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mangoroflaburu"
-description: "Entrée du lexique (personal) : mangoroflaburu, 1 sens."
+description: "Entrée du lexique (julakan) : mangoroflaburu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,14 +12,14 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "mangoroflaburu"
 x-surfaces: ["mangoroflaburu"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
 ---
 
 ## mangoroflaburu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) balai
 

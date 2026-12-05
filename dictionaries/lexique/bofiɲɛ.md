@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bofiɲɛ — bò fiyɛn, bòfiɲɛ"
-description: "Forme écrite bofiɲɛ : bò fiyɛn, bòfiɲɛ (bamadaba ; 1 entrées, 1 sens)."
+title: "bofiɲɛ — bofiɲɛ, bò fiyɛn, bòfiɲɛ"
+description: "Forme écrite bofiɲɛ : bofiɲɛ, bò fiyɛn, bòfiɲɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -13,10 +13,17 @@ x-langs: [bm]
 x-form: "bofiɲɛ"
 x-form-loose: "bofinye"
 x-surfaces:
+  - "bofiɲɛ"
   - "bò fiyɛn"
   - "bòfiɲɛ"
-x-dicts: [bamadaba]
+x-dicts: [sante, bamadaba]
 ---
+
+## bofiɲɛ
+
+*sante (bm)*
+
+- gaz intestinal
 
 ## bòfiɲɛ
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔma — kɔnɔma, kɔnɔman, kɔ́nɔma"
-description: "Forme écrite kɔnɔma : kɔnɔma, kɔnɔman, kɔ́nɔma (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite kɔnɔma : kɔnɔma, kɔnɔman, kɔ́nɔma (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kɔnɔma"
   - "kɔnɔman"
   - "kɔ́nɔma"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-24", file: "corpus/proverbs/proverbs.md", line: 26, dyu: "« Flamuso, i kɔnɔman lo wa ?» « Ɔn hɔn. » « Den ye cɛ le ye wa ?» « N' ma o lɔn !»", fr: "« Femme peulh, tu es enceinte ?» « Oui !» « Ton enfant est-il un garçon ?» « Ça, je ne sais pas !»"}
   - {source: proverbs, anchor: "p299-27", file: "corpus/proverbs/proverbs.md", line: 3131, dyu: "Sogomuso kɔnɔman, donsocɛ muso kɔnɔman, dɔ na kɛ dɔ ta nanji ye.", fr: "La femme enceinte de la proie, la femme enceinte du chasseur, l'un sera sauce pour l'autre."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## kɔ́nɔma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - enceinte
     - *ex.* a bɛ kɔnɔma, a kɔnɔman lo. — elle est enceinte.

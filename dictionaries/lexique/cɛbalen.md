@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛbalen — cɛbalen, cɛ̀balen"
-description: "Forme écrite cɛbalen : cɛbalen, cɛ̀balen (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite cɛbalen : cɛbalen, cɛ̀balen (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "cebalen"
 x-surfaces:
   - "cɛbalen"
   - "cɛ̀balen"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## cɛbalen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - homme distingué
 

@@ -7,7 +7,7 @@ title: "Syllabaire — Leçons (français)"
 description: "Traduction française des 41 leçons de lecture du syllabaire dioula (1–20, 22–42), alignées par segment."
 generated:
   by: process:scripts/okf-syllabaire.sh
-  at: "2026-12-02T21:00:38Z"
+  at: "2026-12-04T06:42:51Z"
 tags: ["syllabaire", "karan", "lecture", "parallel-text"]
 ---
 

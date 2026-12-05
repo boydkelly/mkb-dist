@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jarabi — jarabi, jàrabi"
-description: "Forme écrite jarabi : jarabi, jàrabi (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite jarabi : jarabi, jàrabi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "jarabi"
 x-surfaces:
   - "jarabi"
   - "jàrabi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## jàrabi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) amour, passion
     - *ex.* i bɛ kelen ta i ya baara ni jarabi lo. — Choisi entre ton travail et ton amour.

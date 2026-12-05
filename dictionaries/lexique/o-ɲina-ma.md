@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "o ɲina ma"
-description: "Entrée du lexique (personal) : o ɲina ma, 1 sens."
+description: "Entrée du lexique (julakan) : o ɲina ma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "o-ɲina-ma"
 x-form-loose: "o-nyina-ma"
 x-surfaces: ["o ɲina ma"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## o ɲina ma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp.) a leur insu
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ŋana — ŋana, ŋàna"
-description: "Forme écrite ŋana : ŋana, ŋàna (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ŋana : ŋana, ŋàna (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "ngana"
 x-surfaces:
   - "ŋana"
   - "ŋàna"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ŋana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - brave
 

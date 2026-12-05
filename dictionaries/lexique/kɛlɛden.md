@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛlɛden — kɛlɛden, kɛ̀lɛden"
-description: "Forme écrite kɛlɛden : kɛlɛden, kɛ̀lɛden (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɛlɛden : kɛlɛden, kɛ̀lɛden (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "keleden"
 x-surfaces:
   - "kɛlɛden"
   - "kɛ̀lɛden"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kɛlɛden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - soldat
     - *ex.* kɛlɛden dola dugu kɔnɔ ni o ya marfa ye. — Les soldats sont entrés dans la ville avec leur fusils.

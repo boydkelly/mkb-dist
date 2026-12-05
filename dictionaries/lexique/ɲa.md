@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲa — nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀"
-description: "Forme écrite ɲa : nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀ (personal, bamadaba ; 10 entrées, 12 sens)."
+description: "Forme écrite ɲa : nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀ (julakan, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-surfaces:
   - "ɲán"
   - "ɲɛ"
   - "ɲɛ̀"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 338, dyu: "A ma ɲa fɔ o ka saga looru mina ka feere ka o fara a kan.", fr: "Ils ne purent faire autrement que d'attraper cinq moutons, de les vendre et d'ajouter leur prix aux dépenses."}
@@ -85,24 +85,24 @@ x-attestations:
   - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 67, dyu: "Sura ko : « Oooo, ɲamaɲama donna n ɲa ra. »", fr: "La hyène lui jeta le sel dans les yeux."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
 ---
 
 ## ɲa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - couleur
     - *ex.* Misiw kulɛri (ɲa) ka ca: ɲa wulenman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen. — Il y beacoup de couleurs de vaches. Les roux, noirs blanches, multicolores et tachetées aussi.
 
 ## ɲá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) oeil / vision
     - *ex.* Ne րa bɛ Bakary la — J’aperçois Bakary
@@ -123,7 +123,7 @@ x-attestations:
 
 ## ɲà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - aller bien
     - *ex.* baara bena ɲa kosɔbɛ. — Le travail ira très bien.

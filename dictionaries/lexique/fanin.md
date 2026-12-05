@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fanin"
-description: "Entrée du lexique (personal) : fanin, 1 sens."
+description: "Entrée du lexique (julakan) : fanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "fanin"
 x-surfaces: ["fanin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
   - {source: proverbs, anchor: "p301-2", file: "corpus/proverbs/proverbs.md", line: 3211, dyu: "Surugu fanin bɛ banaji fiyeere.", fr: "L'hyène rassasiée vend le bouillon de cabri."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## fanin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rassasié
     - *ex.* a fanin bɛ. — Il est rassasié.

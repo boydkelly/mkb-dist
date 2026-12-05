@@ -4,7 +4,7 @@ title: "gbɛn — gbɛn, gbɛ́n"
 description: "Forme écrite gbɛn : gbɛn, gbɛ́n (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -24,8 +24,8 @@ x-attestations:
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 41, dyu: "A ka Suruku gbɛn, k’a gbɛn, k’a gbɛn.", fr: "La lionne le chassa, le chassa, le chassa."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 16, dyu: "O bɛ ale gbɛn ka bɔ yi.", fr: "Tous lancèrent leurs bâtons… jusqu’au tour du lièvre."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 18, dyu: "O bɛ ale gbɛn ka bɔ yi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## gbɛ́n

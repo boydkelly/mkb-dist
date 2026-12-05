@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛkun — cɛgu, cɛkun, cɛ̀kun, kɛkun"
-description: "Forme écrite cɛkun : cɛgu, cɛkun, cɛ̀kun, kɛkun (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite cɛkun : cɛgu, cɛkun, cɛ̀kun, kɛkun (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "cɛkun"
   - "cɛ̀kun"
   - "kɛkun"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## cɛ̀kun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - **cɛgu** — malin, intelligent, rusé
     - *ex.* toto bɛɛ ka cɛkun. — Tous les rats sont malins.

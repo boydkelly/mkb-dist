@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɛlɛko — yɛlɛko, yɛ́lɛko"
-description: "Forme écrite yɛlɛko : yɛlɛko, yɛ́lɛko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 5 sens)."
+description: "Forme écrite yɛlɛko : yɛlɛko, yɛ́lɛko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "yeleko"
 x-surfaces:
   - "yɛlɛko"
   - "yɛ́lɛko"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## yɛ́lɛko
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) rire, se moquer de
     - *ex.* o bɛ yɛlɛko a ma. — Ils se moquent de lui.

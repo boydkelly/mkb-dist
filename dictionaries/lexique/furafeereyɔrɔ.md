@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "furafeereyɔrɔ — furafeereyɔrɔ, fúrafeereyɔrɔ"
-description: "Forme écrite furafeereyɔrɔ : furafeereyɔrɔ, fúrafeereyɔrɔ (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite furafeereyɔrɔ : furafeereyɔrɔ, fúrafeereyɔrɔ (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "furafeereyoro"
 x-surfaces:
   - "furafeereyɔrɔ"
   - "fúrafeereyɔrɔ"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## furafeereyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pharmacy
     - *cf.* flá

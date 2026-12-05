@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ladiya — ladiya, lá ja, ládiya"
-description: "Forme écrite ladiya : ladiya, lá ja, ládiya (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ladiya : ladiya, lá ja, ládiya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "ladiya"
   - "lá ja"
   - "ládiya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ladiya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - combler; satisfaire
     - *ex.* N ka kan ka i ladiya. — Je dois te satisfaire.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kaan file file"
-description: "Entrée du lexique (personal) : kaan file file, 1 sens."
+description: "Entrée du lexique (julakan) : kaan file file, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "kaan-file-file"
 x-surfaces: ["kaan file file"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kaan file file
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pomme d'adam
 

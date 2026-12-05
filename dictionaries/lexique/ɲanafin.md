@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanafin — nyanafin, ɲanafin, ɲànafin"
-description: "Forme écrite ɲanafin : nyanafin, ɲanafin, ɲànafin (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲanafin : nyanafin, ɲanafin, ɲànafin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "nyanafin"
   - "ɲanafin"
   - "ɲànafin"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p393-34", file: "corpus/proverbs/proverbs.md", line: 1671, dyu: "Mɔgɔ bɛ baroda dɔ ra, nka ɲanafin bɛ i ra.", fr: "On peut être dans une compagnie, et s'ennuyer."}
   - {source: proverbs, anchor: "p298-24", file: "corpus/proverbs/proverbs.md", line: 2891, dyu: "Ɲanafin bɛ fali faga.", fr: "L'ennui tue l'âne."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## ɲànafin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - nostalgie
     - *ex.* ɲanafin bɛ fali faga. — L'ennui tue l'âne.

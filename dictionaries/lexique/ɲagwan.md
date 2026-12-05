@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲagwan — nyagban, ɲagban, ɲagwan, ɲágwan, ɲɛgan"
-description: "Forme écrite ɲagwan : nyagban, ɲagban, ɲagwan, ɲágwan, ɲɛgan (personal, sante ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲagwan : nyagban, ɲagban, ɲagwan, ɲágwan, ɲɛgan (julakan, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲagwan"
   - "ɲágwan"
   - "ɲɛgan"
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 x-attestations:
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/jaradenw.md", line: 8, dyu: "« Suruku, i bɛ teregban ɲagban lɔn wa ?»", fr: "«\u00a0Hyène, est-ce que tu connais l’ennui de midi\u00a0?»"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/jaradenw.md", line: 9, dyu: "Suruku ko ale ma teregban ɲagban lɔn.", fr: "La hyène répondit\u00a0: «\u00a0Je ne connais pas l’ennui de midi.\u00a0»"}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## ɲágwan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - souffrance
     - *cf. syn.* jankata, tɔɔrɔ, gbɛleya

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔɔnin — dɔɔni, dɔɔnin, dɔ́ɔnin"
-description: "Forme écrite dɔɔnin : dɔɔni, dɔɔnin, dɔ́ɔnin (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dɔɔnin : dɔɔni, dɔɔnin, dɔ́ɔnin (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dɔɔni"
   - "dɔɔnin"
   - "dɔ́ɔnin"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-87", file: "corpus/proverbs/proverbs.md", line: 546, dyu: "Dɔɔni dɔɔni le bɛ bɔrɔ fa", fr: "Petit à petit, l'oiseau fait son nid"}
   - {source: proverbs, anchor: "pothers-72", file: "corpus/proverbs/proverbs.md", line: 551, dyu: "Dɔɔni dɔɔni, kɔnɔ b'a ɲaga dan.", fr: "Petit à petit, l'oiseaux fait son nid."}
@@ -26,12 +26,12 @@ x-attestations:
   - {source: verses, anchor: "v-71bf4e01", file: "corpus/verses/verses-22.md", line: 590, dyu: "I hakili to i Danbaga la i kanbelenya waati la, sanni lonjuguw ka se, i ben’a fɔ minw na ko: “N…", fr: "Souviens-\u200btoi de ton Grand Créateur aux jours de ta jeunesse, avant que viennent les jours mauvais et qu’arrivent les années où tu diras\u00a0: «\u00a0Je\u00a0n’ai aucun plaisir à vivre\u00a0» (Eccl. 12:1)."}
   - {source: verses, anchor: "v-ed5ca9c6", file: "corpus/verses/verses-22.md", line: 1355, dyu: "U bena dɛmɛ dɔɔni dama sɔrɔ.—Dan. 11:34.", fr: "Ils recevront un peu de secours (Dan. 11:34)."}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 46, dyu: "Dɔɔnin a ka Tinba tɛmɛtɔ ye.", fr: "La lionne se mit à l’entrée du trou."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
 ---
 
 ## dɔ́ɔnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) un peu
     - *ex.* dɔɔni bɛ a kɔrɔ. — Quel est la deuxième nouvelle ?

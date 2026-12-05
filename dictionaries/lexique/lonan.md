@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lonan — lonan, lonancɛ, lonanmuso, lónan, lónancɛ(muso)"
-description: "Forme écrite lonan : lonan, lonancɛ, lonanmuso, lónan, lónancɛ(muso) (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lonan : lonan, lonancɛ, lonanmuso, lónan, lónancɛ(muso) (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "lonanmuso"
   - "lónan"
   - "lónancɛ(muso)"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p307-14", file: "corpus/proverbs/proverbs.md", line: 566, dyu: "Dudunkan o, balankan o, susurikan ka di lonancɛ toro ra ka tɛmɛ nin bɛɛ kan.", fr: "Le son des tam-tams c'est bien, le son des balafons c'est bien, mais le meilleur son dans l'oreille de l'étranger c'est le bruit des pilons."}
   - {source: proverbs, anchor: "p309-3", file: "corpus/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## lónan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - étranger
     - *ex.* lonancɛ dɔ le. — C'est un étranger.

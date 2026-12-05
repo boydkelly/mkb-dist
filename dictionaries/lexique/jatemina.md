@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jatemina — jatemina, jateminɛ, jàtemina"
-description: "Forme écrite jatemina : jatemina, jateminɛ, jàtemina (personal, youssouf, coulibaly ; 3 entrées, 4 sens)."
+description: "Forme écrite jatemina : jatemina, jateminɛ, jàtemina (julakan, youssouf, coulibaly ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "jatemina"
   - "jateminɛ"
   - "jàtemina"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## jàtemina
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) calculer, analyser
     - *ex.* a bena koɲa jatemina. — Il va analyser la situation.

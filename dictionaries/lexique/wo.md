@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wo — wo, wò, wó"
-description: "Forme écrite wo : wo, wò, wó (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
+description: "Forme écrite wo : wo, wò, wó (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,21 +15,21 @@ x-surfaces:
   - "wo"
   - "wò"
   - "wó"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 59, dyu: "Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.", fr: "Le bouc essaya d’entrer par le trou d’un écoulement de douche."}
 ---
 
 ## wo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - que c'est…
     - *ex.* Orange wo, Moov wo, MTN wo, o bɛɛ sɔngɔ ka ca! — Que ce soit Orange, Moov ou MTN, leurs prix sont tous chers.
 
 ## wò
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - trou
     - *ex.* wo caaman b'i ya derekeba la. — Il y a beaucoup de trous dans ton boubou.

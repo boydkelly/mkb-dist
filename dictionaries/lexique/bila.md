@@ -4,7 +4,7 @@ title: "bila — blà, bìl', bìla, bìlɛ"
 description: "Forme écrite bila : blà, bìl', bìla, bìlɛ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -50,8 +50,8 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 28, dyu: "A k’a bla bɔrɔ kɔnɔ.", fr: "Elle le remit dans son sac."}
   - {source: contes, anchor: "segment-13", file: "corpus/contes/other/dyu/jaradenw.md", line: 80, dyu: "N k’o sɔrɔ yɔrɔ min na, n k’o bla yi.", fr: "C’est la fin de l’histoire."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 28, dyu: "N ka sɔrɔ yɔrɔ min na, n k’a bla yi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## bìla

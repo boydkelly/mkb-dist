@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwɛrɛ… la"
-description: "Entrée du lexique (personal) : gwɛrɛ… la, 1 sens."
+description: "Entrée du lexique (julakan) : gwɛrɛ… la, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "gwɛrɛ-la"
 x-form-loose: "gwere-la"
 x-surfaces: ["gwɛrɛ… la"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## gwɛrɛ… la
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vd) s'approcher de…
     - *ex.* i kana gwɛrɛ tasuma na, farati b’a la. — Ne t'approche pas du feu, c'est dangereux.

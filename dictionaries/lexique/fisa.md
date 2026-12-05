@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fisa — fisa, fsà, fìsa, fùsa, kùsa"
-description: "Forme écrite fisa : fisa, fsà, fìsa, fùsa, kùsa (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fisa : fisa, fsà, fìsa, fùsa, kùsa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "fìsa"
   - "fùsa"
   - "kùsa"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-16", file: "corpus/proverbs/proverbs.md", line: 56, dyu: "« N' donna, nka n' ma foyi ta !» I donbariya le tun ka fisa.", fr: "« Je suis entré, mais je n'ai rien pris !» le mieux serait de ne même pas entrer."}
   - {source: proverbs, anchor: "p305-13", file: "corpus/proverbs/proverbs.md", line: 211, dyu: "Bɛɛ y'a ye, o ka fisa mɔgɔ kelen y'a ye.", fr: "Si tous voient, c'est mieux qu'une seule personne voie."}
@@ -46,7 +46,7 @@ x-attestations:
 
 ## fisa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) mieux
     - *ex.* juman ka fisa a ma ? — Lequel est le mieux pour vous ?

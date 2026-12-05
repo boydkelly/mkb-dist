@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kosɔbɛ — kosɔbɛ, kósɔbɛ"
-description: "Forme écrite kosɔbɛ : kosɔbɛ, kósɔbɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kosɔbɛ : kosɔbɛ, kósɔbɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "kosobe"
 x-surfaces:
   - "kosɔbɛ"
   - "kósɔbɛ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: verses, anchor: "v-4fed73c3", file: "corpus/verses/verses-22.md", line: 70, dyu: "Timote, koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.", fr: "Timothée, garde ce qui t’a été confié (1\u00a0Tim. 6:20)."}
   - {source: verses, anchor: "v-edc9c91a", file: "corpus/verses/verses-22.md", line: 350, dyu: "Piyɛri hakili jigira Yezu ka kuma na . . . Piyɛri bɔra luu kɔfɛ ka kasi kosɔbɛ.—Mat. 26:75.", fr: "Pierre se souvint que Jésus avait dit\u00a0: «\u00a0[…] Tu me renieras trois fois.\u00a0» Et il sortit et pleura amèrement (Mat. 26:75)."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## kósɔbɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) très, trop
     - *ex.* a ka ɲi kosɔbɛ! — c'est très bon !

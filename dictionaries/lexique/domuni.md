@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "domuni"
-description: "Entrée du lexique (personal) : domuni, 1 sens."
+description: "Entrée du lexique (julakan) : domuni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "domuni"
 x-surfaces: ["domuni"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 76, dyu: "U ka domuni kɛ, ka baro kɛ kosɛbɛ.", fr: "Ils ont mangé et bien causé."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 138, dyu: "A ka domuni kɛ ka la ka sunɔgɔ.", fr: "Il a mangé, puis il s'est endormi."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## domuni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) nourriture
     - *ex.* an ka domuni tila. — Nous avons partagé la nourriture.

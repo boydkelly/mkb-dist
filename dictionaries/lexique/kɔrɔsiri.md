@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔsiri — kɔrɔsiri, kɔ̀rɔsiri"
-description: "Forme écrite kɔrɔsiri : kɔrɔsiri, kɔ̀rɔsiri (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔrɔsiri : kɔrɔsiri, kɔ̀rɔsiri (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "korosiri"
 x-surfaces:
   - "kɔrɔsiri"
   - "kɔ̀rɔsiri"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## kɔ̀rɔsiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - remarque
     - *ex.* kɔrɔsiri ka kan ka kɛ sisan kow la. — On doit faire attention aux choses de maintenant.

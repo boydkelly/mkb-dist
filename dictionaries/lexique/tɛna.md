@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɛna — ténà, tínà, tɛna, tɛ́n', tɛ́nà"
-description: "Forme écrite tɛna : ténà, tínà, tɛna, tɛ́n', tɛ́nà (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite tɛna : ténà, tínà, tɛna, tɛ́n', tɛ́nà (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "tɛna"
   - "tɛ́n'"
   - "tɛ́nà"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 266, dyu: "Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»", fr: "Fatimata dit : «Non, je ne ferai plus une chose pareille. »"}
@@ -41,7 +41,7 @@ x-attestations:
 
 ## tɛna
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (mq f. neg.) mq f. neg.
     - *ex.* a tɛna domuni kɛ bi wula fɛ. — il ne mangera pas ce soir.

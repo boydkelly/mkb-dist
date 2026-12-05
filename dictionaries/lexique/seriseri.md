@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "seriseri — seriseri, sèriseri, sériseri"
-description: "Forme écrite seriseri : seriseri, sèriseri, sériseri (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite seriseri : seriseri, sèriseri, sériseri (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "seriseri"
   - "sèriseri"
   - "sériseri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sériseri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - se débattre
     - *ex.* n'i ka sisɛ faga, a bɛ seriseri yani a ka suma. — Quand tu tues le poulet, il se débat avant qu'il ne se refroidisse.

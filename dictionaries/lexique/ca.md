@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ca — c', ca, cá, cán, shya, shyá, syá"
-description: "Forme écrite ca : c', ca, cá, cán, shya, shyá, syá (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite ca : c', ca, cá, cán, shya, shyá, syá (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "shya"
   - "shyá"
   - "syá"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p300-18", file: "corpus/proverbs/proverbs.md", line: 1216, dyu: "Ka tiga wɔrɔ ɲɔgɔn kɔ, a fara ka ca.", fr: "Décortiquer les arachides les uns après les autres les coques s'éparpillent et deviennent trop nombreuses."}
   - {source: proverbs, anchor: "pothers-68", file: "corpus/proverbs/proverbs.md", line: 1496, dyu: "Kumanci ka ca, walenci le ka dɔgɔ.", fr: "Les beaux parleurs sont nombreux, ce sont les gens efficaces qui manquent."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## cá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) beaucoup / nombreux
     - *ex.* mɔgɔw tun ka ca Abijan. — Il y avait beaucoup de gens à Abidjan.

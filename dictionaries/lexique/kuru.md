@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kuru — kulu, kuru, kurun, kùru, kùrun, kúru, kúrun"
-description: "Forme écrite kuru : kulu, kuru, kurun, kùru, kùrun, kúru, kúrun (personal, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kuru : kulu, kuru, kurun, kùru, kùrun, kúru, kúrun (julakan, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "kùrun"
   - "kúru"
   - "kúrun"
-x-dicts: [personal, youssouf, sante, bamadaba]
+x-dicts: [julakan, youssouf, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p296-21", file: "corpus/proverbs/proverbs.md", line: 2341, dyu: "N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.", fr: "Si tu mets la vieille femme au dos pendant toute la journée, et que dans la soirée tu la traînes à terre, c'est le fait de l'avoir traînée qu'elle va retenir."}
   - {source: proverbs, anchor: "p297-2", file: "corpus/proverbs/proverbs.md", line: 3401, dyu: "Wɔlɔnin ma kuru ban, kiri kɔnɔntɔn !", fr: "La perdrix ne couve pas encore, et déjà neuf œufs !"}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## kuru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cuillière
     - *ex.* kuruba — louche

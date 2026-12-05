@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tagafe — tagafe, tàgafe"
-description: "Forme écrite tagafe : tagafe, tàgafe (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite tagafe : tagafe, tàgafe (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "tagafe"
 x-surfaces:
   - "tagafe"
   - "tàgafe"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 346, dyu: "A bɛ jese dan ka a kɛ tagafe ye.", fr: "Il tisse du fil et en fait des pagnes."}
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 348, dyu: "A bɛ o bɛɛ gbasi ɲɔgɔn fɛ ni kafa ye ka tagafe dan.", fr: "Il frappe ensemble les 100 fils et en fait un pagne."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## tàgafe
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pagne
     - *ex.* a bɛ jese dan k'a kɛ tagafe ye. — Il tisse des fils pour en faire des pagnes.

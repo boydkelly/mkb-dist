@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "firi — fili, firi, frí, fìri, fíri"
-description: "Forme écrite firi : fili, firi, frí, fìri, fíri (personal, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite firi : fili, firi, frí, fìri, fíri (julakan, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "frí"
   - "fìri"
   - "fíri"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 217, dyu: "Cɛ siranna, a ka ɲɔ firi ka bori.", fr: "L'homme prit peur. Il abandonna le mil et s'enfuit."}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
@@ -34,12 +34,12 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 15, dyu: "Ni min k’a ta bere firi, a b’a mina k’a to yi.", fr: "Le singe le retenait et cet animal était éliminé du jeu."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 17, dyu: "Ni min k’a ta firi, a b’a mina k’a to yi.", fr: "Le singe saisit le bâton de son ami et le lui rejeta."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 19, dyu: "Sonsani nana a ta firi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## fíri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) jeter
     - *ex.* a ka sɛbɛ firi. — Il a jeté un papier.
@@ -50,7 +50,7 @@ x-attestations:
 
 ## fìri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) erreur, faute
     - *ex.* Sita firi la à badencɛ ma — Sita n’a pas reconnu son frère

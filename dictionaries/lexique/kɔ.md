@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔ — kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́"
-description: "Forme écrite kɔ : kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́ (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite kɔ : kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "kɔɔ"
   - "kɔ̀"
   - "kɔ́"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 109, dyu: "O kɔ, a lara ka sunɔgɔ.", fr: "Ensuite il s'est couché et s'est endormi."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 135, dyu: "O kɔ, a ka sogo kɛ na ra k'a tobi.", fr: "Ensuite elle a mis de la viande dans la sauce pour la faire cuire."}
@@ -69,16 +69,16 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 24, dyu: "Sonsani fana mununa sirayiri kɔ fɛ, ka sira bara kelen ta k’a fɛtɛ yiri kan ko, « kpo !»", fr: "Le lièvre alla derrière le baobab, il prit un fruit du baobab et l’écrasa contre l’arbre, «\u00a0Kpa\u00a0!»"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 40, dyu: "Jara tugura Suruku kɔ tere fɛ ka a gbɛn.", fr: "La lionne se mit à la poursuivre."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## kɔ́
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dos
     - *ex.* n kɔ bɛ n dimi. — J'ai mal au dos.
@@ -89,7 +89,7 @@ x-attestations:
 
 ## kɔ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rivière, marigot
     - *ex.* i ka kɔ tigɛ, kɔ wɛre b'i ɲa. — Tu as traversé la rivière, une autre rivière t'attends.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "pantalon"
-description: "Entrée du lexique (personal) : pantalon, 1 sens."
+description: "Entrée du lexique (julakan) : pantalon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "pantalon"
 x-surfaces: ["pantalon"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 293, dyu: "A tagara pantalon san k'a pari n'o ye.", fr: "Il est allé acheter un pantalon pour s'habiller coquet- tement."}
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 294, dyu: "Pantalon dɔgɔyara Musa ma.", fr: "Le pantalon était trop petit pour Moussa."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## pantalon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) pantalon
 

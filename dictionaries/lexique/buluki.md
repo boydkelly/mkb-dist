@@ -4,7 +4,7 @@ title: "buluki — bóloki, búluki"
 description: "Forme écrite buluki : bóloki, búluki (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sin — si, sin, sìn, sí(n), sín"
-description: "Forme écrite sin : si, sin, sìn, sí(n), sín (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite sin : si, sin, sìn, sí(n), sín (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sìn"
   - "sí(n)"
   - "sín"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-14", file: "corpus/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
   - {source: proverbs, anchor: "pothers-59", file: "corpus/proverbs/proverbs.md", line: 1211, dyu: "Ka sin kɔɔ ra, o ka fisa kɔda ra munumunu ye.", fr: "Aller directement au marigot est mieux qu tourner autour."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## sín
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) moudre, écraser
     - *ex.* a ka ɲɔ sin. — Il a écrasé le mil.
@@ -45,7 +45,7 @@ x-attestations:
 
 ## sìn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sein
     - *ex.* dabɔli sin na. — sevrage
@@ -81,13 +81,6 @@ x-attestations:
 - moudre, écraser
     - *ex.* a ka nɔ si — Il a écrasé le mil
 
-## sìn
-
-*coulibaly (dyu)*
-
-- sein
-    - *ex.* sinji — lait maternel (eau de sein)
-
 ## sín
 
 *coulibaly (dyu)*
@@ -97,6 +90,13 @@ x-attestations:
     - *ex.* sin togo ma, o ka fasa togo almini ye — Aller directement au hameau est meilleur que de le contourner
     - *ex.* i kana i da sin n ma n'i be kuma. — N' orientes pas ta bouche vers moi, quand tu parles
     - *ex.* sin ka kuma — Parle sans hésiter
+
+## sìn
+
+*coulibaly (dyu)*
+
+- sein
+    - *ex.* sinji — lait maternel (eau de sein)
 
 ## sin
 

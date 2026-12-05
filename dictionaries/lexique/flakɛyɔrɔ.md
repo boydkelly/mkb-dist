@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "flakɛyɔrɔ"
-description: "Entrée du lexique (personal) : flakɛyɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : flakɛyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "flakɛyɔrɔ"
 x-form-loose: "flakeyoro"
 x-surfaces: ["flakɛyɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## flakɛyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - hôpital
     - *ex.* dɔgɔtɔrɔso ye bana suguya caaman flakɛyɔrɔ ye. — L'hôpital est l'endroit pour soigner toutes sortes de maladies.

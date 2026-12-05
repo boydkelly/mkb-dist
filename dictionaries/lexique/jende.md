@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jende — jende, jene, jénde, jéne"
-description: "Forme écrite jende : jende, jene, jénde, jéne (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite jende : jende, jene, jénde, jéne (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,14 +16,14 @@ x-surfaces:
   - "jene"
   - "jénde"
   - "jéne"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p297-22", file: "corpus/proverbs/proverbs.md", line: 2611, dyu: "Ni jende ka yiri tigɛ, a kala b'a kɔrɔfɔ.", fr: "Quand la hache coupe l'arbre, la manche de la hache s'en plaint."}
 ---
 
 ## jénde
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - hache
     - *ex.* jende bɛ kɛ ka yiri tigɛ, wala a bɛ kɛ ka lɔgɔ ci. — On sert de la hache soit pour couper l'arbre, ou casser le bois.

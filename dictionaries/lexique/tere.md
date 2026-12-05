@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tere — tere, tile, tle, tère"
-description: "Forme écrite tere : tere, tile, tle, tère (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite tere : tere, tile, tle, tère (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tile"
   - "tle"
   - "tère"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 189, dyu: "Bi, o tun ma suguri domu sanni tere ye bɔ.", fr: "Aujourd'hui, ils n'avaient pas mangé le repas d'ouverture du jeûne avant le lever du soleil."}
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
@@ -44,7 +44,7 @@ x-attestations:
 
 ## tère
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jour
     - *ex.* bi tere nin na — de nos jours

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔɲɔbana"
-description: "Entrée du lexique (personal) : fɔɲɔbana, 1 sens."
+description: "Entrée du lexique (julakan) : fɔɲɔbana, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "fɔɲɔbana"
 x-form-loose: "fonyobana"
 x-surfaces: ["fɔɲɔbana"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## fɔɲɔbana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - maladie contagieuse
     - *ex.* feerelikɛla caaman tun tɛ baara kɛ coronavirus fɔɲɔbana kosɔn. — Beaucoup de commerçants ne travaillaient pas au cause du coronavirus.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tabali — tabali, tàbali, tábali"
-description: "Forme écrite tabali : tabali, tàbali, tábali (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tabali : tabali, tàbali, tábali (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "tabali"
   - "tàbali"
   - "tábali"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## tábali
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - table
     - *ex.* a ye tabalitigi ye. — Il est étalagiste.

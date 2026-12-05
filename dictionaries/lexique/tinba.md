@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tinba — tinba, tìnba, tínba"
-description: "Forme écrite tinba : tinba, tìnba, tínba (personal, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tinba : tinba, tìnba, tínba (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "tinba"
   - "tìnba"
   - "tínba"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p300-19", file: "corpus/proverbs/proverbs.md", line: 3306, dyu: "Tinba b'a yɛrɛ sɛgɛ bala ye.", fr: "L'oryctérope se fatigue (à creuser les trous) pour le porc-épic."}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 46, dyu: "Dɔɔnin a ka Tinba tɛmɛtɔ ye.", fr: "La lionne se mit à l’entrée du trou."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## tinba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oryctérope
     - *ex.* Tinba kɔni ye dinga sogira wara yɛrɛ le ye. — L’oryctérope est un vrai rongeur.

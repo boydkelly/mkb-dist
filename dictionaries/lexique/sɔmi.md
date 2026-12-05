@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔmi — sòmi, sùmu, sɔmi, sɔ̀mi"
-description: "Forme écrite sɔmi : sòmi, sùmu, sɔmi, sɔ̀mi (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite sɔmi : sòmi, sùmu, sɔmi, sɔ̀mi (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "sùmu"
   - "sɔmi"
   - "sɔ̀mi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## sɔ̀mi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avertir, être averti
     - *ex.* n b'i sɔmi yani a ka na. — Je t'avertis avant qu'il ne vienne.

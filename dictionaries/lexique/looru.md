@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "looru — looru, lóoru"
-description: "Forme écrite looru : looru, lóoru (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite looru : looru, lóoru (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "looru"
 x-surfaces:
   - "looru"
   - "lóoru"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 321, dyu: "Musa ko, «I b'a feere darasi looru looru.»", fr: "Moussa dit : « Tu vends à 25 F le tas. »"}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 338, dyu: "A ma ɲa fɔ o ka saga looru mina ka feere ka o fara a kan.", fr: "Ils ne purent faire autrement que d'attraper cinq moutons, de les vendre et d'ajouter leur prix aux dépenses."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## lóoru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cinq
     - *ex.* i bɛ joli ta fɛ?  dɔrɔmɛ bi looru ta. — Tu en veux pour combien? Pour 250 francs.

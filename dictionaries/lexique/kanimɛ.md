@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kanimɛ — kanimɛ, kanimɛcɛ, kanimɛmuso"
-description: "Forme écrite kanimɛ : kanimɛ, kanimɛcɛ, kanimɛmuso (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite kanimɛ : kanimɛ, kanimɛcɛ, kanimɛmuso (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "kanimɛ"
   - "kanimɛcɛ"
   - "kanimɛmuso"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kanimɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cousin
     - *ex.* kanbeleba le bɛ sunguruba siyɔrɔ lɔn. — C'est le jeune homme frivole qui sait où dort la fille frivole.

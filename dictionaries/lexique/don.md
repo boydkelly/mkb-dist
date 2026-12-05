@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "don — do, don, dò, dòn, dón, dún"
-description: "Forme écrite don : do, don, dò, dòn, dón, dún (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
+description: "Forme écrite don : do, don, dò, dòn, dón, dún (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dòn"
   - "dón"
   - "dún"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 188, dyu: "Ali ni Musa ka sun don, katuguni o ye silamaw ye.", fr: "Ali et Moussa ont jeûné car ils sont musulmans."}
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
@@ -55,24 +55,24 @@ x-attestations:
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 16, dyu: "Sanbaratigi ko : « Aw ye na, an bɛ jɛn ka an senw don ne ta sanbara kɔnɔ", fr: "Celui qui avait la chaussure dit\u00a0: «\u00a0Mettons ensemble nos pieds dans ma"}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 20, dyu: "Flatigi ko : « Ni an sera yi sisan, a bɛna kunu. » O jɛnna ka o senw don", fr: "Celui qui avait les médicaments dit\u00a0: «\u00a0Si nous y arrivons maintenant, je"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 83, dyu: "2. Mɔgɔ tɛ jagoya ka don jɛ la.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 97, dyu: "4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 96, dyu: "4. A be bɛn bɛɛ ye sɛndika sìgi, wálima kà dòn sɛndika’ la, yálasa kà i yɛrɛ látànga.", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-8", file: "corpus/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/bm/udhr.md", line: 83, dyu: "2. Mɔgɔ tɛ jagoya ka don jɛ la.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 97, dyu: "4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-15", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 96, dyu: "4. A be bɛn bɛɛ ye sɛndika sìgi, wálima kà dòn sɛndika’ la, yálasa kà i yɛrɛ látànga.", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
 ---
 
 ## dòn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) entrer
     - *ex.* a don na mobili kɔnɔ — Il est entré dans la voiture
@@ -84,7 +84,7 @@ x-attestations:
     - *ex.* a ka buton don dereke la. — Il a mis un bouton a la chemise.
     - *ex.* a ka ku don daga la. — Il a mis l'igname dans la marmite.
 - (part.) et ?
-    - *ex.* i ka kɛnɛ  ? n ka kɛnɛ kosobɛ. i bamuso don ? ale fana ka kɛnɛ. — Comment vas tu ? Je vais bien. Et ta mère ? Elle va bien aussi.
+    - *ex.* i ka kɛnɛ  ? n ka kɛnɛ kosɔbɛ. i bamuso don ? ale fana ka kɛnɛ. — Comment vas tu ? Je vais bien. Et ta mère ? Elle va bien aussi.
     - *ex.* Musa bɛ min ? a bɛ lukɔnɔ. Idrisa don ? a bɛ n facɛ fɛ. — Où est Moussa ? Il est dans la concession. Et Idrissa? Il est chez mon père.
     - *ex.* so mɔgɔ don? — Et les gens de la maisonée?
 

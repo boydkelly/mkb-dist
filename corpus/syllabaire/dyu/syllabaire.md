@@ -7,7 +7,7 @@ title: "Syllabaire — Karan (dioula)"
 description: "41 leçons de lecture en dioula (1–20, 22–42), alignées par segment avec la traduction française."
 generated:
   by: process:scripts/okf-syllabaire.sh
-  at: "2026-12-02T21:00:38Z"
+  at: "2026-12-04T06:42:51Z"
 tags: ["syllabaire", "karan", "lecture", "parallel-text"]
 ---
 
@@ -374,7 +374,7 @@ A ka ji gban k'a sen digi digi n'a ye.\
 Tere fla kɔ a sen fununna.\
 Musa ma sunɔgɔ su fɛ.\
 A ŋunana ka si.\
-Dugugbɛ ra, Ali tagara n'a ye dɔkɔtɔrɔsɔ ra.\
+Dugugbɛ ra, Ali tagara n'a ye dɔkɔtɔrɔso ra.\
 O ka Musa pike ka fla caman kɛ a sen na.\
 Tere saba Musa ta jori banna fɛsɛfɛsɛ.
 

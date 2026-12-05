@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dugu — dugu, dùgu"
-description: "Forme écrite dugu : dugu, dùgu (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dugu : dugu, dùgu (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "dugu"
 x-surfaces:
   - "dugu"
   - "dùgu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 377, dyu: "Ɲanagbɛw tun bɛ dugu kɔnɔ yɔrɔ bɛɛ ra.", fr: "Il y avait des réjouissances dans toute la ville."}
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 383, dyu: "Bi, dugu fitini lo.", fr: "Aujourd'hui, c'est une bourgade."}
@@ -30,7 +30,7 @@ x-attestations:
   - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
   - {source: proverbs, anchor: "p302-36", file: "corpus/proverbs/proverbs.md", line: 2186, dyu: "N'i k'a mɛn ko ne ɲɔgɔn siyɛntabaga tɛ, i sen fila bɛ dugu ma le.", fr: "Pour être le meilleur lutteur, il faut d'abord avoir ses deux pieds à terre."}
   - {source: proverbs, anchor: "p297-7", file: "corpus/proverbs/proverbs.md", line: 2191, dyu: "N'i k'a ye ko dugu diyara, dɔ le ye naloman ye.", fr: "Si tu vois que le village est intéressant, c'est que quelqu'un est sot."}
-  - {source: proverbs, anchor: "p304-5", file: "corpus/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛkaɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
+  - {source: proverbs, anchor: "p304-5", file: "corpus/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛ ka ɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
   - {source: proverbs, anchor: "p296-20", file: "corpus/proverbs/proverbs.md", line: 2396, dyu: "N'i tagara dugu min na ka taga a sɔrɔ bɛɛ lɔnin bɛ a sen kelen kan, n'i tɛ koɲinibaga ye, i fan…", fr: "Si tu vas dans un village, et tu trouves que tous habitants se tiennent sur un seul pied, si tu ne cherches pas un problème, tu dois aussi te tenir sur un pied."}
   - {source: proverbs, anchor: "p296-3", file: "corpus/proverbs/proverbs.md", line: 2446, dyu: "Naloman ye dugu fagama dɔ le ye.", fr: "Le sot est lui aussi un personnage important du village."}
   - {source: proverbs, anchor: "p302-28", file: "corpus/proverbs/proverbs.md", line: 2656, dyu: "Ni kɔnɔboritɔ ko dugu taranna, i b'a sɔrɔ kɔnɔbori tɛ tiɲɛ ye le.", fr: "Si celui qui a la diarrhée dit que la nuit est trop avancée pour sortir, c'est qu'il n'a pas vraiment la diarrhée."}
@@ -41,12 +41,12 @@ x-attestations:
   - {source: verses, anchor: "v-02f15704", file: "corpus/verses/verses-22.md", line: 1170, dyu: "Ibrayima tun b’a fɛ ka dugu sɔrɔ, min lɔra ka ɲa, Ala yɛrɛ be kɛ min taamasiɲɛ kɛbaga n’a lɔbag…", fr: "Il attendait la ville ayant de vraies fondations, ville dont Dieu est le concepteur et le bâtisseur (Héb. 11:10)."}
   - {source: verses, anchor: "v-6a64b80a", file: "corpus/verses/verses-22.md", line: 1300, dyu: "A tɛna a faaw ka Ala bonya. . . . Nka, a bena dugu barikamanw ka joo dɔ bato u nɔɔ na.—Dan. 11:…", fr: "Il n’aura pas de respect pour le Dieu de ses pères […]. À la place, il rendra gloire au dieu des forteresses (Dan. 11:37, 38)."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 21, dyu: "sanbara kɔnɔ. O yɔrɔnin bɛɛ, o sera sunguru ta dugu ra. Flatigi ka", fr: "la ressusciterai.\u00a0»"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
 ---
 
 ## dùgu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) ville, village
     - *ex.* i bɔ la dugu juman ? — Tu viens de quel village ?

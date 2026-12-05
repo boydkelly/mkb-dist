@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲininga — nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga"
-description: "Forme écrite ɲininga : nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲininga : nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɲininga"
   - "ɲininka"
   - "ɲìninga"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
   - {source: proverbs, anchor: "p302-35", file: "corpus/proverbs/proverbs.md", line: 2856, dyu: "Nin muso cɛ ka ɲi ! A jogo ka ɲi, a cɛ ɲininka fɔlɔ dɛ !", fr: "Ah ! Cette femme est belle ! Elle a un bon caractère ! Pose la question à son mari d'abord."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## ɲìninga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - interroger, questionner, demander
     - *ex.* a ɲiniga. — Demande lui.

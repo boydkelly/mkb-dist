@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲimi — nyimi, ɲimi, ɲími"
-description: "Forme écrite ɲimi : nyimi, ɲimi, ɲími (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite ɲimi : nyimi, ɲimi, ɲími (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "nyimi"
   - "ɲimi"
   - "ɲími"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 28, dyu: "Ayiwa, Suruku ma Wuru sɔrɔ minkɛ, a sekɔra ko a bɛna Bakɔrɔni nɔ fɛ, ko ni a nana a sɔrɔ yi, a …", fr: "Elle revint sur ses pas dans l’intention de dévorer le bouc à la place du poisson que le chien avait emporté."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## ɲimi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mâcher, croquer
     - *ex.* woroɲimi ka di cɛkɔrɔbaw ye. — Les vieux aiment mâcher la cola.

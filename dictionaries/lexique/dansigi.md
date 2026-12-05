@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dansigi — dansigi, dànsìgi, dánsigi"
-description: "Forme écrite dansigi : dansigi, dànsìgi, dánsigi (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dansigi : dansigi, dànsìgi, dánsigi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "dansigi"
   - "dànsìgi"
   - "dánsigi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## dánsigi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - classer, délimiter, définir
     - *ex.* o ka foro dansigi — Ils ont borné le champ.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔɔ — fò, fɔɔ"
-description: "Forme écrite fɔɔ : fò, fɔɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite fɔɔ : fò, fɔɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "foo"
 x-surfaces:
   - "fò"
   - "fɔɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: verses, anchor: "v-5958e414", file: "corpus/verses/verses-22.md", line: 90, dyu: "I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.", fr: "Courage\u00a0! […] Il faut que tu témoignes à Rome (Actes 23:11)."}
   - {source: verses, anchor: "v-85a53011", file: "corpus/verses/verses-22.md", line: 275, dyu: "Ni mɔgɔ min muɲuna fɔɔ ka taga se a laban ma, o tigi bena kisi.—Mat. 24:13.", fr: "Celui qui aura enduré jusqu’à la fin sera sauvé (Mat. 24:13)."}
@@ -37,7 +37,7 @@ x-attestations:
 
 ## fɔɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (prep) jusqu'à
     - *ex.* a tagamala fɔɔ Abobo. — Il a marché jusqu'à Abobo.

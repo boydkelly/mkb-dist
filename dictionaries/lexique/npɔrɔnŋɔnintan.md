@@ -4,7 +4,7 @@ title: "npɔ̀rɔnŋɔ́nintan"
 description: "Entrée du lexique (bamadaba) : npɔ̀rɔnŋɔ́nintan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

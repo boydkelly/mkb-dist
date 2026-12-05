@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲana — ɲana, ɲàna, ɲànan"
-description: "Forme écrite ɲana : ɲana, ɲàna, ɲànan (personal, bamadaba ; 2 entrées, 3 sens)."
+description: "Forme écrite ɲana : ɲana, ɲàna, ɲànan (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "ɲana"
   - "ɲàna"
   - "ɲànan"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 254, dyu: "Cɛkɔrɔbaw kɔ, «Cɛ, i ni cɛ, i ta baara cogo ɲana. Ala bɛna i sara.»", fr: "Les vieux dirent : « Jeune homme, merci. Tu as bien travaillé, Dieu te récompensera.»"}
   - {source: proverbs, anchor: "p291-15", file: "corpus/proverbs/proverbs.md", line: 76, dyu: "A bɛ fɛntigiw ɲana ko fangantanw bɛ tugura le.", fr: "Le riches pensent que les pauvres font exprès."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## ɲana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) selon
     - *ex.* Musa ɲana, muso ni cɛ baarakɛtaw ye kelen ye. — Selon Moussa, le travail de l'homme et la femme est pareil.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "layɛlɛn — layɛlɛ, layɛlɛn, láyɛlɛn, láyɛ̀lɛn"
-description: "Forme écrite layɛlɛn : layɛlɛ, layɛlɛn, láyɛlɛn, láyɛ̀lɛn (personal, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite layɛlɛn : layɛlɛ, layɛlɛn, láyɛlɛn, láyɛ̀lɛn (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "layɛlɛn"
   - "láyɛlɛn"
   - "láyɛ̀lɛn"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 ---
 
 ## láyɛlɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - faire monter
     - *ex.* o bɛ tɛgɛrɛ fɔ k'i layɛlɛn. — On applaudit pour te faire monter (te nommer).

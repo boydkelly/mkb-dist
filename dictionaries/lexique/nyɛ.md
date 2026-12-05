@@ -1,15 +1,15 @@
 ---
 type: Lexeme
 title: "nyɛ — nya, nyá, nyɛ, nyɛ́"
-description: "Forme écrite nyɛ : nya, nyá, nyɛ, nyɛ́ (youssouf, coulibaly, sante ; 3 entrées, 3 sens)."
+description: "Forme écrite nyɛ : nya, nyá, nyɛ, nyɛ́ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
-  - bm
   - dyu
-x-langs: [bm, dyu]
+x-lang: dyu
+x-langs: [dyu]
 x-form: "nyɛ"
 x-form-loose: "nye"
 x-surfaces:
@@ -17,7 +17,7 @@ x-surfaces:
   - "nyá"
   - "nyɛ"
   - "nyɛ́"
-x-dicts: [youssouf, coulibaly, sante]
+x-dicts: [youssouf, coulibaly]
 ---
 
 ## nyɛ́
@@ -49,15 +49,4 @@ x-dicts: [youssouf, coulibaly, sante]
     - *ex.* yiri be bon nya fɛ — Devant la maison il y a un arbre
     - *ex.* n'i sera nyɛ fɛ dɔɔnin, il be fara numanbolo fɛ — Quand tu seras arrivé un plus plus loin, tourne à gauche
     - *ex.* a dɔgɔmuso tun be siran a nyɛ — Sa petite sœur avait peut de lui
-
-## nyɛ
-
-*sante (bm)*
-
-- Œil
-    - *ex.* ne nyɛ t’a la — je ne le vois pas
-    - *ex.* aw nyɛ ka di — vous avez de bon yeux
-    - *ex.* ɲɛci — crever les yeux
-    - *ex.* ɲɛcɔnkɔ — frottement des yeux
-    - *ex.* ɲɛcoron — braquer les yeux sur... = regarder fixement quelque chose
 

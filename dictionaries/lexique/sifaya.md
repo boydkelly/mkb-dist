@@ -4,7 +4,7 @@ title: "sifaya — sifaya, sífaya"
 description: "Forme écrite sifaya : sifaya, sífaya (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "sífaya"
 x-dicts: [youssouf, coulibaly]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## sífaya

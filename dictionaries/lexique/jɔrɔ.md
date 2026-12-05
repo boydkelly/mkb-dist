@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɔrɔ — jɔrɔ, jɔ̀rɔ, jɔ̀rɛ"
-description: "Forme écrite jɔrɔ : jɔrɔ, jɔ̀rɔ, jɔ̀rɛ (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jɔrɔ : jɔrɔ, jɔ̀rɔ, jɔ̀rɛ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "jɔrɔ"
   - "jɔ̀rɔ"
   - "jɔ̀rɛ"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## jɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) inquiéter
     - *ex.* i kana jɔrɔ. — Ne t'inquiète pas.

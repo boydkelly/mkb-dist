@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "b'a kɛ…"
-description: "Entrée du lexique (personal) : b'a kɛ…, 1 sens."
+description: "Entrée du lexique (julakan) : b'a kɛ…, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "ba-kɛ"
 x-form-loose: "ba-ke"
 x-surfaces: ["b'a kɛ…"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## b'a kɛ…
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp.) passer le temps
     - *ex.* denmisenw b'a kɛ+tolonkɛ ye sira fɛ — les enfants passent le temps à jouer sur la route.

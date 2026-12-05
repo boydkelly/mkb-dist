@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nugu — nugu, nògo, nùgu, núgu"
-description: "Forme écrite nugu : nugu, nògo, nùgu, núgu (personal, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite nugu : nugu, nògo, nùgu, núgu (julakan, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "nògo"
   - "nùgu"
   - "núgu"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## nugu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - farine
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hali dɔɔnin"
-description: "Entrée du lexique (personal) : hali dɔɔnin, 1 sens."
+description: "Entrée du lexique (julakan) : hali dɔɔnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "hali-dɔɔnin"
 x-form-loose: "hali-doonin"
 x-surfaces: ["hali dɔɔnin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## hali dɔɔnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp) pas du tout
     - *ex.* fani nin ma gwɛ hali dɔɔnin. — Ce pagne n'est pas propre du tout.

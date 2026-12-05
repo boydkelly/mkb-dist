@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ce — cé, cɛ́"
-description: "Forme écrite ce : cé, cɛ́ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ce : cé, cɛ́ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "ce"
 x-surfaces:
   - "cé"
   - "cɛ́"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 31, dyu: "« Bɔgɔgbɛni, i ni ce. »", fr: "Elle le salua en ces termes\u00a0: «\u00a0Boue-Blanche, bonjour\u00a0!»"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 43, dyu: "Suruku ka a fo tuguni ko : « Bɔgɔgbɛni, i ni ce. »", fr: "Il courut vite et croisa la hyène plus loin."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## cé
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - merci
     - *ex.* i ni ce kosɔbɛ. — Merci beaucoup.

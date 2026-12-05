@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kini — kini, kinin, kíni, kínin"
-description: "Forme écrite kini : kini, kinin, kíni, kínin (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite kini : kini, kinin, kíni, kínin (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kinin"
   - "kíni"
   - "kínin"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-3", file: "corpus/proverbs/proverbs.md", line: 141, dyu: "Ba degunin bɛ kinin kɛ.", fr: "Le cabri coincé peut mordre."}
   - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## kíni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - riz préparé
     - *ex.* wagati dɔw, Adam bɛ kini ni tennan domun — Par moment, Adam mange le riz avec sauce graine.

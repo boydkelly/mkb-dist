@@ -4,7 +4,7 @@ title: "gɛn — gwɛ́n, gɛ́n"
 description: "Forme écrite gɛn : gwɛ́n, gɛ́n (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "gɛ́n"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
 ---
 
 ## gɛ́n

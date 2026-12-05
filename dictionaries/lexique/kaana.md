@@ -4,7 +4,7 @@ title: "kaana — kàana, káana, kána"
 description: "Forme écrite kaana : kàana, káana, kána (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -48,9 +48,9 @@ x-attestations:
   - {source: verses, anchor: "v-d15654d3", file: "corpus/verses/verses-22.md", line: 1350, dyu: "Ala y’a ka sagakulu min kalifa aw ma, aw k’o kɔlɔsi ka ɲa ni dusuɲuman ye ka kɛɲɛ ni Ala sago y…", fr: "Prenez soin du troupeau de Dieu qui vous est confié, veillant bien sur lui, non par contrainte, mais de bon cœur devant Dieu (1\u00a0Pierre 5:2)."}
   - {source: verses, anchor: "v-23cb945b", file: "corpus/verses/verses-22.md", line: 1395, dyu: "Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.", fr: "Chacun doit être toujours prêt à écouter, lent à parler (Jacq. 1:19)."}
   - {source: verses, anchor: "v-4a9a12fc", file: "corpus/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 8, dyu: "K’a d’a kan ko a tɛ ɲɛ fo hadamaden josiraw ka lakana sariyabatufanga de fe yaasa muruti kana k…", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 8, dyu: "K’à mìna à mà kó kà mɔgɔya’ hákɛ’ látanga ní sàriya’ sìgili’ yé sèn kán, ò yé wájibi yé wálasa …", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 8, dyu: "K’a d’a kan ko a tɛ ɲɛ fo hadamaden josiraw ka lakana sariyabatufanga de fe yaasa muruti kana k…", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 8, dyu: "K’à mìna à mà kó kà mɔgɔya’ hákɛ’ látanga ní sàriya’ sìgili’ yé sèn kán, ò yé wájibi yé wálasa …", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
 ---
 
 ## kàana

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kalo — kalo, karo, kharo, kàlo, kálo"
-description: "Forme écrite kalo : kalo, karo, kharo, kàlo, kálo (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kalo : kalo, karo, kharo, kàlo, kálo (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kharo"
   - "kàlo"
   - "kálo"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 202, dyu: "Fatimata nana kɔnɔ ta tuma min na, a ka karo kɔnɔntɔn kɛ.", fr: "Quand enfin Fatimata fut enceinte, elle fit les neuf mois."}
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 307, dyu: "A ka karo wɔɔrɔ kɛ a ma baara sɔrɔ.", fr: "Il fit six mois sans trouver du travail."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kàlo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lune
   - mois

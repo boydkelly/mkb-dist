@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "araba — araba, àraba, áraba"
-description: "Forme écrite araba : araba, àraba, áraba (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite araba : araba, àraba, áraba (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "araba"
   - "àraba"
   - "áraba"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## áraba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mercredi
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "madon — madon, màdon, màdòn"
-description: "Forme écrite madon : madon, màdon, màdòn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite madon : madon, màdon, màdòn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "madon"
   - "màdon"
   - "màdòn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## màdon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - approcher
     - *ex.* a ka sigilanw madon. — Il a approché les chaises.

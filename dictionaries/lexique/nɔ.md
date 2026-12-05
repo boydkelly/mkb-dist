@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔ — nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n"
-description: "Forme écrite nɔ : nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite nɔ : nɔ, nɔɔ, nɔ̀, nɔ́, nɔ́n (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "nɔ̀"
   - "nɔ́"
   - "nɔ́n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 251, dyu: "Dɔnsɔcɛ tagara wara nɔ fɛ.", fr: "Le chasseur alla à la poursuite du lion."}
   - {source: proverbs, anchor: "p306-14", file: "corpus/proverbs/proverbs.md", line: 411, dyu: "Den bɛ kasi sin le nɔ fɛ, n'o dira a ma a bɛ je.", fr: "C'est à cause du sein que l'enfant pleure, quand on le lui donne il se tait."}
@@ -27,14 +27,14 @@ x-attestations:
   - {source: verses, anchor: "v-f92bdbde", file: "corpus/verses/verses-22.md", line: 625, dyu: "Krista . . . ye wale yira aw la, aw ka kan k’a nɔɔ ta.—1 Piyɛri 2:21.", fr: "Christ […] vous a laissé un modèle pour que vous suiviez fidèlement ses\u00a0traces\u00a0(1\u00a0Pierre 2:21)."}
   - {source: verses, anchor: "v-6a64b80a", file: "corpus/verses/verses-22.md", line: 1300, dyu: "A tɛna a faaw ka Ala bonya. . . . Nka, a bena dugu barikamanw ka joo dɔ bato u nɔɔ na.—Dan. 11:…", fr: "Il n’aura pas de respect pour le Dieu de ses pères […]. À la place, il rendra gloire au dieu des forteresses (Dan. 11:37, 38)."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 28, dyu: "Ayiwa, Suruku ma Wuru sɔrɔ minkɛ, a sekɔra ko a bɛna Bakɔrɔni nɔ fɛ, ko ni a nana a sɔrɔ yi, a …", fr: "Elle revint sur ses pas dans l’intention de dévorer le bouc à la place du poisson que le chien avait emporté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
 ---
 
 ## nɔ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - place
     - *ex.* kolon bla a nɔ na. — Remets le mortier à sa place.

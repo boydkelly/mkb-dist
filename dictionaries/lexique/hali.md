@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hali — hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ"
-description: "Forme écrite hali : hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite hali : hali, hàli, hàlɛ, hál', háli, hɛ̀lɛ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "hál'"
   - "háli"
   - "hɛ̀lɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p309-5", file: "corpus/proverbs/proverbs.md", line: 901, dyu: "Hali n'i jugu ye sonzannin ye, a lɔn ko a bɛ bori.", fr: "Même si ton ennemi est un lièvre, reconnais au moins qu'il sait courir."}
   - {source: proverbs, anchor: "p309-8", file: "corpus/proverbs/proverbs.md", line: 906, dyu: "Hali n'i ka fagobagatɔ bla turubara le kɔnɔ, a koyokoyonin bɛ bɔ.", fr: "Même si tu mets le fainéant dans une boite de pommade, il en sortira le corps sec."}
@@ -38,7 +38,7 @@ x-attestations:
 
 ## háli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - même
     - *ex.* a taga ra cogoya min na, hali a bamuso m'a lɔn. — Même sa mère ne sait pas comment il est parti.

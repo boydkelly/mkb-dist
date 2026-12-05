@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sirandɛrɛ — silandere, sirandɛrɛ"
-description: "Forme écrite sirandɛrɛ : silandere, sirandɛrɛ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite sirandɛrɛ : silandere, sirandɛrɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "sirandere"
 x-surfaces:
   - "silandere"
   - "sirandɛrɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sirandɛrɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - salamandre
     - *ex.* i ye kafiri sirandɛrɛ yɛrɛ yɛrɛ ye. — Tu es vraiment un mécréant salamandre.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɛn — mɛn, mɛ́, mɛ́n, mɛ́ɛn"
-description: "Forme écrite mɛn : mɛn, mɛ́, mɛ́n, mɛ́ɛn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite mɛn : mɛn, mɛ́, mɛ́n, mɛ́ɛn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "mɛ́"
   - "mɛ́n"
   - "mɛ́ɛn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 218, dyu: "N'i k'a mɛn ko ɲɔ bɛ ɲɔbugu, ta kan le b'a ra.", fr: "Quand on dit qu'on trouve du mil à \"Milville\", il y a quand même des conditions pour en prendre."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 262, dyu: "Fatimata ka den kasikan mɛn.", fr: "Fatimata entendit les pleurs de l'en- fant."}
@@ -39,8 +39,9 @@ x-attestations:
   - {source: proverbs, anchor: "p298-21", file: "corpus/proverbs/proverbs.md", line: 2866, dyu: "Ɲa bɛ ko dɔ ye, da tɛ o fɔ, tulo bɛ ko dɔ mɛn, da tɛ o fɔ.", fr: "Les yeux voient certaines choses que la bouche ne dit pas, l'oreille entend certaines choses que la bouche ne dit pas."}
   - {source: proverbs, anchor: "p299-22", file: "corpus/proverbs/proverbs.md", line: 3051, dyu: "Sibankɔnɔ tɛ laadikan mɛn.", fr: "Oiseau qui cherche la mort n'écoute pas de conseils."}
   - {source: proverbs, anchor: "pothers-58", file: "corpus/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
-  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn joona.", fr: "Avec le temps la vérité sera connue."}
   - {source: proverbs, anchor: "p301-21", file: "corpus/proverbs/proverbs.md", line: 3336, dyu: "Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.", fr: "Le sourd n'entend pas le ciel gronder, mais quand il pleut il le sait."}
+  - {source: proverbs, anchor: "pothers-38", file: "corpus/proverbs/proverbs.md", line: 3446, dyu: "Yirikurun mana mɛɛn ji ra, cogo o cogo a tɛ kɛ banba ye.", fr: "Même si la bûche reste longtemps dans l'eau, elle ne deviendra pas un crocodile."}
   - {source: verses, anchor: "v-70e74413", file: "corpus/verses/verses-22.md", line: 105, dyu: "Taamasiɲɛ kɛra minw teen na, ne y’olu daa mɛn. U tun ye mɔgɔ . . . 144 000 ye.—Yir. 7:4.", fr: "J’ai entendu le nombre de ceux qui ont été scellés\u00a0: 144\u00a0000 (Rév. 7:4)."}
   - {source: verses, anchor: "v-5693f113", file: "corpus/verses/verses-22.md", line: 425, dyu: "Ne b’aw wele n teriw, bari ne ye fɛɛn min bɛɛ mɛn n Faa fɛ, ne y’o bɛɛ yira aw la.—Zan 15:15.", fr: "Je vous ai appelés amis (Jean 15:15)."}
   - {source: verses, anchor: "v-b06c728c", file: "corpus/verses/verses-22.md", line: 760, dyu: "Masaba ye ne daalilikan mɛn, a sɔnna ne ka daalili la.—Zab. 6:10.", fr: "Dieu entendra ma demande de faveur\u00a0; Jéhovah accueillera ma prière (Ps. 6:9)."}
@@ -52,7 +53,7 @@ x-attestations:
 
 ## mɛ́n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) entendre
     - *ex.* i m'a kasikan mɛn wa ? — Tu n'as pas entendu ses pleurs ?

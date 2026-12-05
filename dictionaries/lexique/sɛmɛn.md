@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛmɛn"
-description: "Entrée du lexique (personal) : sɛmɛn, 1 sens."
+description: "Entrée du lexique (julakan) : sɛmɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "sɛmɛn"
 x-form-loose: "semen"
 x-surfaces: ["sɛmɛn"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sɛmɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pioche
 

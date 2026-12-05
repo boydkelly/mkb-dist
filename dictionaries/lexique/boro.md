@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "boro — bolo, boro, bóro"
-description: "Forme écrite boro : bolo, boro, bóro (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite boro : bolo, boro, bóro (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "bolo"
   - "boro"
   - "bóro"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-17", file: "corpus/syllabaire/dyu/syllabaire.md", line: 117, dyu: "Mɔgɔw bɛ ku san a boro.", fr: "Les gens lui achètent de l'igname."}
   - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 127, dyu: "A boro karila.", fr: "Il a eu le bras fracturé."}
@@ -52,13 +52,13 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 27, dyu: "A tagatɔ ka bisan fla tigɛ ka o mina a boro.", fr: "La hyène ne rattrapa pas le chien."}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/dimi.md", line: 66, dyu: "Bakɔrɔni ka pabaw ka don bon na ko : « Aa, i tun ka ne sen le mina, nka sisan kabakuru le i bor…", fr: "Tout de suite, le bouc s’échappa et entra dans la maison en se moquant\u00a0:"}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## bóro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) main, bras
     - *ex.* kiniboro / boro ɲuman — main droite

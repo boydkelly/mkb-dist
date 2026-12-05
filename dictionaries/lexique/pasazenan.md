@@ -4,7 +4,7 @@ title: "pasazenan — fasa, fasabana, fasazenan, pasani, pasazenan"
 description: "Forme écrite pasazenan : fasa, fasabana, fasazenan, pasani, pasazenan (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -27,7 +27,7 @@ x-attestations:
 *sante (bm)*
 
 - marasme
-    - *cf. syn.* pasajò, bindin
+    - *cf. syn.* pasajɔ, bindin
 
 ## Attestations
 

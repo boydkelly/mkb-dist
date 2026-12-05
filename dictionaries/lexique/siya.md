@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "siya — si, sii, siya, síya"
-description: "Forme écrite siya : si, sii, siya, síya (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite siya : si, sii, siya, síya (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sii"
   - "siya"
   - "síya"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-b4d9b6fb", file: "corpus/verses/verses-22.md", line: 135, dyu: "Siya dɔ nana don ne ka jamana kɔnɔ. U ka ca, barika b’u la!—Zowɛli 1:6.", fr: "Une nation a envahi mon pays, puissante et sans nombre (Joël 1:6)."}
   - {source: verses, anchor: "v-e4ead2d9", file: "corpus/verses/verses-22.md", line: 655, dyu: "O waati la sa, i ka siya fɛɛn o fɛɛn tɔgɔ mana ye Ala ka sɛbɛ kɔnɔ, olu bɛɛ bena kisi.—Dan. 12:…", fr: "Durant ce temps-\u200blà, ton peuple échappera, tous ceux dont le nom est écrit dans le livre (Dan. 12:1)."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## siya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - semence, decendence, éthnie
     - *ex.* tigasi — semence d'arachide

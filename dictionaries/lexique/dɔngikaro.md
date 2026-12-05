@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔngikaro — dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro"
-description: "Forme écrite dɔngikaro : dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite dɔngikaro : dɔnbakalo, dɔnbakaro, dɔngikalo, dɔngikaro (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,14 +17,14 @@ x-surfaces:
   - "dɔnbakaro"
   - "dɔngikalo"
   - "dɔngikaro"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
 ---
 
 ## dɔngikaro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) mois d'ambiance
 

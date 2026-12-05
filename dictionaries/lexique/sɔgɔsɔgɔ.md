@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔgɔsɔgɔ —  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ"
-description: "Forme écrite sɔgɔsɔgɔ :  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ (personal, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite sɔgɔsɔgɔ :  sɔkɔsɔkɔ, suwasuwa, swaswa, swàswa, sɔgɔsɔgɔ, sɔ̀gɔsɔgɔ, sɔ́gusɔgu, sɔ́gɔsɔgɔ (julakan, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -21,12 +21,12 @@ x-surfaces:
   - "sɔ̀gɔsɔgɔ"
   - "sɔ́gusɔgu"
   - "sɔ́gɔsɔgɔ"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## sɔgɔsɔgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tousser
 

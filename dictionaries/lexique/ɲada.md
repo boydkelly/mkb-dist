@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲada — nyada, ɲàda, ɲáda"
-description: "Forme écrite ɲada : nyada, ɲàda, ɲáda (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲada : nyada, ɲàda, ɲáda (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "nyada"
   - "ɲàda"
   - "ɲáda"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ɲáda
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - visage
 

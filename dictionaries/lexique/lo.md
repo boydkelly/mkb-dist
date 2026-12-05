@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lo — le, lo, lò, ló"
-description: "Forme écrite lo : le, lo, lò, ló (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite lo : le, lo, lò, ló (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "lo"
   - "lò"
   - "ló"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
@@ -60,19 +60,19 @@ x-attestations:
   - {source: verses, anchor: "v-78844d49", file: "corpus/verses/verses-22.md", line: 1380, dyu: "Ne nii tɔɔrɔnin lo. Masaba, o bena ban waati jumɛn?—Zab. 6:4.", fr: "Je suis extrêmement troublé, et je te demande, ô Dieu\u00a0: jusqu’à quand cela durera-\u200bt-\u200bil\u00a0? (Ps. 6:3)."}
   - {source: verses, anchor: "v-a5c61e63", file: "corpus/verses/verses-22.md", line: 1445, dyu: "N’aw dɔ dɛsɛnin lo hakilitigiya la, o tigi k’a daali Ala fɛ.—Zaki 1:5.", fr: "Si […] l’un de vous manque de sagesse, qu’il la demande constamment à Dieu (Jacq. 1:5)."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 29, dyu: "A natɔ nana bɛn ni Bakɔrɔni ye mais a m’a lon ko Bakɔrɔni lo.", fr: "En revenant, elle rencontra le bouc."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
 ---
 
 ## ló
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - masque
     - *ex.* an bɛ le la. — Nous sommes partisans du masque.
 
 ## lò
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pe) c'est
     - *ex.* n ta lo. — Ce n'est pas le mien.

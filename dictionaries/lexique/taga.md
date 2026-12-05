@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "taga — taa, taga, tàga, tága"
-description: "Forme écrite taga : taa, taga, tàga, tága (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite taga : taa, taga, tàga, tága (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "taga"
   - "tàga"
   - "tága"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-01", file: "corpus/syllabaire/dyu/syllabaire.md", line: 6, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
   - {source: syllabaire, anchor: "segment-06", file: "corpus/syllabaire/dyu/syllabaire.md", line: 30, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
@@ -89,18 +89,18 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 27, dyu: "« Wuri ka taga domuni kɛ. »", fr: "Le mari se lèva et trouva le repas déjà prêt."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 28, dyu: "Cɛ wurira ka taga a sɔrɔ sogo mɔnna ka ban, ko bɛɛ dakaɲana.", fr: "Qui, des deux, pensez-vous, est le plus fort\u00a0?"}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## tága
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) aller
     - *ex.* n bɛ taga la — je m'en vais.

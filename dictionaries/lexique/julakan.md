@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "julakan — julakan, jùlakan"
-description: "Forme écrite julakan : julakan, jùlakan (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite julakan : julakan, jùlakan (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "julakan"
 x-surfaces:
   - "julakan"
   - "jùlakan"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## julakan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - langue dioula
     - *ex.* i bɛ julakan mɛn wa ? — Vous comprenez le dioula ?

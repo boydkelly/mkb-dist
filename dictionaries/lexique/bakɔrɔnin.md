@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bakɔrɔnin — bakɔrɔnin, bàkɔrɔnin"
-description: "Forme écrite bakɔrɔnin : bakɔrɔnin, bàkɔrɔnin (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite bakɔrɔnin : bakɔrɔnin, bàkɔrɔnin (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "bakoronin"
 x-surfaces:
   - "bakɔrɔnin"
   - "bàkɔrɔnin"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-2", file: "corpus/proverbs/proverbs.md", line: 161, dyu: "Bakɔrɔnin ka sibon sɔrɔ, a ko « lukɛnɛ !»", fr: "Le bouc a trouvé une chambre, il demande la cour."}
   - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## bakɔrɔnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bouc
     - *ex.* Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n’a ta ye. — La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance.

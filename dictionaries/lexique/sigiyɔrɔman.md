@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sigiyɔrɔman — null, sigiyɔrɔman, sigiyɔrɔmanni, sìgiyɔrɔman"
-description: "Forme écrite sigiyɔrɔman : null, sigiyɔrɔman, sigiyɔrɔmanni, sìgiyɔrɔman (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite sigiyɔrɔman : null, sigiyɔrɔman, sigiyɔrɔmanni, sìgiyɔrɔman (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "sigiyɔrɔman"
   - "sigiyɔrɔmanni"
   - "sìgiyɔrɔman"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## sìgiyɔrɔman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - multiplication
     - *ex.* looru sigiyɔrɔman looru ye mugan ni looru ye. — Cinq fois cinq égale à vingt cinq.

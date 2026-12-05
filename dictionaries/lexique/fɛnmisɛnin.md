@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɛnmisɛnin"
-description: "Entrée du lexique (personal) : fɛnmisɛnin, 1 sens."
+description: "Entrée du lexique (julakan) : fɛnmisɛnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "fɛnmisɛnin"
 x-form-loose: "fenmisenin"
 x-surfaces: ["fɛnmisɛnin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## fɛnmisɛnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - petite chose
     - *cf.* fèn

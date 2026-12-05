@@ -4,7 +4,7 @@ title: "bɔnkan"
 description: "Entrée du lexique (sante) : bɔnkan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,5 +20,5 @@ x-dicts: [sante]
 
 *sante (bm)*
 
-- maladie avec des plaies / démangeaisons/ pustules sur tout le corps provoquée par le maraboutage , par ex : si quelqu’un a pris ta femme, on verse de la poudre sur le corps de l’ennemi (maladie non naturelle) - sekòrò : les plaies ressemblent à celles de la lèpre
+- maladie avec des plaies / démangeaisons/ pustules sur tout le corps provoquée par le maraboutage , par ex : si quelqu’un a pris ta femme, on verse de la poudre sur le corps de l’ennemi (maladie non naturelle) - sekɔrɔ : les plaies ressemblent à celles de la lèpre
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ban — ban, bàn, bá, bán, nbàn"
-description: "Forme écrite ban : ban, bàn, bá, bán, nbàn (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
+description: "Forme écrite ban : ban, bàn, bá, bán, nbàn (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bá"
   - "bán"
   - "nbàn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 193, dyu: "Tere nana ban, Fatimata ka baga di o ma.", fr: "La journée vint à finir. Fatimata leur a donné de la bouillie."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 248, dyu: "A ka lɔgɔ tigɛ ka ban, a ka wara ye.", fr: "Quand elle eut fini de couper le bois, elle vit un lion."}
@@ -43,12 +43,12 @@ x-attestations:
   - {source: verses, anchor: "v-78844d49", file: "corpus/verses/verses-22.md", line: 1380, dyu: "Ne nii tɔɔrɔnin lo. Masaba, o bena ban waati jumɛn?—Zab. 6:4.", fr: "Je suis extrêmement troublé, et je te demande, ô Dieu\u00a0: jusqu’à quand cela durera-\u200bt-\u200bil\u00a0? (Ps. 6:3)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 7, dyu: "O ka mɔnnin kɛ fɔ ka taga tere ban. O ma foyi sɔrɔ jɛgɛ den saba kɔ."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 28, dyu: "Cɛ wurira ka taga a sɔrɔ sogo mɔnna ka ban, ko bɛɛ dakaɲana.", fr: "Qui, des deux, pensez-vous, est le plus fort\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## bán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) terminer, finir
     - *ex.* baara banna — Le travail est terminé.
@@ -66,7 +66,7 @@ x-attestations:
 
 ## bàn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) refuser
     - *ex.* a ban na ka taga. — Il a refusé d'aller.

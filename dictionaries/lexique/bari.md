@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bari — bari, bàri, bári, bɛ̀ri"
-description: "Forme écrite bari : bari, bàri, bári, bɛ̀ri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite bari : bari, bàri, bári, bɛ̀ri (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bàri"
   - "bári"
   - "bɛ̀ri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-f984a8e8", file: "corpus/verses/verses-22.md", line: 220, dyu: "Cɛɛw, aw fana k’aw ka musow minɛ ka ɲa ni hakilitigiya ye bari aw barika ka bon n’u ta ye.—1 Pi…", fr: "Vous les maris, vivez avec elles en les comprenant. Accordez-\u200bleur de l’honneur comme à un vase plus faible, le vase féminin (1\u00a0Pierre 3:7)."}
   - {source: verses, anchor: "v-41e7770e", file: "corpus/verses/verses-22.md", line: 335, dyu: "Ne cibaga be ni ne ye. A ma ne to n kelen, bari min ka d’a ye, ne be o le kɛ tuma bɛɛ.—Zan 8:29.", fr: "Celui qui m’a envoyé est avec moi\u00a0; il ne m’a pas abandonné à moi-\u200bmême, parce que moi je fais toujours les choses qui lui plaisent (Jean 8:29)."}
@@ -33,7 +33,7 @@ x-attestations:
 
 ## bàri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - raccommoder
     - *ex.* n taga ra n ya kurusi di ka bari. — Je suis allé faire raccommoder mon pantalon.

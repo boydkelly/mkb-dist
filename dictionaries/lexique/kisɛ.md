@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kisɛ — kisɛ, kìsɛ, kísɛ"
-description: "Forme écrite kisɛ : kisɛ, kìsɛ, kísɛ (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 13 sens)."
+description: "Forme écrite kisɛ : kisɛ, kìsɛ, kísɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "kisɛ"
   - "kìsɛ"
   - "kísɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-28", file: "corpus/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
 ---
 
 ## kìsɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) grain
     - *ex.* malokisɛ — grain de riz

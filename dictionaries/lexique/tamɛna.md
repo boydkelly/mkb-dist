@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tamɛna — tamanɛ, tamɛna"
-description: "Forme écrite tamɛna : tamanɛ, tamɛna (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite tamɛna : tamanɛ, tamɛna (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "tamena"
 x-surfaces:
   - "tamanɛ"
   - "tamɛna"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## tamɛna
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - flame
     - *ex.* tamana fagara ka ban. — La flamme est déjà éteinte.

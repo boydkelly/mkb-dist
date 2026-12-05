@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wari — wari, wári, wɔ́ri"
-description: "Forme écrite wari : wari, wári, wɔ́ri (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite wari : wari, wári, wɔ́ri (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "wari"
   - "wári"
   - "wɔ́ri"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 70, dyu: "A ka wari sɔrɔ kosɛbɛ.", fr: "Il a eu beaucoup d'argent."}
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 205, dyu: "Ali ka saga belebeleba san ka wari di Musa ma ko a ye taga wolo san lɔgɔ ra ka na n'a ye.", fr: "Ali a acheté un gros mouton et donné de l'argent à Moussa pour acheter de la kola au marché."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## wári
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) argent
     - *ex.* n mako tɛ wari la sisan. — Je n'ai pas besoin d'argent en ce moment.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiyentɔ — fiyentɔ, fyén tɔ, fíyentɔ"
-description: "Forme écrite fiyentɔ : fiyentɔ, fyén tɔ, fíyentɔ (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite fiyentɔ : fiyentɔ, fyén tɔ, fíyentɔ (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fiyentɔ"
   - "fyén tɔ"
   - "fíyentɔ"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-15", file: "corpus/proverbs/proverbs.md", line: 786, dyu: "Fiyentɔ bɛ dɔnkɛ n'a ta dɔnkɛsara ye a boro.", fr: "L'aveugle danse avec son salaire de danse en main."}
   - {source: proverbs, anchor: "p308-14", file: "corpus/proverbs/proverbs.md", line: 791, dyu: "Fiyentɔ jusuba, i ɲa yɛlɛlon le fɔra i ye cɔ.", fr: "Un aveugle qui a un gros cœur ? On t'a certainement dit le jour où tes yeux s'ouvriront."}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## fiyentɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - aveugle
 

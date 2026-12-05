@@ -4,7 +4,7 @@ title: "waaju — waaju, waju, wàaju, wàga ju, wáaju"
 description: "Forme écrite waaju : waaju, waju, wàaju, wàga ju, wáaju (sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -27,7 +27,7 @@ x-attestations:
 *sante (bm)*
 
 - exhortation morale
-    - *ex.* waju bà — wajuli kèla = prédicateur ;
+    - *ex.* waju bà — wajuli kɛla = prédicateur ;
     - *ex.* wajuli — sermon, exhortation religieuse
 - exhorter quelqu'un
 

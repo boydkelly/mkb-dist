@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sanfɛ — sanfɛ, sánfɛ, sánfɛ̀"
-description: "Forme écrite sanfɛ : sanfɛ, sánfɛ, sánfɛ̀ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sanfɛ : sanfɛ, sánfɛ, sánfɛ̀ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "sanfɛ"
   - "sánfɛ"
   - "sánfɛ̀"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sánfɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - en haut
     - *ex.* i b'a ɲagami, min bɛ duguma a bena sanfɛ. — Tu mélanges ce qui est en bas et ce qui est en haut.

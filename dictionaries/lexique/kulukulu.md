@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kulukulu — kulukulu, kúlukulu"
-description: "Forme écrite kulukulu : kulukulu, kúlukulu (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite kulukulu : kulukulu, kúlukulu (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "kulukulu"
 x-surfaces:
   - "kulukulu"
   - "kúlukulu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kúlukulu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cage, poulailler
 

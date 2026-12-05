@@ -4,7 +4,7 @@ title: "dɛrɛ — dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ"
 description: "Forme écrite dɛrɛ : dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

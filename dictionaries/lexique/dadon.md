@@ -4,7 +4,7 @@ title: "dadon — dadon, dádòn"
 description: "Forme écrite dadon : dadon, dádòn (sante, bamadaba ; 2 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kabini — kabini, kàbini, kábini"
-description: "Forme écrite kabini : kabini, kàbini, kábini (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kabini : kabini, kàbini, kábini (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "kabini"
   - "kàbini"
   - "kábini"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-7", file: "corpus/proverbs/proverbs.md", line: 376, dyu: "Daha kumunin lo kabini a fitinin.", fr: "L'oseille est acide depuis qu'il n'est qu'une petite plante."}
   - {source: proverbs, anchor: "p310-32", file: "corpus/proverbs/proverbs.md", line: 1221, dyu: "Kabini Ala ka dunuɲa dan k'a bla a yɛrɛ kɔ fɛ, a m'a kɔ flɛ tugun.", fr: "Depuis que Dieu a créé le monde et la mis derrière lui, il ne s'est plus retourné pour le regarder."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## kábini
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - depuis
     - *ex.* n k'a kɔlɔsi kabini tuma jan. — Je l'ai constaté depuis longtemps.

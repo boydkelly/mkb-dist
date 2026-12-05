@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛbɛden"
-description: "Entrée du lexique (personal) : sɛbɛden, 1 sens."
+description: "Entrée du lexique (julakan) : sɛbɛden, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "sɛbɛden"
 x-form-loose: "sebeden"
 x-surfaces: ["sɛbɛden"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sɛbɛden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - gris-gris
     - *ex.* a bɛ sɛbɛdenw tugu — il attache les gris-gris.

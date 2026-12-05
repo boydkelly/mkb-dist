@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yelen — yelen, yèlen, yélen"
-description: "Forme écrite yelen : yelen, yèlen, yélen (personal, youssouf, coulibaly ; 4 entrées, 4 sens)."
+description: "Forme écrite yelen : yelen, yèlen, yélen (julakan, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "yelen"
   - "yèlen"
   - "yélen"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## yélen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lumière
 

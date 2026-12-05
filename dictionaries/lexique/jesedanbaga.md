@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jesedanbaga"
-description: "Entrée du lexique (personal) : jesedanbaga, 1 sens."
+description: "Entrée du lexique (julakan) : jesedanbaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "jesedanbaga"
 x-surfaces: ["jesedanbaga"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 345, dyu: "Ali tericɛ dɔ ye jesedanbaga ye.", fr: "Ali a un ami tisserand."}
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 388, dyu: "Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.", fr: "Il y avait un tisserand assis à son métier près de la mosquée."}
@@ -21,7 +21,7 @@ x-attestations:
 
 ## jesedanbaga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) tisserand
 

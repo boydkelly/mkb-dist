@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mankan — mankan, mànkan, mánkan"
-description: "Forme écrite mankan : mankan, mànkan, mánkan (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite mankan : mankan, mànkan, mánkan (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "mankan"
   - "mànkan"
   - "mánkan"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 390, dyu: "Kurunin bɛ mankan bɔ «kili kili kpɔ, kili kili kpɔ».", fr: "La navette faisait « kili kilikpɔ kili kilikpɔ »."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## mànkan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bruit
     - *ex.* ni n bɛ sunɔgɔ, n t'a fɛ denmisɛnw ka mankan ci. — Quand je dors, je ne veux pas que les enfants fassent du bruit.

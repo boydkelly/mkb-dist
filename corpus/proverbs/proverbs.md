@@ -4,7 +4,7 @@ title: Recueil de Proverbes Mandings
 description: A collection of traditional Dioula proverbs paired with French translations and meanings.
 generated:
   by: process:scripts/render-proverbs.mjs
-  at: "2026-12-03T13:14:25Z"
+  at: "2026-12-04T06:44:25Z"
 tags: [culture, proverbs, oral-tradition]
 ---
 
@@ -202,7 +202,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### 305-17 {#p305-17}
 
-> Bɛɛ sobɛ ye i sobɛ le ye.\
+> Bɛɛ sɔbɛ ye i sɔbɛ le ye.\
 > | Le sérieux de chacun est son sérieux.
 
 ### others-92 {#pothers-92}
@@ -3072,7 +3072,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### others-23 {#pothers-23}
 
-> Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.\
+> Sigi ka mɛɛn, tiɲɛ lɔn joona.\
 > | Avec le temps la vérité sera connue.
 
 ### 304-8 {#p304-8}

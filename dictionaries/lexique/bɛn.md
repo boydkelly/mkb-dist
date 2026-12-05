@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɛn — ben, bɛn, bɛ̀n"
-description: "Forme écrite bɛn : ben, bɛn, bɛ̀n (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite bɛn : ben, bɛn, bɛ̀n (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "ben"
   - "bɛn"
   - "bɛ̀n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 126, dyu: "Mobiri belebele k'a tan k'a bɛn sira la.", fr: "Une grosse automobile l'a cogné et l'a renversé sur la chaussée."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 260, dyu: "Den bɔra ka ben fɛn dɔ kan.", fr: "Il tomba sur quelque chose."}
@@ -52,25 +52,25 @@ x-attestations:
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
   - {source: contes, anchor: "segment-14", file: "corpus/contes/other/dyu/jaradenw.md", line: 86, dyu: "2. Sonsani k’a lɔn cogo di ko o bɛna bɛn ni Jara ye teregban fɛ ?", fr: "2. Comment le lièvre savait-il qu’ils rencontreraient la lionne à midi\u00a0?"}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 12, dyu: "K’a d’a kan ko fɔlen tɛ se ka tiimɛ a ɲɛ ma ni bɛn ma kɛ josiraw ni hɔrɔnɲa faamucogo kan,", fr: "Considérant qu’une conception commune de ces droits et libertés est de la plus haute importance pour remplir pleinement cet engagement,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 86, dyu: "2. Kà lɔyɔrɔ’ sɔrɔ i fàso’ fòrobabáaraw la, ò be bɛn mɔgɔ bɛɛ ye, wà bɛɛ ká kán à la.", fr: "2. Toute personne a droit à accéder, dans des conditions d’égalité, aux fonctions publiques de son pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 96, dyu: "4. A be bɛn bɛɛ ye sɛndika sìgi, wálima kà dòn sɛndika’ la, yálasa kà i yɛrɛ látànga.", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 120, dyu: "3. O hákɛyaw ni n-tá-ye-n-yɛrɛ-ye’ te bɛn cógo sí la, ní ù be Dúnya’ tɔnba’ ya sàriyaw sɔsɔ.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 12, dyu: "K’a d’a kan ko fɔlen tɛ se ka tiimɛ a ɲɛ ma ni bɛn ma kɛ josiraw ni hɔrɔnɲa faamucogo kan,", fr: "Considérant qu’une conception commune de ces droits et libertés est de la plus haute importance pour remplir pleinement cet engagement,"}
+  - {source: udhr, anchor: "udhr-8", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 86, dyu: "2. Kà lɔyɔrɔ’ sɔrɔ i fàso’ fòrobabáaraw la, ò be bɛn mɔgɔ bɛɛ ye, wà bɛɛ ká kán à la.", fr: "2. Toute personne a droit à accéder, dans des conditions d’égalité, aux fonctions publiques de son pays."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 96, dyu: "4. A be bɛn bɛɛ ye sɛndika sìgi, wálima kà dòn sɛndika’ la, yálasa kà i yɛrɛ látànga.", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 120, dyu: "3. O hákɛyaw ni n-tá-ye-n-yɛrɛ-ye’ te bɛn cógo sí la, ní ù be Dúnya’ tɔnba’ ya sàriyaw sɔsɔ.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
 ---
 
 ## bɛ̀n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) rencontrer, s'entendre
     - *ex.* a ni Musa bɛn na. — Il a rencontré Moussa. / Il s'est mis d'accord avec Moussa.

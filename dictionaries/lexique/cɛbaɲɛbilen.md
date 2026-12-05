@@ -4,7 +4,7 @@ title: "cɛbaɲɛbilen — cɛbaɲɛbilen, cɛ̀ ba ɲɛ blen, cɛ̀baɲɛbilen"
 description: "Forme écrite cɛbaɲɛbilen : cɛbaɲɛbilen, cɛ̀ ba ɲɛ blen, cɛ̀baɲɛbilen (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - syndrome ictérique
-    - *cf. syn.* sayi nèrèma, sumaya
+    - *cf. syn.* sayi nɛrɛma, sumaya
 
 ## cɛ̀baɲɛbilen
 

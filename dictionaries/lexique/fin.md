@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fin — fin, fìn"
-description: "Forme écrite fin : fin, fìn (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite fin : fin, fìn (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "fin"
 x-surfaces:
   - "fin"
   - "fìn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-30", file: "corpus/proverbs/proverbs.md", line: 306, dyu: "Cɛ fin bɛɛ tɛ numu ye, a gwɛman bɛɛ tɛ fla ye fana.", fr: "Tous les hommes noirs ne sont pas forgerons, tous les hommes clairs ne sont pas peulh."}
   - {source: proverbs, anchor: "pothers-27", file: "corpus/proverbs/proverbs.md", line: 781, dyu: "Fin ye kelen ye nga, a manamanacogo tɛ kelen ye.", fr: "Le noir est le même mais pas ça manière de briller."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## fìn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) noircir
     - *ex.* san fin na. — Le ciel s'est assombri.

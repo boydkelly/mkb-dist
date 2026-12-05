@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "masɔrɔ — masɔrɔ, màsɔrɔ, màsɔ̀rɔ"
-description: "Forme écrite masɔrɔ : masɔrɔ, màsɔrɔ, màsɔ̀rɔ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite masɔrɔ : masɔrɔ, màsɔrɔ, màsɔ̀rɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "masɔrɔ"
   - "màsɔrɔ"
   - "màsɔ̀rɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-8", file: "corpus/proverbs/proverbs.md", line: 1726, dyu: "Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.", fr: "Un médicament qu'on coupe en courant, (s'agissant des feuilles) on n'a pas le temps de le préparer dans un canari."}
 ---
 
 ## màsɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - opportunité
     - *ex.* masɔrɔ bɛ mɔgɔ bla ko caaman kɛ la. — L'opportunité permet à l'homme de faire beaucoup de choses.

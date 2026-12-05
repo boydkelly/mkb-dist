@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jula — jula, jura, jùla, jùra"
-description: "Forme écrite jula : jula, jura, jùla, jùra (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite jula : jula, jura, jùla, jùra (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jura"
   - "jùla"
   - "jùra"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 236, dyu: "Ali ye jura le ye.", fr: "Ali est commerçant."}
   - {source: proverbs, anchor: "p294-11", file: "corpus/proverbs/proverbs.md", line: 961, dyu: "I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.", fr: "L'arbre dans lequel ton père montait, même si tu ne peux pas monter à cet arbre, tu dois pouvoir au moins poser ta main sur son tronc."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## jula
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dioula
     - *ex.* Jula le b'i ye wa ? / i bɛ Jula ye wa ? — Est-ce que tu es dioula ?

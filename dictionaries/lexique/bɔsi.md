@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔsi — bɔsi, bɔ̀si"
-description: "Forme écrite bɔsi : bɔsi, bɔ̀si (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+description: "Forme écrite bɔsi : bɔsi, bɔ̀si (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,15 +15,15 @@ x-form-loose: "bosi"
 x-surfaces:
   - "bɔsi"
   - "bɔ̀si"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: udhr, anchor: "udhr-15", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
 ---
 
 ## bɔ̀si
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - retirer, aracher
     - *ex.* sonw ka ne ya telefᴐni bɔsi ne la. — Les voleurs m’ont arraché mon téléphone.

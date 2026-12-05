@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "banni — banni, bánni"
-description: "Forme écrite banni : banni, bánni (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite banni : banni, bánni (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "banni"
 x-surfaces:
   - "banni"
   - "bánni"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## bánni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fin, décès
     - *ex.* Seli banni kɔ, denbayaw tun bɛ soo siraw ta. — Après la prière, les familles retournent à la maison.

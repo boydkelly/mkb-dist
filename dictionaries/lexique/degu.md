@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "degu — degu, dègu"
-description: "Forme écrite degu : degu, dègu (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite degu : degu, dègu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "degu"
 x-surfaces:
   - "degu"
   - "dègu"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## dègu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - être gêné, oppressé
     - *ex.* a ma degu. — Il n'est pas oppressé

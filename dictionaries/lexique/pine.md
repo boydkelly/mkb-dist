@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "pine — pine, píne"
-description: "Forme écrite pine : pine, píne (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite pine : pine, píne (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "pine"
 x-surfaces:
   - "pine"
   - "píne"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## pine
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - roue
     - *ex.* pine naani bɛ mobili la — la voiture a quatre roues

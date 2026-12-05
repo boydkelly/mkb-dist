@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "seriji — seriji, sériji"
-description: "Forme écrite seriji : seriji, sériji (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite seriji : seriji, sériji (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "seriji"
 x-surfaces:
   - "seriji"
   - "sériji"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sériji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - circoncire, ablution
     - *ex.* a ka den seriji. — Il a circoncis l'enfant.

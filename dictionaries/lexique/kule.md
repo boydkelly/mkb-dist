@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kule — klé, kule, kóli, kùle, kúle, kúlen"
-description: "Forme écrite kule : klé, kule, kóli, kùle, kúle, kúlen (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kule : klé, kule, kóli, kùle, kúle, kúlen (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,14 +18,14 @@ x-surfaces:
   - "kùle"
   - "kúle"
   - "kúlen"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 271, dyu: "A ta den barara ka kule ci.", fr: "Brusquement, son enfant poussa un cri."}
 ---
 
 ## kúle
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - crier
     - *ex.* a kulela kosɔbɛ a ma ko a bɛ taa. — Il lui a crié très fort de s'en aller.

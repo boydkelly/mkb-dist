@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "manya — manya, maɲan"
-description: "Forme écrite manya : manya, maɲan (sante ; 1 entrées, 1 sens)."
+title: "manya — manya, manyan"
+description: "Forme écrite manya : manya, manyan (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -13,7 +13,7 @@ x-langs: [bm]
 x-form: "manya"
 x-surfaces:
   - "manya"
-  - "maɲan"
+  - "manyan"
 x-dicts: [sante]
 ---
 

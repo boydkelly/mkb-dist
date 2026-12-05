@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "faga — faga, fwá, fàa, fàga, fáa, fága"
-description: "Forme écrite faga : faga, fwá, fàa, fàga, fáa, fága (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite faga : faga, fwá, fàa, fàga, fáa, fága (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "fàga"
   - "fáa"
   - "fága"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 207, dyu: "O ka saga faga ka sagasogo tigɛ tigɛ k'a di di o mɔgɔw bɛɛ ma.", fr: "Ils tuèrent le mouton, découpèrent la viande et la distribuèrent à tous les invités."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 253, dyu: "Dɔnsɔcɛ ka wara faga.", fr: "Le chasseur tua le lion."}
@@ -45,7 +45,7 @@ x-attestations:
 
 ## faga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tuer
     - *ex.* a ka saga faga. — Il a tué un mouton.

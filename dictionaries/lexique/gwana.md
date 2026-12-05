@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwana — gbana, gwána"
-description: "Forme écrite gwana : gbana, gwána (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite gwana : gbana, gwána (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "gwana"
 x-surfaces:
   - "gbana"
   - "gwána"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## gwána
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) célibataire
     - *ex.* i kɛ la cɛ gwana ye. — Tu es devenu célibataire.

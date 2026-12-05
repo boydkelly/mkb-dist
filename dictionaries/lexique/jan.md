@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jan — jan, jàn, ján"
-description: "Forme écrite jan : jan, jàn, ján (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite jan : jan, jàn, ján (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "jan"
   - "jàn"
   - "ján"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
   - {source: proverbs, anchor: "p304-26", file: "corpus/proverbs/proverbs.md", line: 446, dyu: "Denmisɛnso sen ka teri, nka a tɛ taga yɔrɔ jan.", fr: "Le cheval de jeunesse est rapide, mais il ne va pas loin."}
@@ -27,13 +27,13 @@ x-attestations:
   - {source: proverbs, anchor: "p291-16", file: "corpus/proverbs/proverbs.md", line: 3456, dyu: "Yirinin min bɛ kuru kan, a bɛ ale ɲana ko a ka jan ni yiri tɔw bɛɛ ye.", fr: "L'arbre qui est sur la montagne pense qu'il est le plus grand de tous les arbres."}
   - {source: verses, anchor: "v-4b814127", file: "corpus/verses/verses-22.md", line: 175, dyu: "Sutana dimininba jigira aw fɛ. A b’a lɔn ko a halakilon tɔɔ man jan tugu.—Yir. 12:12.", fr: "Le Diable est descendu vers vous en grande fureur, sachant qu’il lui reste peu de temps (Rév. 12:12)."}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 58, dyu: "A donna dinga kɔnɔ, ka Suruku ye a yɔrɔ ma jan tuguni.", fr: "Le lièvre entra dans le trou."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 20, dyu: "Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/bm/udhr.md", line: 20, dyu: "Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
 ---
 
 ## ján
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) loin
     - *ex.* Tingrela yɔrɔ ka jan / Tingrela bɛ yɔrɔ jan. — Tingrela est loin.

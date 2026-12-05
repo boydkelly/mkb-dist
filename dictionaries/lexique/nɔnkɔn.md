@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔnkɔn — nɔnkɔn, nɔ̀ngɔn, nɔ̀nkɔn"
-description: "Forme écrite nɔnkɔn : nɔnkɔn, nɔ̀ngɔn, nɔ̀nkɔn (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite nɔnkɔn : nɔnkɔn, nɔ̀ngɔn, nɔ̀nkɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "nɔnkɔn"
   - "nɔ̀ngɔn"
   - "nɔ̀nkɔn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## nɔ̀nkɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - coude
 

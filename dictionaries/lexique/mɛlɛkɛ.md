@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɛlɛkɛ — mɛlɛkɛ, mɛ̀lɛkɛ"
-description: "Forme écrite mɛlɛkɛ : mɛlɛkɛ, mɛ̀lɛkɛ (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite mɛlɛkɛ : mɛlɛkɛ, mɛ̀lɛkɛ (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "meleke"
 x-surfaces:
   - "mɛlɛkɛ"
   - "mɛ̀lɛkɛ"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 ---
 
 ## mɛlɛkɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ange
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "olugu — olu, olugu, òlugu"
-description: "Forme écrite olugu : olu, olugu, òlugu (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite olugu : olu, olugu, òlugu (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "olu"
   - "olugu"
   - "òlugu"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p300-16", file: "corpus/proverbs/proverbs.md", line: 3286, dyu: "Tiga bɛɛ ye kelen ye, nka minw bɔ ra fara kelen kɔnɔ, olugu ta bɔna le ɲɔgɔn tɛ.", fr: "Tous les grains d'arachide se ressemblent mais ceux qui viennent de la même coque, se ressemblent le plus."}
   - {source: verses, anchor: "v-4fed73c3", file: "corpus/verses/verses-22.md", line: 70, dyu: "Timote, koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.", fr: "Timothée, garde ce qui t’a été confié (1\u00a0Tim. 6:20)."}
@@ -38,15 +38,15 @@ x-attestations:
   - {source: verses, anchor: "v-9611eb75", file: "corpus/verses/verses-22.md", line: 1275, dyu: "Mɔgɔ minw be muɲu fɔɔ ka se a daan ma, anw k’olu dagamunin lo.—Zaki 5:11.", fr: "Nous déclarons heureux ceux qui ont enduré (Jacq. 5:11)."}
   - {source: verses, anchor: "v-582779f7", file: "corpus/verses/verses-22.md", line: 1330, dyu: "Mɔgɔ minw b’aw ɲafɛ Matigi ka sira la, . . . aw ka olu jati kosɔbɛ.—1 Tes. 5:12.", fr: "Témoignez du respect à ceux qui […] vous guident dans le Seigneur (1\u00a0Thess. 5:12)."}
   - {source: verses, anchor: "v-10887229", file: "corpus/verses/verses-22.md", line: 1430, dyu: "An ka miiriya te fɛɛn yetaw kan, fɔɔ fɛɛn yebaliw. Fɛɛn minw be ye, olu be tɛmɛ, nga fɛɛn yebal…", fr: "Fixons nos yeux […] sur les choses […] qui ne se voient pas, car les choses qui se voient sont temporaires, mais celles qui ne se voient pas sont éternelles (2\u00a0Cor. 4:18)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 112, dyu: "2. Fɛn ó fɛn bɔra lɔnkow ni sékow ni másalaw kɔnɔ, ní à béna kɛ báasi ye mɔgɔw mà, à kɛra ù ból…", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
+  - {source: udhr, anchor: "udhr-28", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 112, dyu: "2. Fɛn ó fɛn bɔra lɔnkow ni sékow ni másalaw kɔnɔ, ní à béna kɛ báasi ye mɔgɔw mà, à kɛra ù ból…", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
 ---
 
 ## òlugu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 3è pl. emph.) eux, ils…
     - *ex.* annugu bɛ Jula ye, olugu ye Bete ye. — Nous sommes dioula, eux sont bété.

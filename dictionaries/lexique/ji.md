@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ji — ji, jí"
-description: "Forme écrite ji : ji, jí (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite ji : ji, jí (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "ji"
 x-surfaces:
   - "ji"
   - "jí"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
   - {source: proverbs, anchor: "p291-27", file: "corpus/proverbs/proverbs.md", line: 101, dyu: "Ala le bɛ ji di bagabaga ma, k'a ta so lɔ.", fr: "C'est Dieu qui donne l'eau aux termites pour construire leur maison."}
@@ -42,14 +42,14 @@ x-attestations:
   - {source: proverbs, anchor: "p298-29", file: "corpus/proverbs/proverbs.md", line: 2921, dyu: "Ɲɔ bɛ don ji ra lon min, a tɛ kɛ dɔrɔ ye o lon.", fr: "Le mil ne devient pas du dolo, le même jour où on le met dans l'eau."}
   - {source: proverbs, anchor: "p299-1", file: "corpus/proverbs/proverbs.md", line: 2971, dyu: "Sababu ko i kana to di ale ma, i kana ji di ale ma, nka i kana ɲina ale kɔ.", fr: "La cause dit ne pas lui donner à manger, ni a à boire, mais de ne pas l'oublier."}
   - {source: proverbs, anchor: "p299-5", file: "corpus/proverbs/proverbs.md", line: 3011, dyu: "Sanfinin bɛɛ ji tɛ na.", fr: "Tous les ciels nuageux ne donnent pas de la pluie."}
-  - {source: proverbs, anchor: "pothers-38", file: "corpus/proverbs/proverbs.md", line: 3446, dyu: "Yirikurun mana mɛɛ ji ra, cogo o cogo a tɛ kɛ banba ye.", fr: "Même si la bûche reste longtemps dans l'eau, elle ne deviendra pas un crocodile."}
+  - {source: proverbs, anchor: "pothers-38", file: "corpus/proverbs/proverbs.md", line: 3446, dyu: "Yirikurun mana mɛɛn ji ra, cogo o cogo a tɛ kɛ banba ye.", fr: "Même si la bûche reste longtemps dans l'eau, elle ne deviendra pas un crocodile."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
 ---
 
 ## jí
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) liquide, eau
     - *ex.* ji minta bɛ yan ? — Y a-t-il l'eau a boire ici ?
@@ -94,7 +94,7 @@ x-attestations:
 
 - eau, liquide
     - *ex.* ji suma — eau fraîche ;
-    - *ex.* ji goni — eau chaude ; latikòlò = eau de cologne
+    - *ex.* ji goni — eau chaude ; latikɔlɔ = eau de cologne
 - autres sens : hydramnios
     - *cf. syn.* jidani
 

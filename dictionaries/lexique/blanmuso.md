@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "blanmuso — blamuso, blanmuso, blànmuso, blánmuso"
-description: "Forme écrite blanmuso : blamuso, blanmuso, blànmuso, blánmuso (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite blanmuso : blamuso, blanmuso, blànmuso, blánmuso (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "blanmuso"
   - "blànmuso"
   - "blánmuso"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## blánmuso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - belle-mêre, belle-fille
 

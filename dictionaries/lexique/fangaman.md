@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fangaman — fangaman, fàngaman"
-description: "Forme écrite fangaman : fangaman, fàngaman (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite fangaman : fangaman, fàngaman (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "fangaman"
 x-surfaces:
   - "fangaman"
   - "fàngaman"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## fangaman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fort
 

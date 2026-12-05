@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔnnin"
-description: "Entrée du lexique (personal) : bɔnnin, 1 sens."
+description: "Entrée du lexique (julakan) : bɔnnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "bɔnnin"
 x-form-loose: "bonnin"
 x-surfaces: ["bɔnnin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bɔnnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) ramassé
     - *ex.* Ji bɔnnin tɛ se ka cɛ. — On ne peut pas ramasser l’eau versée.

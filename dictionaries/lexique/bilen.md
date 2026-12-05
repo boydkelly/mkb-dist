@@ -4,7 +4,7 @@ title: "bilen — blèn, blén, bèlen, bìle, bìlen, bílen"
 description: "Forme écrite bilen : blèn, blén, bèlen, bìle, bìlen, bílen (bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

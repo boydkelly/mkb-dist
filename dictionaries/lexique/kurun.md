@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kurun — kurun, kùrun, kúnun, kúru(n), kúrun"
-description: "Forme écrite kurun : kurun, kùrun, kúnun, kúru(n), kúrun (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite kurun : kurun, kùrun, kúnun, kúru(n), kúrun (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kúnun"
   - "kúru(n)"
   - "kúrun"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p300-9", file: "corpus/proverbs/proverbs.md", line: 3201, dyu: "Sunɔgɔbagatɔ kunun ka di ni tugubaganci ye.", fr: "Le vrai dormeur est plus facile à réveiller que celui qui fait semblant."}
   - {source: verses, anchor: "v-b18ad4e6", file: "corpus/verses/verses-22.md", line: 345, dyu: "Ne jigi dalen bɛ Ala kan . . . ko . . . suw na kunun, mɔgɔ tilennenw ni mɔgɔ tilenbaliw bɛɛ.—Kɛ…", fr: "J’ai cette espérance en Dieu […] qu’il va y avoir une résurrection tant des justes que des injustes (Actes 24:15)."}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## kúrun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - morceau, boule
     - *ex.* sogo kurun — un moreaux de viande

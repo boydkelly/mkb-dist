@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kelenya — kelenya, kélenya"
-description: "Forme écrite kelenya : kelenya, kélenya (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kelenya : kelenya, kélenya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "kelenya"
 x-surfaces:
   - "kelenya"
   - "kélenya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kelenya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - unité
     - *ex.* An bɛ koow kɛ kelenya la. — Nous agissons en unité.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔfɔ — kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́"
-description: "Forme écrite kɔrɔfɔ : kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite kɔrɔfɔ : kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kɔ̀rɔfɔ"
   - "kɔ́rɔfɔ"
   - "kɔ́rɔfɔ́"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p296-22", file: "corpus/proverbs/proverbs.md", line: 2041, dyu: "Mɔgɔ, n'i worora, i bɛ nɛni, i bɛ kɔrɔfɔ.", fr: "Homme, si tu nais, tu seras insulté, tu seras frappé."}
   - {source: proverbs, anchor: "p297-22", file: "corpus/proverbs/proverbs.md", line: 2611, dyu: "Ni jende ka yiri tigɛ, a kala b'a kɔrɔfɔ.", fr: "Quand la hache coupe l'arbre, la manche de la hache s'en plaint."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## kɔ̀rɔfɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) critiquer
     - *ex.* ɲɔgɔn kɔrɔfɔ man ɲi. — Ce n'est pas bon de se critiquer les uns et les autres.

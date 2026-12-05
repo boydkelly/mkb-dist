@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "manamana — manamana, mànamana, mánamana, mɛ́nɛmɛnɛ"
-description: "Forme écrite manamana : manamana, mànamana, mánamana, mɛ́nɛmɛnɛ (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite manamana : manamana, mànamana, mánamana, mɛ́nɛmɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "mànamana"
   - "mánamana"
   - "mɛ́nɛmɛnɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## mánamana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sans importance, banalité
     - *ex.* n tɛ manamanako la. — Je ne suis pas dans une affaire banale.

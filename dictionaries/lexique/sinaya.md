@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sinaya — sinaya, sìnaya"
-description: "Forme écrite sinaya : sinaya, sìnaya (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite sinaya : sinaya, sìnaya (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sinaya"
 x-surfaces:
   - "sinaya"
   - "sìnaya"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## sìnaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rivalité
     - *ex.* sinaya b'i la kojugu ! — Tu es trop jalouse !

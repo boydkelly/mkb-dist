@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tobili — tobili, tóbili"
-description: "Forme écrite tobili : tobili, tóbili (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite tobili : tobili, tóbili (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "tobili"
 x-surfaces:
   - "tobili"
   - "tóbili"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## tobili
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) préparation
     - *ex.* fɛti domuni tobili bɛ na ni baara caaman ye. — Le repas d'une fête exige beaucoup de préparation.

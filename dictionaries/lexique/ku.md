@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ku — ku, kun, kù, kùn, kú"
-description: "Forme écrite ku : ku, kun, kù, kùn, kú (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
+description: "Forme écrite ku : ku, kun, kù, kùn, kú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kù"
   - "kùn"
   - "kú"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 95, dyu: "Musa ka ku sɛnɛ.", fr: "Moussa a cultivé de l'igname."}
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 96, dyu: "Musa ni a muso ka ku bɔ.", fr: "Moussa et sa femme ont récolté l'igname."}
@@ -55,19 +55,19 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 23, dyu: "Suruku ko : « Aa, Sonsani, ele ye kɔn ka i ta kun ci. »", fr: "La hyène dit\u00a0: «\u00a0D’accord. Mais c’est toi qui commences.\u00a0»"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 25, dyu: "A ko : « Ne ka n ta kun ci. »", fr: "Il fit cela pour faire croire qu’il cassait la tête de son lionceau."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 26, dyu: "Suruku nalonmanba, k’a ta jaraden bɔ k’a mina a sen fla ma, k’a kun fɛtɛ yiri kan k’a ci.", fr: "La hyène, toute bête, prit son lionceau par les pattes arrières et lui écrasa la tête contre l’arbre."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-15", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
 ---
 
 ## kú
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - igname
     - *ex.* ku bereke — igname bouillie

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔlɔn — kɔlɔn, kɔ̀lɔ, kɔ̀lɔn"
-description: "Forme écrite kɔlɔn : kɔlɔn, kɔ̀lɔ, kɔ̀lɔn (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kɔlɔn : kɔlɔn, kɔ̀lɔ, kɔ̀lɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kɔlɔn"
   - "kɔ̀lɔ"
   - "kɔ̀lɔn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 224, dyu: "Musa wurira ka taga kongo kɔnɔ ka taga yiri tigɛ ka kɔlɔn lɛsɛ k'a feere Fatimata ma.", fr: "Moussa est allé dans la brousse couper un arbre et en faire un mortier qu'il vendit à Fatimata."}
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## kɔ̀lɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - puits
     - *ex.* n ya wari ben na kɔlɔn na. — Mon argent est tombé dans le puits.

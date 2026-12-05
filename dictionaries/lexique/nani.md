@@ -4,7 +4,7 @@ title: "nani — nani, nɛnɛ"
 description: "Forme écrite nani : nani, nɛnɛ (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [sante]
 - caresser, cajoler, gouverner avec douceur
     - *ex.* ba b’a den nani — la mère caresse son enfant ;
     - *ex.* a ye n’nani — il m’a berné ;
-    - *ex.* nanibà — nanili kèla = qui caresse, séducteur ;
+    - *ex.* nanibà — nanili kɛla = qui caresse, séducteur ;
     - *ex.* nanili — caresse, séduction ;
     - *ex.* nalikɛ — caresser
 - séduire, tromper, enjôler

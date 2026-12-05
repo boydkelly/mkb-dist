@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "boati — boati, bóati"
-description: "Forme écrite boati : boati, bóati (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite boati : boati, bóati (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "boati"
 x-surfaces:
   - "boati"
   - "bóati"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## bóati
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - boîte
 

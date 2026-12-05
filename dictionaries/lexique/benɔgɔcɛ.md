@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "benɔgɔcɛ — benɔgɔcɛ, bénɔgɔcɛ"
-description: "Forme écrite benɔgɔcɛ : benɔgɔcɛ, bénɔgɔcɛ (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite benɔgɔcɛ : benɔgɔcɛ, bénɔgɔcɛ (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "benogoce"
 x-surfaces:
   - "benɔgɔcɛ"
   - "bénɔgɔcɛ"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## bénɔgɔcɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oncle paternel
     - *cf.* benicɛ

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔyɔrɔ"
-description: "Entrée du lexique (personal) : lɔyɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : lɔyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,15 +13,15 @@ x-langs: [dyu]
 x-form: "lɔyɔrɔ"
 x-form-loose: "loyoro"
 x-surfaces: ["lɔyɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p295-28", file: "corpus/proverbs/proverbs.md", line: 1641, dyu: "Mori bɛɛ n'a lɔyɔrɔ lo misiri ra.", fr: "Chaque maître religieux a sa place dans la mosquée."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 86, dyu: "2. Kà lɔyɔrɔ’ sɔrɔ i fàso’ fòrobabáaraw la, ò be bɛn mɔgɔ bɛɛ ye, wà bɛɛ ká kán à la.", fr: "2. Toute personne a droit à accéder, dans des conditions d’égalité, aux fonctions publiques de son pays."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 86, dyu: "2. Kà lɔyɔrɔ’ sɔrɔ i fàso’ fòrobabáaraw la, ò be bɛn mɔgɔ bɛɛ ye, wà bɛɛ ká kán à la.", fr: "2. Toute personne a droit à accéder, dans des conditions d’égalité, aux fonctions publiques de son pays."}
 ---
 
 ## lɔyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - endroit, place
     - *ex.* bisi lɔyɔrɔ le bɛ yan. — C'est ici l'arrêt de bus.

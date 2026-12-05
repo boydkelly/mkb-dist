@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bonbon — bonbon, bonbon kun, bòmon, bòn, bònbon, bòon"
-description: "Forme écrite bonbon : bonbon, bonbon kun, bòmon, bòn, bònbon, bòon (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite bonbon : bonbon, bonbon kun, bòmon, bòn, bònbon, bòon (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "bòn"
   - "bònbon"
   - "bòon"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
@@ -33,7 +33,7 @@ x-attestations:
 
 ## bonbon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - menton
     - *ex.* bonbonsi li koɲuman — bien rasé

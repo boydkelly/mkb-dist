@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔsegi — kɔsegi, kɔ́segi"
-description: "Forme écrite kɔsegi : kɔsegi, kɔ́segi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kɔsegi : kɔsegi, kɔ́segi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "kosegi"
 x-surfaces:
   - "kɔsegi"
   - "kɔ́segi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## kɔ́segi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - retourner
     - *cf. syn.* sokɔ, sekɔ, segi

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ladon — ladon, ládòn"
-description: "Forme écrite ladon : ladon, ládòn (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ladon : ladon, ládòn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "ladon"
 x-surfaces:
   - "ladon"
   - "ládòn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ladon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - faire entrer
     - *ex.* paranticɛ bena i ya doniw ladon mobilikɔfuru kɔnɔ. — L'apprenti va faire entrer vos baggages dans le coffre de la voiture.

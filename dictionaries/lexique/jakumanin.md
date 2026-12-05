@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jakumanin"
-description: "Entrée du lexique (personal) : jakumanin, 1 sens."
+description: "Entrée du lexique (julakan) : jakumanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "jakumanin"
 x-surfaces: ["jakumanin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## jakumanin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - préservatif
     - *ex.* I kana ɲinan jakumanin nafaman kɔ. — N'oubliez pas le préservatif.

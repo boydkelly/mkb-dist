@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sun — sun, sún"
-description: "Forme écrite sun : sun, sún (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
+description: "Forme écrite sun : sun, sún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "sun"
 x-surfaces:
   - "sun"
   - "sún"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 188, dyu: "Ali ni Musa ka sun don, katuguni o ye silamaw ye.", fr: "Ali et Moussa ont jeûné car ils sont musulmans."}
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 194, dyu: "O ka o ta sun tigɛ.", fr: "Ils ont coupé le jeûne."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## sún
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) jeûne
     - *ex.* ile tɛ sun don wa ? — Toi, tu n'observes pas le jeûne ?

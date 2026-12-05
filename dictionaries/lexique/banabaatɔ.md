@@ -4,7 +4,7 @@ title: "banabaatɔ — banabaatɔ, banabagatɔ, bàna baga tɔ, bànabaatɔ"
 description: "Forme écrite banabaatɔ : banabaatɔ, banabagatɔ, bàna baga tɔ, bànabaatɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,7 @@ x-attestations:
 
 - malade
     - *ex.* bana-bagatô — qui porte la maladie
-    - *cf. syn.* farigantò
+    - *cf. syn.* farigantɔ
 
 ## bànabaatɔ
 

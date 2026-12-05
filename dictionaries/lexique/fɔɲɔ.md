@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔɲɔ — fɔnyɔ, fɔɲɔ, fɔ́ɲɔ"
-description: "Forme écrite fɔɲɔ : fɔnyɔ, fɔɲɔ, fɔ́ɲɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite fɔɲɔ : fɔnyɔ, fɔɲɔ, fɔ́ɲɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "fɔnyɔ"
   - "fɔɲɔ"
   - "fɔ́ɲɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
   - {source: proverbs, anchor: "p308-13", file: "corpus/proverbs/proverbs.md", line: 831, dyu: "Fɔɲɔ bɛ ɲɔfiyɛbaga boro kɔrɔtanin le sɔrɔ.", fr: "Le vent vient trouver les mains de la vanneuse en haut."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## fɔ́ɲɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vent
     - *ex.* a ka fɔɲɔ mina. — Il a pris de l'air.

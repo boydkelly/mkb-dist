@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "layiru — layidu, layiri, layiru, láyidu, láyiru"
-description: "Forme écrite layiru : layidu, layiri, layiru, láyidu, láyiru (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite layiru : layidu, layiri, layiru, láyidu, láyiru (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "layiru"
   - "láyidu"
   - "láyiru"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## láyiru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - promesse
     - *ex.* a ka a ya layri dafa. — Il a tenu ses promesses.

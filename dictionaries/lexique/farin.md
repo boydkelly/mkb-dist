@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "farin — farin, fárin"
-description: "Forme écrite farin : farin, fárin (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite farin : farin, fárin (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "farin"
 x-surfaces:
   - "farin"
   - "fárin"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-14", file: "corpus/proverbs/proverbs.md", line: 181, dyu: "Bɛɛ ka farin i facɛ ta so da ra.", fr: "Chacun est brave devant la porte de son père."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 29, dyu: "O fla ra, juman le ka farin ?"}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## farin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) célèbre
     - *ex.* Bamori tun ye donso farin ye. — Bamori était un chasseur célèbre.

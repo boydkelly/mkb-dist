@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛtanburukalo"
-description: "Entrée du lexique (personal) : sɛtanburukalo, 1 sens."
+description: "Entrée du lexique (julakan) : sɛtanburukalo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "sɛtanburukalo"
 x-form-loose: "setanburukalo"
 x-surfaces: ["sɛtanburukalo"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sɛtanburukalo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - septembre
     - *cf. syn.* sumanmɔkalo

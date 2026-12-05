@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cogi"
-description: "Entrée du lexique (personal) : cogi, 1 sens."
+description: "Entrée du lexique (julakan) : cogi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "cogi"
 x-surfaces: ["cogi"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## cogi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - malin
     - *ex.* o ka cogi dɛ! — ils sont bien malins!

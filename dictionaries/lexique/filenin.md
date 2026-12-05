@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "filenin — filenin, flè nin, fìlenin"
-description: "Forme écrite filenin : filenin, flè nin, fìlenin (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite filenin : filenin, flè nin, fìlenin (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "filenin"
   - "flè nin"
   - "fìlenin"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## filenin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sifflet
     - *cf.* fìle

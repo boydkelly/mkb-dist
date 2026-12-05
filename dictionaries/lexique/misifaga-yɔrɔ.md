@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "misifaga yɔrɔ"
-description: "Entrée du lexique (personal) : misifaga yɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : misifaga yɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "misifaga-yɔrɔ"
 x-form-loose: "misifaga-yoro"
 x-surfaces: ["misifaga yɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## misifaga yɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - abattoir
     - *cf.* mìsi

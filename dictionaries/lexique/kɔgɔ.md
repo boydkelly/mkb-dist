@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔgɔ — kwa, kwá, kɔgɔ, kɔkɔ, kɔ̀gɔ, kɔ́gɔ"
-description: "Forme écrite kɔgɔ : kwa, kwá, kɔgɔ, kɔkɔ, kɔ̀gɔ, kɔ́gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
+description: "Forme écrite kɔgɔ : kwa, kwá, kɔgɔ, kɔkɔ, kɔ̀gɔ, kɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "kɔkɔ"
   - "kɔ̀gɔ"
   - "kɔ́gɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-21", file: "corpus/proverbs/proverbs.md", line: 796, dyu: "Fiyentɔ ta kɔgɔ bɔnna bɛrɛkisɛ ra, takanɛnɛ dabɔra.", fr: "Le sel de l'aveugle est versé dans le gravier, il va goûter un à un tout ce que sa main va trouver."}
   - {source: proverbs, anchor: "p292-25", file: "corpus/proverbs/proverbs.md", line: 1361, dyu: "Kɔgɔ bɛ fali kɔ ra, a lɔgɔ b'a ra.", fr: "L'âne porte le sel sur son dos, et il en a envie."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## kɔ́gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) former
     - *ex.* an bena a to kuw bɛ kɔgɔ kaɲan. — On va attendre que les ignames soient bien formés.
@@ -45,7 +45,7 @@ x-attestations:
 
 ## kɔ̀gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sel
     - *ex.* kɔgɔ tɛ bɔra nan na — Le sel n'a pas quitté la sauce.

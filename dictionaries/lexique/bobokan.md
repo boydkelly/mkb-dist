@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bobokan"
-description: "Entrée du lexique (personal) : bobokan, 1 sens."
+description: "Entrée du lexique (julakan) : bobokan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "bobokan"
 x-surfaces: ["bobokan"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bobokan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - langue des signes
     - *ex.* a bobo le. a bɛ kodiwari bobokan fɔ. — Il est sourd. Il parle la langue des signes ivoirienne.

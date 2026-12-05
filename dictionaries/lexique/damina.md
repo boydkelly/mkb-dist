@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "damina — damina, daminɛ, dámina"
-description: "Forme écrite damina : damina, daminɛ, dámina (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite damina : damina, daminɛ, dámina (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "damina"
   - "daminɛ"
   - "dámina"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p308-19", file: "corpus/proverbs/proverbs.md", line: 811, dyu: "Foro damina ye wagabɔn ye.", fr: "Pour faire un champ, on commence par enlever les herbes."}
   - {source: verses, anchor: "v-87733802", file: "corpus/verses/verses-22.md", line: 725, dyu: "Pɔli ye suu kununko kuma fɔ minkɛ, dɔw y’a daminɛ k’a lɔgɔbɔ.—Kɛw. 17:32.", fr: "Quand ils entendirent parler d’une résurrection des morts, certains commencèrent à se moquer (Actes 17:32)."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## dámina
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) **damina** — commencer, débuter
     - *ex.* a ka baara daminɛ. — Il a commencé à travailler.

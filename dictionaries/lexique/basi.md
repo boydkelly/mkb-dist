@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "basi — basi, bàsi, bási"
-description: "Forme écrite basi : basi, bàsi, bási (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite basi : basi, bàsi, bási (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "basi"
   - "bàsi"
   - "bási"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-23", file: "corpus/proverbs/proverbs.md", line: 1626, dyu: "Misi bɛ basi to a fari ra ka nɔnɔ bɔ.", fr: "La vache a du sang dans son corps, mais elle donne du lait."}
   - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
@@ -25,17 +25,17 @@ x-attestations:
 
 ## bási
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ennuis, chose grave
     - *ex.* basi tɛ. — Pas de soucis.
-    - *ex.* ji ma glasi kosobɛ. baasi tɛ, dɔ di n ma. — L'eau n'est pas très fraiche. Ça ne fait rien, donne m'en.
+    - *ex.* ji ma glasi kosɔbɛ. baasi tɛ, dɔ di n ma. — L'eau n'est pas très fraiche. Ça ne fait rien, donne m'en.
     - *ex.* sabari! basi tɛ! — Pardon ! de rien !
     - *ex.* taji ban na. o kɛ ra basi ye. — Le pétrole est fini. C'est devenu grave.
 
 ## bàsi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - couscous
     - *ex.* basi ka di n ye — J'aime le couscous

@@ -4,7 +4,7 @@ title: "kɔmɔ — kɔmɔ, kɔ̀ma, kɔ̀mɔ"
 description: "Forme écrite kɔmɔ : kɔmɔ, kɔ̀ma, kɔ̀mɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - nom d’un boli et de son fétiche
-    - *ex.* a birila kɔmɔ na — il est entré dans la société du kòmò
+    - *ex.* a birila kɔmɔ na — il est entré dans la société du kɔmɔ
 
 ## kɔ̀mɔ
 

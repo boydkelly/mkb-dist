@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "deri — degi, deli, deri, dèri"
-description: "Forme écrite deri : degi, deli, deri, dèri (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite deri : degi, deli, deri, dèri (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "deli"
   - "deri"
   - "dèri"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
   - {source: proverbs, anchor: "p295-1", file: "corpus/proverbs/proverbs.md", line: 1916, dyu: "Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.", fr: "On n'apprend pas au vieux singe à décortiquer les arachides."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## dèri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - être habitué
     - *ex.* u delila nɛnɛ la. — Ils sont habitués au froid.

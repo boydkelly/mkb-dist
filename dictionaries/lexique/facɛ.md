@@ -4,7 +4,7 @@ title: "facɛ — fà kɛ, fàcɛ"
 description: "Forme écrite facɛ : fà kɛ, fàcɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,7 @@ x-attestations:
   - {source: proverbs, anchor: "p393-32", file: "corpus/proverbs/proverbs.md", line: 1631, dyu: "Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.", fr: "Le veau ne connait pas le lion, mais son père le connait."}
   - {source: proverbs, anchor: "p295-21", file: "corpus/proverbs/proverbs.md", line: 2026, dyu: "Mɔgɔ worora ka jori min to i facɛ sen na, i ka kan ka deri o kasa ra.", fr: "La plaie que tu as trouvée sur le pied de ton père à ta naissance, tu dois être habitué à l'odeur de cette plaie."}
   - {source: proverbs, anchor: "p300-14", file: "corpus/proverbs/proverbs.md", line: 3276, dyu: "Tagayɔrɔjan tɛ se ka mɔgɔ firi i facɛ ta bulonda ma.", fr: "On a beau voyager pour aller loin, on ne peut pas ne pas reconnaître la porte de la maison paternelle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## fàcɛ

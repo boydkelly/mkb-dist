@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "benicɛ — belencɛ, belincɛ, benicɛ, benɔgɔcɛ, bénicɛ"
-description: "Forme écrite benicɛ : belencɛ, belincɛ, benicɛ, benɔgɔcɛ, bénicɛ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite benicɛ : belencɛ, belincɛ, benicɛ, benɔgɔcɛ, bénicɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,14 +18,14 @@ x-surfaces:
   - "benicɛ"
   - "benɔgɔcɛ"
   - "bénicɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p305-5", file: "corpus/proverbs/proverbs.md", line: 2496, dyu: "Ni ba nɔnɔ ka diya i da cogo o cogo, i tɛ sɔn ka bakɔrɔnin wele ko i belencɛ.", fr: "Tu as beau aimer le lait de cabri, tu ne vas pas quand même appeler le bouc ton oncle."}
 ---
 
 ## bénicɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oncle maternel
     - *ex.* sini, ne bɛna bɔ benᴐgᴐcɛ ye. — Demain, je vais rendre visite à mon oncle.

@@ -4,7 +4,7 @@ title: "Approche lexicale du corps souffrant en langue bambara"
 description: "Approche lexicale du corps souffrant en langue bambara"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-03T13:56:17Z"
+  at: "2026-12-05T12:15:24Z"
 x-author: "Yannick Jaffré, Francis Segond"
 x-lang: bm
 x-langs: [bm, fr]
@@ -192,7 +192,7 @@ tags: [dictionary, vocabulary, automated-export]
  - maladie de l’enfant
  - **Symptômes :** ulcération cutanées prurigineuses débutant par la tête mais devenant anarchique ensuite
  - **Causes :** le chasseur qui tue le fauve ne doit pas le traîner par terre, car toute femme qui marchera sur ses traces va transmettre la maladie à son enfant - le chasseur qui prend le cadavre du fauve sans avoir pris des précautions nécessaires s’y expose lui ou ses enfants
- - *cf. syn.* bòlòkònyama
+ - *cf. syn.* bɔlɔkɔɲama
 
 ### bakɔronzoo | bakɔronson
 * varicelle
@@ -207,7 +207,7 @@ tags: [dictionary, vocabulary, automated-export]
 * syndrome dysentérique colites hémorragiques
  - **Symptômes :** selles difficiles à émettre, sanguinolentes contenant du mucus et accompagnées de douleurs abdominales vives, continues
  - **Causes :** - consommation de fruits verts et de viandes mal cuite - marcher sur la trace des urines du porc-épic ou si une femme marche sur la queue du porc-épic
- - *cf. syn.* tògòtògòni, bobilenkè
+ - *cf. syn.* tɔgɔtɔgɔni, bobilenkɛ
 
 ### balikukalandɔkɔtɔrɔ
 * secouriste, agent de santé
@@ -250,16 +250,16 @@ tags: [dictionary, vocabulary, automated-export]
 ### bana
 * maladie
 > *Exemple :* bana y’a sɔrɔ\
-> | bana y’a minè = bana bir’a kan = il est tombé malade
+> | bana y’a minɛ = bana bir’a kan = il est tombé malade
 
 > *Exemple :* bana ma kun a la\
-> | bana ma nya = il est mort
+> | bana ma ɲa = il est mort
 
 > *Exemple :* a banalen\
 > | il est malade
 
 > *Exemple :* bana y’a minɛ\
-> | bana y’a sòrò = il est tombé malade
+> | bana y’a sɔrɔ = il est tombé malade
 
 > *Exemple :* bana bi na kan\
 > | il est tombé subitement malade
@@ -273,14 +273,14 @@ tags: [dictionary, vocabulary, automated-export]
 *[morphèmes: bana:maladie; ba:‘grande’]*
 * lèpre
  - **Symptômes :** - éruptions nodulaires sur tout le corps, hypertrophie des lobes de l’oreille tendant à fermer l’orifice - amputation des doigts et orteils
- - *cf. syn.* farilòfen
+ - *cf. syn.* farilɔfen
 
 ### banabaatɔ | banabagatɔ
 * malade
  - nom commun d’un malade
 > *Exemple :* bana-bagatô\
 > | qui porte la maladie
- - *cf. syn.* farigantò
+ - *cf. syn.* farigantɔ
 
 ### banabaɲɛdimi
 * troubles oculaires de la lèpre
@@ -324,7 +324,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### banayɛlɛmata
 * maladie épidémique
- - *cf. syn.* finyèbana, banajensenta
+ - *cf. syn.* fiɲɛbana, banajensenta
 
 ### banbaanci
 * entêté, désobéissant, de mauvaise volonté.
@@ -379,12 +379,12 @@ tags: [dictionary, vocabulary, automated-export]
  - infécondité
  - **Causes :** la frivolité mais aussi certaines maladies internes altérant l’utérus
 * ou celle qui a un accouchement difficile
- - *cf. syn.* konaya, musokèlè
+ - *cf. syn.* konaya, musokɛlɛ
 
 ### bangejoli
 * sang qui coule au moment des couches
 > *Exemple :* a ka bange banna\
-> | a ka bange jòra = bange tigèr’a la = elle est dans la ménopause
+> | a ka bange jɔra = bange tigèr’a la = elle est dans la ménopause
 
 ### bangejɔ
 * ménopause
@@ -468,7 +468,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** raideur en bloc de tout le corps en chien de fusil comme celui du margouillat
 * tétanos néonatal
  - maladie de l’enfant
- - *cf. syn.* janyònyini
+ - *cf. syn.* jaɲɔɲini
 
 ### basi
 * sang
@@ -531,7 +531,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Douleur de la paroi abdominale
  - **Symptômes :** douleur entre la peau et le muscle ne siégeant pas au niveau des intestins ; le malade qui n’y fait pas attention dira qu’elle est intestinale
  - **Causes :** infiltration de certains insectes dans le sang par l’intermédiaire des aliments
- - *cf. syn.* wolokòròda, sogoniwolocèdimi, nyòmòkòrobiri
+ - *cf. syn.* wolokɔrɔda, sogoniwolocɛdimi, ɲɔmɔkɔrobiri
 
 ### bemba
 * grand-père, ancêtre, aïeul
@@ -622,7 +622,7 @@ tags: [dictionary, vocabulary, automated-export]
 * épilepsie
 * crise convulsive
 
-### binyɛ | biyɛn
+### biɲɛ | biyɛn
 * foie
 * 
  - autres sens : seringue ; « aussi aiguille et un instrument pour se détresser »
@@ -728,7 +728,7 @@ tags: [dictionary, vocabulary, automated-export]
 * gastro entérite
  - maladie de l’enfant
 
-### bofinyɛ
+### bofiɲɛ
 * gaz intestinal
 
 ### bofunfun
@@ -907,7 +907,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### bomoli
 * éléphantiasis
  - **Symptômes :** augmentation considérable du volume du pied sans douleur apparente mais entraînant une importance variable
- - **Causes :** morsure d’un petit reptile appelé “dugujukòròsani” (serpent souterrain) ou “dugujukòròmisèli” (aiguille souterraine)
+ - **Causes :** morsure d’un petit reptile appelé “dugujukɔrɔsani” (serpent souterrain) ou “dugujukɔrɔmisɛli” (aiguille souterraine)
  - *cf. syn.* dontoli = bomoli = éléphantiasis
 
 ### bon
@@ -952,9 +952,9 @@ tags: [dictionary, vocabulary, automated-export]
 ### bonkan
 * eczema de contact, lèpre
  - **Symptômes :** éruptions nodulaires anarchiques très prurigineuses souvent ; sans traitement peut tuer
- - **Causes :** le contact des fruits d’une liane appelée “koronyènyè”, elle est aussi amputée à la lèpre lépromateuse ou au “nyama” (maléfice) d’un animal sauvage
+ - **Causes :** le contact des fruits d’une liane appelée “koroɲɛɲɛ”, elle est aussi amputée à la lèpre lépromateuse ou au “ɲama” (maléfice) d’un animal sauvage
 
-### bonya | boɲan
+### bonya | bonyan
 * grosseur, volume, grandeur, abondance, importance, intensité, force
 > *Exemple :* bonya da mɔgɔ kan\
 > | donner à quelqu'un les marques d’honneur
@@ -974,18 +974,18 @@ tags: [dictionary, vocabulary, automated-export]
 ### bonyalen
 * maximum
 
-### bonyɛnyɛ
+### boɲɛnɲɛn
+* selles granuleuses et vertes des enfants causées par un ver
+
+### boɲɛɲɛ
 * entérite
  - maladie de l’enfant
  - **Symptômes :** selles en granules
 
-### boɲɛnɲɛn
-* selles granuleuses et vertes des enfants causées par un ver
-
 ### boɲugu
 * intertrigo
  - **Symptômes :** survenant en hivernage, elle se caractérise par des ulcèrations interdigitales et plantaires, prurigineuses, à bordure blanchâtre
- - **Causes :** écraser sous ses pieds les chenilles rouges appelées : “ntumunyènyè” et qui apparaissent en saison de pluies
+ - **Causes :** écraser sous ses pieds les chenilles rouges appelées : “ntumuɲɛɲɛ” et qui apparaissent en saison de pluies
 
 ### boɲugun
 * puce ; chique - démangeaisons entre les orteils causées par la marche sur les saletés pendant l’hivernage
@@ -1000,8 +1000,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### boon
 * toute atteinte infectieuse de la peau avec ulcération et enflure d’allure chronique.
-* ex. : sekòrò, causée par les gens
- - bolonòn
+* ex. : sekɔrɔ, causée par les gens
+ - bolonɔn
 
 ### boonkun
 * menton
@@ -1025,10 +1025,10 @@ tags: [dictionary, vocabulary, automated-export]
 ### bɔ
 * ressembler
 > *Exemple :* bɔ fɛ\
-> | ressembler, bò kan = se produire
+> | ressembler, bɔ kan = se produire
 
 > *Exemple :* bɔ la\
-> | sortir ; - bò ye = rendre visite à
+> | sortir ; - bɔ ye = rendre visite à
 
 > *Exemple :* a bɔra u ka foro la\
 > | ils sont partis à leurs champs
@@ -1061,7 +1061,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### bɔnɛ | bunɛ | bono
 * malheur, dépenses
 > *Exemple :* mun/bɔnɛ bir’i kan ?\
-> | mun/bònè kèr’i la ? = mun/bònè y’i sòrò ? = quel malheur t’est arrivé
+> | mun/bɔnɛ kèr’i la ? = mun/bɔnɛ y’i sɔrɔ ? = quel malheur t’est arrivé
 
 > *Exemple :* karisa tɛ bɔnɛ\
 > | un tel ne fait (jamais) de cadeau
@@ -1078,8 +1078,8 @@ tags: [dictionary, vocabulary, automated-export]
 * éprouver un malheur
 
 ### bɔnkan
-* maladie avec des plaies / démangeaisons/ pustules sur tout le corps provoquée par le maraboutage , par ex : si quelqu’un a pris ta femme, on verse de la poudre sur le corps de l’ennemi (maladie non naturelle) - sekòrò : les plaies ressemblent à celles de la lèpre
- - bolonòn
+* maladie avec des plaies / démangeaisons/ pustules sur tout le corps provoquée par le maraboutage , par ex : si quelqu’un a pris ta femme, on verse de la poudre sur le corps de l’ennemi (maladie non naturelle) - sekɔrɔ : les plaies ressemblent à celles de la lèpre
+ - bolonɔn
 
 ### bɔnkɔnɔ
 * oubli
@@ -1127,7 +1127,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### buguda
 * village de culture
- - *cf. syn.* bugufyè
+ - *cf. syn.* bugufyɛ
 
 ### bugun
 * brouillard
@@ -1136,7 +1136,7 @@ tags: [dictionary, vocabulary, automated-export]
 * gonfler
 * augmenter de population
 * se multipliersensation de brouillard visuel.
- - *cf. syn.* bugunjè
+ - *cf. syn.* bugunjɛ
 
 ### buguninka
 * fouet
@@ -1245,25 +1245,25 @@ tags: [dictionary, vocabulary, automated-export]
 ### cɛbakɔrɔ
 * adulte
  - circoncis
- - *cf. syn.* cèbalen
+ - *cf. syn.* cɛbalen
 
 ### cɛbanɔsɔ | cɛbanisinɔsɔ
 * affections rhumatismales .
  - spondylarthrite, ankylosante...
  - **Symptômes :** douleur atroce dans toute les articulations et les membres entraînant une limitation des mouvements voire une impotence fonctionnelle liée à la paralysie
- - **Causes :** c’est l’œuvre des sorciers : suròmaaw (êtres noctambules)
- - *cf. syn.* nisinòsòni
+ - **Causes :** c’est l’œuvre des sorciers : surɔmaaw (êtres noctambules)
+ - *cf. syn.* nisinɔsɔni
 
 ### cɛbaɲɛbilen
 * syndrome ictérique
  - maladie de l’homme
  - **Symptômes :** les yeux et les urines sont colorés en jaune foncé comme la décoction de l’arbre : nkalama. Parfois il s’agit seulement d’hématurie. L’évolution chronique de la maladie se termine par une urétérite
- - *cf. syn.* sayi nèrèma, sumaya
+ - *cf. syn.* sayi nɛrɛma, sumaya
 
 ### cɛbɔ
 * rectocolites.
  - **Symptômes :** diarrhée, dysenterie forme sans dysenterie réelle, prolapsus rectal, douleur abdominale ; ailleurs état fébrile avec cris, geignement au toucher
- - *cf. syn.* kòbò, cèmancèdimi
+ - *cf. syn.* kɔbɔ, cɛmancɛdimi
 
 ### cɛgwanan | cɛganan
 * vieux garçon, célibataire
@@ -1324,11 +1324,11 @@ tags: [dictionary, vocabulary, automated-export]
 > | héritier
 
 ### cɛnya
-*[morphèmes: cɛ:Homme (aspect); nya:beau, joli]*
+*[morphèmes: cɛ:Homme (aspect); ɲa:beau, joli]*
 * beauté physique
 > *Exemple :* a cɛ ka ɲi\
 > | il est beau, gentil, joli
- - *cf. syn.* cènyi
+ - *cf. syn.* cɛɲi
 
 ### cɛsana
 * tronc
@@ -1336,7 +1336,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### cɛsintaki
 * orchite
  - **Symptômes :** douleur aiguë au niveau de l’un ou des testicules en même temps enflés
- - *cf. syn.* sintaki, kilipèren
+ - *cf. syn.* sintaki, kilipɛren
 
 ### cɛsiri
 * se mettre avec ardeur au travail
@@ -1351,7 +1351,7 @@ tags: [dictionary, vocabulary, automated-export]
 * toute hématurie chronique de l’homme .
  - cancers, uro-génitaux, bilharzioses urinaires
  - **Symptômes :** hématurie chronique et intermittente
- - *cf. syn.* sugunèbilenkè
+ - *cf. syn.* sugunɛbilenkɛ
 
 ### cɛya
 * qualité d’homme, bravoure
@@ -1361,13 +1361,13 @@ tags: [dictionary, vocabulary, automated-export]
 * rétraction de la verge
  - **Symptômes :** la verge est totalement rétractée et disparaît même
  - **Causes :** souvent sort jeté sur l’amant par le mari de celle-ci, avisé il prend la boue mouillée par les urines de son rival qu’il enfouit dans un tronc de baobab
- - *cf. syn.* taashòri, wuludonbana, wulutature
+ - *cf. syn.* taashɔri, wuludonbana, wulutature
 
 ### cɛyarɔbɔ | cɛyasa
 * impuissance sexuelle .
  - maladie de l’homme
- - **Symptômes :** cf. kòsa
- - *cf. syn.* kòsa, jalasa
+ - **Symptômes :** cf. kɔsa
+ - *cf. syn.* kɔsa, jalasa
 
 ### cɛyasa
 * impuissance sexuelle
@@ -1392,7 +1392,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** se caractérisait par des ulcèrations périorificielles au contour blanchâtre, une hydarthrose paralysante, maladie très contagieuse
 > *Exemple :* a da ka di\
 > | a da ka misen = a dalaka ka tya = c’est un bavard
- - *cf. syn.* danyè = dasumalen = syphilis endémique
+ - *cf. syn.* daɲɛ = dasumalen = syphilis endémique
 
 ### dabakalankɔyɔ
 * cal de main
@@ -1556,7 +1556,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** gibosité au niveau du rachis dorsal, maladie qui rend bossu - (autre sens : poche des eaux entourant le fœtus ; compter, dénombrer)
 
 ### dana
-* chancre , syphilis (dolonòn qu’on fait à une femme pour la punir de ses infidélités.
+* chancre , syphilis (dolonɔn qu’on fait à une femme pour la punir de ses infidélités.
  - mou / induré
  - **Symptômes :** apparition de lésions bulleuses sur les organes génitaux qui s’ulcèrent ; la lésion du gland chez l’homme peut s’étendre à toute la verge et finit par ronger tout l’organe
  - **Causes :** mauvais sort jeté sur l’amant d’une femme par le mari de celleci ; avisé, il place le produit de sa fabrication au pas porte, tout autre homme que lui qui sautera au dessus de ce produit et coucher avec sa femme sera atteint par cette maladie, il peut également fabriquer le produit avec le “furajè”, fait à partir du “nkankolocènin” et dont la seule vue par la victime présumée suffit pour déclencher le mal chez lui
@@ -1584,7 +1584,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### dankɔdimi
 * maladie provoquant des bosses
- - *cf. syn.* dankògòdimi
+ - *cf. syn.* dankɔgɔdimi
 
 ### dankwadimi
 * mal de Pott
@@ -1716,7 +1716,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### denkaji
 * liquide amniotique
 
-### denkelenbinyɛ
+### denkelenbiɲɛ
 * pancréas
 
 ### denkɔgɔbali
@@ -1730,7 +1730,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### denkuranin
 * bébé, nouveau-né, nourrisson
- - *cf. syn.* dennyèrènin = dennyènin
+ - *cf. syn.* denɲɛrɛnin = denɲɛnin
 
 ### denmisɛn
 * enfant, garçon
@@ -1808,7 +1808,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### dɛn
 * mouche tsé-tsé
 
-### dɛndɛnbinyɛ | dɛdɛbinyɛ
+### dɛndɛnbiɲɛ | dɛdɛbiɲɛ
 * pancréas
 
 ### dɛsɛ
@@ -1889,7 +1889,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### dinɛ | dina
 * humeur, caractère
 
-### dinyɛ | diyɛn
+### diɲɛ | diyɛn
 * Monde
 
 ### disi
@@ -1940,7 +1940,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* diyaɲe tɛ dogo bɔ\
 > | l’amour ne peut se cacher
 
-### diyɛn | dinyɛ
+### diyɛn | diɲɛ
 * univers, monde
 > *Exemple :* diyɛn natikɛ\
 > | passer sa vie terrestre
@@ -2043,7 +2043,7 @@ tags: [dictionary, vocabulary, automated-export]
 * mammite
  - maladie de la femme
  - **Symptômes :** augmentation de volume du ou des seins, durcissement, douleur sans abcédation, d’évolution chronique
- - **Causes :** présences de nombreux hannetons “nkòbò”
+ - **Causes :** présences de nombreux hannetons “nkɔbɔ”
 
 ### dukunɛ
 * amygdalite
@@ -2072,7 +2072,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Appétit
 > *Exemple :* dumuninɛgɛ bɛ n’na\
 > | j’ai de l’appétit
- - *cf. syn.* dumunilògò, dumunidògò
+ - *cf. syn.* dumunilɔgɔ, dumunidɔgɔ
 
 ### dumuniyɛlɛmaburu
 * tube digestif
@@ -2100,7 +2100,7 @@ tags: [dictionary, vocabulary, automated-export]
 * âme
  - principe des passions
 > *Exemple :* dusu kasi\
-> | dusu tinyè = vif mécontentement
+> | dusu tiɲɛ = vif mécontentement
 
 > *Exemple :* dusu suma\
 > | dusu salo = consolation
@@ -2258,7 +2258,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### fanaya
 * Mensonge
- - *cf. syn.* kalo, kalotikè, wuya
+ - *cf. syn.* kalo, kalotikɛ, wuya
 
 ### fanfan | fafa
 * Ovaire
@@ -2363,7 +2363,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### farigankolo
 * fièvre des os
 
-### farigɛnyɛ
+### farigɛɲɛ
 * démangeaison
 
 ### farigwan | fariguan
@@ -2407,7 +2407,7 @@ tags: [dictionary, vocabulary, automated-export]
 * prurit
 * urticaire
 * prurigo
- - *cf. syn.* arigènyè
+ - *cf. syn.* arigɛɲɛ
 
 ### farimɔsɔn
 * ride
@@ -2428,7 +2428,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### faritani
 * Orphelin
- - *cf. syn.* fèretani, fartale, fertale
+ - *cf. syn.* fɛretani, fartale, fertale
 
 ### fariyɛrɛyɛrɛ
 * frissons, convulsions
@@ -2488,15 +2488,15 @@ tags: [dictionary, vocabulary, automated-export]
 > | une folle
 
 > *Exemple :* fatɔya\
-> | la folie a bi fatòya kè = il commet une folie
+> | la folie a bi fatɔya kɛ = il commet une folie
 
 ### fenmisɛnni
 * rougeole
 
-### fennaboɲalan
+### fennabonyalan
 * microscope
 
-### fɛngɛnyɛ
+### fɛngɛɲɛ
 * fesse
 
 ### fɛnkɔrɔ
@@ -2612,12 +2612,12 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### fiɲɛbila
 * Péter
- - *cf. syn.* finyèbò
+ - *cf. syn.* fiɲɛbɔ
 
 ### fiɲɛbilabaliya | fiɲɛbɔbaliya
 * Syndromes occlusifs
  - **Symptômes :** ballonnement avec sensation de plénitude gastrique épisodique ou permanente
- - **Causes :** consommation d’un repas empoisonné “donkònò” ; ballonnement du ventre, constipation
+ - **Causes :** consommation d’un repas empoisonné “donkɔnɔ” ; ballonnement du ventre, constipation
 
 ### fiɲɛɲɛdimi
 * conjonctivite épidémique
@@ -2761,7 +2761,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### foronto
 * Piment
- - *cf. syn.* kèlèkèlè
+ - *cf. syn.* kɛlɛkɛlɛ
 
 ### fɔli
 * Musique
@@ -2780,10 +2780,10 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### fɔonɔ | fɔnɔ | jolifɔno | fɔnɔnɛma
 * vomir
- - **Symptômes :** expulsion de tout ou partie du contenu de l’estomac “kònòfen”
+ - **Symptômes :** expulsion de tout ou partie du contenu de l’estomac “kɔnɔfen”
  - **Causes :** fait partie du tableau d’une maladie donnée tel que le paludisme “sumaya”
 > *Exemple :* fɔonɔni\
-> | action de vomirbanabatò fòonòna = le malade a vomi
+> | action de vomirbanabatɔ fɔonɔna = le malade a vomi
 
 > *Exemple :* a fɔonɔ ye nɛrɛmuguma ye\
 > | son vomissement est jaune
@@ -2799,7 +2799,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### fɔrɔdaburu
 * Prépuce
- - *cf. syn.* fòrònun
+ - *cf. syn.* fɔrɔnun
 
 ### fɔrɔnu
 * gland
@@ -2877,21 +2877,21 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### furajinin
 * Collyre
- - *cf. syn.* furajininnyè
+ - *cf. syn.* furajininɲɛ
 
 ### furakɛ
 * soigner
 
 ### furakɛla
 * infirmier, guérisseur
- - *cf. syn.* furakèlikèla = furakèla = infirmier = guérisseur
+ - *cf. syn.* furakɛlikɛla = furakɛla = infirmier = guérisseur
 
 ### furakɛli
 * soins de santé
 
 ### furakɛliso
 * Hôpital
- - *cf. syn.* furakèliyòrò = furakèliso = hôpital
+ - *cf. syn.* furakɛliyɔrɔ = furakɛliso = hôpital
 
 ### furakisɛ
 * comprimé
@@ -2972,7 +2972,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### ganfɛlɛ
 * pityriasis versicolor
  - **Symptômes :** taches squameuses anarchiques censées protéger contre la lèpre ; se transmettre par la sueur
- - *cf. syn.* zanfèlè, nkanfèlè
+ - *cf. syn.* zanfɛlɛ, nkanfɛlɛ
 
 ### ganidan
 * médicament contre la diarrhée
@@ -2987,13 +2987,13 @@ tags: [dictionary, vocabulary, automated-export]
 * dysménorrhées
  - **Symptômes :** à deux - trois jours des règles apparaissent des douleurs pelviennes qui, non traitées empêchent ou arrêtent la procréation de la malade
 * règles irrégulières
- - *cf. syn.* kolikònòdimi = fasiriba = gankejalan
+ - *cf. syn.* kolikɔnɔdimi = fasiriba = gankejalan
 
 ### gankekɛnɛ
 * tranchées utérines
  - maladie de la femme
  - **Causes :** toute femme qui salue la malade en crise douloureuse sera inévitablement atteinte par la maladie
- - *cf. syn.* jiginninkaliya = jobakònòdimi = ganke kènè
+ - *cf. syn.* jiginninkaliya = jobakɔnɔdimi = ganke kɛnɛ
 
 ### gankekɔnɔdimi
 * règles douloureuses
@@ -3002,7 +3002,7 @@ tags: [dictionary, vocabulary, automated-export]
 * dysménorrhée
 * tranchées utérines
  - traduction voilée de la stérilité
- - *cf. syn.* kolikònòdimi, basikònòdimi, kalobenbana, ganke, gake, nkange (kònòdimi), ganke jalan, ganke kènè ou jiginin ganke
+ - *cf. syn.* kolikɔnɔdimi, basikɔnɔdimi, kalobenbana, ganke, gake, nkange (kɔnɔdimi), ganke jalan, ganke kɛnɛ ou jiginin ganke
 
 ### gankekuru
 * globe de sécurité utérin
@@ -3066,7 +3066,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### gɛnɛkala | gɛnɛ
 * Tibia
- - *cf. syn.* gènèn
+ - *cf. syn.* gɛnɛn
 
 ### gɛsɛn
 * bois servant de brosse à dents
@@ -3209,7 +3209,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | s’affoler ; - hakili sigi = rassurer, tranquilliser
 
 > *Exemple :* a hakili ka di\
-> | il est intelligent ; - a hakili bòra = il a oublié
+> | il est intelligent ; - a hakili bɔra = il a oublié
 
 > *Exemple :* a ye hakili sɔrɔ\
 > | il est devenu sage
@@ -3258,7 +3258,7 @@ tags: [dictionary, vocabulary, automated-export]
 * gastro-entérite infantile.
  - **Symptômes :** coloration verdâtre des selles souvent mousseuses
  - **Causes :** congénitale
- - *cf. syn.* bofinkè
+ - *cf. syn.* bofinkɛ
 
 ### hina
 * pitié, miséricorde
@@ -3284,7 +3284,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### jabɛrɛ
 * utérus, ventre de la femme
 > *Exemple :* jabɛrɛ ye muso bangeso de ye\
-> | le “jabèrè” c’est utérus de la femme
+> | le “jabɛrɛ” c’est utérus de la femme
 
 ### jabɔbana
 * syndrome émotionnel
@@ -3381,7 +3381,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### jaɲɔɲinin
 * tétanos néonatal
  - **Symptômes :** convulsions raideur en bloc de tout le corps et généralement mort de l’enfant
- - **Causes :** si la femme foule ses pieds l’insecte appelé “janyònyi”
+ - **Causes :** si la femme foule ses pieds l’insecte appelé “jaɲɔɲi”
 * accès pernicieux
 
 ### jarabi
@@ -3429,8 +3429,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### jɛ
 * cataracte
- - **Symptômes :** - en ophtalmologie, tache blanchâtre de taille variable siégeant sur la cornée : “jè bè a nyè kan” - en dermatologie, lésions hypo ou achromiques uniques ou multiples de taille variable : “jè bè a fari kolo kan”
- - **Causes :** post-traumatique (vitilgo cicatriciel) ou idiopathique “kabajè” ; taie
+ - **Symptômes :** - en ophtalmologie, tache blanchâtre de taille variable siégeant sur la cornée : “jɛ bɛ a ɲɛ kan” - en dermatologie, lésions hypo ou achromiques uniques ou multiples de taille variable : “jɛ bɛ a fari kolo kan”
+ - **Causes :** post-traumatique (vitilgo cicatriciel) ou idiopathique “kabajɛ” ; taie
 * vitiligo
 
 ### jɛgɛ
@@ -3444,7 +3444,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | eau fraîche ;
 
 > *Exemple :* ji goni\
-> | eau chaude ; latikòlò = eau de cologne
+> | eau chaude ; latikɔlɔ = eau de cologne
 * autres sens : hydramnios
  - *cf. syn.* jidani
 
@@ -3468,7 +3468,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### jigi
 * espoir, personne sur laquelle on compte
 > *Exemple :* jigi kari\
-> | jigi waari = jigi tikè = jigi tiyèn = briser l’espoir
+> | jigi waari = jigi tikɛ = jigi tiyɛn = briser l’espoir
 
 > *Exemple :* ne jigi tun tɛ i nali kan\
 > | je ne m’attendais pas à ta venue
@@ -3540,7 +3540,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### jinrɔbana
 * dysménorrhée
  - maladie de la femme
- - **Symptômes :** douleurs pelviennes survenant chaque fois que la femme a ses règles “ni muso (si la femme) “bolo” (main) “donna” (est plongée) “ji” (eau) “rò” (dans)
+ - **Symptômes :** douleurs pelviennes survenant chaque fois que la femme a ses règles “ni muso (si la femme) “bolo” (main) “donna” (est plongée) “ji” (eau) “rɔ” (dans)
 
 ### jintanya
 * Déshydratation
@@ -3600,7 +3600,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### jolibilensira
 * Artère
- - *cf. syn.* jolibòsira
+ - *cf. syn.* jolibɔsira
 
 ### jolibolisiraba
 *[morphèmes: siraba:grand chemin]*
@@ -3849,7 +3849,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** selon la variété de la maladie. SYNONYME = kaya, musokaya ;
 * chronique autour d’une articulation, viscère ou muscle ; sensation d’avoir une tuméfaction interne ; manifestation d’angoisse ; − hernies ; - cystocèle ; - hydrocèle.
  - boule dans la gorge
-* VARIANTE(S) = keliya, keua, jiginnin kaliya, kaliya kòdimi...
+* VARIANTE(S) = keliya, keua, jiginnin kaliya, kaliya kɔdimi...
 
 ### kaliyabonbon
 * gros bouton qui démange
@@ -3860,7 +3860,7 @@ tags: [dictionary, vocabulary, automated-export]
 * hernie cystocèle
  - **Symptômes :** chez l’homme : hydrocèle ; chez la femme : prolapsus utérin. En général les hernies se remarquent par l’apparition d’une masse pelvienne ou inguinale avec douleur, quelquefois par le bruit de filtration ou l’augmentation de volume de bourses ; sans traitement elles entraînent la mort après d’atroces douleur
  - **Causes :** travaux durs comme le transport de poids lourds ; consommation de produits trop sucrés, du tigajeni (variété d’arachides)
- - *cf. syn.* keliya bòta, keya bòta
+ - *cf. syn.* keliya bɔta, keya bɔta
 
 ### kaliyajiginta
 * hernie étranglée.
@@ -3901,7 +3901,7 @@ tags: [dictionary, vocabulary, automated-export]
 * jeune homme
  - vigoureux, actif
 > *Exemple :* kamalenba\
-> | galant, coquet, coureur, don juankamalenkòrò = homme en pleine force de l’âge (+ ou - 25 à 40 ans)
+> | galant, coquet, coureur, don juankamalenkɔrɔ = homme en pleine force de l’âge (+ ou - 25 à 40 ans)
 
 > *Exemple :* kamalennin\
 > | adolescent ou jeune homme (+ ou - 15 à 25 ans)
@@ -4011,7 +4011,7 @@ tags: [dictionary, vocabulary, automated-export]
 * angine
  - **Symptômes :** difficulté à la déglutition de tout ce qu’on veut ingérer
 * amygdalite
- - *cf. syn.* mimi, nalo, kannòkuru
+ - *cf. syn.* mimi, nalo, kannɔkuru
 
 ### kannakolon
 * torse nu
@@ -4091,12 +4091,12 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** augmentation du volume des bourses qui sont molles et indolores au début mais peuvent être douloureuses avec évolution gênant la marche voire toute activité physique ; peut être à l’origine d’autres maladies et gêner les rapports sexuels
  - **Causes :** naturelles, congénitales chez certains enfants ; elle peut résulter d’une hernie ou du transport de poids lourds ; de main d’homme aussi
 * hernie inguino-scrotale
- - *cf. syn.* sumayaba, kòròla
+ - *cf. syn.* sumayaba, kɔrɔla
 
 ### kelebe
 * plaie chronique
  - **Symptômes :** plaie d’évolution chronique siégeant de préférence au tiers inférieur de la jambe
- - **Causes :** la nuit des sorciers, “suròmaw”, lèchent la plaie qui ne se fermera pas
+ - **Causes :** la nuit des sorciers, “surɔmaw”, lèchent la plaie qui ne se fermera pas
 * ulcère phagedénique
 
 ### keleya | celeya
@@ -4153,7 +4153,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɛnɛɲama
 * impotence des vieillards
  - **Symptômes :** raideur de tous les nerfs et tendons, le malade ne peut se lever qu’au moyen d’une corde qu’on suspend au dessus de lui
- - **Causes :** “Nyama”
+ - **Causes :** “Ɲama”
 * spondylodiscite
 * ankylosante.
 
@@ -4183,7 +4183,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɛrɛdimi | fankeledimi
 * pathologie douloureuse
 * unilatérale
- - *cf. syn.* gasabadimi, jòkolofèdimi
+ - *cf. syn.* gasabadimi, jɔkolofɛdimi
 
 ### kɛtɛkɛtɛ
 * tousser d’une manière longue et continuelle
@@ -4318,7 +4318,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* i tɛgɛ ko\
 > | se laver les mains
 
-> *Exemple :* i nyɛ ko\
+> *Exemple :* i ɲɛ ko\
 > | se laver la figure
 
 > *Exemple :* a bɛ koli la\
@@ -4362,7 +4362,7 @@ tags: [dictionary, vocabulary, automated-export]
 * fracture
  - os
  - **Symptômes :** mobilité anormale, douleur, œdème, impotence fonctionnelle
- - **Causes :** naturelle, accidentelle, de main d’homme (“mògòjugu” = gens méchants)
+ - **Causes :** naturelle, accidentelle, de main d’homme (“mɔgɔjugu” = gens méchants)
 
 ### kolokojuguya
 * mauvaise éducation
@@ -4373,7 +4373,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kolomamisɛn
 * Maigre
- - *cf. syn.* kolomandògò
+ - *cf. syn.* kolomandɔgɔ
 
 ### kolomɛrɛ
 * cartilage
@@ -4418,10 +4418,10 @@ tags: [dictionary, vocabulary, automated-export]
 * adénite suppurée
  - *cf. syn.* kabadenfunun
 
-### koronyɛnyɛ
+### koroɲɛɲɛ
 * eczéma de contact
  - **Symptômes :** éruptions bulleuses généralisées très prurigineuses
- - **Causes :** contact des fruits ou des poils de la liane appelée : “koronyènyè”
+ - **Causes :** contact des fruits ou des poils de la liane appelée : “koroɲɛɲɛ”
 * prurigo
 
 ### koto
@@ -4483,7 +4483,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* kɔnɔdimi kɔgɔlen b’a la\
 > | il a des maux de ventre chronique
 
-### kɔgɔnyɛ | kwanyɛ
+### kɔgɔɲɛ | kwaɲɛ
 * cor au pied, œil de perdrix
  - **Symptômes :** lésion cutanée circonscrite proliférative ou dépressive, douloureuse
 * durillon, cor
@@ -4509,9 +4509,9 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɔkuruni
 * affections convulsivantes : tétanos néonatal
  - **Symptômes :** contracture de tout le corps avec dyspnée
- - **Causes :** elle est provoquée par la fièvre mais aussi par les sorciers “mògòjuguw” (esprits méchants)
+ - **Causes :** elle est provoquée par la fièvre mais aussi par les sorciers “mɔgɔjuguw” (esprits méchants)
 * accès pernicieux
- - *cf. syn.* janyònyini, nyamani, basanyama
+ - *cf. syn.* jaɲɔɲini, ɲamani, basaɲama
 
 ### kɔladen | kɔrɔden | kɔraden
 * bébé, nourrisson
@@ -4529,7 +4529,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɔmɔ
 * nom d’un boli et de son fétiche
 > *Exemple :* a birila kɔmɔ na\
-> | il est entré dans la société du kòmò
+> | il est entré dans la société du kɔmɔ
 
 ### kɔmɔgɔw
 * les successeurs
@@ -4551,7 +4551,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* kɔngɔtɔ\
 > | affamé
- - *cf. syn.* kòmò
+ - *cf. syn.* kɔmɔ
 
 ### kɔngɔba
 * famine
@@ -4567,7 +4567,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | j’ai mal au ventre
 
 > *Exemple :* a kɔnɔ kari la\
-> | a kònò boli la = il a eu la diarrhée
+> | a kɔnɔ boli la = il a eu la diarrhée
 
 > *Exemple :* n’kɔnɔ jara\
 > | je suis constipé
@@ -4586,12 +4586,12 @@ tags: [dictionary, vocabulary, automated-export]
  - oxyure, ascaris
  - **Symptômes :** vagues douleurs abdominales et présence de vers dans les selles
  - **Causes :** fréquentation des étables et consommation d’eau souillée
- - *cf. syn.* kònònòntumuni
+ - *cf. syn.* kɔnɔnɔntumuni
 
 ### kɔnɔbilabana
 * avortement
  - maladie de la femme
- - **Symptômes :** expulsion du fœtus avant le délai de viabilité : “kònò bè bila kasòrò den ma se maya ye “
+ - **Symptômes :** expulsion du fœtus avant le délai de viabilité : “kɔnɔ bɛ bila kasɔrɔ den ma se maya ye “
  - **Causes :** consommer du miel cru
 
 ### kɔnɔboli
@@ -4626,12 +4626,12 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kɔnɔja
 * Constipation
- - *cf. syn.* banakòtasòròbaliya
+ - *cf. syn.* banakɔtasɔrɔbaliya
 
 ### kɔnɔkari
 *[morphèmes: kɔnɔ:ventre; kari:cassure]*
 * Diarrhée
- - *cf. syn.* kònòboli
+ - *cf. syn.* kɔnɔboli
 
 ### kɔnɔma
 * enceinte
@@ -4642,13 +4642,13 @@ tags: [dictionary, vocabulary, automated-export]
  - ex. : péritonite, rachite...
  - **Symptômes :** selon l’affection
  - **Causes :** multiples et non précisées
- - *cf. syn.* sokònòbana
+ - *cf. syn.* sokɔnɔbana
 
 ### kɔnɔnakelebenin
 * entérite
  - **Symptômes :** selles sanguinolentes ou glairo-muqueuses, ulcérations périanales
 * syndrome dysentérique.
- - *cf. syn.* leminanpo, julajolini, kònònòkelebeni
+ - *cf. syn.* leminanpo, julajolini, kɔnɔnɔkelebeni
 
 ### kɔnɔnantumunin
 * petits vers intestinaux
@@ -4657,12 +4657,12 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɔnɔnugutigɛ
 * colique
 
-### kɔnɔɲama | debiɲama | kɔno
+### kɔnɔɲama | debiɲama | kɔnɔ
 * syndromes convulsifs : tétanos néonatal
  - **Symptômes :** le début est fait de céphalées cris, puis raideur des membres, convulsions avec plafonnement du regard ; à la naissance on constate souvent que les vaisseaux sont noirs, un amaigrissement
  - **Causes :** lorsque la femme boit une eau stagnante où s’abreuvent beaucoup d’oiseaux, si la femme enceinte marche sur le site de l’oiseau “debi” ou écrase de ses pieds les œufs de celui-ci ou l’oiseau “kakilaka” ; par ailleurs si elle dort en brousse ; parfois la maladie résulte des conditions d’alimentation de l’enfant surtout de la qualité du lait maternel ; si la femme lave son linge souillé par les menstrues et verse cette eau de linge auprès d’un cours d’eau où les oiseaux vont boire
 * accès pernicieux.
- - *cf. syn.* jalibana, janyònyini, nyamani, sogonyama, kòkuruni
+ - *cf. syn.* jalibana, jaɲɔɲini, ɲamani, sogoɲama, kɔkuruni
 
 ### kɔnɔɲɛfɔlɔden
 * le premier-né
@@ -4680,14 +4680,14 @@ tags: [dictionary, vocabulary, automated-export]
 * avortement, fausse couche
  - maladie de la femme
  - **Causes :** la consommation de miel cru au premier trimestre de la grossesse fait avorter inévitablement
- - *cf. syn.* kònòbila, kònòwòlòwòlò
+ - *cf. syn.* kɔnɔbila, kɔnɔwɔlɔwɔlɔ
 
 ### kɔnɔtɔn
 * ballonnement du ventre, indigestion
 
 ### kɔnɔwalaki
 * coliques sèches
- - *cf. syn.* kònòwalakili
+ - *cf. syn.* kɔnɔwalakili
 
 ### kɔnɔwuruntu
 * météorisme
@@ -4889,7 +4889,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** taches hypochromiques “bilennya” anarchiques, plaies au niveau des articulations responsables d’amputation des mains et des pieds (doigts et orteils)
  - **Causes :** parfois naturelle, congénitale, peut résulter de la piqûre de certains insectes ; elle se transmet par le contact du malade
 * lèpre tuberculoïde.
- - *cf. syn.* kòròkòrò, farilòfen
+ - *cf. syn.* kɔrɔkɔrɔ, farilɔfen
 
 ### kunada | - kunadali kɛ
 * faire honte à quelqu'un de son ingratitude
@@ -4943,7 +4943,7 @@ tags: [dictionary, vocabulary, automated-export]
 * diarrhée-vomissement
  - syndrome cholériforme
  - **Symptômes :** diarrhée vomissement, céphalées, rougeur conjonctivale, ballonnement et selles noires
- - **Causes :** c’est une maladie du “vent”, finyèbana . Maladie épidémique
+ - **Causes :** c’est une maladie du “vent”, fiɲɛbana . Maladie épidémique
 
 ### kunfilatu
 * choléra
@@ -5171,10 +5171,10 @@ tags: [dictionary, vocabulary, automated-export]
 * soigner
  - une blessure...
 
-### lafinyɛ | lafiyɛn
+### lafiɲɛ | lafiyɛn
 * se reposer
 > *Exemple :* i sɛgɛn lafiyɛn !\
-> | repose-toi ! lafinyèbo = repos
+> | repose-toi ! lafiɲɛbo = repos
 
 ### lafiya
 * repos
@@ -5309,7 +5309,7 @@ tags: [dictionary, vocabulary, automated-export]
 * dysenterie
 * infection génitale de la femme
  - maladie de femme et enfant
- - *cf. syn.* kònònakelebeni, julajolini
+ - *cf. syn.* kɔnɔnakelebeni, julajolini
 
 ### lemuru
 * Citron
@@ -5347,15 +5347,15 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### maa
 * Homme
- - *cf. syn.* mògò
+ - *cf. syn.* mɔgɔ
 
 ### maakolon
 * Vaurien
- - *cf. syn.* mògòkolon
+ - *cf. syn.* mɔgɔkolon
 
 ### maaninfinya
 * état d’homme, condition d’homme
- - *cf. syn.* mògòninfinya
+ - *cf. syn.* mɔgɔninfinya
 
 ### maaɲama
 * Mélancolie
@@ -5392,7 +5392,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### mafala
 * Assassin
- - *cf. syn.* mògòfagala
+ - *cf. syn.* mɔgɔfagala
 
 ### maga
 * Toucher
@@ -5465,7 +5465,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### mankan
 * bruit
 
-### manya | maɲan
+### manya | manyan
 * gale
  - **Symptômes :** lésions pustuleuses très prurigineuses, prédominant aux fesses, aisselles et membres
 
@@ -5480,7 +5480,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### mara | marabana | marabilen | marafin
 * onchocercose
  - **Symptômes :** prurit, céphalées, arthralgie, hypersomnie, amaigrissement ou prise de poids, photo-thermophilie, tout ceci entraînant cécité, folie et pachydermie
- - **Causes :** insalubrité, piqûre d’insectes (“denkunjè”), séquelles d’autres maladies. Ailleurs on retrouve le rôle des “jinne” : s’il y a eu relation sexuelle entre un homme et une femme en brousse, le jinné mâle, “jinè cè” veille sur la place où a couché la femme et vise toute personne qui passera par là ; cette victime est alors atteint de “mara”
+ - **Causes :** insalubrité, piqûre d’insectes (“denkunjè”), séquelles d’autres maladies. Ailleurs on retrouve le rôle des “jinne” : s’il y a eu relation sexuelle entre un homme et une femme en brousse, le jinné mâle, “jinɛ cɛ” veille sur la place où a couché la femme et vise toute personne qui passera par là ; cette victime est alors atteint de “mara”
 > *Exemple :* maraɲɛdimi\
 > | troubles de la vue dus à l’onchocercose
 
@@ -5495,7 +5495,7 @@ tags: [dictionary, vocabulary, automated-export]
 * urétérite aiguë
  - **Symptômes :** dysurie, hématurie, qui à la phase chronique devient un “damajalan”
 * bilharziose urinaire.
- - *cf. syn.* damajalan, nkòròshen
+ - *cf. syn.* damajalan, nkɔrɔshen
 
 ### masalenfiyen
 * aveugle aux yeux ouverts, cécité des rivières
@@ -5524,7 +5524,7 @@ tags: [dictionary, vocabulary, automated-export]
 * angine blanche.
  - **Symptômes :** chez l’enfant les signes précurseurs sont faits de pâleur progressive du corps conjonctive, langue et muqueuse buccale recouvertes d’un enduit blanchâtre : l’enfant ne peut pas téter. Si la fontanelle s’effondre les amygdales font saillie dans la bouche, ceci annonce la survenue prochaine d’une maladie
  - **Causes :** le lait de certaines femmes est en cause
- - *cf. syn.* naalo, dukunè
+ - *cf. syn.* naalo, dukunɛ
 
 ### min
 * boire
@@ -5541,7 +5541,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### miri
 * pensée, réflexion ; penser, réfléchir FORME(S)
-* USUELLE(S). : • i bè mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
+* USUELLE(S). : • i bɛ mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
 
 ### misɛli
 * aiguille
@@ -5549,7 +5549,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### misɛnmannin
 * nom discret par crainte de la rougeole
  - maladie de l’enfant
- - *cf. syn.* nyoni, fenmisenni
+ - *cf. syn.* ɲoni, fenmisenni
 
 ### misɛnya
 *[morphèmes: misɛn:petit, mince]*
@@ -5588,7 +5588,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### mɔgɔtɔ
 * handicapé
  - après une maladie
- - *cf. syn.* maatò
+ - *cf. syn.* maatɔ
 
 ### mɔkɛ
 * grand-père
@@ -5618,7 +5618,7 @@ tags: [dictionary, vocabulary, automated-export]
 * entorse
  - **Symptômes :** douleur, œdème parfois
 * luxation
- - *cf. syn.* lòbòli, muku, wulukutuli
+ - *cf. syn.* lɔbɔli, muku, wulukutuli
 
 ### mukan
 * Sucer
@@ -5673,7 +5673,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | jeune femme qui a accompli toutes les coutumes spécialement celles qui suivent l’excision
 
 > *Exemple :* musocɛ\
-> | mari ; muso cè/ salen = veuve
+> | mari ; muso cɛ/ salen = veuve
 
 > *Exemple :* musokɛlɛ\
 > | accouchement difficile avec mort de la mère
@@ -5683,7 +5683,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### musokaya
 * prolapsus utérin
  - **Symptômes :** descente de tout ou partie de l’utérus dans le vagin parfois même au delà
- - *cf. syn.* nyèfèlabò, kaliyabòta
+ - *cf. syn.* ɲɛfɛlabɔ, kaliyabɔta
 
 ### musokɛlɛ
 * accouchement difficile
@@ -5759,7 +5759,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nabara | nambara
 * paralysie des jambes, paralytique
  - **Symptômes :** incapacité des membres inférieurs de soutenir le corps
- - *cf. syn.* sensalen, nisinòsòtò
+ - *cf. syn.* sensalen, nisinɔsɔtɔ
 
 ### nafigi
 * Hypocrite
@@ -5811,7 +5811,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nancabɔ
 * hémorroïdes
 * prolapsus rectal
- - *cf. syn.* kòbò, cèbò
+ - *cf. syn.* kɔbɔ, cɛbɔ
 
 ### nani | nɛnɛ
 * caresser, cajoler, gouverner avec douceur
@@ -5822,7 +5822,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | il m’a berné ;
 
 > *Exemple :* nanibà\
-> | nanili kèla = qui caresse, séducteur ;
+> | nanili kɛla = qui caresse, séducteur ;
 
 > *Exemple :* nanili\
 > | caresse, séduction ;
@@ -5845,7 +5845,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nconan
 * tétanos néonatal
  - **Symptômes :** étirement du corps, des membres puis plafonnement du regard
- - **Causes :** cf. “nyamani”
+ - **Causes :** cf. “ɲamani”
 * accès pernicieux .
  - maladie de l’enfant
 
@@ -5858,7 +5858,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nenili
 * injure, insulte, affront
 > *Exemple :* neni\
-> | injurier, insulter.- nenili kèla = nenili bà = insulteur ;
+> | injurier, insulter.- nenili kɛla = nenili bà = insulteur ;
 
 > *Exemple :* a ye n’neni\
 > | il m’a injurié
@@ -5874,7 +5874,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nɛnɛdimi
 * fièvre, maladie avec frissons
  - **Symptômes :** sensation de froid avec frisson et sueur souvent
- - *cf. syn.* nènèkari, sumaya, jontè
+ - *cf. syn.* nɛnɛkari, sumaya, jontɛ
 
 ### nɛnfurufuru
 * ulcération linguale
@@ -5938,7 +5938,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### ngɔbɔ | nkɔbɔ
 * prurigo
  - **Symptômes :** lésions pustuleuses, ulcérées, très prurigineuses
- - **Causes :** présence d’insectes (“nkòbò”) qu’il faut extraire pour obtenir la guérison
+ - **Causes :** présence d’insectes (“nkɔbɔ”) qu’il faut extraire pour obtenir la guérison
 * gale infectée
 
 ### ngɔn
@@ -5946,16 +5946,16 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ngɔnɔ
 * Gorge
- - *cf. syn.* ngòki
+ - *cf. syn.* ngɔki
 
 ### ngɔnɔdimi
 * angine
 * dysphagie
- - *cf. syn.* kannòbuani
+ - *cf. syn.* kannɔbuani
 
 ### ngɔnɔjuru
 * cordes vocales
- - *cf. syn.* ngòkijuru
+ - *cf. syn.* ngɔkijuru
 
 ### ni | ɲi
 * âme
@@ -5963,7 +5963,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | il est mort
 
 > *Exemple :* ni b’a la\
-> | a bè ni na = il est en vie ;
+> | a bɛ ni na = il est en vie ;
 
 > *Exemple :* a ni bɔra\
 > | ni ta la tun = il est mort
@@ -5975,7 +5975,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | impôt ;
 
 > *Exemple :* nima\
-> | ninama = nilama = nyènèma = vivant, animé
+> | ninama = nilama = ɲɛnɛma = vivant, animé
 * principe vital
 
 ### nigisinɔgɔsɔ
@@ -6008,7 +6008,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nimanɔgɔ
 * maltraiter
 * faire souffrir
- - *cf. syn.* nimanògòsi
+ - *cf. syn.* nimanɔgɔsi
 
 ### nimisa
 * regret
@@ -6017,7 +6017,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### nimɔgɔ | nimaa
 * catégorie de parent par alliance
- - entre “nimògò” il y a relations de plaisanterie
+ - entre “nimɔgɔ” il y a relations de plaisanterie
 > *Exemple :* nimɔgɔkɛ (ou nimaakɛ)\
 > | époux de la sœur aînée ( ou frère cadet du mari)
 
@@ -6035,7 +6035,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** gêne de la respiration à l’effort ou au repos
 * cardiopathie dyspnéisante
 * insuffisance respiratoire.
- - *cf. syn.* sisan, nyòminè
+ - *cf. syn.* sisan, ɲɔminɛ
 
 ### ninana
 * rate
@@ -6043,7 +6043,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nisinɔsɔni
 * Poliomyélite.
  - **Symptômes :** impossibilité ou difficulté de marcher, douleur dans les articulations, responsable d’impotence fonctionnelle
- - **Causes :** les sorciers (noctambules) “suròmaaw” en sont responsables
+ - **Causes :** les sorciers (noctambules) “surɔmaaw” en sont responsables
 
 ### nisɔndiya
 *[morphèmes: nisɔn:humeur, caractère]*
@@ -6056,7 +6056,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nisɔngoya
 * mauvaise humeur
 > *Exemple :* nisɔngo\
-> | nisònko = de mauvaise humeur
+> | nisɔnko = de mauvaise humeur
 
 ### nisɔngɔ
 * impôt
@@ -6102,7 +6102,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### nkɛlenkaya
 * hernie inguino-scrotale.
- - *cf. syn.* gèlenkaya
+ - *cf. syn.* gɛlenkaya
 
 ### nkɛlɛnin | nkɛlɛnkaliya | nkɛlɛnkaya
 * hernie de l’aine
@@ -6120,7 +6120,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nkɔrɔshyɛn
 * bilharziose urinaire
  - **Symptômes :** hématurie, dysurie parfois
- - *cf. syn.* sugunèbilenkè
+ - *cf. syn.* sugunɛbilenkɛ
 
 ### nkunankunan
 * vésicule biliaire
@@ -6136,7 +6136,7 @@ tags: [dictionary, vocabulary, automated-export]
 * leucorrhée
  - maladie de la femme
  - **Symptômes :** écoulement de liquide intravaginal de couleur variable, parfois nauséabond, prurigineux
- - *cf. syn.* jijèmanbò
+ - *cf. syn.* jijɛmanbɔ
 
 ### nɔgɔji
 * crachat, salive
@@ -6246,7 +6246,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### nsɛbɛrɛ
 * ténia
 * ver solitaire
- - *cf. syn.* ntòron
+ - *cf. syn.* ntɔron
 
 ### nsɛgɛlɛn
 * ver de guinée, dracunculose
@@ -6259,7 +6259,7 @@ tags: [dictionary, vocabulary, automated-export]
 * variole
  - maladie de l’enfant totalement éradiquée
  - **Symptômes :** fièvre très élevée ; éruptions cutanées puis ulcérations en placard laissant à la guérison des cicatrices caractéristiques. Très contagieuse, elle présente un risque élevé de complications surtout occulaires
- - **Causes :** le vent, elle fait partie des finyèbanaw
+ - **Causes :** le vent, elle fait partie des fiɲɛbanaw
 
 ### nsonnɔ
 * cicatrice due à la variole
@@ -6282,7 +6282,7 @@ tags: [dictionary, vocabulary, automated-export]
 * pneumopathie
  - **Symptômes :** siège au niveau du tronc
 * cardiopathie
- - *cf. syn.* cèmancè, lòbòli
+ - *cf. syn.* cɛmancɛ, lɔbɔli
 
 ### ntiri | ntirici
 * Entre-jambes
@@ -6301,7 +6301,7 @@ tags: [dictionary, vocabulary, automated-export]
 * helminthiase : ténia
  - **Symptômes :** douleurs abdominales ; vague envie incessante de selles, présence de vers blancs comme des nerfs dans les selles
 * ascaris.
- - *cf. syn.* zèbèrè
+ - *cf. syn.* zɛbɛrɛ
 
 ### ntumu | ntumuni
 * ver, amibe, ver intestinal
@@ -6394,28 +6394,6 @@ tags: [dictionary, vocabulary, automated-export]
 ### nunwo
 * fosse nasale
 
-### nyɛ
-* Œil
-> *Exemple :* ne nyɛ t’a la\
-> | je ne le vois pas
-
-> *Exemple :* aw nyɛ ka di\
-> | vous avez de bon yeux
-
-> *Exemple :* ɲɛci\
-> | crever les yeux
-
-> *Exemple :* ɲɛcɔnkɔ\
-> | frottement des yeux
-
-> *Exemple :* ɲɛcoron\
-> | braquer les yeux sur... = regarder fixement quelque chose
-
-### nyɛnyɛ
-* ulcération génitale
-* chancres
- - homme
-
 ## Ɲ
 
 ### ɲagasa
@@ -6436,23 +6414,23 @@ tags: [dictionary, vocabulary, automated-export]
 * différentes maladies de la peau
  - convulsions, toutes maladies provenant des convulsions
  - **Symptômes :** fièvre, convulsions, raideur des membres, plafonnement du regard
- - **Causes :** lorsque la femme enceinte marche sur : − un poussin “shè dennin” ; − un insecte appelé “janyònyini” ; − le gîte de l’oiseau appelé “debi” dont les plumes terminales des ailes assez longues lui donnent l’apparence d’avoir quatre ailes. La cause peut être également congénitale ou liée à la consommation de la viande de lièvre et de “mankalan” (herbivore sauvage de taille de mouton
+ - **Causes :** lorsque la femme enceinte marche sur : − un poussin “shè dennin” ; − un insecte appelé “jaɲɔɲini” ; − le gîte de l’oiseau appelé “debi” dont les plumes terminales des ailes assez longues lui donnent l’apparence d’avoir quatre ailes. La cause peut être également congénitale ou liée à la consommation de la viande de lièvre et de “mankalan” (herbivore sauvage de taille de mouton
 > *Exemple :* sogoɲama\
-> | “nyama “ du gibier
+> | “ɲama “ du gibier
 
 > *Exemple :* kɔnɔɲama\
-> | “nyama” d’un oiseau
+> | “ɲama” d’un oiseau
 
 > *Exemple :* mɔgɔɲama\
-> | “nyama “ d’une personne
+> | “ɲama “ d’une personne
 
 > *Exemple :* jiriɲama\
-> | “nyama” des plantes
+> | “ɲama” des plantes
 * force maléfique et vengeresse possédée par des hommes, des animaux ou des plantes contre laquelle il faut se protéger
 * tétanos néonatal
 * accès pernicieux
 * autres états convulsifs.
- - *cf. syn.* jalibana, janyònyini, kònò, kòkuruni
+ - *cf. syn.* jalibana, jaɲɔɲini, kɔnɔ, kɔkuruni
 
 ### ɲamajoli
 * épidermolyse bulleuse
@@ -6495,6 +6473,23 @@ tags: [dictionary, vocabulary, automated-export]
 * hacher
  - en petits morceaux
 
+### ɲɛ
+* Œil
+> *Exemple :* ne ɲɛ t’a la\
+> | je ne le vois pas
+
+> *Exemple :* aw ɲɛ ka di\
+> | vous avez de bon yeux
+
+> *Exemple :* ɲɛci\
+> | crever les yeux
+
+> *Exemple :* ɲɛcɔnkɔ\
+> | frottement des yeux
+
+> *Exemple :* ɲɛcoron\
+> | braquer les yeux sur... = regarder fixement quelque chose
+
 ### ɲɛbɛrɛɲɛbɛrɛ
 * dermatose du cuir chevelu
 
@@ -6518,7 +6513,7 @@ tags: [dictionary, vocabulary, automated-export]
 * globe oculaire
 
 ### ɲɛdili
-*[morphèmes: - nyɛ:œil; dili:racine]*
+*[morphèmes: - ɲɛ:œil; dili:racine]*
 * nerf optique
 
 ### ɲɛdimi | ɲɛnɔbana | fiɲɛɲɛdimi | kunaɲɛdimi | ɲɛdimijalan | maraɲɛdimi | ɲamaɲɛdimi
@@ -6536,7 +6531,7 @@ tags: [dictionary, vocabulary, automated-export]
 * pommade pénicilline pour les yeux
 
 ### ɲɛdingɛ
-*[morphèmes: - nyɛ:œil; dingɛ:trou]*
+*[morphèmes: - ɲɛ:œil; dingɛ:trou]*
 * orbite de l’œil
 
 ### ɲɛduuru
@@ -6549,7 +6544,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | satisfaire (au premier coup d’œil !)
 
 ### ɲɛfasadili
-*[morphèmes: - nyɛ:œil; - fasa:nerf; - dili:racine]*
+*[morphèmes: - ɲɛ:œil; - fasa:nerf; - dili:racine]*
 * nerf optique
 
 ### ɲɛfɛla
@@ -6558,17 +6553,17 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ɲɛfɛlabɔ
 * prolapsus de l’utérus
- - *cf. syn.* musokaya, kaliyabòta
+ - *cf. syn.* musokaya, kaliyabɔta
 
 ### ɲɛfin
-*[morphèmes: - nyɛ:œil; - fin:noir]*
+*[morphèmes: - ɲɛ:œil; - fin:noir]*
 * Iris
 
 ### ɲɛfiyen
 * rendre aveugle
 
 ### ɲɛforoko
-*[morphèmes: - nyɛ:œil; - foroko:poche]*
+*[morphèmes: - ɲɛ:œil; - foroko:poche]*
 * poche de l’œil
  - conjonctive bulbaire
 
@@ -6578,7 +6573,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### ɲɛgɛnɛ | ɲɛkɛnɛ
 * Urine
 > *Exemple :* ɲɛgɛnɛ kɛ\
-> | nyèkènè kè = uriner
+> | ɲɛkɛnɛ kɛ = uriner
 
 ### ɲɛgɛnɛbara
 * vessie
@@ -6599,7 +6594,7 @@ tags: [dictionary, vocabulary, automated-export]
 * blanc de l’œil
 
 ### ɲɛjɛmaɲɔrɔ
-*[morphèmes: - nyɛ:œil; - jɛmaɲɔrɔ:partie blanche]*
+*[morphèmes: - ɲɛ:œil; - jɛmaɲɔrɔ:partie blanche]*
 * blanc de l’œil
 
 ### ɲɛji
@@ -6619,7 +6614,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Insomnie
 > *Exemple :* a ɲɛjora surɔ\
 > | il a passé une nuit blanche
- - *cf. syn.* sunògòbaliya
+ - *cf. syn.* sunɔgɔbaliya
 
 ### ɲɛjugu
 * quémandeur
@@ -6642,12 +6637,12 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ɲɛkɔmi
 * cligner de l'œil
- - *cf. syn.* nyèmègèmègè
+ - *cf. syn.* ɲɛmɛgɛmɛgɛ
 
 ### ɲɛlafin
 * Amaurose
  - **Symptômes :** baisse de la vision
- - *cf. syn.* nyègoya
+ - *cf. syn.* ɲɛgoya
 
 ### ɲɛlasumuni
 * Orgelet
@@ -6676,7 +6671,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ɲɛnafin
 * Nostalgie
- - *cf. syn.* nyènasuma
+ - *cf. syn.* ɲɛnasuma
 
 ### ɲɛnajɛ
 * fête
@@ -6717,6 +6712,11 @@ tags: [dictionary, vocabulary, automated-export]
  - maladie de l’enfant
  - **Symptômes :** traînée rouge dans l’œil du nourrisson
 
+### ɲɛɲɛ
+* ulcération génitale
+* chancres
+ - homme
+
 ### ɲɛsi
 * cil
 
@@ -6727,18 +6727,18 @@ tags: [dictionary, vocabulary, automated-export]
 * bander les yeux
 
 ### ɲɛsogo
-*[morphèmes: -nyɛ:œil; - sogo:chair]*
+*[morphèmes: -ɲɛ:œil; - sogo:chair]*
 * muscle de l’œil
 
 ### ɲɛsurutigi
 * myope
 
 ### ɲɛwo
-*[morphèmes: - nyɛ:œil; wo:trou]*
+*[morphèmes: - ɲɛ:œil; wo:trou]*
 * cavité de l’œil, orbite
 
 ### ɲɛwolo
-*[morphèmes: - nyɛ:œil; - wolo:peau]*
+*[morphèmes: - ɲɛ:œil; - wolo:peau]*
 * Paupière
 
 ### ɲɛwolosokɔnɔna
@@ -6769,7 +6769,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ɲinani | - ɲina
 * Oubli
- - *cf. syn.* hakilibò
+ - *cf. syn.* hakilibɔ
 
 ### ɲindimi
 * carie, maux de dents
@@ -6798,17 +6798,17 @@ tags: [dictionary, vocabulary, automated-export]
 > | suffocation
 
 > *Exemple :* ɲɔminɛni\
-> | étouffementa nyòninènen don = il a la respiration coupée
+> | étouffementa ɲɔninɛnen don = il a la respiration coupée
 
 ### ɲɔmɔkɔrɔbiri
 * douleur de la paroi abdominale
  - fréquente chez les femmes
- - *cf. syn.* wolokòròda, kònòbelebele, belebelekònòdimi
+ - *cf. syn.* wolokɔrɔda, kɔnɔbelebele, belebelekɔnɔdimi
 
 ### ɲɔn
 * respiration
 * respirer
- - *cf. syn.* nyòni
+ - *cf. syn.* ɲɔni
 
 ### ɲɔngiri
 * s’agenouiller
@@ -6816,8 +6816,8 @@ tags: [dictionary, vocabulary, automated-export]
 ### ɲɔnin | ɲoninsan | ɲɔni | ɲazani
 * Rougeole
  - **Symptômes :** céphalée, fièvre pendant deux jours, puis apparition d’éruptions vésiculaires disséminées analogues aux grains de mil (d’où son nom). Ces éruptions siègent aussi au niveau de la face interne des joues (koplik) et des intestins, responsables alors de toutes les complications graves
- - **Causes :** maladie du “vent” ; c’est l’une des “finyèbanaw”
- - *cf. syn.* fenmisenni, misenmani, denbanyuma
+ - **Causes :** maladie du “vent” ; c’est l’une des “fiɲɛbanaw”
+ - *cf. syn.* fenmisenni, misenmani, denbaɲuma
 
 ### ɲɔnminɛ
 * dyspnée
@@ -6878,7 +6878,7 @@ tags: [dictionary, vocabulary, automated-export]
  - maladie de l’enfant
  - **Symptômes :** amaigrissement extrême avec saillie des nerfs et tendons, la tête plus grosse que le reste du corps
  - **Causes :** lorsque la femme enceinte vole des légumes dans un champ dont la propriétaire a placé un objet-fétiche de sa préparation, ou lorsque l’enfant est sali par l’éjaculation d’un rapport sexuel de ses parents
- - *cf. syn.* pasajò, bindin
+ - *cf. syn.* pasajɔ, bindin
 
 ### pelenpelenkolo
 *[morphèmes: - pelenpelen:devant de la jambe; - kolo:os]*
@@ -6977,7 +6977,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### saguan
 * gastro-entérite
  - maladie de l’enfant
- - *cf. syn.* sanyamakònòdimi
+ - *cf. syn.* saɲamakɔnɔdimi
 
 ### sàke
 * Articulation
@@ -7075,7 +7075,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** naturelle, elle est souvent la complication d’autres maladies comme le paludisme, peut être liée à la consommation de plats gardés trop froids ou de restes de fruits, ainsi que de viande de fauves
 * ictère
 * fièvre jaune
- - *cf. syn.* cèbanyèbilen, jolidèsèbana
+ - *cf. syn.* cɛbaɲɛbilen, jolidɛsɛbana
 
 ### sayibilen
 * Ictère
@@ -7141,7 +7141,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### sendimi
 * affection douloureuse du membre inférieur
  - **Symptômes :** toutes lésions portant sur le membre inférieur
- - **Causes :** traumatique, naturelle “jogimi” ; de “main d’homme” bopn ou un “nyama”
+ - **Causes :** traumatique, naturelle “jogimi” ; de “main d’homme” bopn ou un “ɲama”
 
 ### senenkun | sinankun
 * membre de la famille liée à la vôtre par des relations traditionnelles d’entraide et de plaisanterie .les “tarawele” et les “jara”
@@ -7165,7 +7165,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### senkolosabana | sensabana
 * poliomyélite
  - fréquente chez les enfants
- - *cf. syn.* nisinòsòni
+ - *cf. syn.* nisinɔsɔni
 
 ### senkɔni
 * doigt du pied
@@ -7291,7 +7291,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### shyɛ
 * Poule
- - *cf. syn.* sisè
+ - *cf. syn.* sisɛ
 
 ### shyɛma | sɛɛma
 * responsable des circoncis ou excisées
@@ -7413,7 +7413,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** chez la femme : si l’enfant fait son rot en tétant ; chez l’homme : se voit chez les hommes en mal de femme
 * mammite
 * orchite
- - *cf. syn.* kilipèren, sindimi
+ - *cf. syn.* kilipɛren, sindimi
 
 ### sira
 * tabac
@@ -7424,8 +7424,8 @@ tags: [dictionary, vocabulary, automated-export]
 ### siran
 * peur, crainte
  - **Symptômes :** cris et sursauts interrompant le sommeil
- - **Causes :** vue de méchants noctambules (surò maajuguw) = sorciers ; ou des êtres de la brousse : “kungofenw”
-> *Exemple :* ne tɛ siran a nyɛ\
+ - **Causes :** vue de méchants noctambules (surɔ maajuguw) = sorciers ; ou des êtres de la brousse : “kungofenw”
+> *Exemple :* ne tɛ siran a ɲɛ\
 > | je n’ai pas peur de lui
 
 > *Exemple :* siranɲɛfɛn\
@@ -7490,7 +7490,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sokoniwolocɛbana
 * douleur de la paroi abdominale
- - *cf. syn.* wolokoròda, nyòmòkòròbiri, belebelekònòdimi
+ - *cf. syn.* wolokorɔda, ɲɔmɔkɔrɔbiri, belebelekɔnɔdimi
 
 ### soli
 * canine
@@ -7519,7 +7519,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Lumbago
  - **Symptômes :** douleur sacro-coccygienne irradiant parfois vers le rachis lombaire
  - **Causes :** chez la femme : c’est l’un des symptômes du “gange” - ailleurs l’étiologie est la même que celle des algies dorso-lombaires
- - *cf. syn.* kotokolodimi, kòdimi
+ - *cf. syn.* kotokolodimi, kɔdimi
 
 ### soma
 * fils premier-né, aîné
@@ -7537,7 +7537,7 @@ tags: [dictionary, vocabulary, automated-export]
  - maladie de l’homme
  - **Symptômes :** douleur abdominale
  - **Causes :** consommation de mets sucrés
- - *cf. syn.* nkèlenkaya, nkèlenni
+ - *cf. syn.* nkɛlenkaya, nkɛlenni
 
 ### sonnabana
 * Cardiopathie
@@ -7548,7 +7548,7 @@ tags: [dictionary, vocabulary, automated-export]
 * tétanos néonatal
 * accès pernicieux du paludisme .
  - maladie de l’enfant
- - *cf. syn.* sogonyama, nyamani
+ - *cf. syn.* sogoɲama, ɲamani
 
 ### sopisi
 * urétérite gonococcique, chaude-pisse
@@ -7608,7 +7608,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### sɔninfara
 * ongle
 * griffe
- - *cf. syn.* sònin = sòninfara
+ - *cf. syn.* sɔnin = sɔninfara
 
 ### sɔnjugu
 * vice, débauche
@@ -7697,7 +7697,7 @@ tags: [dictionary, vocabulary, automated-export]
 * bilharziose
  - **Symptômes :** urines troubles voire avec du sang en quantité variable
 * hématurie
- - *cf. syn.* nkòroshen
+ - *cf. syn.* nkɔroshen
 
 ### sugunɛdimi | ɲɔgɔnɔdimi
 * Dysurie
@@ -7708,7 +7708,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** écoulement involontaire d’urines
 * incontinence brutale
 * énurésie.
- - *cf. syn.* kòronci
+ - *cf. syn.* kɔronci
 
 ### sugunɛminɛnw
 * appareil urinaire
@@ -7754,13 +7754,13 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** consommation de fruits comme la mangue, de mets sucrés ; piqûre des moustiques
 * syndromes fébriles .
  - paludisme, grippe...
- - *cf. syn.* bagira, nyunabi, farigan
+ - *cf. syn.* bagira, ɲunabi, farigan
 
 ### sumayaba
 * hydrocèle
  - maladie de l’homme
  - **Symptômes :** cf. kaya
- - *cf. syn.* kaya, kòròla
+ - *cf. syn.* kaya, kɔrɔla
 
 ### suminiba
 * anthrax
@@ -7769,13 +7769,13 @@ tags: [dictionary, vocabulary, automated-export]
 * maladie des dents, carie dentaire
  - autres sens : acte sexuel de l’homme, Causerie nocturne
  - **Symptômes :** inflammation, douleur vive anorexie, mauvaise haleine
- - *cf. syn.* nyindimi
+ - *cf. syn.* ɲindimi
 
 ### sumuni | sumuniba | ɲɔkisɛsumuni
 * furoncle, clou, abcès
  - **Symptômes :** inflammation (enflure de taille variable) localisée, unique ou multiples ; douleur et fièvre parfois
  - **Causes :** lorsqu’un enfant s’assoit sur le dos du chien, il apparaît des furoncles sur ses fesses
- - *cf. syn.* fununcòma
+ - *cf. syn.* fununcɔma
 
 ### sumuniba
 * Anthrax
@@ -7803,7 +7803,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sunɔgɔ | sinɔgɔ | sunaa
 * dormir, sommeil
-> *Exemple :* sunɔgɔ b’a nyɛ na\
+> *Exemple :* sunɔgɔ b’a ɲɛ na\
 > | il a sommeil
 
 > *Exemple :* i ma sunɔgɔ ban ?\
@@ -7813,7 +7813,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Insomnie
  - **Symptômes :** difficulté d’endormissement, voire absence de sommeil
  - **Causes :** vision de sorciers “suromaaw” ou diables “kungofenw” parfois douleur
- - *cf. syn.* nyèjo
+ - *cf. syn.* ɲɛjo
 
 ### sunɔgɔbana
 * maladie du sommeil
@@ -7859,7 +7859,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | bégaiement
 
 > *Exemple :* susubagatɔ\
-> | susubaatò = bègue
+> | susubaatɔ = bègue
 
 ### sutura
 * cabinets, WC, toilette
@@ -7905,8 +7905,8 @@ tags: [dictionary, vocabulary, automated-export]
 ### taashɔri
 * rétraction de la verge
  - maladie de l’homme
- - **Symptômes :** cf. cèyadonbana
- - *cf. syn.* cèyadonbana, wulutature
+ - **Symptômes :** cf. cɛyadonbana
+ - *cf. syn.* cɛyadonbana, wulutature
 
 ### tabali
 * table
@@ -7921,7 +7921,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### tajurusara
 * vengeance
  - œil pour œil, dent pour dent
- - *cf. syn.* tanyògònbò
+ - *cf. syn.* taɲɔgɔnbɔ
 
 ### takabi
 * convulsions
@@ -8029,7 +8029,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### tereɲɛdimi
 * conjonctivite .
  - maladie de la femme surtout les vieilles qui excisent et les accoucheuses
- - **Symptômes :** cf. nyèdimi
+ - **Symptômes :** cf. ɲɛdimi
  - **Causes :** la vue de certaines choses qu’on ne doit pas voir et jugées maléfiques
 
 ### teri
@@ -8215,7 +8215,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### tiyan
 * gâter, abîmer, détériorer, endommager
 > *Exemple :* den tiyan\
-> | kònò tiyan= faire avorter, avorter ;
+> | kɔnɔ tiyan= faire avorter, avorter ;
 
 > *Exemple :* tiyan nikɛla\
 > | tiyan ba = qui gâte ;
@@ -8237,7 +8237,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* tiyɛn t’i bolo\
 > | tu n’as pas raison
 * raison VARIANTE(S)
-* : tinyè, cèn
+* : tiɲɛ, cɛn
 
 ### tobi
 * cuire
@@ -8313,7 +8313,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** épreintes, tenesme ; il n’y a que du sang et du mucus dans les selles accompagnées de douleur abdominale atroce, parfois un bruit de filtration au niveau du bassin
  - **Causes :** contamination par les aliments, les arachides, la viande surtout de chèvre
 * rectocolites hémorragiques.
- - *cf. syn.* bobilenkè
+ - *cf. syn.* bobilenkɛ
 
 ### tɔgɔwaga | tɔgɔwaa
 * personne aux jambes arquées
@@ -8496,7 +8496,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### waaju | waju
 * exhortation morale
 > *Exemple :* waju bà\
-> | wajuli kèla = prédicateur ;
+> | wajuli kɛla = prédicateur ;
 
 > *Exemple :* wajuli\
 > | sermon, exhortation religieuse
@@ -8522,7 +8522,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | obligation rigoureuse ;
 
 > *Exemple :* i na nin bara kɛ wajibi la\
-> | wajibi do i na ca nin kè = tu seras forcé de faire ce travail
+> | wajibi do i na ca nin kɛ = tu seras forcé de faire ce travail
 
 ### walaki
 * écorcer, dépouiller, érafler
@@ -8613,9 +8613,9 @@ tags: [dictionary, vocabulary, automated-export]
 ### wolobana
 * toutes les affections de l’accouchement
  - toxémie gravidique, tranchée utérine....
- - **Symptômes :** cf. ganke kènè
+ - **Symptômes :** cf. ganke kɛnɛ
 * maladie de la femme
- - *cf. syn.* jubatòkònòdimi, gankekènè
+ - *cf. syn.* jubatɔkɔnɔdimi, gankekɛnɛ
 
 ### woloblon
 * col de l’utérus
@@ -8664,7 +8664,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### wɔgɔ
 * Vomir
 > *Exemple :* wɔgɔnbɛ\
-> | wògòmè = fouiller
+> | wɔgɔmɛ = fouiller
 
 > *Exemple :* wɔgɔli\
 > | vomissement

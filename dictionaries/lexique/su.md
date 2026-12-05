@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "su — shù, su, sù, sú"
-description: "Forme écrite su : shù, su, sù, sú (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 17 sens)."
+description: "Forme écrite su : shù, su, sù, sú (julakan, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 17 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "su"
   - "sù"
   - "sú"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
   - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
@@ -26,7 +26,7 @@ x-attestations:
   - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
   - {source: proverbs, anchor: "p297-4", file: "corpus/proverbs/proverbs.md", line: 2206, dyu: "N'i ka basa jannin ye, a su lo.", fr: "Dès que tu vois le margouillat sur le dos, c'est qu'il est mort."}
   - {source: proverbs, anchor: "p309-21", file: "corpus/proverbs/proverbs.md", line: 2246, dyu: "N'i ka fɛn min ye a bɛ tagama surugu kɔ fɛ su fɛ, a den lo.", fr: "Ce que tu vois marcher derrière l'hyène la nuit, c'est son petit."}
-  - {source: proverbs, anchor: "p304-5", file: "corpus/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛkaɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
+  - {source: proverbs, anchor: "p304-5", file: "corpus/proverbs/proverbs.md", line: 2356, dyu: "N'i ko i cɛ ka ɲi su fɛ, ni dugu gwɛra i bɛ ye.", fr: "Si la nuit tu dis « je suis beau » Quand il fera jour, on te verra."}
   - {source: proverbs, anchor: "p298-36", file: "corpus/proverbs/proverbs.md", line: 2961, dyu: "Sa ɲa ka misɛn, nka boro tɛ su a ra.", fr: "Le serpent a des petits yeux, mais on ne peut y mettre le doigt (en signe de mépris)."}
   - {source: proverbs, anchor: "p299-9", file: "corpus/proverbs/proverbs.md", line: 3021, dyu: "Sani i ye jɛgɛjalan kɛ ka su fifa, i tun ye o kɛ nanji ye k'a di a ɲanaman ma.", fr: "Au lieu de souffler le mort avec le poisson séché, il aurait fallu lui en faire un bouillon de son vivant."}
   - {source: proverbs, anchor: "p300-10", file: "corpus/proverbs/proverbs.md", line: 3166, dyu: "Su fɛ yirikurun finman, a tɛ mɔgɔ mina, nka a b'i lasiran.", fr: "Morceau de bois noir la nuit, ça n'attrape pas l'homme, mais ça fait peur."}
@@ -38,7 +38,7 @@ x-attestations:
 
 ## sú
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) nuit, soir
     - *ex.* bi su fɛ, n bɛ taga sinema la. — Ce soir, j'irai au cinéma.
@@ -51,7 +51,7 @@ x-attestations:
 
 ## sù
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cadavre
     - *ex.* lɔgɔkun tɛmɛnin, a taga ra a bamuso su don. — La semaine dernière, il est parti enterrer sa mère.

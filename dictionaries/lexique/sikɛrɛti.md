@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sikɛrɛti"
-description: "Entrée du lexique (personal) : sikɛrɛti, 1 sens."
+description: "Entrée du lexique (julakan) : sikɛrɛti, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "sikɛrɛti"
 x-form-loose: "sikereti"
 x-surfaces: ["sikɛrɛti"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sikɛrɛti
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cigarette
     - *ex.* Ali ko: an ya lakɔlifa bɛ sikɛrɛti min — Ali dit: Notre professeur fume la cigarette.

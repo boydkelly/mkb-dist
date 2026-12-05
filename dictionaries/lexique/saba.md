@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "saba — saba, sàba, sába, sában, sáma"
-description: "Forme écrite saba : saba, sàba, sába, sában, sáma (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite saba : saba, sàba, sába, sában, sáma (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sába"
   - "sában"
   - "sáma"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-10", file: "corpus/syllabaire/dyu/syllabaire.md", line: 55, dyu: "A ka saga sama.", fr: "Il a tiré le mouton."}
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
@@ -46,7 +46,7 @@ x-attestations:
 
 ## sàba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - trois
     - *ex.* a den sabanan tɔgɔ ye Mamadu. — Son troisième enfant s'appelle Mamadou.

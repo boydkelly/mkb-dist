@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "giringirin — giringirin, gíringirin"
-description: "Forme écrite giringirin : giringirin, gíringirin (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite giringirin : giringirin, gíringirin (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "giringirin"
 x-surfaces:
   - "giringirin"
   - "gíringirin"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## gíringirin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - précipiter
     - *ex.* a giringirinna ka wili. — Il s'est levé brusquement.

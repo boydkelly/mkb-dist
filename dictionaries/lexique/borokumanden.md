@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "borokumanden — boloden, bolokɔniden, borokanden, borokumanden, bóroden"
-description: "Forme écrite borokumanden : boloden, bolokɔniden, borokanden, borokumanden, bóroden (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite borokumanden : boloden, bolokɔniden, borokanden, borokumanden, bóroden (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "borokanden"
   - "borokumanden"
   - "bóroden"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p305-24", file: "corpus/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
   - {source: proverbs, anchor: "pothers-34", file: "corpus/proverbs/proverbs.md", line: 281, dyu: "Borokumanden kelen tɛ se ka bɛlɛkisɛ ta.", fr: "Un doigt ne peut pas lever un cailloux."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## borokumanden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - doigt
     - *ex.* borokumanden fitini — petit doigt

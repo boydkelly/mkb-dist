@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "toro — tolo, toro, tulo, tòro, tòto, tóro"
-description: "Forme écrite toro : tolo, toro, tulo, tòro, tòto, tóro (personal, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite toro : tolo, toro, tulo, tòro, tòto, tóro (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "tòro"
   - "tòto"
   - "tóro"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-14", file: "corpus/proverbs/proverbs.md", line: 566, dyu: "Dudunkan o, balankan o, susurikan ka di lonancɛ toro ra ka tɛmɛ nin bɛɛ kan.", fr: "Le son des tam-tams c'est bien, le son des balafons c'est bien, mais le meilleur son dans l'oreille de l'étranger c'est le bruit des pilons."}
   - {source: proverbs, anchor: "p299-26", file: "corpus/proverbs/proverbs.md", line: 2791, dyu: "Ni so bɛ i ben, i tɛ a toro ye.", fr: "Quand le cheval va te faire tomber, tu ne vois pas ses oreilles."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## tóro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oreille
     - *ex.* n toro bɛ kɔnɔ dɔnkilikan na. — J'écoute l'oiseaux chanter.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kolon — kolon, kòlon, kólon"
-description: "Forme écrite kolon : kolon, kòlon, kólon (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite kolon : kolon, kòlon, kólon (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "kolon"
   - "kòlon"
   - "kólon"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p310-13", file: "corpus/proverbs/proverbs.md", line: 1071, dyu: "Jɛgɛ tɛ ji ra, i kana tɔgɔ la jɔ kolon na.", fr: "Dans ce marigot il n'y a pas de poisson, n'accuse pas le pauvre vieux filet."}
   - {source: proverbs, anchor: "p297-16", file: "corpus/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kòlon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mortier
 

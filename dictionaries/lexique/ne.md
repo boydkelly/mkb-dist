@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ne — ne, nê"
-description: "Forme écrite ne : ne, nê (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ne : ne, nê (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "ne"
 x-surfaces:
   - "ne"
   - "nê"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 163, dyu: "A ko, «Dugutigi,ne nana i fɛ. I bɛ dugukoro dɔ di ne ma.»", fr: "Il dit : « Ô chef de village, je suis venu te voir pour que tu me donnes une terre de culture. »"}
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
@@ -121,7 +121,7 @@ x-attestations:
 
 ## ne
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 1è s. emph.) moi, je…
     - *ex.* ne ɲana ko… — Moi, je vois que… !

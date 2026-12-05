@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tan — ntàn, tan, tàn, tán"
-description: "Forme écrite tan : ntàn, tan, tàn, tán (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite tan : ntàn, tan, tàn, tán (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tan"
   - "tàn"
   - "tán"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 126, dyu: "Mobiri belebele k'a tan k'a bɛn sira la.", fr: "Une grosse automobile l'a cogné et l'a renversé sur la chaussée."}
   - {source: proverbs, anchor: "p302-3", file: "corpus/proverbs/proverbs.md", line: 316, dyu: "Cɛ tan bɛ fani min karan, cɛ tan b'a bɔrɔtɔ, o fani tɛ karan ka ban ka ye.", fr: "Un habit cousu par dix hommes, et à nouveau déchiré par dix autres, on aura jamais fini de coudre cet habit."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## tan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lancer
     - *ex.* denmisɛnw bɛ balɔn tan. — Les enfants jouent au ballon.
@@ -35,7 +35,7 @@ x-attestations:
 
 ## tán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) dix
     - *ex.* a den tanan lo. — C'est son dixième enfant.

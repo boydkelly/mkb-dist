@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "di — d', di, dì, dí, li"
-description: "Forme écrite di : d', di, dì, dí, li (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 15 sens)."
+description: "Forme écrite di : d', di, dì, dí, li (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dì"
   - "dí"
   - "li"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 72, dyu: "Musa ni Ali ka di.", fr: "Moussa et Ali sont amis."}
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 73, dyu: "Fatimata fana ni Minata ka di.", fr: "Fatimata et Minata aussi sont amies."}
@@ -92,20 +92,20 @@ x-attestations:
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 27, dyu: "O ka muso belebele nin ta k’a di Sonsani ma ten fu.", fr: "Ainsi, l’éléphant donna cette énorme femme au lièvre."}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 36, dyu: "3. Mun kosɔn a ka gbɛlɛ an ma ka fɛn di tɔw ma ?", fr: "Pourquoi chacun veut-il l’avoir pour lui seul maintenant qu’elle est"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 55, dyu: "2. Kà bɔ i fàso’ la à ká dí cógo’ mín, kà sègi à ká dí i ye cógo’ mín, ò bɛnna bɛɛ ye.", fr: "2. Toute personne a le droit de quitter tout pays, y compris le sien, et de revenir dans son pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/dyu/udhr.md", line: 55, dyu: "2. Kà bɔ i fàso’ la à ká dí cógo’ mín, kà sègi à ká dí i ye cógo’ mín, ò bɛnna bɛɛ ye.", fr: "2. Toute personne a le droit de quitter tout pays, y compris le sien, et de revenir dans son pays."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
 ---
 
 ## dí
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vt) donner
     - *ex.* a ka wari di Awa ma. — il a donnée l'argent à Awa.
@@ -136,7 +136,7 @@ x-attestations:
 
 ## dì
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - comment?
     - *ex.* i bɛ taga cogo di ? n bɛ taga sen na. — Comment iras tu? J'irai à pied.

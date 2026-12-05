@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunnan — kunna, kunnan, kùnna(n), kùnnan"
-description: "Forme écrite kunnan : kunna, kunnan, kùnna(n), kùnnan (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite kunnan : kunna, kunnan, kùnna(n), kùnnan (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "kunnan"
   - "kùnna(n)"
   - "kùnnan"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 297, dyu: "A pɛrɛnna a muso kunna k'i pan ko a bɛna muso bugɔ.", fr: "Il cria sur sa femme et sauta pour la frapper."}
   - {source: proverbs, anchor: "p308-12", file: "corpus/proverbs/proverbs.md", line: 836, dyu: "Fɔɲɔba bɛ yiribaw ben, nka a bɛ tɛmɛ yirimisɛnw ni binw kunna.", fr: "Le grand vent fait tomber les gros arbres, mais il passe au dessus des arbustes et des herbes."}
@@ -32,7 +32,7 @@ x-attestations:
 
 ## kùnnan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chance
     - *ex.* kunnandi / kunnan ka di — chanceux

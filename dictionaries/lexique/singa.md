@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "singa — singa, sánga, sìnga, sínga"
-description: "Forme écrite singa : singa, sánga, sìnga, sínga (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite singa : singa, sánga, sìnga, sínga (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "sánga"
   - "sìnga"
   - "sínga"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sìnga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - emprunter
     - *ex.* a bɛ liburu singa musa fɛ. — Il emprunte un livre à Moussa.

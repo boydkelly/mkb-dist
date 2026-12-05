@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "buteli — buteli, búteli"
-description: "Forme écrite buteli : buteli, búteli (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite buteli : buteli, búteli (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "buteli"
 x-surfaces:
   - "buteli"
   - "búteli"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## buteli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bouteille
     - *ex.* buteli dunden fa la dewu. — La bouteille est completement rempli.

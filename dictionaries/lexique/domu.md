@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "domu — domu, domun, dómu"
-description: "Forme écrite domu : domu, domun, dómu (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite domu : domu, domun, dómu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "domu"
   - "domun"
   - "dómu"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 100, dyu: "O ka kuto domu.", fr: "Ils ont mangé le foutou."}
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 189, dyu: "Bi, o tun ma suguri domu sanni tere ye bɔ.", fr: "Aujourd'hui, ils n'avaient pas mangé le repas d'ouverture du jeûne avant le lever du soleil."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## dómu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) manger
     - *ex.* a ka jɛgɛ bɛɛ domu. — Il a tout mangé la viande.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jago — jago, jàgo, jágo"
-description: "Forme écrite jago : jago, jàgo, jágo (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite jago : jago, jàgo, jágo (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "jago"
   - "jàgo"
   - "jágo"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 237, dyu: "A bɛ jaba le jago.", fr: "Il fait le commerce de l'oignon."}
   - {source: proverbs, anchor: "pothers-82", file: "corpus/proverbs/proverbs.md", line: 2546, dyu: "Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.", fr: "Quand la malédiction guette un poulet, il devient vendeur de couteau."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## jàgo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - commerce
     - *ex.* a ka jago kɛ, nka a fɔ la a la. — Il a fait le commerce, mais il n'en a pas tiré profit.

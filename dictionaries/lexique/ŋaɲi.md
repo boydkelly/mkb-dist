@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ŋaɲi — nganyi, ŋaɲi"
-description: "Forme écrite ŋaɲi : nganyi, ŋaɲi (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ŋaɲi : nganyi, ŋaɲi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nganyi"
 x-surfaces:
   - "nganyi"
   - "ŋaɲi"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ŋaɲi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - solidement
     - *ex.* donsocɛ b’a yɛrɛ labɛn k’a yɛrɛ cɛsiri ŋaɲi. — Le chasseur se prepare en se ceignant solidement.

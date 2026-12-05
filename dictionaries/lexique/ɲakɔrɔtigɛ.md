@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲakɔrɔtigɛ"
-description: "Entrée du lexique (personal) : ɲakɔrɔtigɛ, 1 sens."
+description: "Entrée du lexique (julakan) : ɲakɔrɔtigɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "ɲakɔrɔtigɛ"
 x-form-loose: "nyakorotige"
 x-surfaces: ["ɲakɔrɔtigɛ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲakɔrɔtigɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) se prémunir contre, prévenir
     - *ex.* n'i b’a fɛ ka bana ɲakɔrɔtigɛ, i ka kan ka mun kɛ? — Si tu veux prévenir la maladie, qu'est-ce que tu dois faire?

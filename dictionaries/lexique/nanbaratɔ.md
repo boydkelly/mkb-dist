@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nanbaratɔ"
-description: "Entrée du lexique (personal) : nanbaratɔ, 1 sens."
+description: "Entrée du lexique (julakan) : nanbaratɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,14 +13,14 @@ x-langs: [dyu]
 x-form: "nanbaratɔ"
 x-form-loose: "nanbarato"
 x-surfaces: ["nanbaratɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p295-31", file: "corpus/proverbs/proverbs.md", line: 2081, dyu: "Mun le ka di nanbaratɔ ye, « na n b'i ta » kɔ ?", fr: "Qu'est ce que le paralysé aime, si ce n'est « viens que je te prenne !»"}
 ---
 
 ## nanbaratɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) escroc
     - *ex.* a ye nanbaratɔ ye. — C'est un escroc.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nka — nga, nk', nka, nkà, nká"
-description: "Forme écrite nka : nga, nk', nka, nkà, nká (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nka : nga, nk', nka, nkà, nká (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "nka"
   - "nkà"
   - "nká"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
   - {source: proverbs, anchor: "p291-25", file: "corpus/proverbs/proverbs.md", line: 11, dyu: "« A' y'a mina, a b'a da ra », o ye tiɲɛ ye, nka « a' y'a mina a b'a kɔnɔ », o ye faninya ye.", fr: "« Saisissez le, il a ça dans sa bouche !» Cela peut être vrai. Mais « Saisissez-le, il a ça dans son ventre !» C'est pas fondé."}
@@ -118,7 +118,7 @@ x-attestations:
 
 ## nkà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mais
     - *ex.* a ka baara ke, nka a m'a ta wari sɔrɔ. — Il a travaillé, mais il n'a pas gagné son argent.

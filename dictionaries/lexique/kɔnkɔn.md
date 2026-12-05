@@ -4,7 +4,7 @@ title: "kɔnkɔn — kɔ̀nkɔn, kɔ́n-kɔ́n-kɔ́n, kɔ́nkɔn, kɔ́nkɔ́n"
 description: "Forme écrite kɔnkɔn : kɔ̀nkɔn, kɔ́n-kɔ́n-kɔ́n, kɔ́nkɔn, kɔ́nkɔ́n (bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

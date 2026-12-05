@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "daraja — daraja, dáraja"
-description: "Forme écrite daraja : daraja, dáraja (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite daraja : daraja, dáraja (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "daraja"
 x-surfaces:
   - "daraja"
   - "dáraja"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## dáraja
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - charisme, élevation, degré
     - *ex.* dáraja bɛ awa la — Awa a du charisme.

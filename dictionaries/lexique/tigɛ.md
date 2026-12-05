@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tigɛ — tigɛ, tìgɛ, tìkɛ"
-description: "Forme écrite tigɛ : tigɛ, tìgɛ, tìkɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite tigɛ : tigɛ, tìgɛ, tìkɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tigɛ"
   - "tìgɛ"
   - "tìkɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 133, dyu: "Kunu, Fatimata tagara lɔgɔ tigɛ ka na n'a ye so kɔnɔ.", fr: "Hier Fatimata est allée couper du bois pour le rapporter à la maison."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
@@ -51,13 +51,13 @@ x-attestations:
   - {source: verses, anchor: "v-7ba31bc2", file: "corpus/verses/verses-22.md", line: 1455, dyu: "U be binjugu tigɛ k’a jɛni cogo min na, o koo ɲɔgɔn bena kɛ diɲɛ laban tuma na.—Mat. 13:40.", fr: "La mauvaise herbe est ramassée et brûlée\u00a0: c’est ce qui arrivera dans la période finale du monde (Mat. 13:40)."}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/dimi.md", line: 3, dyu: "Ntalen kelen ye ! N k’a tigɛ k’a bla."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 27, dyu: "A tagatɔ ka bisan fla tigɛ ka o mina a boro.", fr: "La hyène ne rattrapa pas le chien."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
 ---
 
 ## tìgɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) couper, débrousser
     - *ex.* an ka kan ka tu tigɛ fɔlɔ ka sɔrɔ ka sɛnɛ kɛ. — Nous devons d'abord débrousser avant de cultiver.

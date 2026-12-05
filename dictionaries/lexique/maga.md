@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "maga — maga, màa, màga"
-description: "Forme écrite maga : maga, màa, màga (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
+description: "Forme écrite maga : maga, màa, màga (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "maga"
   - "màa"
   - "màga"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-30", file: "corpus/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
 ---
 
 ## màga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) doux, souple, mou
     - *ex.* a man maga. — Il n'est pas doux.

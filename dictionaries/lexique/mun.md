@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mun — mun, mùn"
-description: "Forme écrite mun : mun, mùn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite mun : mun, mùn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "mun"
 x-surfaces:
   - "mun"
   - "mùn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 153, dyu: "A ko, «I bɛ mun le fɛ ?»", fr: "Il a dit : « Que veux-tu ? »"}
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 164, dyu: "Dugutigi ko, «I bɛna mun le sɛnɛ a ra ?».", fr: "Le chef de village dit : « Que vas-tu y cultiver ? »"}
@@ -46,7 +46,7 @@ x-attestations:
 
 ## mùn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (int) quoi ?
     - *ex.* mun ko bɛ yen? — C'est quelle affaire?

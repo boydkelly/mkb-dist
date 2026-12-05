@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sumaya — suma, suman, sumaya, súmaya"
-description: "Forme écrite sumaya : suma, suman, sumaya, súmaya (personal, sante, bamadaba ; 4 entrées, 6 sens)."
+description: "Forme écrite sumaya : suma, suman, sumaya, súmaya (julakan, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "suman"
   - "sumaya"
   - "súmaya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 275, dyu: "O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»", fr: "Arrivés là-bas, l'infirmière examina l'enfant et dit : «C'est du paludisme. »"}
   - {source: proverbs, anchor: "p308-32", file: "corpus/proverbs/proverbs.md", line: 31, dyu: "« Hakɛ to !» O tɛ wurukinda suma.", fr: "Dire : « Pardon !» ne guérit pas une morsure de chien."}
@@ -35,7 +35,7 @@ x-attestations:
 
 ## sumaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) paludisme
     - *ex.* sumaya bɛ n na. — J'ai le paludisme.
@@ -51,7 +51,7 @@ x-attestations:
 
 - fièvre paludéenne
 - syndromes fébriles .
-    - *cf. syn.* bagira, nyunabi, farigan
+    - *cf. syn.* bagira, ɲunabi, farigan
 
 ## súmaya
 

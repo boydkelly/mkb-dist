@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔtɔ — kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ"
-description: "Forme écrite kɔrɔtɔ : kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kɔrɔtɔ : kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "kɔrɔtɔ"
   - "kɔ̀rɔtɔ"
   - "kɔ́rɔtɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-30", file: "corpus/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
 ---
 
 ## kɔ̀rɔtɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - se presser, s'impatienter
     - *ex.* i ma kan ka kɔrɔtɔ. — Tu ne dois pas t'impatienter.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔngɔ — kmɔ́, kɔngɔ, kɔ́ngɔ"
-description: "Forme écrite kɔngɔ : kmɔ́, kɔngɔ, kɔ́ngɔ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite kɔngɔ : kmɔ́, kɔngɔ, kɔ́ngɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kmɔ́"
   - "kɔngɔ"
   - "kɔ́ngɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 246, dyu: "Lɔn dɔ, Fatimata wurira k'a yɛrɛ cɛsiri ko a bɛ taga kɔngɔ ra.", fr: "Un jour, Fatimata se ceignit les reins et décida d'aller dans la brousse."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 247, dyu: "A sera kɔngɔ ra, a ka lɔgɔ caman tigɛ.", fr: "Dans la brousse, elle coupa beaucoup de bois mort."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kɔ́ngɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - faim
     - *ex.* kɔngɔ bɛ Musa la. — Moussa a faim.
@@ -54,7 +54,7 @@ x-attestations:
     - *ex.* kɔngɔ b’a la — il a fain ;
     - *ex.* tile kɔngɔ la — passer la journée sans manger ;
     - *ex.* kɔngɔtɔ — affamé
-    - *cf. syn.* kòmò
+    - *cf. syn.* kɔmɔ
 
 ## kɔ́ngɔ
 

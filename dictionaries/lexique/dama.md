@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dama — dama, dàma, dàman, dànma, dáma, ntàma"
-description: "Forme écrite dama : dama, dàma, dàman, dànma, dáma, ntàma (personal, youssouf, coulibaly, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite dama : dama, dàma, dàman, dànma, dáma, ntàma (julakan, youssouf, coulibaly, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dànma"
   - "dáma"
   - "ntàma"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-79d7a784", file: "corpus/verses/verses-22.md", line: 225, dyu: "Ne be fɛɛn kelen dama le kɛ: ne tɛmɛna fɛɛn minw kan, ne be ne hakili bɔ olu bɛɛ la, ka jija ka…", fr: "Une chose est sûre\u00a0: oubliant les choses qui sont derrière et tendu vers celles qui sont devant, je poursuis ma course vers le but (Phil. 3:13, 14)."}
   - {source: verses, anchor: "v-02d82602", file: "corpus/verses/verses-22.md", line: 460, dyu: "Ne b’a fɔ aw bɛɛ ye ko aw kana aw yɛrɛ boɲa k’a dama tɛmɛ, aw k’aw yɛrɛ majigi.—Ɔrɔm. 12:3.", fr: "Je dis à chacun d’entre vous de ne pas penser de lui-\u200bmême plus qu’il ne faut penser, mais de penser de manière équilibrée (Rom. 12:3)."}
@@ -27,12 +27,12 @@ x-attestations:
   - {source: verses, anchor: "v-515bdcb0", file: "corpus/verses/verses-22.md", line: 1185, dyu: "Aw kana aw yɛrɛ boɲa k’a dama tɛmɛ.—Ɔrɔm. 12:3.", fr: "Pensez de manière équilibrée (Rom. 12:3)."}
   - {source: verses, anchor: "v-ed5ca9c6", file: "corpus/verses/verses-22.md", line: 1355, dyu: "U bena dɛmɛ dɔɔni dama sɔrɔ.—Dan. 11:34.", fr: "Ils recevront un peu de secours (Dan. 11:34)."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
 ---
 
 ## dàma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - limite permise, quantité, seulement
     - *ex.* bi kɔfɛ, n bena dɔ bɔ n ya sukaro hakɛya la kafɛ kɔnɔ. — Après demain je vais réduire le sucre dans mon café.

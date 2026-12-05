@@ -4,7 +4,7 @@ title: "kɔkɔrɔmadon — kɔ́kɔrɔdòn, kɔ́kɔrɔmadon"
 description: "Forme écrite kɔkɔrɔmadon : kɔ́kɔrɔdòn, kɔ́kɔrɔmadon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kɔ́kɔrɔmadon"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 9, dyu: "K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,", fr: "Considérant qu’il est essentiel d’encourager le développement de relations amicales entre nations,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 9, dyu: "K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,", fr: "Considérant qu’il est essentiel d’encourager le développement de relations amicales entre nations,"}
 ---
 
 ## kɔ́kɔrɔmadon

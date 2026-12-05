@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "misiri — misiri, mìsiri"
-description: "Forme écrite misiri : misiri, mìsiri (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite misiri : misiri, mìsiri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "misiri"
 x-surfaces:
   - "misiri"
   - "mìsiri"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 386, dyu: "O tagara dugu kɔnɔ, o ka misiri dɔ ye.", fr: "Ils sont partis à l'intérieur de la ville. Ils ont vu une mosquée."}
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 388, dyu: "Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.", fr: "Il y avait un tisserand assis à son métier près de la mosquée."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## mìsiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mosquée
     - *ex.* misiriba fila bɛ Abijan. — Il y a deux grandes mosquées à Abidjan.

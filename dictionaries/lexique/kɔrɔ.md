@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔ — kɔrɔ, kɔ̀rɔ, kɔ́rɔ"
-description: "Forme écrite kɔrɔ : kɔrɔ, kɔ̀rɔ, kɔ́rɔ (personal, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 17 sens)."
+description: "Forme écrite kɔrɔ : kɔrɔ, kɔ̀rɔ, kɔ́rɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 17 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kɔrɔ"
   - "kɔ̀rɔ"
   - "kɔ́rɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-24", file: "corpus/proverbs/proverbs.md", line: 86, dyu: "A to ! A to ! N'i ma to, n'a tonna i kɔrɔ, i kelen b'a cɛ.", fr: "Arrête ! Arrête ! Si tu n'arrêtes pas, Quand tu en auras une montagne devant toi, tu le ramasseras seul."}
   - {source: proverbs, anchor: "pothers-85", file: "corpus/proverbs/proverbs.md", line: 216, dyu: "Bila n kɔrɔ tɛ sɛgɛ", fr: "Quiconque épargne ne souffrira pas"}
@@ -47,18 +47,18 @@ x-attestations:
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/jaradenw.md", line: 34, dyu: "« Kɔrɔ Jara, an tagara a sɔrɔ i denw bɛ kasira, an k’o ta ko an bɛna o di i ma. »", fr: "Il dit à la lionne qu’ils avaient trouvé ses petits en train de pleurer, qu’ils les avait pris pour les lui apporter."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 73, dyu: "Ayiwa, o ka bara dɔ ɲini ka na a sigi Sura kɔrɔ ko Sura ye kasi ka bara fa.", fr: "La lionne suça le sel."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 23, dyu: "Muso fana k’a ta ka na lɔ cɛ kɔrɔ ko : « Ele ko i ye subaga ye kɛ ?»", fr: "Elle prit la cuvette et interrogea son mari en ces termes\u00a0:"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 103, dyu: "1. Mɔgɔ bɛɛ ka kan ni sɔrɔ ye diɲɛnatigɛ la min bɛ kɛnɛya ni hɛɛrɛ sabati i n’i ka denbaya ye, …", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/bm/udhr.md", line: 103, dyu: "1. Mɔgɔ bɛɛ ka kan ni sɔrɔ ye diɲɛnatigɛ la min bɛ kɛnɛya ni hɛɛrɛ sabati i n’i ka denbaya ye, …", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
 ---
 
 ## kɔ́rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) sens, signification
     - *ex.* o kɔrɔ ko di ? / o kɔrɔ bɛ di ? — Quel en est le sens ?
@@ -69,7 +69,7 @@ x-attestations:
 
 ## kɔ̀rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) vieux
     - *ex.* a ka kɔrɔ ni Musa ye. — Il est plus vieux que Moussa.
@@ -104,20 +104,6 @@ x-attestations:
   - cɛkɔrɔba=vieux
     - *ex.* a tɛ cɛkɔrɔbaw bonya — Il ne respecte pas les vieux.
 
-## kɔ̀rɔ
-
-*coulibaly (dyu)*
-
-- vieux
-    - *ex.* a ka kɔrɔ ni Musa ye — Il est plus vieux que Moussa
-    - *ex.* a ka muso kɔrɔnin furu — Il a épousé une vielle femme
-    - *ex.* cɛ kɔrɔnin lo — C'est un vieux
-    - *ex.* muso kɔrɔba dɔ tun be y — Il y avait une femme d'un certain âge
-  - vieillir
-    - *ex.* a kɔrɔla — Il a vieilli ou il est vieux
-  - cɛkɔrɔba = vieux
-    - *ex.* a tɛ cɛkɔrɔbaw bonya — Il ne respecte pas les vieux
-
 ## kɔ́rɔ
 
 *coulibaly (dyu)*
@@ -131,6 +117,20 @@ x-attestations:
 
 - à côté, sous
     - *ex.* a be tabali kɔrɔ — Il est à côté de (ou sous) la table
+
+## kɔ̀rɔ
+
+*coulibaly (dyu)*
+
+- vieux
+    - *ex.* a ka kɔrɔ ni Musa ye — Il est plus vieux que Moussa
+    - *ex.* a ka muso kɔrɔnin furu — Il a épousé une vielle femme
+    - *ex.* cɛ kɔrɔnin lo — C'est un vieux
+    - *ex.* muso kɔrɔba dɔ tun be y — Il y avait une femme d'un certain âge
+  - vieillir
+    - *ex.* a kɔrɔla — Il a vieilli ou il est vieux
+  - cɛkɔrɔba = vieux
+    - *ex.* a tɛ cɛkɔrɔbaw bonya — Il ne respecte pas les vieux
 
 ## kɔrɔ
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jasa — jasa, jása"
-description: "Forme écrite jasa : jasa, jása (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite jasa : jasa, jása (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "jasa"
 x-surfaces:
   - "jasa"
   - "jása"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## jása
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - clôture
     - *ex.* u ka jasa kɛ ka foro lamini. — Ils ont clôturé le champ.

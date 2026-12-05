@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "basa — basa, bása"
-description: "Forme écrite basa : basa, bása (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite basa : basa, bása (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "basa"
 x-surfaces:
   - "basa"
   - "bása"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-10", file: "corpus/proverbs/proverbs.md", line: 171, dyu: "Basa bɛ ji min ni sisɛw ye.", fr: "Le margouillat boit avec les poules."}
   - {source: proverbs, anchor: "p305-18", file: "corpus/proverbs/proverbs.md", line: 221, dyu: "Bilakoro facɛ bɛ se a ra, bilakoro bɛ se basa ra, basa bɛ se liden na, liden bɛ se bilakoro n'a…", fr: "Le père du garçon est plus fort que lui, le garçon est plus fort que le margouillat, le margouillat est plus fort que l'abeille, l'abeille est plus fort que le garçon et son père."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## bása
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - margouillat
     - *ex.* n’i ka basa jannin ye, a su lo. — Dès que tu vois le margouillat sur le dos, c'est qu'il est mort.

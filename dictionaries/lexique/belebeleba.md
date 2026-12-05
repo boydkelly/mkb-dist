@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "belebeleba"
-description: "Entrée du lexique (personal) : belebeleba, 1 sens."
+description: "Entrée du lexique (julakan) : belebeleba, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "belebeleba"
 x-surfaces: ["belebeleba"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-17", file: "corpus/syllabaire/dyu/syllabaire.md", line: 114, dyu: "Ni Fatimata ka ku san, a bɛ ku bila segi belebeleba kɔnɔ.", fr: "Quand Fatimata achète de l'igname, elle la met dans un grand panier."}
   - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 142, dyu: "Ni seribakaro sera, Ali bɛ saga belebeleba san.", fr: "Au mois de Tabaski, Ali achète un gros mouton."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## belebeleba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) très grand, gros
     - *cf. syn.* belebele

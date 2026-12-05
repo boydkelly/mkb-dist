@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "labato — labato, lábàto"
-description: "Forme écrite labato : labato, lábàto (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite labato : labato, lábàto (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "labato"
 x-surfaces:
   - "labato"
   - "lábàto"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## labato
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - respecter, suivre
     - *ex.* i bena sariyaw labato wa? — Est-ce que tu vas respecter les lois?

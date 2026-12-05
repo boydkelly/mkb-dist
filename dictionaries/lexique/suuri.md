@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "suuri"
-description: "Entrée du lexique (personal) : suuri, 1 sens."
+description: "Entrée du lexique (julakan) : suuri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "suuri"
 x-surfaces: ["suuri"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## suuri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - baisser
 

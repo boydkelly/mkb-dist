@@ -4,7 +4,7 @@ title: "bangejoli"
 description: "Entrée du lexique (sante) : bangejoli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,5 +20,5 @@ x-dicts: [sante]
 *sante (bm)*
 
 - sang qui coule au moment des couches
-    - *ex.* a ka bange banna — a ka bange jòra = bange tigèr’a la = elle est dans la ménopause
+    - *ex.* a ka bange banna — a ka bange jɔra = bange tigèr’a la = elle est dans la ménopause
 

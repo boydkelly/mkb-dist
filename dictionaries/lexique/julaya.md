@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "julaya — julaya, jùlaya"
-description: "Forme écrite julaya : julaya, jùlaya (personal, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite julaya : julaya, jùlaya (julakan, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "julaya"
 x-surfaces:
   - "julaya"
   - "jùlaya"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 ---
 
 ## julaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - commerce
     - *ex.* n ka julaya kɛ wari sɔrɔ — J'ai fait du commerce pour gagner de l'argent.

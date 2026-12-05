@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "miiri — miiri, míiri"
-description: "Forme écrite miiri : miiri, míiri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite miiri : miiri, míiri (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "miiri"
 x-surfaces:
   - "miiri"
   - "míiri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p309-6", file: "corpus/proverbs/proverbs.md", line: 916, dyu: "Hali n'i ma fa to ra, n'i ka miiri i sigituma ma, i bɛ wuri.", fr: "Même si tu n'es pas rasasié, quand tu penses depuis le moment où tu manges, tu dois te lever."}
   - {source: proverbs, anchor: "pothers-24", file: "corpus/proverbs/proverbs.md", line: 1601, dyu: "Miiri le ɲɔ kɛra dɔrɔ ye.", fr: "C'est la réflexion qui transforme le mil en bière."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## míiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - penser
     - *ex.* i bɛ miiri mun le la ? — A quoi penses-tu ?

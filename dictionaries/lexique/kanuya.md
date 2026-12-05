@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kanuya — kanuya, kànuya"
-description: "Forme écrite kanuya : kanuya, kànuya (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kanuya : kanuya, kànuya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kanuya"
 x-surfaces:
   - "kanuya"
   - "kànuya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-28", file: "corpus/proverbs/proverbs.md", line: 111, dyu: "Ala ma fɛn dan min bɛ kanuya bɔ.", fr: "Dans tout ce que Dieu a créé rien ne vaut l'amour."}
   - {source: verses, anchor: "v-d3080c9d", file: "corpus/verses/verses-22.md", line: 165, dyu: "Ne y’u dɛmɛdɛmɛ adamadenya la, kanuya juru barika la.—Oze 11:4.", fr: "J’ai continué de les tirer […] avec les cordons de l’amour (Osée 11:4)."}
@@ -34,7 +34,7 @@ x-attestations:
 
 ## kanuya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - amour
     - *ex.* Ala ma fɛn dan min bɛ kanuya bɔ. — Dans tout ce que Dieu a créé rien ne vaut l’amour.

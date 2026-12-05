@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "doni — doni, dòni"
-description: "Forme écrite doni : doni, dòni (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite doni : doni, dòni (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "doni"
 x-surfaces:
   - "doni"
   - "dòni"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
   - {source: proverbs, anchor: "p298-23", file: "corpus/proverbs/proverbs.md", line: 2876, dyu: "Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.", fr: "L'œil ne porte pas de bagage, mais il sait reconnaître un bagage lourd."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## dòni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bagage, fardeau, charge
     - *ex.* i ka i ya doniw labɛn kanyan wa ? — Est-ce que tu a bien préparé tes baggages?

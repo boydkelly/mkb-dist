@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɛgɛrɛ — tɛgɛrɛ, tɛ́gɛrɛ"
-description: "Forme écrite tɛgɛrɛ : tɛgɛrɛ, tɛ́gɛrɛ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tɛgɛrɛ : tɛgɛrɛ, tɛ́gɛrɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "tegere"
 x-surfaces:
   - "tɛgɛrɛ"
   - "tɛ́gɛrɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## tɛ́gɛrɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - claquement des mains
     - *ex.* jama bɛ tɛgɛrɛ fɔ a ye. — la foule applaudit leur accord.

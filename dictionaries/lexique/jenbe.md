@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jenbe — jenbe, jènbe, jùme, jùnbe"
-description: "Forme écrite jenbe : jenbe, jènbe, jùme, jùnbe (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite jenbe : jenbe, jènbe, jùme, jùnbe (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jènbe"
   - "jùme"
   - "jùnbe"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-96", file: "corpus/proverbs/proverbs.md", line: 1041, dyu: "Jenbe tɛ a yɛrɛ fɔ", fr: "On ne vante pas ses propres mérites (On laisse le soin aux autres)"}
   - {source: proverbs, anchor: "pothers-1", file: "corpus/proverbs/proverbs.md", line: 1046, dyu: "Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le b'a fɔ.", fr: "Ce n'est pas le tam-tam qui parle mais celui qui le joue."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## jenbe
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tam-tam
     - *ex.* Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le bɛ jenbe fɔ. — Ce n'est pas le tam-tam qui parle mais celui qui joue le tam-tam.

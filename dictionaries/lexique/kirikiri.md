@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kirikiri — kirikiri, kírikiri"
-description: "Forme écrite kirikiri : kirikiri, kírikiri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kirikiri : kirikiri, kírikiri (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "kirikiri"
 x-surfaces:
   - "kirikiri"
   - "kírikiri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kírikiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - très noir
     - *ex.* a fin na kirikiri. — Il est devenu très noir.

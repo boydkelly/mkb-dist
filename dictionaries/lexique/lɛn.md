@@ -4,7 +4,7 @@ title: "lɛn — lɛ̀n, lɛ́n, lɛ́yin"
 description: "Forme écrite lɛn : lɛ̀n, lɛ́n, lɛ́yin (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

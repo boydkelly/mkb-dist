@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunba — kunba, kùnba"
-description: "Forme écrite kunba : kunba, kùnba (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kunba : kunba, kùnba (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "kunba"
 x-surfaces:
   - "kunba"
   - "kùnba"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## kunba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) très gros
     - *ex.* a ka kunba. — Il est très gros.

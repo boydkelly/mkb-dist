@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔbɔ — kɔbɔ, kɔ̀bɔ, kɔ́bɔ, kɔ́bɔ́"
-description: "Forme écrite kɔbɔ : kɔbɔ, kɔ̀bɔ, kɔ́bɔ, kɔ́bɔ́ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite kɔbɔ : kɔbɔ, kɔ̀bɔ, kɔ́bɔ, kɔ́bɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "kɔ̀bɔ"
   - "kɔ́bɔ"
   - "kɔ́bɔ́"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## kɔ̀bɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - châtrer, castrer
     - *ex.* a ka saga kɔbɔ. — Il a châtré le mouton.

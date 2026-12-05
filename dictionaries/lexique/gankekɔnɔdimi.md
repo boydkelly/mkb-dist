@@ -4,7 +4,7 @@ title: "gankekɔnɔdimi"
 description: "Entrée du lexique (sante) : gankekɔnɔdimi, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,5 +23,5 @@ x-dicts: [sante]
 - règles douloureuses
 - dysménorrhée
 - tranchées utérines
-    - *cf. syn.* kolikònòdimi, basikònòdimi, kalobenbana, ganke, gake, nkange (kònòdimi), ganke jalan, ganke kènè ou jiginin ganke
+    - *cf. syn.* kolikɔnɔdimi, basikɔnɔdimi, kalobenbana, ganke, gake, nkange (kɔnɔdimi), ganke jalan, ganke kɛnɛ ou jiginin ganke
 

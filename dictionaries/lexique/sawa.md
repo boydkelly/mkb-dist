@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sawa — sawa, sewa, sáwa, séwa, sɛ́wa"
-description: "Forme écrite sawa : sawa, sewa, sáwa, séwa, sɛ́wa (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sawa : sawa, sewa, sáwa, séwa, sɛ́wa (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "sáwa"
   - "séwa"
   - "sɛ́wa"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sawa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) être content
     - *ex.* n tericɛ sawa la ka tɛmɛ! — Mon ami est très très content!

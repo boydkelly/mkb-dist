@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "donso — donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ"
-description: "Forme écrite donso : donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite donso : donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "dònso"
   - "dònsɔcɛ"
   - "dɔnsɔcɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 250, dyu: "Cɛkɔrɔbaw ka dɔnsɔcɛ ci.", fr: "Les vieux envoyèrent un chasseur."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 251, dyu: "Dɔnsɔcɛ tagara wara nɔ fɛ.", fr: "Le chasseur alla à la poursuite du lion."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## dònso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chasseur
     - *ex.* donso bɛ taga kongo kɔnɔ ka sogo faga. — Le chasseur va en brousse pour tuer l'animal.

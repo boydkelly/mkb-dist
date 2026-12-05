@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛkɛ — cɛkɛ, cɛ̀kɛ"
-description: "Forme écrite cɛkɛ : cɛkɛ, cɛ̀kɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite cɛkɛ : cɛkɛ, cɛ̀kɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "ceke"
 x-surfaces:
   - "cɛkɛ"
   - "cɛ̀kɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## cɛkɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - attieké
     - *ex.* i ka dege cɛkɛ ni jɛgɛ wa? — As-tu esseyé de l'attieké et poisson ?

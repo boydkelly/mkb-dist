@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "masuma — masuma, màsuma"
-description: "Forme écrite masuma : masuma, màsuma (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite masuma : masuma, màsuma (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "masuma"
 x-surfaces:
   - "masuma"
   - "màsuma"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## màsuma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - calmer
     - *ex.* a sigila k'a yɛrɛ masuma. — Il s'est assis pour se calmer.

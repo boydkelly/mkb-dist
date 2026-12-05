@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baden — baden, bàden, báden"
-description: "Forme écrite baden : baden, bàden, báden (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite baden : baden, bàden, báden (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "baden"
   - "bàden"
   - "báden"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## báden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - enfant de la même mère, ami intime
     - *ex.* n badencɛ le. / nin ye n badencɛ ye. — C'est mon frère.

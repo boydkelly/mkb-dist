@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "borifɛn — bolifɛn, borifɛn"
-description: "Forme écrite borifɛn : bolifɛn, borifɛn (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite borifɛn : bolifɛn, borifɛn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "borifen"
 x-surfaces:
   - "bolifɛn"
   - "borifɛn"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## borifɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) moyen de transport
     - *ex.* borifɛnw cayara siraw kan Abijan. — Il y a embouteillage sur les routes d'Abidjan.

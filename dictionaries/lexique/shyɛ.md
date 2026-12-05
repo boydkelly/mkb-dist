@@ -4,7 +4,7 @@ title: "shyɛ"
 description: "Entrée du lexique (sante) : shyɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -21,5 +21,5 @@ x-dicts: [sante]
 *sante (bm)*
 
 - Poule
-    - *cf. syn.* sisè
+    - *cf. syn.* sisɛ
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sewu — sésewu, séwu"
-description: "Forme écrite sewu : sésewu, séwu (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sewu : sésewu, séwu (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sewu"
 x-surfaces:
   - "sésewu"
   - "séwu"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## séwu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - complètement
     - *ex.* Bɛɛ b'i daje sewu kalankɛ wagati la. — Tous se taisent complètement au moment de la lecture.

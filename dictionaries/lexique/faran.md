@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "faran — fara, faran, fàran, fáran"
-description: "Forme écrite faran : fara, faran, fàran, fáran (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite faran : fara, faran, fàran, fáran (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "faran"
   - "fàran"
   - "fáran"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 338, dyu: "A ma ɲa fɔ o ka saga looru mina ka feere ka o fara a kan.", fr: "Ils ne purent faire autrement que d'attraper cinq moutons, de les vendre et d'ajouter leur prix aux dépenses."}
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 374, dyu: "O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.", fr: "Quand ils eurent fini de manger le riz au gras, ils burent du jus de zaban et du thé."}
@@ -34,14 +34,14 @@ x-attestations:
   - {source: verses, anchor: "v-a6bc6a8e", file: "corpus/verses/verses-22.md", line: 840, dyu: "Krista ka jama jigi tun be sabatira ka taga ɲa. Loon o loon, dɔ tun be fara u kan.—Kɛw. 16:5.", fr: "Les assemblées continuaient à s’affermir dans la foi et à grossir de jour en jour (Actes 16:5)."}
   - {source: verses, anchor: "v-fb992dcf", file: "corpus/verses/verses-22.md", line: 945, dyu: "[Jehova] t’a fɛ mɔgɔ si ka halaki, a b’a fɛ bɛɛ ka se ka nimisa ka faran a ka kojuguw la.—2 Piy…", fr: "[Dieu] ne veut pas que même un seul soit détruit, mais il veut que tous parviennent au repentir (2\u00a0Pierre 3:9)."}
   - {source: verses, anchor: "v-7b8691ac", file: "corpus/verses/verses-22.md", line: 1225, dyu: "Dɔ tora ka fara Yezu kundama n’a hakili kan. A koo diyara Ala ni mɔgɔw ye.—Luka 2:52.", fr: "Jésus continuait à progresser en sagesse et à se développer physiquement, et il avait de plus en plus la faveur de Dieu et des hommes (Luc 2:52)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 11, dyu: "K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 97, dyu: "4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 11, dyu: "K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 97, dyu: "4. Bɛɛ jo bɛ ka mɔgɔ wɛrɛw fara i kan ka kaaratɔnw dilan, wali ka don baaratɔnw na, yaasa k’i n…", fr: "4. Toute personne a le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## faran
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - séparer
     - *ex.* kabini n nan na, ne ni lagafiya faran na. — Depuis mon arrivé, je n'ai pas de repos.

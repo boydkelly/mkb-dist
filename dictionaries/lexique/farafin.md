@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "farafin — farafin, fàrafin, maafin"
-description: "Forme écrite farafin : farafin, fàrafin, maafin (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite farafin : farafin, fàrafin, maafin (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "farafin"
   - "fàrafin"
   - "maafin"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## farafin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - peuple noir, africain
     - *ex.* a bɛ farafin fura ta. — Il prends un remède africain.

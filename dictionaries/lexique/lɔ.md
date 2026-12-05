@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔ — lɔ, lɔ̀"
-description: "Forme écrite lɔ : lɔ, lɔ̀ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lɔ : lɔ, lɔ̀ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "lo"
 x-surfaces:
   - "lɔ"
   - "lɔ̀"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 230, dyu: "Fatimata ko, «Sɔn lɔ !»", fr: "Fatimata dit : « C'est un voleur ! »"}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 259, dyu: "Den wurira ka lɔ kɔ a bɛ tagama.", fr: "L'enfant se mit debout et essaya de marcher."}
@@ -33,13 +33,13 @@ x-attestations:
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/dimi.md", line: 48, dyu: "Bɔgɔgbɛni ko : « Aa, ne ma Wuru ye yan dɛ, nka lɔ bugɔri bɛ yan ɲa fla fla. »", fr: "Boue-blanche dit\u00a0: «\u00a0Ah non, je ne l’ai pas vu, mais il y a ici la chicotte, je te donne deux coups seulement.\u00a0»"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 23, dyu: "Muso fana k’a ta ka na lɔ cɛ kɔrɔ ko : « Ele ko i ye subaga ye kɛ ?»", fr: "Elle prit la cuvette et interrogea son mari en ces termes\u00a0:"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 26, dyu: "A donna gbabugu ra ka bɔ yɔrɔnin kelen ka na lɔ ko :", fr: "Elle entra dans la cuisine, en ressortit aussitôt et invita son mari à manger."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## lɔ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - s'arrêter
     - *ex.* lɔgɔ ma lɔ kunu. — Le marché n'a pas eu lieu hier.

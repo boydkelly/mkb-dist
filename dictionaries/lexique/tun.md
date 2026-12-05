@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tun — tun, tùn"
-description: "Forme écrite tun : tun, tùn (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite tun : tun, tùn (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "tun"
 x-surfaces:
   - "tun"
   - "tùn"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 189, dyu: "Bi, o tun ma suguri domu sanni tere ye bɔ.", fr: "Aujourd'hui, ils n'avaient pas mangé le repas d'ouverture du jeûne avant le lever du soleil."}
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 190, dyu: "O tun ma foyi min fana.", fr: "Ils n'avaient rien bu également."}
@@ -69,12 +69,12 @@ x-attestations:
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 9, dyu: "tun bɛ kanbelen sabanan fɛ.", fr: "chaussure. Le troisième avait des médicaments."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## tùn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (mq. inact.) était
     - *ex.* an tun sɛgɛlen bɛ kojugu. — Nous étions trop fatigués.

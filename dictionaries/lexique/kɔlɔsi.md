@@ -4,7 +4,7 @@ title: "kɔlɔsi — kɔlɔsi, kɔrɔsi, kɔ̀lɔsi"
 description: "Forme écrite kɔlɔsi : kɔlɔsi, kɔrɔsi, kɔ̀lɔsi (youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,7 @@ x-attestations:
   - {source: verses, anchor: "v-d15654d3", file: "corpus/verses/verses-22.md", line: 1350, dyu: "Ala y’a ka sagakulu min kalifa aw ma, aw k’o kɔlɔsi ka ɲa ni dusuɲuman ye ka kɛɲɛ ni Ala sago y…", fr: "Prenez soin du troupeau de Dieu qui vous est confié, veillant bien sur lui, non par contrainte, mais de bon cœur devant Dieu (1\u00a0Pierre 5:2)."}
   - {source: verses, anchor: "v-0aaff6b6", file: "corpus/verses/verses-22.md", line: 1360, dyu: "I ka mɔgɔ kalancogo kɔlɔsi.—1 Tim. 4:16.", fr: "Fais constamment attention à […] ton enseignement (1\u00a0Tim. 4:16)."}
   - {source: verses, anchor: "v-f562f001", file: "corpus/verses/verses-22.md", line: 1385, dyu: "[Muso ɲuman] b’a ka soo kɔnɔ koow kɔlɔsi.—Talenw 31.27.", fr: "[Une femme capable] surveille les activités de sa maison (Prov. 31:27)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
 ---
 
 ## kɔ̀lɔsi

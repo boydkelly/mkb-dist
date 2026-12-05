@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baga — baga, bwà, bàa, bàga, bága"
-description: "Forme écrite baga : baga, bwà, bàa, bàga, bága (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
+description: "Forme écrite baga : baga, bwà, bàa, bàga, bága (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bàa"
   - "bàga"
   - "bága"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 106, dyu: "Fatimata ka kabamugu bɔ k'a kɛ baga ye.", fr: "Fatimata a réduit le maïs en farine et en a fait de la bouillie."}
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## bága
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bouillie
     - *ex.* baga bɛ mɔgɔ balo. — la bouillie est nourissante.
@@ -35,7 +35,7 @@ x-attestations:
 
 ## bàga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) accuser, attaquer sans raison
     - *ex.* jɔn kana baga i jɔn ɲɔgɔn ma. — Il ne faut pas que quelqu'un accuse son semblable.

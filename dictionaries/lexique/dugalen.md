@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dugalen — dubalen, dugalen, dùgalen"
-description: "Forme écrite dugalen : dubalen, dugalen, dùgalen (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite dugalen : dubalen, dugalen, dùgalen (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "dubalen"
   - "dugalen"
   - "dùgalen"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p301-29", file: "corpus/proverbs/proverbs.md", line: 3396, dyu: "Woroden ye dugalen le ye, a tɛ flɛ ka ban.", fr: "L'enfant est un miroir pour les parents, on n'en a jamais assez de le regarder."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## dùgalen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - miroir
     - *ex.* n ɲa bɛ n yɛrɛ la dugalen na. — Je me vois dans le mirroir.

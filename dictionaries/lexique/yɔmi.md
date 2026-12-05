@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɔmi"
-description: "Entrée du lexique (personal) : yɔmi, 1 sens."
+description: "Entrée du lexique (julakan) : yɔmi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "yɔmi"
 x-form-loose: "yomi"
 x-surfaces: ["yɔmi"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## yɔmi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - comme
 

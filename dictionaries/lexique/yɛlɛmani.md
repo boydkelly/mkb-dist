@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɛlɛmani"
-description: "Entrée du lexique (personal, sante) : yɛlɛmani, 2 sens."
+description: "Entrée du lexique (julakan, sante) : yɛlɛmani, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -13,12 +13,12 @@ x-langs: [bm, dyu]
 x-form: "yɛlɛmani"
 x-form-loose: "yelemani"
 x-surfaces: ["yɛlɛmani"]
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 ---
 
 ## yɛlɛmani
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - changement
     - *cf.* yɛ̀rɛma

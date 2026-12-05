@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sunguru — sunguru, súnguru"
-description: "Forme écrite sunguru : sunguru, súnguru (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite sunguru : sunguru, súnguru (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "sunguru"
 x-surfaces:
   - "sunguru"
   - "súnguru"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 5, dyu: "fani san ka don sunguru ra. » O tagara yaala yaala.", fr: "en gagnerons, nous achèterons des pagnes pour notre jeune femme.\u00a0» Les"}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## súnguru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jeune fille
     - *ex.* sunguru nin cɛ ka ɲi. — Cette jeune fille est jolie.

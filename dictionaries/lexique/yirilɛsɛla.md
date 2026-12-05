@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yirilɛsɛla"
-description: "Entrée du lexique (personal) : yirilɛsɛla, 1 sens."
+description: "Entrée du lexique (julakan) : yirilɛsɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "yirilɛsɛla"
 x-form-loose: "yirilesela"
 x-surfaces: ["yirilɛsɛla"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## yirilɛsɛla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sculpteur
     - *cf.* yíri

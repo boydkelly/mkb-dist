@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mugan — mugan, mùgan, múgan"
-description: "Forme écrite mugan : mugan, mùgan, múgan (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite mugan : mugan, mùgan, múgan (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,21 +15,21 @@ x-surfaces:
   - "mugan"
   - "mùgan"
   - "múgan"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
 ---
 
 ## múgan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) sucer
     - *ex.* a ka bonbon mugan. — Il a sucé des bonbons.
 
 ## mùgan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vingt
     - *ex.* n sanji mugan le bɛ nin ye. — J'ai vingt ans.

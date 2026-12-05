@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ziirin — siirin, ziirin, zìirin"
-description: "Forme écrite ziirin : siirin, ziirin, zìirin (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite ziirin : siirin, ziirin, zìirin (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,14 +15,14 @@ x-surfaces:
   - "siirin"
   - "ziirin"
   - "zìirin"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: proverbs, anchor: "pothers-45", file: "corpus/proverbs/proverbs.md", line: 3461, dyu: "Ziirin bɛɛ n'a zaana.", fr: "Chaque histoire contient un proverbe."}
 ---
 
 ## ziirin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) conte
     - *ex.* a ka ziirin ziirin fɔ. — Il a raconté une histoire.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔgɔma — sàgoma, sɔgɔma, sɔ̀gɔma"
-description: "Forme écrite sɔgɔma : sàgoma, sɔgɔma, sɔ̀gɔma (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite sɔgɔma : sàgoma, sɔgɔma, sɔ̀gɔma (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sàgoma"
   - "sɔgɔma"
   - "sɔ̀gɔma"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 104, dyu: "Kunu sɔgɔma, Fatimata tagara kaba san lɔgɔ ra.", fr: "Hier matin, Fatimata est allée acheter du maïs au marché."}
   - {source: syllabaire, anchor: "segment-17", file: "corpus/syllabaire/dyu/syllabaire.md", line: 113, dyu: "Sɔgɔma o sɔgɔma, Fatimata bɛ taga ku san lɔgɔ ra.", fr: "Chaque matin Fatimata va acheter de l'igname au marché."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## sɔ̀gɔma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - matin
     - *ex.* sini sɔgɔma, i bena wariko ɲininka. — Demain matin, tu demanderas l'argent.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔni — kɔrɔni, kɔ́rɔni"
-description: "Forme écrite kɔrɔni : kɔrɔni, kɔ́rɔni (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kɔrɔni : kɔrɔni, kɔ́rɔni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "koroni"
 x-surfaces:
   - "kɔrɔni"
   - "kɔ́rɔni"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 69, dyu: "Musa ka kɔrɔni sɛnɛ.", fr: "Moussa a planté du coton."}
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 166, dyu: "«N b'a fɛ ka kɔrɔni fana sɛnɛ.»", fr: "« Je veux cultiver du coton aussi. »"}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## kɔrɔni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - coton
     - *ex.* Musa b'a fɛ ka kɔrɔni sɛnɛ. — Moussa veut cultiver le coton.

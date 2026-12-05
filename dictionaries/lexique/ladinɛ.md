@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ladinɛ — ladinɛ, ladɛnɛ, làdinɛ, ládinɛ, ládnɛ"
-description: "Forme écrite ladinɛ : ladinɛ, ladɛnɛ, làdinɛ, ládinɛ, ládnɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ladinɛ : ladinɛ, ladɛnɛ, làdinɛ, ládinɛ, ládnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "làdinɛ"
   - "ládinɛ"
   - "ládnɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## làdinɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fabriquer, réparer, préparer
     - *ex.* dɛgɛ bɛ ladinɛ cogo di ? — Comment prépare-t-on le dégué ?

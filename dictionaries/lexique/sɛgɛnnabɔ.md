@@ -4,7 +4,7 @@ title: "sɛ̀gɛnnabɔ"
 description: "Entrée du lexique (bamadaba) : sɛ̀gɛnnabɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "segennabo"
 x-surfaces: ["sɛ̀gɛnnabɔ"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## sɛ̀gɛnnabɔ

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fagalikɛla"
-description: "Entrée du lexique (personal) : fagalikɛla, 1 sens."
+description: "Entrée du lexique (julakan) : fagalikɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "fagalikɛla"
 x-form-loose: "fagalikela"
 x-surfaces: ["fagalikɛla"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## fagalikɛla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - meurtrier
 

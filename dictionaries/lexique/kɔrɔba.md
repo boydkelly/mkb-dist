@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔba — kɔrɔba, kɔ́rɔba"
-description: "Forme écrite kɔrɔba : kɔrɔba, kɔ́rɔba (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔrɔba : kɔrɔba, kɔ́rɔba (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "koroba"
 x-surfaces:
   - "kɔrɔba"
   - "kɔ́rɔba"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kɔrɔba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) un vieux
     - *ex.* a tɛ cɛkɔrɔbaw bonya. — Il ne respecte pas les vieux.

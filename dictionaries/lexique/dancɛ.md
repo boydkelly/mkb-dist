@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dancɛ — dancɛ, dàncɛ"
-description: "Forme écrite dancɛ : dancɛ, dàncɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dancɛ : dancɛ, dàncɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "dance"
 x-surfaces:
   - "dancɛ"
   - "dàncɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## dàncɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - frontière
     - *ex.* dancɛ le bɛ jamanaw ɲɔgɔn cɛ. — C'est la frontière qui est entre les pays.

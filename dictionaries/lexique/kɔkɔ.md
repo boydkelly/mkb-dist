@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔkɔ — kɔkɔ, kɔ́gɔ, kɔ́kɔ"
-description: "Forme écrite kɔkɔ : kɔkɔ, kɔ́gɔ, kɔ́kɔ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kɔkɔ : kɔkɔ, kɔ́gɔ, kɔ́kɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "kɔkɔ"
   - "kɔ́gɔ"
   - "kɔ́kɔ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p307-21", file: "corpus/proverbs/proverbs.md", line: 796, dyu: "Fiyentɔ ta kɔgɔ bɔnna bɛrɛkisɛ ra, takanɛnɛ dabɔra.", fr: "Le sel de l'aveugle est versé dans le gravier, il va goûter un à un tout ce que sa main va trouver."}
   - {source: proverbs, anchor: "p292-25", file: "corpus/proverbs/proverbs.md", line: 1361, dyu: "Kɔgɔ bɛ fali kɔ ra, a lɔgɔ b'a ra.", fr: "L'âne porte le sel sur son dos, et il en a envie."}
@@ -33,7 +33,7 @@ x-attestations:
 
 ## kɔkɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - frapper (à la porte)
     - *ex.* a nan na ka kɔkɔ — il est venu frapper à la porte

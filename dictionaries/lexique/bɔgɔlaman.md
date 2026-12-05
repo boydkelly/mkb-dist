@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔgɔlaman — bɔgɔlaman, bɔ̀gɔlaman"
-description: "Forme écrite bɔgɔlaman : bɔgɔlaman, bɔ̀gɔlaman (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite bɔgɔlaman : bɔgɔlaman, bɔ̀gɔlaman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "bogolaman"
 x-surfaces:
   - "bɔgɔlaman"
   - "bɔ̀gɔlaman"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## bɔ̀gɔlaman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) en terre
     - *ex.* so bɔgɔlaman ni faralaman ani yiriliman tɛ kelen ye. — Les maisons en terre, en rocher et en bois sont différentes.

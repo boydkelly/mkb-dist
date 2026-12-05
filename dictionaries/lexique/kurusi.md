@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kurusi — kulusi, kurusi, kùrusi"
-description: "Forme écrite kurusi : kulusi, kurusi, kùrusi (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite kurusi : kulusi, kurusi, kùrusi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "kulusi"
   - "kurusi"
   - "kùrusi"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p296-15", file: "corpus/proverbs/proverbs.md", line: 2136, dyu: "N'i bɛ kurusi karan sula ye, i b'a kukala bɔyɔrɔ kɛ a ra.", fr: "Si tu veux coudre une culotte pour un singe, il faut prévoir une place pour sa queue."}
   - {source: proverbs, anchor: "p310-31", file: "corpus/proverbs/proverbs.md", line: 2731, dyu: "Ni mɔgɔ saba ka jɛn kurusi kelen na, dɔ ta lebu le b'a ra.", fr: "Si trois personnes partagent une culotte, l'un court le danger de rester tout nu un jour."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## kùrusi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pantalon
 

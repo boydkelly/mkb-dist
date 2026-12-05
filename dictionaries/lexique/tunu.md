@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tunu — tunu, tunun, túnu, túnun"
-description: "Forme écrite tunu : tunu, tunun, túnu, túnun (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tunu : tunu, tunun, túnu, túnun (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tunun"
   - "túnu"
   - "túnun"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-22", file: "corpus/proverbs/proverbs.md", line: 1091, dyu: "Ji bɛ jaba ɲa, a ma fɔ ko i ye i tunun k'a turu dɛ.", fr: "L'oignon aime l'eau, mais on ne dit pas de plonger sous l'eau pour le cultiver."}
   - {source: verses, anchor: "v-ef6f2e9e", file: "corpus/verses/verses-22.md", line: 785, dyu: "Aw Faa min be sankolo la, a t’a fɛ denmisɛn nunu dɔ ka tunu.—Mat. 18:14.", fr: "Mon Père qui est au ciel ne désire pas qu’un seul de ces petits meure (Mat. 18:14)."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## túnu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - perdre
     - *ex.* muso k'a ta wari tunu sisansisan. — La femme vient de perdre son argent.

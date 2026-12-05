@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kari — kari, kàari, kàri, kári"
-description: "Forme écrite kari : kari, kàari, kàri, kári (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
+description: "Forme écrite kari : kari, kàari, kàri, kári (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kàari"
   - "kàri"
   - "kári"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
   - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
@@ -27,13 +27,13 @@ x-attestations:
 
 ## kari
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dimanche
 
 ## kári
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) casser, briser
     - *ex.* a kolo karila. — Son os a été cassé.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dawula — dawula, dáwula"
-description: "Forme écrite dawula : dawula, dáwula (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite dawula : dawula, dáwula (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "dawula"
 x-surfaces:
   - "dawula"
   - "dáwula"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## dáwula
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - charme, renommée
     - *ex.* dawulatigi lo — C'est quelqu'un qui a la faculté de plaire.

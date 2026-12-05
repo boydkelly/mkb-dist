@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛlɛ — kɛlɛ, kɛrɛ, kɛ̀lɛ, kɛ́lɛ"
-description: "Forme écrite kɛlɛ : kɛlɛ, kɛrɛ, kɛ̀lɛ, kɛ́lɛ (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 9 sens)."
+description: "Forme écrite kɛlɛ : kɛlɛ, kɛrɛ, kɛ̀lɛ, kɛ́lɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kɛrɛ"
   - "kɛ̀lɛ"
   - "kɛ́lɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
@@ -35,12 +35,12 @@ x-attestations:
   - {source: verses, anchor: "v-8d5f49a4", file: "corpus/verses/verses-22.md", line: 1240, dyu: "Ni laban waati sera, worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ [ni saheli ɲafan fɛ masacɛ] ye.—…", fr: "Au temps de la fin, le roi du Sud engagera le combat avec lui [le roi du Nord] par une poussée (Dan. 11:40)."}
   - {source: verses, anchor: "v-b8fc99f2", file: "corpus/verses/verses-22.md", line: 1255, dyu: "N’u tilanna u ka seereya la tuma min na, sogo dɔ bena . . . u kɛlɛ. A bena se u kɔrɔ k’u faga.—…", fr: "Quand ils auront fini de rendre témoignage, la bête sauvage […] leur fera la guerre, les vaincra et les tuera (Rév. 11:7)."}
   - {source: verses, anchor: "v-c2a4bbe4", file: "corpus/verses/verses-22.md", line: 1420, dyu: "Worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ n’a ye.—Dan. 11:40.", fr: "Le roi du Sud arrivera et ils s’affronteront\u00a0(Dan. 11:40, note)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "udhr-8", file: "corpus/udhr/bm/udhr.md", line: 39, dyu: "Bɛɛ jo don k’i siri jamana sariyabolo ɲumanw na k’i josira bɛrɛw dankariwlew kɛlɛ, i josira min…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
 ---
 
 ## kɛ̀lɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) guerre, bataille, dispute
     - *ex.* Kɛlɛ kɔ ye diya ye. — Après la querelle l'entente!

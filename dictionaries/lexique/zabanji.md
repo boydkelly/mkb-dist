@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "zabanji"
-description: "Entrée du lexique (personal) : zabanji, 1 sens."
+description: "Entrée du lexique (julakan) : zabanji, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,14 +12,14 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "zabanji"
 x-surfaces: ["zabanji"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 374, dyu: "O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.", fr: "Quand ils eurent fini de manger le riz au gras, ils burent du jus de zaban et du thé."}
 ---
 
 ## zabanji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) jus de zaban
 

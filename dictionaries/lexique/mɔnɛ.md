@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɔnɛ — múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ"
-description: "Forme écrite mɔnɛ : múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite mɔnɛ : múnɛ, mɔnɛ, mɔ̀nɛ, mɔ́nɛ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "mɔnɛ"
   - "mɔ̀nɛ"
   - "mɔ́nɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## mɔ́nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - châtré
     - *ex.* saga mɔnɛ lo. — C'est un mouton châtré.
@@ -30,7 +30,7 @@ x-dicts: [personal, youssouf, coulibaly, bamadaba]
 
 ## mɔ̀nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avoir de l'amertume, être frustré
     - *ex.* o mɔnɛ mu kosɔn? — Pourquoi ont-ils de l'amertume?

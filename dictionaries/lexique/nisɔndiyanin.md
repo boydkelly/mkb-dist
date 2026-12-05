@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nisɔndiyanin"
-description: "Entrée du lexique (personal) : nisɔndiyanin, 1 sens."
+description: "Entrée du lexique (julakan) : nisɔndiyanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "nisɔndiyanin"
 x-form-loose: "nisondiyanin"
 x-surfaces: ["nisɔndiyanin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nisɔndiyanin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) heureux
     - *ex.* o nisɔndiyanin bɛ. — Ils sont de bonne humeur.

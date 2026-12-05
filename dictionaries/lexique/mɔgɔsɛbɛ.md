@@ -4,7 +4,7 @@ title: "mɔgɔsɛbɛ — màa sɛbɛ, mɔgɔsɛbɛ, mɔ̀gɔsɛbɛ"
 description: "Forme écrite mɔgɔsɛbɛ : màa sɛbɛ, mɔgɔsɛbɛ, mɔ̀gɔsɛbɛ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

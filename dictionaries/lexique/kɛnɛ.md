@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛnɛ — kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ"
-description: "Forme écrite kɛnɛ : kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
+description: "Forme écrite kɛnɛ : kɛnɛ, kɛ̀nɛ, kɛ̀ɲɛ, kɛ́nɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kɛ̀nɛ"
   - "kɛ̀ɲɛ"
   - "kɛ́nɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 158, dyu: "Fatimata ka fani siri ka taga fɛti kɛnɛ kan.", fr: "Fatimata a attaché le pagne pour aller à la place des fêtes."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 258, dyu: "Fatimata ta den ka san kelen sɔrɔ tuma min na, lɔn dɔ Fatimata tun bɛ susuri kɛra kɛnɛ ma. A ta…", fr: "Quand l'enfant de Fatimata a atteint un an, un jour, elle pilait dehors et l'enfant apprenait à marcher."}
@@ -33,18 +33,18 @@ x-attestations:
   - {source: verses, anchor: "v-c6bc0779", file: "corpus/verses/verses-22.md", line: 525, dyu: "Aw kana aw yɛrɛ kɛɲɛ ni bii diɲɛ ye.—Ɔrɔm. 12:2.", fr: "Ne vous laissez plus modeler par ce monde (Rom. 12:2)."}
   - {source: verses, anchor: "v-3a8222cf", file: "corpus/verses/verses-22.md", line: 600, dyu: "Krista sara an ka hakɛw kosɔn, ka kɛɲɛ ni Ala ka kuma ye . . . A kununna.—1 Kor. 15:3, 4.", fr: "Christ est mort pour nos péchés conformément aux Écritures […] et il a été ressuscité (1\u00a0Cor. 15:3,\u00a04)."}
   - {source: verses, anchor: "v-d15654d3", file: "corpus/verses/verses-22.md", line: 1350, dyu: "Ala y’a ka sagakulu min kalifa aw ma, aw k’o kɔlɔsi ka ɲa ni dusuɲuman ye ka kɛɲɛ ni Ala sago y…", fr: "Prenez soin du troupeau de Dieu qui vous est confié, veillant bien sur lui, non par contrainte, mais de bon cœur devant Dieu (1\u00a0Pierre 5:2)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 76, dyu: "Bɛɛ b’i yɛrɛ ye miirisira ni taasi ni diinɛko la; o jo b’i yamaruya ka diinɛ n’i dannako falen,…", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 95, dyu: "2. Baaraw mana kɛɲɛ, saraw ka kan ka kɛɲɛ ; mɔgɔ ma bɔ mɔgɔ la, bɛɛ ka kan o la.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/bm/udhr.md", line: 76, dyu: "Bɛɛ b’i yɛrɛ ye miirisira ni taasi ni diinɛko la; o jo b’i yamaruya ka diinɛ n’i dannako falen,…", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 95, dyu: "2. Baaraw mana kɛɲɛ, saraw ka kan ka kɛɲɛ ; mɔgɔ ma bɔ mɔgɔ la, bɛɛ ka kan o la.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
 ---
 
 ## kɛnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) circoncision
     - *ex.* cɛ nin ma don kɛnɛ na. (ma bla kɛnɛ la) — Cet homme n'est pas circoncis.
@@ -56,7 +56,7 @@ x-attestations:
 
 ## kɛ́nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) être en bonne santé
     - *ex.* n ka kɛnɛ. i ni cɛ. — Je vais bien. Merci.

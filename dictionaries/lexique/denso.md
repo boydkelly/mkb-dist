@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "denso — denso, dénso"
-description: "Forme écrite denso : denso, dénso (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite denso : denso, dénso (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "denso"
 x-surfaces:
   - "denso"
   - "dénso"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## denso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - utérus
 

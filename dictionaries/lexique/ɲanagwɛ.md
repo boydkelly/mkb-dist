@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanagwɛ — nyanagbɛ, ɲanagbɛ, ɲánagwɛ"
-description: "Forme écrite ɲanagwɛ : nyanagbɛ, ɲanagbɛ, ɲánagwɛ (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite ɲanagwɛ : nyanagbɛ, ɲanagbɛ, ɲánagwɛ (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,14 +16,14 @@ x-surfaces:
   - "nyanagbɛ"
   - "ɲanagbɛ"
   - "ɲánagwɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p393-9", file: "corpus/proverbs/proverbs.md", line: 1396, dyu: "Kɔnɔnin kelen tɛ denminsɛnnin fila ɲanagwɛ.", fr: "Un seul oiseau ne peut pas amuser deux enfants."}
 ---
 
 ## ɲánagwɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) s'amuser
     - *ex.* n ka n yɛrɛ ɲanagwɛ kosɔbɛ. — Je me suis très bien amusé.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "to — to, tò, tó"
-description: "Forme écrite to : to, tò, tó (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite to : to, tò, tó (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "to"
   - "tò"
   - "tó"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 196, dyu: "O le ra, sunkaro ra, mɔgɔ ka kan ka hakiri to a yɛrɛ ra domuni ko ra.", fr: "C'est pourquoi au mois de carême, on doit faire attention à soi quand on mange."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 265, dyu: "Ali nana ko, « Fatimata, i kana sɔn ka den to a kelen na. O man ɲi.»", fr: "Ali vint et dit : «Fatimata, ne laisse pas l'enfant tout seul. Ce n'est pas bien. »"}
@@ -71,15 +71,15 @@ x-attestations:
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sula.md", line: 8, dyu: "A ko min sera ka bere bon ngɔnisun kan, ni a ma to yi, o tigi le b’a ta denmuso furu.", fr: "Il appela tous les animaux et leur annonça la nouvelle."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 15, dyu: "Ni min k’a ta bere firi, a b’a mina k’a to yi.", fr: "Le singe le retenait et cet animal était éliminé du jeu."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 17, dyu: "Ni min k’a ta firi, a b’a mina k’a to yi.", fr: "Le singe saisit le bâton de son ami et le lui rejeta."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-28", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
 ---
 
 ## tó
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) laisser
     - *ex.* aviyɔn bena taga k'an to dɛ! — L'avion va partir sans nous!
@@ -104,7 +104,7 @@ x-attestations:
 
 ## tò
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - boule de nourriture pilée
     - *ex.* a ka tosɔngɔ di muso ma ko a ka taga lɔgɔfiyɛ la. — Il a donné l'argent du to à la femme pour qu'elle aille au marché.

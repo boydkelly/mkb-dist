@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sama — sama, saman, sàma, sàman"
-description: "Forme écrite sama : sama, saman, sàma, sàman (personal, youssouf, coulibaly, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite sama : sama, saman, sàma, sàman (julakan, youssouf, coulibaly, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "saman"
   - "sàma"
   - "sàman"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-10", file: "corpus/syllabaire/dyu/syllabaire.md", line: 55, dyu: "A ka saga sama.", fr: "Il a tiré le mouton."}
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
@@ -33,7 +33,7 @@ x-attestations:
 
 ## sàma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) tirer
     - *ex.* denin bɛ wulu sama a toro ma. — Le petit enfant tire le chien par l'oreille.

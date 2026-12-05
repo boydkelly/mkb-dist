@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ci — ci, cì, cìi, cí"
-description: "Forme écrite ci : ci, cì, cìi, cí (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite ci : ci, cì, cìi, cí (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "cì"
   - "cìi"
   - "cí"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 250, dyu: "Cɛkɔrɔbaw ka dɔnsɔcɛ ci.", fr: "Les vieux envoyèrent un chasseur."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
@@ -38,12 +38,12 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 23, dyu: "Suruku ko : « Aa, Sonsani, ele ye kɔn ka i ta kun ci. »", fr: "La hyène dit\u00a0: «\u00a0D’accord. Mais c’est toi qui commences.\u00a0»"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 25, dyu: "A ko : « Ne ka n ta kun ci. »", fr: "Il fit cela pour faire croire qu’il cassait la tête de son lionceau."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 26, dyu: "Suruku nalonmanba, k’a ta jaraden bɔ k’a mina a sen fla ma, k’a kun fɛtɛ yiri kan k’a ci.", fr: "La hyène, toute bête, prit son lionceau par les pattes arrières et lui écrasa la tête contre l’arbre."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 119, dyu: "1. I ka hadamadenɲa yiriwali sirilen be maaya jɛkulu min na, o ka ci b’i kan.", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 119, dyu: "1. I ka hadamadenɲa yiriwali sirilen be maaya jɛkulu min na, o ka ci b’i kan.", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
 ---
 
 ## cí
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - envoyer
     - *ex.* a ka saga ci n ma seliba la. — Il m'a envoyé un mouton pour la Tabaski.

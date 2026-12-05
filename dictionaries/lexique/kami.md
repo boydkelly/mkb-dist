@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kami — kami, kàmi, kèmu, kìmi"
-description: "Forme écrite kami : kami, kàmi, kèmu, kìmi (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite kami : kami, kàmi, kèmu, kìmi (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "kàmi"
   - "kèmu"
   - "kìmi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-3", file: "corpus/proverbs/proverbs.md", line: 1231, dyu: "Kami ta ɲɛgɛnw b'a kɔ kan, adamaden ta b'a kɔnɔ.", fr: "Les points de beauté de la pintade sont sur son dos, les points de beauté de l'homme intelligent sont dans son cœur."}
 ---
 
 ## kàmi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pintade
     - *ex.* kami ya ɲɛgɛnw b'a kɔ kan, adamaden ya b'a kɔnɔ. — La beauté de la pintade se trouve sur le dos, la beauté de l'homme se trouve dans le cœur.

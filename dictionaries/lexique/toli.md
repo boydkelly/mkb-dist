@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "toli — toli, tori, tòli, tòri, tóli"
-description: "Forme écrite toli : toli, tori, tòli, tòri, tóli (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
+description: "Forme écrite toli : toli, tori, tòli, tòri, tóli (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "tòli"
   - "tòri"
   - "tóli"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p393-15", file: "corpus/proverbs/proverbs.md", line: 1441, dyu: "Kukala tɛ tori fɛ, nka Ala b'a fifa.", fr: "Le crapaud n'a pas de queue, mais Dieu le souffle."}
 ---
 
 ## tòli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pourrir
     - *ex.* wɔsɔw bɛ toli suma kɔnɔ. — Les patates pourrissent à l'humidité.

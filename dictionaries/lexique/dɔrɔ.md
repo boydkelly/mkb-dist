@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔrɔ — dɔlɔ, dɔrɔ, dɔ̀rɔ"
-description: "Forme écrite dɔrɔ : dɔlɔ, dɔrɔ, dɔ̀rɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite dɔrɔ : dɔlɔ, dɔrɔ, dɔ̀rɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "dɔlɔ"
   - "dɔrɔ"
   - "dɔ̀rɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "pothers-40", file: "corpus/proverbs/proverbs.md", line: 876, dyu: "Hakiri le bɛ ɲɔɔ kɛ dɔrɔ ye.", fr: "C'est l'intelligence qui fait la bière de mil."}
   - {source: proverbs, anchor: "pothers-24", file: "corpus/proverbs/proverbs.md", line: 1601, dyu: "Miiri le ɲɔ kɛra dɔrɔ ye.", fr: "C'est la réflexion qui transforme le mil en bière."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## dɔ̀rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - boisson alcoolisée
     - *ex.* ɲɔdɔlɔ ni kabadɔlɔ, ani binbiridɔlɔ, ye capalo ye. — Le tchapalo est une boisson alcoolisée à base de mil, maïs, ou sorgho.

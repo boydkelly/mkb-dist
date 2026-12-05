@@ -4,7 +4,7 @@ title: "kaliya — kaliya, káliya, kɛ́liya"
 description: "Forme écrite kaliya : kaliya, káliya, kɛ́liya (youssouf, sante, bamadaba ; 3 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,7 @@ x-dicts: [youssouf, sante, bamadaba]
 
 - se dit de nombreuses maladies, spécialement celles des organes génitaux : hydrocèle, hernies... ; toute maladie
 - chronique autour d’une articulation, viscère ou muscle ; sensation d’avoir une tuméfaction interne ; manifestation d’angoisse ; − hernies ; - cystocèle ; - hydrocèle.
-- VARIANTE(S) = keliya, keua, jiginnin kaliya, kaliya kòdimi...
+- VARIANTE(S) = keliya, keua, jiginnin kaliya, kaliya kɔdimi...
 
 ## káliya
 

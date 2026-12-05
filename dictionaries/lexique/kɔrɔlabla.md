@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔlabla — kɔrɔlabla, kɔ́rɔlabla"
-description: "Forme écrite kɔrɔlabla : kɔrɔlabla, kɔ́rɔlabla (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kɔrɔlabla : kɔrɔlabla, kɔ́rɔlabla (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "korolabla"
 x-surfaces:
   - "kɔrɔlabla"
   - "kɔ́rɔlabla"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## kɔ́rɔlabla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sous-vêtement
     - *ex.* i kana n kɛ a kɔrɔlabla ye, n'i ma n kɛ derekeba ye. — Il ne faut pas me sous-estimer, quand tu ne peux pas me respecter.

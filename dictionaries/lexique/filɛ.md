@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "filɛ — filɛ, filɛ́, flɛ, flɛ́, fílɛ"
-description: "Forme écrite filɛ : filɛ, filɛ́, flɛ, flɛ́, fílɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite filɛ : filɛ, filɛ́, flɛ, flɛ́, fílɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "flɛ"
   - "flɛ́"
   - "fílɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 272, dyu: "Fatimata borira ka taga den ta ko, «Ali, na den flɛ ! A man kɛnɛ !»", fr: "Fatimata courut prendre l'enfant et dit : «Ali, viens voir l'enfant. Elle est malade. »"}
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 275, dyu: "O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»", fr: "Arrivés là-bas, l'infirmière examina l'enfant et dit : «C'est du paludisme. »"}
@@ -36,12 +36,12 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 53, dyu: "« Na yan, i n’a fɔ ele bɛ yerikɛ ka ɲa, i bɛna fɛn dɔ flɛ an ye dinga kɔnɔ. »", fr: "Le singe passa non loin de là."}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 56, dyu: "Kabini o fɔra, Sonsani ko : « Aw y’a to ne bɛ kɔn k’a flɛ »", fr: "Alors, le lièvre dit\u00a0:"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: udhr, anchor: "udhr-28", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
 ---
 
 ## filɛ́
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - regarder
     - *ex.* a ya mobili filɛ nin ye. — Voici sa voiture.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "san — san, sanji, sankolo, sàn, sànga, sán, sánkolo"
-description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 14 sens)."
+description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 14 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "sànga"
   - "sán"
   - "sánkolo"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-03", file: "corpus/syllabaire/dyu/syllabaire.md", line: 14, dyu: "Minata bɛ kaba san.", fr: "Minata achète du maïs."}
   - {source: syllabaire, anchor: "segment-08", file: "corpus/syllabaire/dyu/syllabaire.md", line: 41, dyu: "Fatimata bɛ lɔgɔ san.", fr: "Fatimata achète du bois."}
@@ -73,7 +73,7 @@ x-attestations:
 
 ## sán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ciel
     - *ex.* san finna, sanji bɛ na. — Le ciel s'obscurcit, il va pleuvoir.
@@ -81,7 +81,7 @@ x-attestations:
 
 ## sàn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) acheter
     - *ex.* n ka malo san. — J'ai acheté du riz.

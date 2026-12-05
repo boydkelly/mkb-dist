@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "surafana — sulafana, surafana, súrafana"
-description: "Forme écrite surafana : sulafana, surafana, súrafana (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite surafana : sulafana, surafana, súrafana (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "sulafana"
   - "surafana"
   - "súrafana"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## súrafana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - repas de nuit
 

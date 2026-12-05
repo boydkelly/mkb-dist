@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "salibagatɔ — salibagatɔ, sàlibagatɔ"
-description: "Forme écrite salibagatɔ : salibagatɔ, sàlibagatɔ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite salibagatɔ : salibagatɔ, sàlibagatɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "salibagato"
 x-surfaces:
   - "salibagatɔ"
   - "sàlibagatɔ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sàlibagatɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - paresseux
     - *ex.* salibagatɔ tɛ baara fɛ. — Le paresseux n'aime pas travailler.

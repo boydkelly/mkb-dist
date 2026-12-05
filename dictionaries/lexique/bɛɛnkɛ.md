@@ -4,7 +4,7 @@ title: "bɛɛnkɛ — bélen kɛ, béren kɛ, bɛɛnkɛ, bɛ́n kɛ, bɛ́rɛn k
 description: "Forme écrite bɛɛnkɛ : bélen kɛ, béren kɛ, bɛɛnkɛ, bɛ́n kɛ, bɛ́rɛn kɛ, bɛ́ɛnkɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nunsii"
-description: "Entrée du lexique (personal) : nunsii, 1 sens."
+description: "Entrée du lexique (julakan) : nunsii, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "nunsii"
 x-surfaces: ["nunsii"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nunsii
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poil du nez
     - *cf.* síi

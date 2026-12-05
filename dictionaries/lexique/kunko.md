@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunko — kunko, kùnko"
-description: "Forme écrite kunko : kunko, kùnko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kunko : kunko, kùnko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,16 +14,16 @@ x-form: "kunko"
 x-surfaces:
   - "kunko"
   - "kùnko"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-90", file: "corpus/proverbs/proverbs.md", line: 2711, dyu: "Ni mɔgɔ ma sa a kunko tɛ ban", fr: "Les soucis font partie de la vie"}
   - {source: verses, anchor: "v-e2536139", file: "corpus/verses/verses-22.md", line: 120, dyu: "Mɔgɔ kelen kelen bɛɛ bena lɔ n’a yɛrɛ kunko ye.—Gal. 6:5.", fr: "Chacun portera sa propre charge (Gal. 6:5)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 118, dyu: "1. Sìgida’ ya hákɛ’ ye mɔgɔ kélen kélen bɛɛ kùnko ye, k’à lá à kán ní sìgida’ tɛ, i ya mɔgɔya’ …", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 118, dyu: "1. Sìgida’ ya hákɛ’ ye mɔgɔ kélen kélen bɛɛ kùnko ye, k’à lá à kán ní sìgida’ tɛ, i ya mɔgɔya’ …", fr: "1. L’individu a des devoirs envers la communauté dans laquelle seul le libre et plein développement de sa personnalité est possible."}
 ---
 
 ## kùnko
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - problème
     - *ex.* kunko bɛ bɛɛ la, nka kunkow tɛ kelen ye. — Chacun a un problème, mais les problèmes sont différents.

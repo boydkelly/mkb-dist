@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunkolo — kunkolo, kùnkolo, kùnkólo"
-description: "Forme écrite kunkolo : kunkolo, kùnkolo, kùnkólo (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kunkolo : kunkolo, kùnkolo, kùnkólo (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "kunkolo"
   - "kùnkolo"
   - "kùnkólo"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
   - {source: proverbs, anchor: "p306-29", file: "corpus/proverbs/proverbs.md", line: 511, dyu: "Dondokɔrɔ kunkolo tɛ dogo nan na.", fr: "La tête du vieux coq est toujours visible dans la sauce."}
@@ -26,9 +26,9 @@ x-attestations:
 
 ## kùnkolo
 
-*personal (dyu)*
+*julakan (dyu)*
 
-- tête
+- (n) tête
     - *ex.* n kunkolo bɛ n dimi. — J'ai mal à la tête.
 
 ## kùnkolo

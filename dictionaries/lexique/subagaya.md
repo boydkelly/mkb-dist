@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "subagaya — subagaya, sú baa ya, súbagaya"
-description: "Forme écrite subagaya : subagaya, sú baa ya, súbagaya (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite subagaya : subagaya, sú baa ya, súbagaya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "subagaya"
   - "sú baa ya"
   - "súbagaya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p298-31", file: "corpus/proverbs/proverbs.md", line: 2936, dyu: "Ɲɔgɔn bamusodomu le bɛ subagaya diya.", fr: "Se manger les mères les uns des autres rend la sorcellerie intéressante."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/subagaya.md", line: 8, dyu: "Muso tun bɛ miirira ko ale kɔgɔra subagaya ra kosɛbɛ.", fr: "La femme pensait qu’elle était plus forte que son mari."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## subagaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) sorcellerie
     - *ex.* mɔgɔ min ma subagaya la, subaga tɛ se o tigi la. — Le sorcier n'a pas de pouvoir à celui qui ne croit pas à la sorcellerie.

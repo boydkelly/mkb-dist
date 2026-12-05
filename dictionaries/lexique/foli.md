@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "foli — foli, fòli"
-description: "Forme écrite foli : foli, fòli (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite foli : foli, fòli (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "foli"
 x-surfaces:
   - "foli"
   - "fòli"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## fòli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) salutation
     - *ex.* i ya foli bena se o ma. — Je vais transmettre tes salutations.

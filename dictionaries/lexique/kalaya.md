@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kalaya — kalaya, kálaya"
-description: "Forme écrite kalaya : kalaya, kálaya (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kalaya : kalaya, kálaya (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "kalaya"
 x-surfaces:
   - "kalaya"
   - "kálaya"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## kálaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) chauffer, rechauffer
     - *ex.* a ka ji kalaya. — Elle a chauffé de l'eau.

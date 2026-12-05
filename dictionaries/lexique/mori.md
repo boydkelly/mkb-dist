@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mori — mori, móri, mɔ́ri"
-description: "Forme écrite mori : mori, móri, mɔ́ri (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite mori : mori, móri, mɔ́ri (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "mori"
   - "móri"
   - "mɔ́ri"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p295-28", file: "corpus/proverbs/proverbs.md", line: 1641, dyu: "Mori bɛɛ n'a lɔyɔrɔ lo misiri ra.", fr: "Chaque maître religieux a sa place dans la mosquée."}
 ---
 
 ## móri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - marbout
     - *ex.* a taga ra moriw ɲininka. — Il est allé interroger les marabouts

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mugu — mugu, mùgu, mùugu, múgu, nbùgu"
-description: "Forme écrite mugu : mugu, mùgu, mùugu, múgu, nbùgu (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite mugu : mugu, mùgu, mùugu, múgu, nbùgu (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "mùugu"
   - "múgu"
   - "nbùgu"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-28", file: "corpus/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
   - {source: proverbs, anchor: "p309-16", file: "corpus/proverbs/proverbs.md", line: 976, dyu: "I kɛra dɛgɛsusukolonkalan ye, i kun gwɛra, i ma mugu domu.", fr: "Tu es devenu comme le pilon qui a pilé le dégué, ta tête est blanche, mais tu n'as mangé de farine."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## múgu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poudre
     - *ex.* a ko safunɛmugu tɛ sɔrɔla fewu — Il dit qu'on ne trouve aucun savon en poudre.
@@ -64,7 +64,7 @@ x-attestations:
 
 - entorse
 - luxation
-    - *cf. syn.* lòbòli, muku, wulukutuli
+    - *cf. syn.* lɔbɔli, muku, wulukutuli
 
 ## mùgu
 

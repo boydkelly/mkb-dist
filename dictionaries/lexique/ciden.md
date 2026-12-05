@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ciden — ciden, cíden"
-description: "Forme écrite ciden : ciden, cíden (personal, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite ciden : ciden, cíden (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "ciden"
 x-surfaces:
   - "ciden"
   - "cíden"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 ---
 
 ## cíden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - messager
 

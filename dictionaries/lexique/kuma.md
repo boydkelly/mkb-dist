@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kuma — kuma, kuman, kúma, kúman"
-description: "Forme écrite kuma : kuma, kuman, kúma, kúman (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite kuma : kuma, kuman, kúma, kúman (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "kuman"
   - "kúma"
   - "kúman"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
   - {source: proverbs, anchor: "p306-6", file: "corpus/proverbs/proverbs.md", line: 21, dyu: "« Baara wɛrɛ tɛ ne ra ni nin tɛ », o kuma ka jugu wokɔnɔfɛn ma dɛ !", fr: "Quand le creuseur dit : « Je n'ai rien d'autre à faire que ça !» Cela fait peur au rat qui est dans le trou."}
@@ -63,12 +63,12 @@ x-attestations:
   - {source: verses, anchor: "v-ef015843", file: "corpus/verses/verses-22.md", line: 1440, dyu: "N’aw ye ne ka kuma bato, aw be kɛ n ka kalandenw ye tiɲɛ na. O la, aw bena tiɲɛ lɔn, o tiɲɛ le …", fr: "Si vous restez attachés à mes paroles, vous êtes vraiment mes disciples, et vous connaîtrez la vérité, et la vérité vous libérera (Jean 8:31, 32)."}
   - {source: verses, anchor: "v-4a9a12fc", file: "corpus/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 18, dyu: "Ayiwa, a boritɔ, a ka kuma dɔ fɔ Bakɔrɔni ye."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
 ---
 
 ## kúma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) parole
     - *ex.* i bɛ kuma bɔ n da la ! — Arrête ton bavardage !

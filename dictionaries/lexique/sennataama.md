@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sennataama — sennataama, sènnataama"
-description: "Forme écrite sennataama : sennataama, sènnataama (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite sennataama : sennataama, sènnataama (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "sennataama"
 x-surfaces:
   - "sennataama"
   - "sènnataama"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## sènnataama
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - marcher à pied
     - *ex.* sennataama man di n ye. — Je n'aime pas marcher à pied.

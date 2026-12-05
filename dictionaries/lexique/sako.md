@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sako — sako, sàko"
-description: "Forme écrite sako : sako, sàko (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite sako : sako, sàko (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "sako"
 x-surfaces:
   - "sako"
   - "sàko"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sàko
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - choix
     - *ex.* bɛɛ sako b'i basu la. — Chacun a son choix du cadavre de sa mère(chacun est maître de son oeuvre).

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "damadama — damadama, dàmadama, dámadama"
-description: "Forme écrite damadama : damadama, dàmadama, dámadama (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite damadama : damadama, dàmadama, dámadama (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "damadama"
   - "dàmadama"
   - "dámadama"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## dámadama
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - quelques
     - *ex.* lɛɛri daman daman timinin kɔfɛ. — Quelques heures plus tard.

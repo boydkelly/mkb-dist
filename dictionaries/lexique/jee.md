@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jee — je, jee, jé(e), jée"
-description: "Forme écrite jee : je, jee, jé(e), jée (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite jee : je, jee, jé(e), jée (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "jee"
   - "jé(e)"
   - "jée"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## jée
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - courge
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bena — bena, béna, bɛna, bɛ́na"
-description: "Forme écrite bena : bena, béna, bɛna, bɛ́na (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite bena : bena, béna, bɛna, bɛ́na (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "béna"
   - "bɛna"
   - "bɛ́na"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 164, dyu: "Dugutigi ko, «I bɛna mun le sɛnɛ a ra ?».", fr: "Le chef de village dit : « Que vas-tu y cultiver ? »"}
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 175, dyu: "Ali ka bese ta ko a bɛna yiri tigɛ.", fr: "Ali a pris la machette dans l'intention de couper le bois."}
@@ -93,14 +93,14 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 20, dyu: "Flatigi ko : « Ni an sera yi sisan, a bɛna kunu. » O jɛnna ka o senw don", fr: "Celui qui avait les médicaments dit\u00a0: «\u00a0Si nous y arrivons maintenant, je"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 112, dyu: "2. Fɛn ó fɛn bɔra lɔnkow ni sékow ni másalaw kɔnɔ, ní à béna kɛ báasi ye mɔgɔw mà, à kɛra ù ból…", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 112, dyu: "2. Fɛn ó fɛn bɔra lɔnkow ni sékow ni másalaw kɔnɔ, ní à béna kɛ báasi ye mɔgɔw mà, à kɛra ù ból…", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## bena
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mq. future
     - *ex.* n'Ala sɔnna, an bena taga. — Si Dieu le veut, nous partirons.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "suguni — suguni, sumuni"
-description: "Forme écrite suguni : suguni, sumuni (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite suguni : suguni, sumuni (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "suguni"
 x-surfaces:
   - "suguni"
   - "sumuni"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## suguni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bouton, furoncle, ampule
 

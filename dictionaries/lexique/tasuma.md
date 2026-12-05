@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tasuma — ta, tasuma, tá, tásuma"
-description: "Forme écrite tasuma : ta, tasuma, tá, tásuma (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tasuma : ta, tasuma, tá, tásuma (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tasuma"
   - "tá"
   - "tásuma"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
   - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 145, dyu: "Fatimata bɛ tasuma mɛnɛ ka sagasogo tobi.", fr: "Fatimata fait du feu et fait cuire la viande."}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## tásuma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - feu
     - *ex.* o yɔrɔ nin bɛɛ, Fatu ka tasuma mɛnɛ. — Au mème moment, Fatu a allumé le feu.

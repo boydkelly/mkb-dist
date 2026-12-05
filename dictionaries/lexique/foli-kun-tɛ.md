@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "foli kun tɛ."
-description: "Entrée du lexique (personal) : foli kun tɛ., 1 sens."
+description: "Entrée du lexique (julakan) : foli kun tɛ., 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "foli-kun-tɛ"
 x-form-loose: "foli-kun-te"
 x-surfaces: ["foli kun tɛ."]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## foli kun tɛ.
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp) De rien. Je vous en prie.
 

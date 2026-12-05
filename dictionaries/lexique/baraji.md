@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baraji — baraji, bàlayi, bàraji"
-description: "Forme écrite baraji : baraji, bàlayi, bàraji (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite baraji : baraji, bàlayi, bàraji (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "baraji"
   - "bàlayi"
   - "bàraji"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## bàraji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bénédiction
     - *cf. syn.* duga

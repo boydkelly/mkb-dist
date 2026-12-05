@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baara — baara, báara"
-description: "Forme écrite baara : baara, báara (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite baara : baara, báara (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "baara"
 x-surfaces:
   - "baara"
   - "báara"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 254, dyu: "Cɛkɔrɔbaw kɔ, «Cɛ, i ni cɛ, i ta baara cogo ɲana. Ala bɛna i sara.»", fr: "Les vieux dirent : « Jeune homme, merci. Tu as bien travaillé, Dieu te récompensera.»"}
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 306, dyu: "A wurira ko a bɛ taga baara ɲini Abijan.", fr: "Il décida d'aller chercher du travail à Abidjan."}
@@ -27,19 +27,19 @@ x-attestations:
   - {source: proverbs, anchor: "p296-11", file: "corpus/proverbs/proverbs.md", line: 2506, dyu: "Ni baara tɛ i ra, kɛ mɔgɔ fɛ min tɛ i fɛ.", fr: "Si tu n'as vraiment rien à faire, cherche la compagnie de quelqu'un qui ne t'aime pas."}
   - {source: verses, anchor: "v-db8db38e", file: "corpus/verses/verses-22.md", line: 770, dyu: "Adamadenw be Ala ka koo yebaliw ye ka gwɛ a ka baara fɛ.—Ɔrɔm. 1:20.", fr: "Ses qualités invisibles […] se voient clairement […] dans les choses qu’il a faites (Rom. 1:20)."}
   - {source: verses, anchor: "v-351c0f35", file: "corpus/verses/verses-22.md", line: 1485, dyu: "Anw kɛra baarakɛɲɔgɔnw ye Ala ka baara la.—1 Kor. 3:9.", fr: "Nous sommes les collaborateurs de Dieu (1\u00a0Cor. 3:9)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 94, dyu: "1. Mɔgɔ bɛɛ ka kan ni baara ye, baaracogo ɲuman in baara nafaman; bɛɛ ka kan ka tanga baarantaɲ…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 113, dyu: "2. Bɛɛ tɔgɔ n’i ka nafa ka kan ka lakana i ka dɔnko ni sɛbɛnko ni masiriko baara kɛlenw na.", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 94, dyu: "1. Mɔgɔ bɛɛ ka kan ni baara ye, baaracogo ɲuman in baara nafaman; bɛɛ ka kan ka tanga baarantaɲ…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/bm/udhr.md", line: 113, dyu: "2. Bɛɛ tɔgɔ n’i ka nafa ka kan ka lakana i ka dɔnko ni sɛbɛnko ni masiriko baara kɛlenw na.", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 93, dyu: "1. Bɛɛ ká kán ni báara’ ye, báara’ mín kà dí à ye, bèn te kɛ à kán báara’ mín na ; bɛɛ ká kán k…", fr: "1. Toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
 ---
 
 ## báara
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) travail
     - *ex.* n muso ka baara sɔrɔ. — Ma femme a trouvé un travail.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bi — bi, bè, bì, bí, bî"
-description: "Forme écrite bi : bi, bè, bì, bí, bî (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite bi : bi, bè, bì, bí, bî (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bì"
   - "bí"
   - "bî"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 82, dyu: "Ali ma taga lɔgɔ ra bi.", fr: "Ali n'est pas allé au marché aujourd'hui."}
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 84, dyu: "A ma sɔrɔri kɛ bi.", fr: "Il n'a pas eu de gain aujourd'hui."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## bí
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dizaine
     - *ex.* bi saba — trente
@@ -39,7 +39,7 @@ x-attestations:
 
 ## bì
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - aujourd'hui
     - *ex.* bi ye tarata ye. — Aujourd'hui c'est mardi.

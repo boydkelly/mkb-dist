@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "turu — tulu, turu, túru"
-description: "Forme écrite turu : tulu, turu, túru (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 7 sens)."
+description: "Forme écrite turu : tulu, turu, túru (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "tulu"
   - "turu"
   - "túru"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-22", file: "corpus/proverbs/proverbs.md", line: 1091, dyu: "Ji bɛ jaba ɲa, a ma fɔ ko i ye i tunun k'a turu dɛ.", fr: "L'oignon aime l'eau, mais on ne dit pas de plonger sous l'eau pour le cultiver."}
   - {source: proverbs, anchor: "p295-10", file: "corpus/proverbs/proverbs.md", line: 1946, dyu: "Mɔgɔ tɛ kala ye, ka i ɲa turu a ra.", fr: "On ne voit pas la paille pour aller se piquer les yeux dessus."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## túru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) huile, graisse
     - *ex.* duru wulen — huile rouge (huile de palme)

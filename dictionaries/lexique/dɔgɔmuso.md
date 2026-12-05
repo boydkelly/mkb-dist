@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔgɔmuso — dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso"
-description: "Forme écrite dɔgɔmuso : dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite dɔgɔmuso : dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "dɔgɔmuso"
   - "dɔ́gɔmuso"
   - "jwá muso"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-e3328b49", file: "corpus/verses/verses-22.md", line: 955, dyu: "Marita, n’a dɔgɔmuso, ni Lazari koo tun ka di Yezu ye.—Zan 11:5.", fr: "Jésus aimait Marthe et sa sœur et Lazare (Jean 11:5)."}
 ---
 
 ## dɔgɔmuso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - soeur cadette
     - *cf.* mùso

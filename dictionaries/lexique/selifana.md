@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "selifana — selifana, sélifàna"
-description: "Forme écrite selifana : selifana, sélifàna (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite selifana : selifana, sélifàna (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "selifana"
 x-surfaces:
   - "selifana"
   - "sélifàna"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## selifana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - 2ie prière (14h)
 

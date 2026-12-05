@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisɛ — sisɛ, sìsɛ"
-description: "Forme écrite sisɛ : sisɛ, sìsɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite sisɛ : sisɛ, sìsɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "sise"
 x-surfaces:
   - "sisɛ"
   - "sìsɛ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p309-10", file: "corpus/proverbs/proverbs.md", line: 911, dyu: "Hali n'i ka i kunbiri gwan ka bagabagabɔbaga fo, o tɛ dɔ bɔ sisɛ sɔngɔ ra.", fr: "Même si tu te mets à genoux pour saluer le chercheur de termites, cela ne va pas diminuer le prix des poulets."}
   - {source: proverbs, anchor: "pothers-82", file: "corpus/proverbs/proverbs.md", line: 2546, dyu: "Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.", fr: "Quand la malédiction guette un poulet, il devient vendeur de couteau."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## sìsɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poule, poulet
     - *ex.* Ni b’i yɛrɛ kɛ ɲɔ ye, sisɛw b’i domu. — Celui qui se fait son, les poules le picorent.

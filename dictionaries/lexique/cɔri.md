@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɔri — córi, cɔri, cɔ̀ri, cɔ́ri"
-description: "Forme écrite cɔri : córi, cɔri, cɔ̀ri, cɔ́ri (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite cɔri : córi, cɔri, cɔ̀ri, cɔ́ri (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "cɔri"
   - "cɔ̀ri"
   - "cɔ́ri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## cɔ̀ri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - serrer
     - *ex.* a ka den cɔri. — Il a serré l'enfant.

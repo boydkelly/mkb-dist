@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jaabi — jaabi, jàabi, jáabi, láabi"
-description: "Forme écrite jaabi : jaabi, jàabi, jáabi, láabi (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite jaabi : jaabi, jàabi, jáabi, láabi (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "jàabi"
   - "jáabi"
   - "láabi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-3edde7f2", file: "corpus/verses/verses-22.md", line: 1290, dyu: "Mɔgɔ min be kuma jaabi k’a sɔrɔ a m’a mɛn ka ɲa, o tigi ye naloman ye. A ta ye maloya ye.—Talen…", fr: "Quand quelqu’un se prononce sur une affaire avant d’entendre les faits, c’est stupide et humiliant (Prov. 18:13)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 73, dyu: "Nin jaabi :", fr: "Questions\u00a0:"}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## jàabi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) répondre
     - *ex.* i bena jaabi cogo di ? — Comment vas-tu lui répondre ?

@@ -4,7 +4,7 @@ title: "sugunɛkɛbana — sugunɛkɛbana, súgunɛkɛbana, ɲɔgɔnɔkɛbana"
 description: "Forme écrite sugunɛkɛbana : sugunɛkɛbana, súgunɛkɛbana, ɲɔgɔnɔkɛbana (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-dicts: [sante, bamadaba]
 - fistules vésico-vaginales
 - incontinence brutale
 - énurésie.
-    - *cf. syn.* kòronci
+    - *cf. syn.* kɔronci
 
 ## súgunɛkɛbana
 

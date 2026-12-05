@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔli — kɔli, kɔ̀li, kɔ̀yi"
-description: "Forme écrite kɔli : kɔli, kɔ̀li, kɔ̀yi (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kɔli : kɔli, kɔ̀li, kɔ̀yi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "kɔli"
   - "kɔ̀li"
   - "kɔ̀yi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kɔ̀li
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - empêcher
     - *ex.* waritanya k'an kɔli ka fani san. — Le manque d'argent nous a empêché d'acheter des vêtements.

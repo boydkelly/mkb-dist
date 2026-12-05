@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛ… ye"
-description: "Entrée du lexique (personal) : kɛ… ye, 1 sens."
+description: "Entrée du lexique (julakan) : kɛ… ye, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kɛ-ye"
 x-form-loose: "ke-ye"
 x-surfaces: ["kɛ… ye"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kɛ… ye
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vd) devenir
     - *ex.* a kɛ la kuntigi ye. — il est devenu un chef.

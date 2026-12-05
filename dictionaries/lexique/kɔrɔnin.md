@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔnin"
-description: "Entrée du lexique (personal) : kɔrɔnin, 1 sens."
+description: "Entrée du lexique (julakan) : kɔrɔnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,7 +13,7 @@ x-langs: [dyu]
 x-form: "kɔrɔnin"
 x-form-loose: "koronin"
 x-surfaces: ["kɔrɔnin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 387, dyu: "A kɔrɔnin lo kosɛbɛ.", fr: "Elle était très vieille."}
   - {source: proverbs, anchor: "p307-7", file: "corpus/proverbs/proverbs.md", line: 596, dyu: "Dugutaraman kasi bɛnna dondo kɔrɔnin ma.", fr: "Chanter tard la nuit convient bien au vieux coq."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## kɔrɔnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) vieux
     - *ex.* a ka muso kɔrɔnin furu. — Il a épousé une vielle femme.

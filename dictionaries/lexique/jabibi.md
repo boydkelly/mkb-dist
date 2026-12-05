@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jabibi — jabibi, jàbibi"
-description: "Forme écrite jabibi : jabibi, jàbibi (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite jabibi : jabibi, jàbibi (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "jabibi"
 x-surfaces:
   - "jabibi"
   - "jàbibi"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## jabibi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ananas
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kabakoya — kabakoya, kàbakoya, kábakoya"
-description: "Forme écrite kabakoya : kabakoya, kàbakoya, kábakoya (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kabakoya : kabakoya, kàbakoya, kábakoya (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "kabakoya"
   - "kàbakoya"
   - "kábakoya"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kábakoya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - étonner
     - *ex.* i kana n kabakoya. — Ne m'étonnes pas.

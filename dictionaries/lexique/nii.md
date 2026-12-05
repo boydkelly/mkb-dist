@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nii — ni, nii, nìi, ní(i), níi"
-description: "Forme écrite nii : ni, nii, nìi, ní(i), níi (personal, youssouf, coulibaly ; 5 entrées, 5 sens)."
+description: "Forme écrite nii : ni, nii, nìi, ní(i), níi (julakan, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "nìi"
   - "ní(i)"
   - "níi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: verses, anchor: "v-9605ddfe", file: "corpus/verses/verses-22.md", line: 50, dyu: "Mɔgɔ be nii na ele le sababu la.—Zab. 36:10.", fr: "Auprès de toi est la source de la vie (Ps. 36:9)."}
   - {source: verses, anchor: "v-f2c5f3c8", file: "corpus/verses/verses-22.md", line: 100, dyu: "An te daalili cogo lɔn, nga Nii Senuman yɛrɛ le be daalili kɛ an nɔɔ na ni ŋunankan ye min te s…", fr: "Le problème, c’est que nous ne savons pas toujours ce qu’il nous faut demander dans nos prières, mais lorsque nos gémissements ne sont pas exprimés, l’esprit lui-\u200bmême intercède en notre faveur (Rom. 8:26)."}
@@ -38,14 +38,14 @@ x-attestations:
 
 ## níi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - âme
     - *ex.* Ala bɛ se ka ni bɔ an na. — Dieu peut nous enlever notre âme.
 
 ## nìi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - portion
 

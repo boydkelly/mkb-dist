@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "monimoni — monimoni, mònimoni"
-description: "Forme écrite monimoni : monimoni, mònimoni (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite monimoni : monimoni, mònimoni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "monimoni"
 x-surfaces:
   - "monimoni"
   - "mònimoni"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## mònimoni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - d'un noir brillant
     - *ex.* jakuma finna monimoni. — le chat est d'un noir brillant.

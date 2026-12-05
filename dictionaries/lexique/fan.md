@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fan — fan, fàn, fán"
-description: "Forme écrite fan : fan, fàn, fán (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
+description: "Forme écrite fan : fan, fàn, fán (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,18 +15,18 @@ x-surfaces:
   - "fan"
   - "fàn"
   - "fán"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
   - {source: proverbs, anchor: "p310-2", file: "corpus/proverbs/proverbs.md", line: 626, dyu: "Ele ka kɔnɔnin min fan cɛ, dɔ ka o bamuso domu.", fr: "L'oiseau dont (tu te vantes d'avoir) ramassé les œufs, quelqu'un d'autre a mangé sa mère."}
   - {source: proverbs, anchor: "p310-5", file: "corpus/proverbs/proverbs.md", line: 631, dyu: "Ele ka wɔlɔni min faga, dɔ ka o fan cɛ.", fr: "La perdrix que tu as tuée, quelqu'un d'autre en a ramassé les œufs."}
   - {source: proverbs, anchor: "p292-28", file: "corpus/proverbs/proverbs.md", line: 1406, dyu: "Kɔnɔnin min k'a ta fan la lɔgɔfɛ ra, mankan tɛ se ka o lawuri tugun.", fr: "Un oiseau qui a fait son nid dans un marché, quel bruit peut le faire fuir ?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 20, dyu: "Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/bm/udhr.md", line: 20, dyu: "Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
 ---
 
 ## fán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - œuf
     - *ex.* sisɛfan, kamifan — œuf de poulet, œuf de pintade.
@@ -34,7 +34,7 @@ x-attestations:
 
 ## fàn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vers
     - *ex.* a taga ra fan juman fɛ ? — Il est parti dans quelle direction ?

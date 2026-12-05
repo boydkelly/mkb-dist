@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kaba — kaba, kaba bilen, kabafin, kabajɛ, kàba, kàbà, kába"
-description: "Forme écrite kaba : kaba, kaba bilen, kabafin, kabajɛ, kàba, kàbà, kába (personal, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 20 sens)."
+description: "Forme écrite kaba : kaba, kaba bilen, kabafin, kabajɛ, kàba, kàbà, kába (julakan, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 20 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "kàba"
   - "kàbà"
   - "kába"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-03", file: "corpus/syllabaire/dyu/syllabaire.md", line: 14, dyu: "Minata bɛ kaba san.", fr: "Minata achète du maïs."}
   - {source: syllabaire, anchor: "segment-04", file: "corpus/syllabaire/dyu/syllabaire.md", line: 18, dyu: "Ali bɛ kaba feere.", fr: "Ali vend le maïs."}
@@ -39,7 +39,7 @@ x-attestations:
 
 ## kába
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) s'étonner
     - *ex.* a kabara ka fɔ ko — Il s'est exclamé
@@ -48,7 +48,7 @@ x-attestations:
 
 ## kàba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ciel
     - *ex.* kaba flɛ. — Regarde le ciel.
@@ -56,7 +56,7 @@ x-attestations:
 
 ## kàbà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) maïs
     - *ex.* a bɛ sɛnɛkɛla kaba foro la. — Il cultive le champ de maïs.
@@ -88,17 +88,17 @@ x-attestations:
 - s'étonner
     - *ex.* n kabala a nali la — Je me suis étonné de son arrivée
 
-## kàbà
-
-*coulibaly (dyu)*
-
-- mais
-
 ## kàba
 
 *coulibaly (dyu)*
 
 - ciel
+
+## kàbà
+
+*coulibaly (dyu)*
+
+- mais
 
 ## kaba
 

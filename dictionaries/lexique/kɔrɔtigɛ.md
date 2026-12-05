@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔtigɛ — kɔrɔtigɛ, kɔ́rɔtigɛ, kɔ́rɔtìgɛ"
-description: "Forme écrite kɔrɔtigɛ : kɔrɔtigɛ, kɔ́rɔtigɛ, kɔ́rɔtìgɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kɔrɔtigɛ : kɔrɔtigɛ, kɔ́rɔtigɛ, kɔ́rɔtìgɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "kɔrɔtigɛ"
   - "kɔ́rɔtigɛ"
   - "kɔ́rɔtìgɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kɔ́rɔtigɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - critiquer, calomnier
     - *ex.* mɔgɔ si m'i kɔrɔtigɛ yan. — Personne ici ne t'a calomnié.

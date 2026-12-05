@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔɔrɔ — tɔɔrɔ, tɔ́ɔrɔ"
-description: "Forme écrite tɔɔrɔ : tɔɔrɔ, tɔ́ɔrɔ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tɔɔrɔ : tɔɔrɔ, tɔ́ɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,19 +15,19 @@ x-form-loose: "tooro"
 x-surfaces:
   - "tɔɔrɔ"
   - "tɔ́ɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
   - {source: verses, anchor: "v-2fdbe6bf", file: "corpus/verses/verses-22.md", line: 570, dyu: "Minw bɛɛ b’a fɛ ka jɛn ni Yezu Krista ye ka kɛ Alaɲasiranbagaw ye sɔbɛ la, olu bena tɔɔrɔ sɔrɔ.…", fr: "Tous ceux qui veulent vivre dans l’attachement à Dieu et unis à Christ Jésus seront eux aussi persécutés (2\u00a0Tim. 3:12)."}
   - {source: verses, anchor: "v-e20f2a27", file: "corpus/verses/verses-22.md", line: 985, dyu: "Ne ye tɔɔrɔ . . . sɔrɔ mɔgɔjuguw bolo Efɛzi dugu kɔnɔ.—1 Kor. 15:32.", fr: "J’ai combattu contre des bêtes sauvages à Éphèse (1\u00a0Cor. 15:32)."}
   - {source: verses, anchor: "v-14c50276", file: "corpus/verses/verses-22.md", line: 1010, dyu: "Tɔɔrɔ minw be sɔrɔ Yezu kosɔn, . . . o be kɛ sababu ye aw be kɛ muɲubagaw ye.—Zaki 1:3.", fr: "Lorsque votre foi est éprouvée de cette façon, cela produit l’endurance (Jacq. 1:3)."}
   - {source: verses, anchor: "v-ac1018c5", file: "corpus/verses/verses-22.md", line: 1390, dyu: "Tɔɔrɔ be na ni muɲuli ye.—Ɔrɔm. 5:3.", fr: "L’épreuve produit l’endurance (Rom. 5:3)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
 ---
 
 ## tɔ́ɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - malheur, peine, souffance
     - *ex.* tɔɔrɔ si tɛ. — Ça va bien. / Pas de mal.

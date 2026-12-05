@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tigi — tigi, tìgi"
-description: "Forme écrite tigi : tigi, tìgi (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tigi : tigi, tìgi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "tigi"
 x-surfaces:
   - "tigi"
   - "tìgi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-1", file: "corpus/proverbs/proverbs.md", line: 706, dyu: "Fɛn kelen tigi caaman ma ɲi, fɛn kelen tigintan ma ɲi.", fr: "Une chose avec beaucoup de propriétaires, c'est pas bien, une chose sans propriétaire, c'est pas bien."}
   - {source: proverbs, anchor: "p308-9", file: "corpus/proverbs/proverbs.md", line: 756, dyu: "Fɛn ɲanin, tigi caaman.", fr: "Chose réussie, (revendiquée par) plusieurs propriétaires !"}
@@ -41,7 +41,7 @@ x-attestations:
 
 ## tìgi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - propriétaire
     - *ex.* n bɛ baranda san, a tigi bɛ min ? — Je vais acheter des bananes, où est le vendeur ?

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɛngɛ — fɛngɛ, fɛ́gɛn, fɛ́ngɛ"
-description: "Forme écrite fɛngɛ : fɛngɛ, fɛ́gɛn, fɛ́ngɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fɛngɛ : fɛngɛ, fɛ́gɛn, fɛ́ngɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "fɛngɛ"
   - "fɛ́gɛn"
   - "fɛ́ngɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## fɛ́ngɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - éviter, esquisser
     - *ex.* mobilibɔlila ka nɛgɛso fɛngɛ ka tɛmɛ. — Le conductuer de voiture a évité le vélo en passant.

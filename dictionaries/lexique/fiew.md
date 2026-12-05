@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiew — fiew, fìew"
-description: "Forme écrite fiew : fiew, fìew (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite fiew : fiew, fìew (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "fiew"
 x-surfaces:
   - "fiew"
   - "fìew"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## fìew
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jamais
     - *ex.* a kana na fiew. — Qu'il ne vienne jamais.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔbɔli — dɔbɔli, dɔ́bɔli"
-description: "Forme écrite dɔbɔli : dɔbɔli, dɔ́bɔli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dɔbɔli : dɔbɔli, dɔ́bɔli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "doboli"
 x-surfaces:
   - "dɔbɔli"
   - "dɔ́bɔli"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## dɔ́bɔli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - soustraction
     - *ex.* n’i ka saba bɔ looru la, a bɛ to fila — Si tu soustrais trois de cinq, il reste deux.

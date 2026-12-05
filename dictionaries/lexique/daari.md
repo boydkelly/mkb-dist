@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "daari — daari, dari, deeli, dáari"
-description: "Forme écrite daari : daari, dari, deeli, dáari (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite daari : daari, dari, deeli, dáari (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,14 +16,14 @@ x-surfaces:
   - "dari"
   - "deeli"
   - "dáari"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 308, dyu: "A ka Ala daari ka dɛsɛ, a ma baara sɔrɔ.", fr: "Il pria en vain le bon Dieu, il n'eut pas de travail."}
 ---
 
 ## dáari
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - prier, demander, mendier
     - *ex.* a dari n ye. — Demandes lui pardon (de ma part)

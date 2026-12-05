@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɔrɔ — cɔrɔ, cɔ̀rɔ, cɔ́rɔ"
-description: "Forme écrite cɔrɔ : cɔrɔ, cɔ̀rɔ, cɔ́rɔ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite cɔrɔ : cɔrɔ, cɔ̀rɔ, cɔ́rɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "cɔrɔ"
   - "cɔ̀rɔ"
   - "cɔ́rɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## cɔ̀rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - moineau
 

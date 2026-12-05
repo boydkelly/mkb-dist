@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "selidenin — selidenin, sélidenin"
-description: "Forme écrite selidenin : selidenin, sélidenin (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite selidenin : selidenin, sélidenin (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "selidenin"
 x-surfaces:
   - "selidenin"
   - "sélidenin"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sélidenin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fête du Ramadan
     - *cf.* séli

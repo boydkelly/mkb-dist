@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tu — tu, tù, tùu, tú, túu, túuu"
-description: "Forme écrite tu : tu, tù, tùu, tú, túu, túuu (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
+description: "Forme écrite tu : tu, tù, tùu, tú, túu, túuu (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "tú"
   - "túu"
   - "túuu"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-31", file: "corpus/proverbs/proverbs.md", line: 1691, dyu: "Mɔgɔ bɛ jɔn tu dɔ ra, nka i sirifu bɛ bɔ a ra.", fr: "Tu peux mépriser une forêt, mais il y aura suffisamment de lianes dedans pour t'attacher."}
   - {source: proverbs, anchor: "pothers-52", file: "corpus/proverbs/proverbs.md", line: 2726, dyu: "Ni mɔgɔ ma tuu gosi i t'a kɔnɔna koo lɔn.", fr: "Si tu ne secoues pas le buisson, tu ne sais pas ce qu'il y a à l'intérieur."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## tú
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - forêt, brousse
     - *ex.* dennin tununa tu kɔnɔ. — La petite fille s'est perdue dans la forêt.

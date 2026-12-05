@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fatu"
-description: "Entrée du lexique (personal) : fatu, 1 sens."
+description: "Entrée du lexique (julakan) : fatu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "fatu"
 x-surfaces: ["fatu"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## fatu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mourir
     - *ex.* an facɛ fatu kalo kelen ye nin ye. — notre père est mort il y a un mois.

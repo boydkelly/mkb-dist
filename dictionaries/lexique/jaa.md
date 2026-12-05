@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jaa — jaa, jàa, jàga"
-description: "Forme écrite jaa : jaa, jàa, jàga (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jaa : jaa, jàa, jàga (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "jaa"
   - "jàa"
   - "jàga"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-5958e414", file: "corpus/verses/verses-22.md", line: 90, dyu: "I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.", fr: "Courage\u00a0! […] Il faut que tu témoignes à Rome (Actes 23:11)."}
   - {source: verses, anchor: "v-e9df7671", file: "corpus/verses/verses-22.md", line: 690, dyu: "Ka jogokura ta, ka kɛ Ala jaa ye, ka kɛ mɔgɔtilenninw ni mɔgɔɲumanw ye, minw be sɔrɔ Ala ka tiɲ…", fr: "Revêtez la personnalité nouvelle qui a été créée selon la volonté de Dieu dans une justice et une fidélité vraies (Éph. 4:24)."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## jàa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - image, ombre, photo
     - *ex.* mɔgɔ n'i ja bɛ tagama ɲɔgɔn fɛ. — On marche avec son ombre.

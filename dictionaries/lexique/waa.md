@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "waa — w', waa, wáa, wága"
-description: "Forme écrite waa : w', waa, wáa, wága (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite waa : w', waa, wáa, wága (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "waa"
   - "wáa"
   - "wága"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 239, dyu: "Ali ko, «Jababɔrɔw ye waga kelen ni kɛmɛ saba saba.»", fr: "Ali dit : «Le sac d'oignons coûte 6.500F.»"}
   - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 66, dyu: "Ayiwa, Sura nana a ɲa waga dinga kɔnɔ, Suruku ka kɔgɔ kɛ Sura ɲa ra.", fr: "Le singe vint mettre ses yeux dans le trou."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## wáa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ou bien
     - *ex.* jɔ le nan na, cɛ waa muso ? — Qui est venu, un  homme ou une femme ?

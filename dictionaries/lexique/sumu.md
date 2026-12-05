@@ -4,7 +4,7 @@ title: "sumu — sumu, sumuni, sùmu, sùmun, súmu, súmuni"
 description: "Forme écrite sumu : sumu, sumuni, sùmu, sùmun, súmu, súmuni (youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -33,7 +33,7 @@ x-dicts: [youssouf, sante, bamadaba]
 *sante (bm)*
 
 - maladie des dents, carie dentaire
-    - *cf. syn.* nyindimi
+    - *cf. syn.* ɲindimi
 
 ## sùmu
 

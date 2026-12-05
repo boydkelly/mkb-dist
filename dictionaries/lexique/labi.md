@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "labi — laabi, labi, láabi, lábi"
-description: "Forme écrite labi : laabi, labi, láabi, lábi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite labi : laabi, labi, láabi, lábi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "labi"
   - "láabi"
   - "lábi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## lábi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - répondre, réléver
     - *ex.* Musa labi. — Réponds à Moussa / Relève Moussa.

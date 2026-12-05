@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baliku — baliku, báliku"
-description: "Forme écrite baliku : baliku, báliku (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite baliku : baliku, báliku (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "baliku"
 x-surfaces:
   - "baliku"
   - "báliku"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## baliku
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - adulte
 

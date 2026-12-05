@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jina — jina, jinan"
-description: "Forme écrite jina : jina, jinan (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite jina : jina, jinan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "jina"
 x-surfaces:
   - "jina"
   - "jinan"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## jina
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - géni, esprit
     - *ex.* jina juguw — mauvais esprits

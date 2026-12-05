@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunbiri — kunbiri, kunbirikun, kúnbiri, kúnbirikun"
-description: "Forme écrite kunbiri : kunbiri, kunbirikun, kúnbiri, kúnbirikun (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kunbiri : kunbiri, kunbirikun, kúnbiri, kúnbirikun (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "kunbirikun"
   - "kúnbiri"
   - "kúnbirikun"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p309-10", file: "corpus/proverbs/proverbs.md", line: 911, dyu: "Hali n'i ka i kunbiri gwan ka bagabagabɔbaga fo, o tɛ dɔ bɔ sisɛ sɔngɔ ra.", fr: "Même si tu te mets à genoux pour saluer le chercheur de termites, cela ne va pas diminuer le prix des poulets."}
   - {source: proverbs, anchor: "p309-20", file: "corpus/proverbs/proverbs.md", line: 2221, dyu: "N'i ka daga ta k'a lase i kunbirikun na, Ala b'a lase i kun na.", fr: "Si tu prends la marmite et la mets sur les genoux, Dieu t'aidera à la mettre sur la tête."}
@@ -25,9 +25,9 @@ x-attestations:
 
 ## kúnbiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
-- genou
+- (n) genou
 
 ## kúnbiri
 

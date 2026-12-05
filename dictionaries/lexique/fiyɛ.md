@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiyɛ — fiyɛ, flen, flén, fíyɛ"
-description: "Forme écrite fiyɛ : fiyɛ, flen, flén, fíyɛ (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite fiyɛ : fiyɛ, flen, flén, fíyɛ (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "flen"
   - "flén"
   - "fíyɛ"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: proverbs, anchor: "p297-20", file: "corpus/proverbs/proverbs.md", line: 2231, dyu: "N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.", fr: "Si tu voles la flûte d'un autochtone, c'est que tu iras la jouer ailleurs."}
   - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 68, dyu: "A ko Jara y’a fiyɛ.", fr: "Le singe cria\u00a0: «\u00a0Oh, des saletés me sont tombées dans les yeux."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## fíyɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - calebasse
     - *ex.* a ka fiyɛ mugumugu. — Il a mis en débris la calebasse.

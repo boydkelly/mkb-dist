@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tora — tora, tura, tóra, túra"
-description: "Forme écrite tora : tora, tura, tóra, túra (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite tora : tora, tura, tóra, túra (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "tura"
   - "tóra"
   - "túra"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p308-20", file: "corpus/proverbs/proverbs.md", line: 816, dyu: "Forokonin tora a logisara ra.", fr: "Le sac a été vendu à son prix de revient, (sans bénéfice)."}
   - {source: verses, anchor: "v-7b8691ac", file: "corpus/verses/verses-22.md", line: 1225, dyu: "Dɔ tora ka fara Yezu kundama n’a hakili kan. A koo diyara Ala ni mɔgɔw ye.—Luka 2:52.", fr: "Jésus continuait à progresser en sagesse et à se développer physiquement, et il avait de plus en plus la faveur de Dieu et des hommes (Luc 2:52)."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## tóra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - taureau
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "naroman — naloman, naroman, náloman, nároman"
-description: "Forme écrite naroman : naloman, naroman, náloman, nároman (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite naroman : naloman, naroman, náloman, nároman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "naroman"
   - "náloman"
   - "nároman"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p297-7", file: "corpus/proverbs/proverbs.md", line: 2191, dyu: "N'i k'a ye ko dugu diyara, dɔ le ye naloman ye.", fr: "Si tu vois que le village est intéressant, c'est que quelqu'un est sot."}
   - {source: proverbs, anchor: "p297-16", file: "corpus/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## nároman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sot, stupide
     - *ex.* naloman yé dugu fagama do lé ye. — Le sot est lui aussi un personnage important du village.

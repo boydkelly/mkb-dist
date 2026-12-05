@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lu — lu, lú"
-description: "Forme écrite lu : lu, lú (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lu : lu, lú (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "lu"
 x-surfaces:
   - "lu"
   - "lú"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 99, dyu: "Musa bamuso nana lu kɔnɔ.", fr: "La mère de Moussa est venue à la maison."}
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## lú
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - concession
     - *ex.* lúkɛnɛ — cour de concession

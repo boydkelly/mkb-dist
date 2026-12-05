@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔnan — lɔnan, lɔ̀nan"
-description: "Forme écrite lɔnan : lɔnan, lɔ̀nan (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lɔnan : lɔnan, lɔ̀nan (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "lonan"
 x-surfaces:
   - "lɔnan"
   - "lɔ̀nan"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## lɔ̀nan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - frein
 

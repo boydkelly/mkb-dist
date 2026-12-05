@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "woro — woro, wònton, wòro, wóro"
-description: "Forme écrite woro : woro, wònton, wòro, wóro (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite woro : woro, wònton, wòro, wóro (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "wònton"
   - "wòro"
   - "wóro"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 391, dyu: "Ale yɛrɛ bɛ woro ɲimina «kpororo, kpororo».", fr: "Lui-même mâchait de la kola « kpororo ! kpororo ! »"}
   - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## wòro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cola
     - *ex.* n tɛ dɔlɔ min, n tɛ woro ɲimi. — Je ne bois pas d'alcool, je ne mâche pas de cola.

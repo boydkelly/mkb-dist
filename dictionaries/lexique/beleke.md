@@ -4,7 +4,7 @@ title: "beleke — beleke, bèleke, béleke"
 description: "Forme écrite beleke : beleke, bèleke, béleke (youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

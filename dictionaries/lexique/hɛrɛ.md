@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hɛrɛ — hɛrɛ, hɛ́rɛ"
-description: "Forme écrite hɛrɛ : hɛrɛ, hɛ́rɛ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+description: "Forme écrite hɛrɛ : hɛrɛ, hɛ́rɛ (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "here"
 x-surfaces:
   - "hɛrɛ"
   - "hɛ́rɛ"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 x-attestations:
   - {source: proverbs, anchor: "pothers-42", file: "corpus/proverbs/proverbs.md", line: 936, dyu: "Hɛrɛ loon ka jan sabari tɛ.", fr: "Le bonheur est loin mais arrivera."}
   - {source: verses, anchor: "v-bae79dda", file: "corpus/verses/verses-22.md", line: 150, dyu: "Ne be fɛɛn fɔlɔ min ɲini mɔgɔw fɛ, o ye nin ye: ko u ka Ala daali ni daalili sifa bɛɛ ye . . . …", fr: "Je recommande qu’on fasse des supplications, des requêtes, des intercessions […], afin que nous puissions continuer à mener une vie calme et paisible dans un parfait attachement à Dieu (1\u00a0Tim. 2:1,\u00a02)."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## hɛ́rɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - paix, bonheur
     - *ex.* hɛrɛ bɛ Mali la — Le Mali est en paix.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fatɔ — fatɔ, fàtɔ"
-description: "Forme écrite fatɔ : fatɔ, fàtɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite fatɔ : fatɔ, fàtɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "fato"
 x-surfaces:
   - "fatɔ"
   - "fàtɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-28", file: "corpus/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
   - {source: proverbs, anchor: "p296-1", file: "corpus/proverbs/proverbs.md", line: 686, dyu: "Fatɔ laganviyara, nka a man kɛnɛ.", fr: "Le fou est libre, mais il est malade."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## fàtɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fou
     - *ex.* samara tɛ fatɔ sen na. — Le fou ne porte pas de chaussures.
@@ -48,7 +48,7 @@ x-attestations:
 - fou
     - *ex.* fatɔkɛ — un fou
     - *ex.* fatɔmuso — une folle
-    - *ex.* fatɔya — la folie a bi fatòya kè = il commet une folie
+    - *ex.* fatɔya — la folie a bi fatɔya kɛ = il commet une folie
 
 ## fàtɔ
 

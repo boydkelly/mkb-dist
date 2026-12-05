@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "musɔrɔ — musɔrɔ, mùsɔrɔ, músɔrɔ"
-description: "Forme écrite musɔrɔ : musɔrɔ, mùsɔrɔ, músɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite musɔrɔ : musɔrɔ, mùsɔrɔ, músɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "musɔrɔ"
   - "mùsɔrɔ"
   - "músɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## músɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - foulard
 

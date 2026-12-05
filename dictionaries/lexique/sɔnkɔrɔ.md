@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔnkɔrɔ — sɔnkɔrɔ, sɔ̀nkɔrɔ"
-description: "Forme écrite sɔnkɔrɔ : sɔnkɔrɔ, sɔ̀nkɔrɔ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sɔnkɔrɔ : sɔnkɔrɔ, sɔ̀nkɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "sonkoro"
 x-surfaces:
   - "sɔnkɔrɔ"
   - "sɔ̀nkɔrɔ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
   - {source: proverbs, anchor: "p300-4", file: "corpus/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## sɔ̀nkɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) vieille habitude
     - *ex.* Dugumɛnɛnin sɔnkɔrɔ ye kinin ye. — Piquer, est une vieille habitude de la fourmi.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "maro — malo, maro"
-description: "Forme écrite maro : malo, maro (personal ; 1 entrées, 2 sens)."
+description: "Forme écrite maro : malo, maro (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "maro"
 x-surfaces:
   - "malo"
   - "maro"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 89, dyu: "A ka malo sɛnɛ.", fr: "Il a cultivé du riz."}
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 90, dyu: "Misi nana malo ra.", fr: "Une vache est entrée dans le riz."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## maro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) honte
     - *ex.* a maro ka dɔgɔ — Il n'a pas honte. (litt. sa honte est petite.)

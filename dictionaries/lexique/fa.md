@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fa — fa, faa, facɛ, fà, fàcɛ, fá"
-description: "Forme écrite fa : fa, faa, facɛ, fà, fàcɛ, fá (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
+description: "Forme écrite fa : fa, faa, facɛ, fà, fàcɛ, fá (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "fà"
   - "fàcɛ"
   - "fá"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 331, dyu: "Ali facɛ tun ye fagantan ye.", fr: "Le père d'Ali était pauvre."}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
@@ -51,13 +51,13 @@ x-attestations:
   - {source: verses, anchor: "v-0acf8b5b", file: "corpus/verses/verses-22.md", line: 1270, dyu: "N Faa . . . ye min fɔ ne ye, ne b’o le kɛ.—Zan 14:31.", fr: "Je fais exactement ce que le Père m’ordonne de faire (Jean 14:31)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 73, dyu: "Ayiwa, o ka bara dɔ ɲini ka na a sigi Sura kɔrɔ ko Sura ye kasi ka bara fa.", fr: "La lionne suça le sel."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## fá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) remplir
     - *ex.* n bɛ buteli fa ji la. — Je remplis d'eau la bouteille.
@@ -66,7 +66,7 @@ x-attestations:
 
 ## fà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - père
     - *cf. syn.* baba, facɛ
@@ -93,12 +93,6 @@ x-attestations:
 
 - père
 
-## fà
-
-*coulibaly (dyu)*
-
-- père
-
 ## fá
 
 *coulibaly (dyu)*
@@ -107,6 +101,12 @@ x-attestations:
     - *ex.* n be buteli fa ji la — Je remplis d'eau la bouteille
   - rassasier
     - *ex.* n fala — Je suis rassasié
+
+## fà
+
+*coulibaly (dyu)*
+
+- père
 
 ## fa
 

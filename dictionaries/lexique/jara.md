@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jara — jara, jàra"
-description: "Forme écrite jara : jara, jàra (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jara : jara, jàra (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jara"
 x-surfaces:
   - "jara"
   - "jàra"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p393-32", file: "corpus/proverbs/proverbs.md", line: 1631, dyu: "Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.", fr: "Le veau ne connait pas le lion, mais son père le connait."}
   - {source: verses, anchor: "v-a195b949", file: "corpus/verses/verses-22.md", line: 880, dyu: "Ne kisira jara daa ma.—2 Tim. 4:17.", fr: "J’ai été sauvé de la gueule du lion (2\u00a0Tim. 4:17)."}
@@ -34,7 +34,7 @@ x-attestations:
 
 ## jàra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lion
     - *ex.* misiden tɛ jara lɔn, nka a facɛ k’a lɔn. — Le veau ne connait pas le lion, mais son père le connait.

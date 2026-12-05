@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ten — ten, tenda, tèn, tén"
-description: "Forme écrite ten : ten, tenda, tèn, tén (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite ten : ten, tenda, tèn, tén (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "tenda"
   - "tèn"
   - "tén"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
   - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
@@ -34,14 +34,14 @@ x-attestations:
 
 ## tén
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - front
     - *ex.* a ten ka bon. — Il a un gros front.
 
 ## tèn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) ainsi, comme ça
     - *ex.* a ka ɲi ten! — ça suffit!

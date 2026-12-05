@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛmɛ — nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ"
-description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,14 +19,14 @@ x-surfaces:
   - "sɛmɛ"
   - "sɛ̀mɛ"
   - "sɛ́mɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## sɛ̀mɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - appuyer, adosser contre
     - *ex.* marifa sɛmɛna kogo la. — Le fusil a été posé contre le mur.

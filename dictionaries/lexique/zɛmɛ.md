@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "zɛmɛ — sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn"
-description: "Forme écrite zɛmɛ : sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite zɛmɛ : sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,14 +18,14 @@ x-surfaces:
   - "zɛmɛn"
   - "zɛ́mɛ"
   - "zɛ́mɛn"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## zɛmɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cerveau
     - *cf. syn.* kunkolozɛmɛ

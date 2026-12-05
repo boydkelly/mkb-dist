@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "daga — daga, dàa, dàga, dága"
-description: "Forme écrite daga : daga, dàa, dàga, dága (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite daga : daga, dàa, dàga, dága (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dàa"
   - "dàga"
   - "dága"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-69", file: "corpus/proverbs/proverbs.md", line: 1566, dyu: "Lɔgɔ banna, o ma ɲi yirimɔgɔnin daa.", fr: "Plus de bois de chauffage n'est pas une bonne parole dans la bouche d'une statuette de bois."}
   - {source: proverbs, anchor: "p309-20", file: "corpus/proverbs/proverbs.md", line: 2221, dyu: "N'i ka daga ta k'a lase i kunbirikun na, Ala b'a lase i kun na.", fr: "Si tu prends la marmite et la mets sur les genoux, Dieu t'aidera à la mettre sur la tête."}
@@ -30,19 +30,19 @@ x-attestations:
   - {source: verses, anchor: "v-a195b949", file: "corpus/verses/verses-22.md", line: 880, dyu: "Ne kisira jara daa ma.—2 Tim. 4:17.", fr: "J’ai été sauvé de la gueule du lion (2\u00a0Tim. 4:17)."}
   - {source: verses, anchor: "v-a022b261", file: "corpus/verses/verses-22.md", line: 1165, dyu: "Jɔn ye mɔgɔ daa dilan?. . . O te ne, Masaba ye wa?—Ɛkiz. 4:11.", fr: "Qui a donné une bouche à l’homme […]\u00a0? N’est-\u200bce pas moi, Dieu\u00a0? (Ex. 4:11)."}
   - {source: verses, anchor: "v-92b0d846", file: "corpus/verses/verses-22.md", line: 1200, dyu: "Aw kelen kelen bɛɛ ka banba ka to timinadiya la . . . O la, aw fari tena faga. Ala y’a daa di k…", fr: "Montrez le même zèle […], afin que vous ne deveniez pas paresseux, mais que vous soyez des imitateurs de ceux qui, grâce à la foi et à la patience, héritent des promesses (Héb. 6:11, 12)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/bm/udhr.md", line: 88, dyu: "3. Jamana dungɔ de ye forobafanga daga; a dungɔ ka kan ka jira kalada jɛlenw sen fɛ, bɛɛ ka kan…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
 ---
 
 ## dága
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) siège, harcèlement
     - *ex.* dága bɔ la i da la. — Tu n'est plus harcelé.
 
 ## dàga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - marmite, canari
 

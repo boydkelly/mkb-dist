@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nba — nba, nbá, únba"
-description: "Forme écrite nba : nba, nbá, únba (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nba : nba, nbá, únba (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "nba"
   - "nbá"
   - "únba"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 32, dyu: "Bakɔrɔni ko : « Nba !»", fr: "Le bouc répondit\u00a0: «\u00a0Salut\u00a0!»"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 44, dyu: "A ko : « Nba. »", fr: "Pour la seconde fois, la hyène le salua\u00a0: «\u00a0Boue-Blanche, bonjour\u00a0!»"}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## nbá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - salutation masculine
     - *ex.* i ni sɔgɔma ! nba hɛrɛ sira ? — Bonjour ! As-tu bien passé la nuit ?

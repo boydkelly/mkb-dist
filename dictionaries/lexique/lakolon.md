@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lakolon — lakolon, lankolon, lákolon"
-description: "Forme écrite lakolon : lakolon, lankolon, lákolon (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lakolon : lakolon, lankolon, lákolon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "lakolon"
   - "lankolon"
   - "lákolon"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p305-26", file: "corpus/proverbs/proverbs.md", line: 286, dyu: "Bɔrɔ lakolon tɛ se ka lɔ.", fr: "Le sac vide ne peut pas tenir debout."}
   - {source: proverbs, anchor: "pothers-77", file: "corpus/proverbs/proverbs.md", line: 291, dyu: "Bɔrɔ lankolon tɛ jɔ.", fr: "Un sac vide ne tient pas debout."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## lákolon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) nu
     - *ex.* a kun lakolon lo. — Sa tête est nue.

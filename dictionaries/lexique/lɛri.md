@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɛri — lɛri, lɛ́ri"
-description: "Forme écrite lɛri : lɛri, lɛ́ri (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lɛri : lɛri, lɛ́ri (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "leri"
 x-surfaces:
   - "lɛri"
   - "lɛ́ri"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## lɛ́ri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - l'heure
     - *ex.* mobili bɛ se ka lɛri joli kɛ i ya so n'i ya baarakɛyɔrɔ cɛ ? — Combien d'heures la voiture peut-elle mettre pour se déplacer entre ta maison et ton bureau ?

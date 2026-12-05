@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲace — nyaci, ɲace, ɲaci, ɲàce"
-description: "Forme écrite ɲace : nyaci, ɲace, ɲaci, ɲàce (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲace : nyaci, ɲace, ɲaci, ɲàce (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "ɲace"
   - "ɲaci"
   - "ɲàce"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲàce
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - utilité
     - *ex.* ɲace bɛ fɛn bɛɛ la. — Chaque chose a une utilité.

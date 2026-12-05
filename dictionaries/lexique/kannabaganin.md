@@ -4,7 +4,7 @@ title: "kannabaganin — kannabaganin, kannabwanin kannabalani, kannɔbuani, ká
 description: "Forme écrite kannabaganin : kannabaganin, kannabwanin kannabalani, kannɔbuani, kán na bwà nín, kánnabàganín (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-dicts: [sante, bamadaba]
 
 - angine
 - amygdalite
-    - *cf. syn.* mimi, nalo, kannòkuru
+    - *cf. syn.* mimi, nalo, kannɔkuru
 
 ## kánnabàganín
 

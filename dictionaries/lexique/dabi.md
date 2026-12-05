@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dabi — dabi, dàbi, dábi, dɛ̀bi, null"
-description: "Forme écrite dabi : dabi, dàbi, dábi, dɛ̀bi, null (personal, youssouf, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite dabi : dabi, dàbi, dábi, dɛ̀bi, null (julakan, youssouf, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "dábi"
   - "dɛ̀bi"
   - "null"
-x-dicts: [personal, youssouf, sante, bamadaba]
+x-dicts: [julakan, youssouf, sante, bamadaba]
 ---
 
 ## dabi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - punaise
 

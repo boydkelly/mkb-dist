@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lakunu — lakunu, lá kunun, lá kùnun, lákunu, lákùnu"
-description: "Forme écrite lakunu : lakunu, lá kunun, lá kùnun, lákunu, lákùnu (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite lakunu : lakunu, lá kunun, lá kùnun, lákunu, lákùnu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "lá kùnun"
   - "lákunu"
   - "lákùnu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 22, dyu: "sunguru lakunu. A nyanamayara kokura ka kɛ mɔgɔ ye.", fr: "Ils mirent ensemble leurs pieds dans la chaussure et aussitôt ils furent"}
 ---
 
 ## lákunu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - réveiller
     - *ex.* den lakunu. — Réveille l'enfant.

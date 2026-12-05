@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔgɔji — kɔgɔji, kɔ̀gɔji"
-description: "Forme écrite kɔgɔji : kɔgɔji, kɔ̀gɔji (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kɔgɔji : kɔgɔji, kɔ̀gɔji (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "kogoji"
 x-surfaces:
   - "kɔgɔji"
   - "kɔ̀gɔji"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-79a59880", file: "corpus/verses/verses-22.md", line: 855, dyu: "Ne tun be jamanadennin dɔ la kɔgɔji cɛma min tɔgɔ ko Patimɔsi, Ala ka kuma ni Yezu seereya kama…", fr: "J’étais sur l’île appelée Patmos pour avoir parlé de Dieu et témoigné au sujet de Jésus (Rév. 1:9)."}
 ---
 
 ## kɔ̀gɔji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mer
     - *ex.* kɔgɔjida ka ɲi — la plage est jolie.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "an — an, án"
-description: "Forme écrite an : an, án (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite an : an, án (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "an"
 x-surfaces:
   - "an"
   - "án"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 273, dyu: "Ali nana ko, «An ye taga n'a ye dɔkɔtɔrɔso ra ka taga a flakɛ.»", fr: "Ali est venu et a dit : « Allons avec elle au dispensaire pour la soigner. »"}
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
@@ -71,12 +71,12 @@ x-attestations:
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 17, dyu: "janko an ye se yi sisan. Ni o kɛra an bɛna sunguru su sɔrɔ ka a don. »", fr: "chaussure et nous serons chez nous dans un instant. Ainsi, nous pourrons"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sunguru.md", line: 20, dyu: "Flatigi ko : « Ni an sera yi sisan, a bɛna kunu. » O jɛnna ka o senw don", fr: "Celui qui avait les médicaments dit\u00a0: «\u00a0Si nous y arrivons maintenant, je"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 36, dyu: "3. Mun kosɔn a ka gbɛlɛ an ma ka fɛn di tɔw ma ?", fr: "Pourquoi chacun veut-il l’avoir pour lui seul maintenant qu’elle est"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## án
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 1è pl.) nous, notre
     - *ex.* an facɛ lo. — C'est notre père.

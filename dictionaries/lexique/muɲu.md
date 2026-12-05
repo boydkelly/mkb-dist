@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "muɲu — munyu, muɲu, mùɲu"
-description: "Forme écrite muɲu : munyu, muɲu, mùɲu (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite muɲu : munyu, muɲu, mùɲu (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "munyu"
   - "muɲu"
   - "mùɲu"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p295-26", file: "corpus/proverbs/proverbs.md", line: 2086, dyu: "Muɲu le bɛ si bɔ sisɛfan na.", fr: "C'est la patience qui donne des plumes à l'œuf."}
   - {source: verses, anchor: "v-445fd100", file: "corpus/verses/verses-22.md", line: 170, dyu: "Mɔgɔ min be jija ka sɛgɛn muɲu, o tigi dagamunin lo.—Zaki 1:12", fr: "Heureux l’homme qui continue d’endurer l’épreuve (Jacq. 1:12)."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## mùɲu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - endurer, patienter
 

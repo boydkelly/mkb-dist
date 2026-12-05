@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ala — Ala, ala, ngala, Ála, ála"
-description: "Forme écrite ala : Ala, ala, ngala, Ála, ála (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite ala : Ala, ala, ngala, Ála, ála (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ngala"
   - "Ála"
   - "ála"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 254, dyu: "Cɛkɔrɔbaw kɔ, «Cɛ, i ni cɛ, i ta baara cogo ɲana. Ala bɛna i sara.»", fr: "Les vieux dirent : « Jeune homme, merci. Tu as bien travaillé, Dieu te récompensera.»"}
@@ -123,7 +123,7 @@ x-attestations:
 
 ## Ala
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) Dieu
     - *ex.* Ala ye kelen pe ye. — Dieu est unique.

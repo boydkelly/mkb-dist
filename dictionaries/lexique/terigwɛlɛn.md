@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "terigwɛlɛn"
-description: "Entrée du lexique (personal) : terigwɛlɛn, 1 sens."
+description: "Entrée du lexique (julakan) : terigwɛlɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "terigwɛlɛn"
 x-form-loose: "terigwelen"
 x-surfaces: ["terigwɛlɛn"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## terigwɛlɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - meilleur ami
     - *cf. syn.* teri(cɛ/muso)ba, teri sobɛ

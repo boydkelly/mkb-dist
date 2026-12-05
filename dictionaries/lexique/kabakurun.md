@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kabakurun — kabakuru, kabakurun, kábakuru(n), kábakurun"
-description: "Forme écrite kabakurun : kabakuru, kabakurun, kábakuru(n), kábakurun (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite kabakurun : kabakuru, kabakurun, kábakuru(n), kábakurun (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "kabakurun"
   - "kábakuru(n)"
   - "kábakurun"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 62, dyu: "I ka kabakuru le mina. »", fr: "«\u00a0Ce n’est pas moi que tu tiens, c’est un caillou.\u00a0»"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 63, dyu: "Suruku ka Bakɔrɔni sen bla ka kabakuru mina.", fr: "La hyène le crut, le lâcha et saisit un caillou."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kábakurun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - caillou, pierre
     - *cf. syn.* bɛrɛ

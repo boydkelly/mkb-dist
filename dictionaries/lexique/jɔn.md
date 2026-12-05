@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɔn — jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n"
-description: "Forme écrite jɔn : jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite jɔn : jénin, jɔn, jɔ̀n, jɔ́n, jɔ́ni, jɔ́nni, jɔ̂n, jɛ́n, jɛ́nni, ncɔ́n (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-surfaces:
   - "jɛ́n"
   - "jɛ́nni"
   - "ncɔ́n"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-56", file: "corpus/proverbs/proverbs.md", line: 421, dyu: "Den wolo ka fisa ni jɔn san ye.", fr: "Donner naissance à un enfant est mieux qu'acheter un esclave."}
   - {source: proverbs, anchor: "p308-7", file: "corpus/proverbs/proverbs.md", line: 751, dyu: "Fɛn min nana i kama o tɛ i jɛn.", fr: "Ce qui est venu rien que pour toi, ne te manquera jamais."}
@@ -46,15 +46,15 @@ x-attestations:
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 16, dyu: "Sanbaratigi ko : « Aw ye na, an bɛ jɛn ka an senw don ne ta sanbara kɔnɔ", fr: "Celui qui avait la chaussure dit\u00a0: «\u00a0Mettons ensemble nos pieds dans ma"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## jɔ́n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (p. i.) qui
     - *ex.* jɔn lo ? — Qui est-ce ?

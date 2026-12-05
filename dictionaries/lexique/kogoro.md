@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kogoro — kogoro, kooro"
-description: "Forme écrite kogoro : kogoro, kooro (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite kogoro : kogoro, kooro (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kogoro"
 x-surfaces:
   - "kogoro"
   - "kooro"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
   - {source: proverbs, anchor: "p291-19", file: "corpus/proverbs/proverbs.md", line: 731, dyu: "Fɛn min ka di kogoro ye, kaganan tɛ o tana.", fr: "Ce que le varan terrestre aime, ne peut pas être le totem du varan d'eau."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## kogoro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - varan
     - *ex.* Fɛn min ka di kogoro ye, kaganan tɛ o tana. — Ce qui plaît au varan terrestre n'est pas le totem du varan d'eau.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wulen — wulen, wulenman, wùlen"
-description: "Forme écrite wulen : wulen, wulenman, wùlen (personal, youssouf, coulibaly ; 3 entrées, 4 sens)."
+description: "Forme écrite wulen : wulen, wulenman, wùlen (julakan, youssouf, coulibaly ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "wulen"
   - "wulenman"
   - "wùlen"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p304-9", file: "corpus/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
   - {source: proverbs, anchor: "p298-5", file: "corpus/proverbs/proverbs.md", line: 3326, dyu: "Tiɲɛn bɛ mɔgɔ ɲa wulen, nka a t'a ci.", fr: "La vérité rougit les yeux, mais elle ne les casse pas."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## wùlen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rouge
     - *ex.* ɔnɔn, turu wulen tɛ yen tugu. — Non, il n'y a plus d'huile de palme (rouge).

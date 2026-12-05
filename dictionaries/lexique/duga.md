@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "duga — duga, dùfa, dùga"
-description: "Forme écrite duga : duga, dùfa, dùga (personal, bamadaba ; 2 entrées, 3 sens)."
+description: "Forme écrite duga : duga, dùfa, dùga (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "duga"
   - "dùfa"
   - "dùga"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-20", file: "corpus/proverbs/proverbs.md", line: 1131, dyu: "Jugunin n'a kɔnɔfɛn bɛɛ ye duga ta ye.", fr: "Le hérisson appartient au vautour, avec tout ce qu'il contient."}
   - {source: proverbs, anchor: "p310-30", file: "corpus/proverbs/proverbs.md", line: 1156, dyu: "Ka Ala to san fɛ, duga tɛ bin domu.", fr: "Tant que Dieu reste au ciel, le vautour ne mangera pas de l'herbe."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## duga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) bénir
     - *ex.* Ala y'i duga! — Que Dieu te bénisse!

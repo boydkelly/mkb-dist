@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "siɲɛ — shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ"
-description: "Forme écrite siɲɛ : shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite siɲɛ : shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-surfaces:
   - "sìɲɛ"
   - "síyɛn"
   - "síɲɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-03", file: "corpus/syllabaire/dyu/syllabaire.md", line: 14, dyu: "Minata bɛ kaba san.", fr: "Minata achète du maïs."}
   - {source: syllabaire, anchor: "segment-08", file: "corpus/syllabaire/dyu/syllabaire.md", line: 41, dyu: "Fatimata bɛ lɔgɔ san.", fr: "Fatimata achète du bois."}
@@ -67,7 +67,7 @@ x-attestations:
 
 ## sìɲɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fois
     - *ex.* siɲɛ gwɛre — un autre fois.

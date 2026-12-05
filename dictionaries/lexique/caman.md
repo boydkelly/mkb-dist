@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "caman — caaman, caman, cáman, shyaman, shyáman, syáman"
-description: "Forme écrite caman : caaman, caman, cáman, shyaman, shyáman, syáman (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite caman : caaman, caman, cáman, shyaman, shyáman, syáman (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "shyaman"
   - "shyáman"
   - "syáman"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 247, dyu: "A sera kɔngɔ ra, a ka lɔgɔ caman tigɛ.", fr: "Dans la brousse, elle coupa beaucoup de bois mort."}
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
@@ -33,13 +33,13 @@ x-attestations:
   - {source: proverbs, anchor: "p304-1", file: "corpus/proverbs/proverbs.md", line: 2361, dyu: "N'i ko i ma fitirimawaliya lɔn, i ma ɲunan caaman le kɛ.", fr: "Si tu ne connais pas l'ingratitude, c'est que tu n'a pas fait beaucoup de bonnes actions."}
   - {source: verses, anchor: "v-f79941d7", file: "corpus/verses/verses-22.md", line: 535, dyu: "A dimininba bena bɔ ka taga mɔgɔ caaman nii bɔ.—Dan. 11:44.", fr: "Il s’en ira en grande fureur pour anéantir et supprimer un grand nombre (Dan. 11:44)."}
   - {source: verses, anchor: "v-706f5e40", file: "corpus/verses/verses-22.md", line: 680, dyu: "Zuwifuw ka Alasira taamako faan fɛ, ne fana tun tɛmɛna n tɔɲɔgɔn caaman kan.—Gal. 1:14.", fr: "Je faisais de plus grands progrès dans le judaïsme que beaucoup de ceux de mon âge et de ma nation (Gal. 1:14)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
 ---
 
 ## cáman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - beaucoup
     - *ex.* foro caaman kɔni b'a fɛ han ! — Il a beaucoup de chance, hein !

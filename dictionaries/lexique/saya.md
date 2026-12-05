@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "saya — saya, sàya"
-description: "Forme écrite saya : saya, sàya (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite saya : saya, sàya (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "saya"
 x-surfaces:
   - "saya"
   - "sàya"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-18", file: "corpus/proverbs/proverbs.md", line: 1766, dyu: "Mɔgɔ kelen saya tɛ dugu diman ci, nka a b'a suma.", fr: "La mort d'un seul homme ne détruit pas le village, mais elle refroidit le village."}
   - {source: verses, anchor: "v-5f9ab9b3", file: "corpus/verses/verses-22.md", line: 440, dyu: "Saya, e ka see be min? Saya, e ka fariyayɔrɔ be min?—1 Kor. 15:55.", fr: "Mort, où est ta victoire\u00a0? Mort, où est ton aiguillon\u00a0? (1\u00a0Cor. 15:55)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## sàya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mort
     - *ex.* saya tɛ fɛn ɲuman ye. — La mort n'est pas une bonne chose.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nali — nalen, nali"
-description: "Forme écrite nali : nalen, nali (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite nali : nalen, nali (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "nali"
 x-surfaces:
   - "nalen"
   - "nali"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nali
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - venue
     - *ex.* lonaw nali diyara an ye. — la venue des étrangers nous plaît.

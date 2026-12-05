@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "farigwan — fariguan, farigwan, fàrigwan"
-description: "Forme écrite farigwan : fariguan, farigwan, fàrigwan (personal, sante ; 2 entrées, 3 sens)."
+description: "Forme écrite farigwan : fariguan, farigwan, fàrigwan (julakan, sante ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "fariguan"
   - "farigwan"
   - "fàrigwan"
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 ---
 
 ## fàrigwan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fièvre
     - *ex.* farigwan b'a la. — Il a de la fièvre.

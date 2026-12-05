@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "patɔrɔn"
-description: "Entrée du lexique (personal) : patɔrɔn, 1 sens."
+description: "Entrée du lexique (julakan) : patɔrɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "patɔrɔn"
 x-form-loose: "patoron"
 x-surfaces: ["patɔrɔn"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## patɔrɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - patron
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲasii"
-description: "Entrée du lexique (personal) : ɲasii, 1 sens."
+description: "Entrée du lexique (julakan) : ɲasii, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "ɲasii"
 x-form-loose: "nyasii"
 x-surfaces: ["ɲasii"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲasii
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cil
     - *cf.* síi

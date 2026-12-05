@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "munna — mun na, muna, munna, mùnna"
-description: "Forme écrite munna : mun na, muna, munna, mùnna (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite munna : mun na, muna, munna, mùnna (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "muna"
   - "munna"
   - "mùnna"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## mùnna
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pourquoi
     - *ex.* i tɛ taga bɔ yen munna ? — Pourquoi ne pars-tu pas là-bas ?

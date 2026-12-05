@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔnɛ — bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ"
-description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (personal, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
+description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (julakan, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,12 +19,12 @@ x-surfaces:
   - "bɔnɛ"
   - "bɔ̀nɔ"
   - "bɔ̀nɛ"
-x-dicts: [personal, coulibaly, sante, bamadaba]
+x-dicts: [julakan, coulibaly, sante, bamadaba]
 ---
 
 ## bɔ̀nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) catastrophe; malheur
 - (v) devenir malheureux
@@ -42,7 +42,7 @@ x-dicts: [personal, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - malheur, dépenses
-    - *ex.* mun/bɔnɛ bir’i kan ? — mun/bònè kèr’i la ? = mun/bònè y’i sòrò ? = quel malheur t’est arrivé
+    - *ex.* mun/bɔnɛ bir’i kan ? — mun/bɔnɛ kèr’i la ? = mun/bɔnɛ y’i sɔrɔ ? = quel malheur t’est arrivé
     - *ex.* karisa tɛ bɔnɛ — un tel ne fait (jamais) de cadeau
     - *ex.* bɔnɛtɔ — malheureux
     - *ex.* bɔnɛma — funeste, dangereux

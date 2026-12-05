@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunun — kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun"
-description: "Forme écrite kunun : kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun (personal, coulibaly ; 4 entrées, 4 sens)."
+description: "Forme écrite kunun : kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun (julakan, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,7 +18,7 @@ x-surfaces:
   - "kùnun"
   - "kúnu(n)"
   - "kúnun"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 104, dyu: "Kunu sɔgɔma, Fatimata tagara kaba san lɔgɔ ra.", fr: "Hier matin, Fatimata est allée acheter du maïs au marché."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 133, dyu: "Kunu, Fatimata tagara lɔgɔ tigɛ ka na n'a ye so kɔnɔ.", fr: "Hier Fatimata est allée couper du bois pour le rapporter à la maison."}
@@ -38,7 +38,7 @@ x-attestations:
 
 ## kúnun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - réveiller
     - *ex.* n kununa joona sɔgɔma n muso fɛ. — J'ai été réveillé très tôt le matin par ma femme.
@@ -46,7 +46,7 @@ x-attestations:
 
 ## kùnun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avaler
 

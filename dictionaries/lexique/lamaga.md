@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lamaga — lamaga, lámaga"
-description: "Forme écrite lamaga : lamaga, lámaga (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+description: "Forme écrite lamaga : lamaga, lámaga (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "lamaga"
 x-surfaces:
   - "lamaga"
   - "lámaga"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 x-attestations:
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
   - {source: proverbs, anchor: "p393-10", file: "corpus/proverbs/proverbs.md", line: 1401, dyu: "Kɔnɔnin kiri lamaga lamaga kojugu b'a ci.", fr: "A force de trop bouger l'œuf de l'oiseau, il finit par se casser."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## lámaga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - remuer
     - *ex.* a ka sukaro lamaga kɛgɛ la. — Il a remué le sucre dans le dégué.

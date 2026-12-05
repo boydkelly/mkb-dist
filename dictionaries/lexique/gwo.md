@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwo — gbo, gwó"
-description: "Forme écrite gwo : gbo, gwó (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite gwo : gbo, gwó (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "gwo"
 x-surfaces:
   - "gbo"
   - "gwó"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p308-16", file: "corpus/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
   - {source: proverbs, anchor: "p308-26", file: "corpus/proverbs/proverbs.md", line: 851, dyu: "Gbɛrɛgwɛrɛko sɔrɔ man gwo.", fr: "Un malheur arrive facilement."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## gwó
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) désagréable
     - *ex.* domuni nin ka gwo. — Cette nourriture n'est pas agréable.

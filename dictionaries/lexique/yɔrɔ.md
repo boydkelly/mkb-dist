@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɔrɔ — yɔrɔ, yɔ́rɔ"
-description: "Forme écrite yɔrɔ : yɔrɔ, yɔ́rɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 9 sens)."
+description: "Forme écrite yɔrɔ : yɔrɔ, yɔ́rɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "yoro"
 x-surfaces:
   - "yɔrɔ"
   - "yɔ́rɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 377, dyu: "Ɲanagbɛw tun bɛ dugu kɔnɔ yɔrɔ bɛɛ ra.", fr: "Il y avait des réjouissances dans toute la ville."}
   - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
@@ -43,17 +43,17 @@ x-attestations:
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 58, dyu: "A donna dinga kɔnɔ, ka Suruku ye a yɔrɔ ma jan tuguni.", fr: "Le lièvre entra dans le trou."}
   - {source: contes, anchor: "segment-13", file: "corpus/contes/other/dyu/jaradenw.md", line: 80, dyu: "N k’o sɔrɔ yɔrɔ min na, n k’o bla yi.", fr: "C’est la fin de l’histoire."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 28, dyu: "N ka sɔrɔ yɔrɔ min na, n k’a bla yi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 33, dyu: "Mɔgɔ bɛɛ ka kan ni jateli ye sariya fɛ yɔrɔ bɛɛ.", fr: "Chacun a le droit à la reconnaissance en tous lieux de sa personnalité juridique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 32, dyu: "Bɛɛ ká kán ní lànbe’ ye sàriya’ lá, à kɛra yɔrɔ ó yɔrɔ ye.", fr: "Chacun a le droit à la reconnaissance en tous lieux de sa personnalité juridique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-6", file: "corpus/udhr/bm/udhr.md", line: 33, dyu: "Mɔgɔ bɛɛ ka kan ni jateli ye sariya fɛ yɔrɔ bɛɛ.", fr: "Chacun a le droit à la reconnaissance en tous lieux de sa personnalité juridique."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-6", file: "corpus/udhr/dyu/udhr.md", line: 32, dyu: "Bɛɛ ká kán ní lànbe’ ye sàriya’ lá, à kɛra yɔrɔ ó yɔrɔ ye.", fr: "Chacun a le droit à la reconnaissance en tous lieux de sa personnalité juridique."}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## yɔ́rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) endroit
     - *ex.* a taga ra yɔrɔ jan. — il est parti loin.

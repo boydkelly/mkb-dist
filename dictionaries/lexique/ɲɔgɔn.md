@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɔgɔn — nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn"
-description: "Forme écrite ɲɔgɔn : nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite ɲɔgɔn : nyɔgɔn, ɲwàn, ɲwán, ɲɔgɔn, ɲɔ̀gɔn, ɲɔ̀ɔn, ɲɔ́gɔn, ɲɔ́ɔn (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-surfaces:
   - "ɲɔ̀ɔn"
   - "ɲɔ́gɔn"
   - "ɲɔ́ɔn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 214, dyu: "Musa ni Minata tagara ɲɔgɔn fɛ ta foro ra.", fr: "Moussa et Minata allèrent ensemble au champ."}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 336, dyu: "O ka wari kɛ ɲɔgɔn kan.", fr: "Ils cotisèrent de l'argent."}
@@ -64,20 +64,20 @@ x-attestations:
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/subagaya.md", line: 9, dyu: "Cɛ fana tun bɛ miirira ko ale ɲɔgɔn tɛ subagaya ra.", fr: "L’homme aussi pensait qu’il était plus fort que sa femme."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/subagaya.md", line: 13, dyu: "Lon dɔ, o tun b’a fɛ ka ɲɔgɔn kɔrɔbɔ.", fr: "Un jour, ils voulurent se mettre à l’épreuve."}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 9, dyu: "K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,", fr: "Considérant qu’il est essentiel d’encourager le développement de relations amicales entre nations,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 36, dyu: "Bɛɛ ka kan sariya la, bɛɛ ka kan ni lakanani ye sariya fɛ Bɛɛ ka kan ka kisi fisamanciyawalew m…", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 9, dyu: "K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,", fr: "Considérant qu’il est essentiel d’encourager le développement de relations amicales entre nations,"}
+  - {source: udhr, anchor: "udhr-1", file: "corpus/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: udhr, anchor: "udhr-7", file: "corpus/udhr/bm/udhr.md", line: 36, dyu: "Bɛɛ ka kan sariya la, bɛɛ ka kan ni lakanani ye sariya fɛ Bɛɛ ka kan ka kisi fisamanciyawalew m…", fr: "Tous sont égaux devant la loi et ont droit sans distinction à une égale protection de la loi. Tous ont droit à une protection égale contre toute discrimination qui violerait la présente Déclaration et contre toute provocation à une telle discrimination."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
 ---
 
 ## ɲɔ́gɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ensemble
     - *ex.* an bɛ ɲɔgɔn ye kɔfɛ — On se voit plus tard.

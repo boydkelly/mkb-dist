@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "faama — faama, fàama, fáama"
-description: "Forme écrite faama : faama, fàama, fáama (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite faama : faama, fàama, fáama (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "faama"
   - "fàama"
   - "fáama"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## fáama
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - corps habillés, fonctionnaire de l'État
     - *ex.* Musa kɛ la faama ye — Moussa est devenu un grand fonctionnaire.

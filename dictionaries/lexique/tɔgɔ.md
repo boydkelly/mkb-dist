@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔgɔ — twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ"
-description: "Forme écrite tɔgɔ : twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite tɔgɔ : twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "tɔgɔ"
   - "tɔ̀gɔ"
   - "tɔ́gɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 397, dyu: "A tɔgɔ ye Vamara.", fr: "Il s'appelle Vamara."}
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 398, dyu: "A ta dɔgɔcɛ tɔgɔ ye Vali.", fr: "Son frère s'appelle Vali."}
@@ -43,14 +43,14 @@ x-attestations:
   - {source: verses, anchor: "v-21e821f6", file: "corpus/verses/verses-22.md", line: 1065, dyu: "Ne ka i tɔgɔ yira o ra.—Zan 17:26, Biblu Ala ta Kuma.", fr: "Je leur ai fait connaître ton nom (Jean 17:26)."}
   - {source: verses, anchor: "v-e8a49610", file: "corpus/verses/verses-22.md", line: 1310, dyu: "Aw [ka] siran nin tɔgɔ nɔɔrɔman ani nin siranyatɔgɔba ɲa.—Deter. 28:58, Biblu Ala ta Kuma.", fr: "Crains […] ce nom glorieux et redoutable, celui de Dieu ton Dieu (Deut. 28:58)."}
   - {source: verses, anchor: "v-ba76e4c1", file: "corpus/verses/verses-22.md", line: 1375, dyu: "I tɔgɔ ka saniya.—Mat. 6:9, Bible senuma.", fr: "Que ton nom soit sanctifié (Mat. 6:9)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 113, dyu: "2. Bɛɛ tɔgɔ n’i ka nafa ka kan ka lakana i ka dɔnko ni sɛbɛnko ni masiriko baara kɛlenw na.", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/bm/udhr.md", line: 113, dyu: "2. Bɛɛ tɔgɔ n’i ka nafa ka kan ka lakana i ka dɔnko ni sɛbɛnko ni masiriko baara kɛlenw na.", fr: "2. Chacun a droit à la protection des intérêts moraux et matériels découlant de toute production scientifique, littéraire ou artistique dont il est l’auteur."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## tɔ́gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - nom
     - *ex.* i tɔgɔ di ? n tɔgɔ Musa / n tɔgɔ ko Musa. — Comment t'appelles tu ? Je m'appelle Moussa.

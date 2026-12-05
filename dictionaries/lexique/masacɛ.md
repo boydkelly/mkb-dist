@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "masacɛ — masacɛ, màsacɛ"
-description: "Forme écrite masacɛ : masacɛ, màsacɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite masacɛ : masacɛ, màsacɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "masace"
 x-surfaces:
   - "masacɛ"
   - "màsacɛ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p303", file: "corpus/proverbs/proverbs.md", line: 1586, dyu: "Masacɛ dɔ ko a ta jɔncɛ ma ko a ye nan ni fɛn dɔ ye min ka jugu ka tɛmɛ danfɛn bɛɛ kan ; jɔncɛ …", fr: "Un roi dit a son serviteur de lui apporter ce qu'il ya de plus mauvais ; le serviteur lui apporta une langue dans un plat. Le roi lui demanda de lui apporter ce qu'il ya de plus beau, Le serviteur lui apporta une autre langue. Dites moi ce que cela veut dire, si vous êtes intelligent !"}
   - {source: proverbs, anchor: "p307-24", file: "corpus/proverbs/proverbs.md", line: 1591, dyu: "Masacɛ fila tɛ kun gwolo kelen kan.", fr: "Deux rois ne peuvent pas s'asseoir sur la même peau."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## màsacɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - roi
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanayeli — nyanayeli, ɲanayeli, ɲánayeli"
-description: "Forme écrite ɲanayeli : nyanayeli, ɲanayeli, ɲánayeli (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲanayeli : nyanayeli, ɲanayeli, ɲánayeli (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "nyanayeli"
   - "ɲanayeli"
   - "ɲánayeli"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲánayeli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vue extérieur, apparence
 

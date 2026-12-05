@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wulu — wulu, wuru, wùlu, wúlu"
-description: "Forme écrite wulu : wulu, wuru, wùlu, wúlu (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite wulu : wulu, wuru, wùlu, wúlu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "wuru"
   - "wùlu"
   - "wúlu"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p300-13", file: "corpus/proverbs/proverbs.md", line: 1191, dyu: "Ka ɲɔgɔn siraratagama, sula ni wuru t'a teriya ma o bɔ.", fr: "L'amitié du singe et du chien n'arrive pas au point de se rendre visite souvent."}
   - {source: proverbs, anchor: "p304-7", file: "corpus/proverbs/proverbs.md", line: 1811, dyu: "Mɔgɔ man kan ka bere to i boro, k'a to wuru ye i kin.", fr: "Il ne faut pas laisser le chien te mordre alors que tu as un bâton en main."}
@@ -44,7 +44,7 @@ x-attestations:
 
 ## wùlu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chien
     - *ex.* kongo wulu — loup

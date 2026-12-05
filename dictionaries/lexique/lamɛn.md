@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lamɛn — lamɛn, lá mɛ, lámɛn, ná mɛ"
-description: "Forme écrite lamɛn : lamɛn, lá mɛ, lámɛn, ná mɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite lamɛn : lamɛn, lá mɛ, lámɛn, ná mɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "lá mɛ"
   - "lámɛn"
   - "ná mɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
   - {source: proverbs, anchor: "p296-26", file: "corpus/proverbs/proverbs.md", line: 2311, dyu: "N'i ka mɛn ko n' tɛ faninyatigɛbaga lamɛn, a ɲajitɔ le m'a se i ma.", fr: "Si tu dis que tu n'écoutes jamais un menteur, c'est qu'il n'est pas venu chez toi en larmes."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## lámɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - écouter
     - *ex.* n k'i lamɛn — Je t'ai entendu

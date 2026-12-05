@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kongo — kongo, kóngo"
-description: "Forme écrite kongo : kongo, kóngo (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kongo : kongo, kóngo (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "kongo"
 x-surfaces:
   - "kongo"
   - "kóngo"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 224, dyu: "Musa wurira ka taga kongo kɔnɔ ka taga yiri tigɛ ka kɔlɔn lɛsɛ k'a feere Fatimata ma.", fr: "Moussa est allé dans la brousse couper un arbre et en faire un mortier qu'il vendit à Fatimata."}
   - {source: proverbs, anchor: "p304-25", file: "corpus/proverbs/proverbs.md", line: 456, dyu: "Denmisɛnwuru sen ka teri, nka a tɛ kongo lɔn.", fr: "Le chien de jeunesse est rapide, mais il ne connait pas la brousse."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kóngo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - brousse
     - *ex.* N’i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ. — Si tu ne veux plus voir de gens, déménages en brousse.

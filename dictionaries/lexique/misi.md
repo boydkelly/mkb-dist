@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "misi — misi, mìsi"
-description: "Forme écrite misi : misi, mìsi (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite misi : misi, mìsi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "misi"
 x-surfaces:
   - "misi"
   - "mìsi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 90, dyu: "Misi nana malo ra.", fr: "Une vache est entrée dans le riz."}
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## mìsi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bovin
     - *ex.* "misiw kulɛri ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen." — "Il y a plusieurs couleurs de vaches, les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi."

@@ -4,7 +4,7 @@ title: "dankɔdimi"
 description: "Entrée du lexique (sante) : dankɔdimi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -21,5 +21,5 @@ x-dicts: [sante]
 *sante (bm)*
 
 - maladie provoquant des bosses
-    - *cf. syn.* dankògòdimi
+    - *cf. syn.* dankɔgɔdimi
 

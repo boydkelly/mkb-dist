@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "feere — feere, fyere, fyère, fyére, fèere, féere"
-description: "Forme écrite feere : feere, fyere, fyère, fyére, fèere, féere (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 8 sens)."
+description: "Forme écrite feere : feere, fyere, fyère, fyére, fèere, féere (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "fyére"
   - "fèere"
   - "féere"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-02", file: "corpus/syllabaire/dyu/syllabaire.md", line: 10, dyu: "Ali bɛ kababɔrɔ feere.", fr: "Ali vend des sacs de maïs."}
   - {source: syllabaire, anchor: "segment-04", file: "corpus/syllabaire/dyu/syllabaire.md", line: 18, dyu: "Ali bɛ kaba feere.", fr: "Ali vend le maïs."}
@@ -43,7 +43,7 @@ x-attestations:
 
 ## fèere
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) vendre
     - *ex.* a ka a ya mobili feere Siriki ma. — Il a vendu sa voiture à Siriki.

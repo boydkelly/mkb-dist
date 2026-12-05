@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiɲɛ — finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn"
-description: "Forme écrite fiɲɛ : finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn (personal, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite fiɲɛ : finyɛ, fiɲɛ, fyɛ̀n, fyɛ́n, fìyɛn, fìɲɛ, fíyɛn, fíɲɛ, fíɲɛn, fɔɲɔ, fɔ́ɲɔ, fɔ́ɲɔn, fɛ́ɲɛn (julakan, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-surfaces:
   - "fɔ́ɲɔ"
   - "fɔ́ɲɔn"
   - "fɛ́ɲɛn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
   - {source: proverbs, anchor: "p308-13", file: "corpus/proverbs/proverbs.md", line: 831, dyu: "Fɔɲɔ bɛ ɲɔfiyɛbaga boro kɔrɔtanin le sɔrɔ.", fr: "Le vent vient trouver les mains de la vanneuse en haut."}
@@ -35,7 +35,7 @@ x-attestations:
 
 ## fíɲɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) vent
     - *ex.* da ka surun, nka a fiɲɛ bɛ taga yɔrɔ jan. — Sa bouche est courte, mais sont vent va loin.
@@ -44,7 +44,7 @@ x-attestations:
 
 ## fìɲɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - défaut
     - *ex.* fiɲɛ b'a la. — Il a un défaut.

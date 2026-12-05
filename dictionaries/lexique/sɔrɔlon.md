@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔrɔlon — sɔrɔlon, sɔ̀rɔlon"
-description: "Forme écrite sɔrɔlon : sɔrɔlon, sɔ̀rɔlon (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite sɔrɔlon : sɔrɔlon, sɔ̀rɔlon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "sorolon"
 x-surfaces:
   - "sɔrɔlon"
   - "sɔ̀rɔlon"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sɔ̀rɔlon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jour de grâce
     - *ex.* mɔgɔ t'i sɔrɔlon lɔn Ala fɛ. — On ne sait pas le jour de grâce par Dieu.

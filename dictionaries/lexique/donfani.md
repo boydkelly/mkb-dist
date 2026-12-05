@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "donfani — donfani, dònfani"
-description: "Forme écrite donfani : donfani, dònfani (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite donfani : donfani, dònfani (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "donfani"
 x-surfaces:
   - "donfani"
   - "dònfani"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## dònfani
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vêtement
 

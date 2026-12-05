@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ninakiri — ninakiri, nìnakiri, nɛnɛkiri"
-description: "Forme écrite ninakiri : ninakiri, nìnakiri, nɛnɛkiri (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite ninakiri : ninakiri, nìnakiri, nɛnɛkiri (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "ninakiri"
   - "nìnakiri"
   - "nɛnɛkiri"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## nìnakiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - respirer
     - *ex.* i tɛ se ka ninakiri kosɔbɛ. — Tu ne peux pas bien respirer.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɛmɛ — dɛmɛ, dɛ̀mɛ"
-description: "Forme écrite dɛmɛ : dɛmɛ, dɛ̀mɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite dɛmɛ : dɛmɛ, dɛ̀mɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "deme"
 x-surfaces:
   - "dɛmɛ"
   - "dɛ̀mɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 335, dyu: "Ko, «Mɔgɔ kelen, hakiri kelen. Mɔgɔ fla, hakiri fla. An ye hina an facɛ ra k'a dɛmɛ.»", fr: "Il dit : « Une personne, une idée. Deux personnes, deux idées. Ayons pitié de notre père et aidons-le ! »"}
   - {source: verses, anchor: "v-3f28bed0", file: "corpus/verses/verses-22.md", line: 110, dyu: "Ne kɛra mɔgɔba ye i ka dɛmɛ kɔsɔn.—2 Sam. 22:36.", fr: "Ton humilité me grandit (2\u00a0Sam. 22:36)."}
@@ -28,15 +28,15 @@ x-attestations:
   - {source: verses, anchor: "v-ed5ca9c6", file: "corpus/verses/verses-22.md", line: 1355, dyu: "U bena dɛmɛ dɔɔni dama sɔrɔ.—Dan. 11:34.", fr: "Ils recevront un peu de secours (Dan. 11:34)."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 34, dyu: "2. Sula ka Sonsani dɛmɛ gbansan wa ?", fr: "2. Est-ce gratuitement que le singe a aidé le lièvre\u00a0?"}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 35, dyu: "3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?", fr: "3. Accepteriez-vous d’aider gratuitement votre ami\u00a0? Pourquoi\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 90, dyu: "Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/dyu/udhr.md", line: 90, dyu: "Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 102, dyu: "1. Bɛɛ ká kán ni ɲánamaya’ dàamu’ ye, mín be à tó à ni à ya dénbaya’ bálo’, ù fɛɛrɔbɔ, ù sìyɔrɔ…", fr: "1. Toute personne a droit à un niveau de vie suffisant pour assurer sa santé, son bien‐être et ceux de sa famille, notamment pour l’alimentation, l’habillement, le logement, les soins médicaux ainsi que pour les services sociaux nécessaires ; elle a droit à la sécurité en cas de chômage, de maladie, d’invalidité, de veuvage, de vieillesse ou dans les autres cas de perte de ses moyens de subsistance par suite de circonstances indépendantes de sa volonté."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 107, dyu: "2. Kàlan’ làɲíni’ ká kán kà kɛ kà mɔgɔ’ ya hádamadenya’ fá, àni kà mɔgɔya’ hákɛw ni à hɔrɔnya’ …", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
 ---
 
 ## dɛ̀mɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - aider
     - *ex.* a bɛ se ka n dɛmɛ wa? — Pouvez vous m'aider ?

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bololabɔrɔ"
-description: "Entrée du lexique (personal) : bololabɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : bololabɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "bololabɔrɔ"
 x-form-loose: "bololaboro"
 x-surfaces: ["bololabɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bololabɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) sac à main
     - *cf.* bɔ̀ɔrɔ

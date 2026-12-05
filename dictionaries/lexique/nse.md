@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nse — nse, nsè, nsé, nsɛ́, únse"
-description: "Forme écrite nse : nse, nsè, nsé, nsɛ́, únse (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite nse : nse, nsè, nsé, nsɛ́, únse (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "nsé"
   - "nsɛ́"
   - "únse"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## nsè
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - salutation féminine
     - *ex.* in ni sɔgɔma ! nse hɛrɛ sira ? — Bonjour ! As-tu bien passé la nuit ?

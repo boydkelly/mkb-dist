@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bara — bara, bàra, bára"
-description: "Forme écrite bara : bara, bàra, bára (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite bara : bara, bàra, bára (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "bara"
   - "bàra"
   - "bára"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 24, dyu: "Sonsani fana mununa sirayiri kɔ fɛ, ka sira bara kelen ta k’a fɛtɛ yiri kan ko, « kpo !»", fr: "Le lièvre alla derrière le baobab, il prit un fruit du baobab et l’écrasa contre l’arbre, «\u00a0Kpa\u00a0!»"}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## bàra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - gourde, casse
 

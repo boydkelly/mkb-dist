@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bon — bon, bòn, bó, bón"
-description: "Forme écrite bon : bon, bòn, bó, bón (personal, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 19 sens)."
+description: "Forme écrite bon : bon, bòn, bó, bón (julakan, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 19 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bòn"
   - "bó"
   - "bón"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## bón
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) maison, bâtiment,chambre
     - *ex.* n b'i kɔnɔna lukɔnɔ. — Je t'attends à la maison.
@@ -42,7 +42,7 @@ x-attestations:
 
 ## bòn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) grand, gros, vaste
     - *ex.* bon nin ka bon. — Cette maison est grande.
@@ -77,6 +77,12 @@ x-attestations:
 
 - maison
 
+## bón
+
+*coulibaly (dyu)*
+
+- lancer
+
 ## bòn
 
 *coulibaly (dyu)*
@@ -85,12 +91,6 @@ x-attestations:
     - *ex.* bon nin ka bon — Cette maison est grande
     - *ex.* Musa ka bon — Moussa est gros
     - *ex.* jamana nin ka bon — Ce pays est vaste
-
-## bón
-
-*coulibaly (dyu)*
-
-- lancer
 
 ## bon
 

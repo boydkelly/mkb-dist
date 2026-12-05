@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kpɛ — kpɛ, kpɛ́"
-description: "Forme écrite kpɛ : kpɛ, kpɛ́ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kpɛ : kpɛ, kpɛ́ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "kpe"
 x-surfaces:
   - "kpɛ"
   - "kpɛ́"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## kpɛ́
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bruit de cassure
     - *ex.* a k'a kɛ kpɛ. — Il l'a cassé.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "waleɲuman"
-description: "Entrée du lexique (personal) : waleɲuman, 1 sens."
+description: "Entrée du lexique (julakan) : waleɲuman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "waleɲuman"
 x-form-loose: "walenyuman"
 x-surfaces: ["waleɲuman"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## waleɲuman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bonne action
     - *ex.* a tɛ waleɲuman lɔn. — Il n'est pas reconnaissant.

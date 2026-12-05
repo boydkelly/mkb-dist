@@ -4,7 +4,7 @@ title: "syɛn — shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲ�
 description: "Forme écrite syɛn : shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲɛn, sɛ́n (bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

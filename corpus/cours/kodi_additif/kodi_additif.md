@@ -9,7 +9,7 @@ tags: "Julakan, Language, Leçons"
 description: ""
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-11-30T12:34:08Z"
+  at: "2026-12-04T06:38:29Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---

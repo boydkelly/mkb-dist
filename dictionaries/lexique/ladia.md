@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ladia — ladia, ládia"
-description: "Forme écrite ladia : ladia, ládia (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite ladia : ladia, ládia (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "ladia"
 x-surfaces:
   - "ladia"
   - "ládia"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## ládia
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fabriquer, réparer
     - *cf. syn.* ladinɛ, lalaga

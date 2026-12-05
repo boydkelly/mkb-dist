@@ -1,4 +1,4 @@
-<!-- okf-index: type=ContentIndex; source_languages=bamadaba:bm,sante:bm,personal:dyu,youssouf:dyu,coulibaly:dyu -->
+<!-- okf-index: type=ContentIndex; source_languages=bamadaba:bm,sante:bm,julakan:dyu,youssouf:dyu,coulibaly:dyu -->
 
 # Manding Dictionaries
 
@@ -11,7 +11,7 @@ This directory contains the compiled dictionaries for Dioula (Julakan) and Bamba
 - [Bamadaba](bamadaba.md) — Comprehensive Bambara dictionary from Paris
 - [Youssouf Dictionary](youssouf.md) — Comprehensive Dioula-French dictionary compiled from Youssouf Diarrassouba's course tracking.
 - [Coulibaly Dictionary](coulibaly.md) — Standard Bambara/Dioula reference text focusing on regional variants.
-- [Personal Glossary](personal.md) — Custom vocabulary additions, idiomatic expressions, and notes gathered during personal study.
+- [Julakan Dictionary](julakan.md) — Vocabulaire Jula: Dioula vocabulary, idiomatic expressions, and usage notes.
 
 ## Specialized Dictionaries
 
@@ -42,4 +42,4 @@ This directory contains the compiled dictionaries for Dioula (Julakan) and Bamba
 
 ## Usage Guide for AI Agents
 
-When looking up a word, prioritize the **Personal Glossary** for modern idioms, the **Core Dictionaries** for everyday language, and the **Santé Dictionary** strictly for medical or biological terms. Do not read individual dictionary files entirely; use targeted lookup strategies.
+When looking up a word, prioritize the **Julakan Dictionary** for modern idioms, the **Core Dictionaries** for everyday language, and the **Santé Dictionary** strictly for medical or biological terms. Do not read individual dictionary files entirely; use targeted lookup strategies.

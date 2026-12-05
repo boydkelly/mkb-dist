@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "timi — timi, tími"
-description: "Forme écrite timi : timi, tími (personal, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite timi : timi, tími (julakan, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "timi"
 x-surfaces:
   - "timi"
   - "tími"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## timi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) sucré
     - *ex.* a ka timi. — C'est sucré.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲagami — nyagami, ɲagami, ɲáami, ɲágami"
-description: "Forme écrite ɲagami : nyagami, ɲagami, ɲáami, ɲágami (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite ɲagami : nyagami, ɲagami, ɲáami, ɲágami (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "ɲagami"
   - "ɲáami"
   - "ɲágami"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ɲágami
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mélanger
     - *ex.* ji ni nɔnɔ ɲagami ɲɔgɔn na. — Mélange l'eau et le lait.

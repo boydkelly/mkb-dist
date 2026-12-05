@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔ — f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ"
-description: "Forme écrite fɔ : f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite fɔ : f', fó, fɔ, fɔn, fɔ̀, fɔ́, fɔ́ɔ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "fɔ̀"
   - "fɔ́"
   - "fɔ́ɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 179, dyu: "Musa yɛrɛkora ko, «N m'a fɔ i ye ?»", fr: "Moussa a ri en lui disant : «Ne t'avais-je pas prévenu ?»"}
@@ -116,14 +116,14 @@ x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 53, dyu: "« Na yan, i n’a fɔ ele bɛ yerikɛ ka ɲa, i bɛna fɛn dɔ flɛ an ye dinga kɔnɔ. »", fr: "Le singe passa non loin de là."}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 57, dyu: "Sonsani k’o fɔ sabu a tun b’a fɛ ka Suruku lakisi.", fr: "«\u00a0Laissez-moi voir d’abord.\u00a0»"}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 59, dyu: "A ka kɔgɔ di Suruku ma, k’a fɔ a ye ko :", fr: "Il vit que la hyène n’était plus loin."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
 ---
 
 ## fɔ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - manquer, trouver absent
     - *ex.* N fɔn na i kɔ bi sɔgɔma, i tun bɛ mini ? — Je t’ai manqué ce matin, tu étais où ?

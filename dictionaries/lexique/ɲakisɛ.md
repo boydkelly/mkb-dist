@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲakisɛ — nyakisɛ, ɲaden, ɲakisɛ, ɲákili, ɲákisɛ"
-description: "Forme écrite ɲakisɛ : nyakisɛ, ɲaden, ɲakisɛ, ɲákili, ɲákisɛ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲakisɛ : nyakisɛ, ɲaden, ɲakisɛ, ɲákili, ɲákisɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,12 +18,12 @@ x-surfaces:
   - "ɲakisɛ"
   - "ɲákili"
   - "ɲákisɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲákisɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - globe de l'œil
     - *cf. syn.* ɲa

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dakan — dakan, dákan"
-description: "Forme écrite dakan : dakan, dákan (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite dakan : dakan, dákan (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "dakan"
 x-surfaces:
   - "dakan"
   - "dákan"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## dákan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - destin
     - *ex.* dakantigi — prédestiné

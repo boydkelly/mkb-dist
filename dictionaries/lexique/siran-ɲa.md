@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "siran… ɲa"
-description: "Entrée du lexique (personal) : siran… ɲa, 1 sens."
+description: "Entrée du lexique (julakan) : siran… ɲa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "siran-ɲa"
 x-form-loose: "siran-nya"
 x-surfaces: ["siran… ɲa"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## siran… ɲa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avoir peur de…
     - *cf.* síran

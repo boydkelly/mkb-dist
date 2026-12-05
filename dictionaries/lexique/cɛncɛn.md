@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛncɛn — cɛncɛn, cɛ̀ncɛn"
-description: "Forme écrite cɛncɛn : cɛncɛn, cɛ̀ncɛn (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite cɛncɛn : cɛncɛn, cɛ̀ncɛn (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "cencen"
 x-surfaces:
   - "cɛncɛn"
   - "cɛ̀ncɛn"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## cɛ̀ncɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sable
 

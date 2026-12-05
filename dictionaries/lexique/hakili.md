@@ -4,7 +4,7 @@ title: "hakili — hakili, hákili"
 description: "Forme écrite hakili : hakili, hákili (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,10 +26,10 @@ x-attestations:
   - {source: verses, anchor: "v-b4c90175", file: "corpus/verses/verses-22.md", line: 1160, dyu: "Jɔn be [Jehova] ka miiriya lɔn, n’a be se ka hakili d’a ma? An kɔni, Krista ka miiriya be an kɔ…", fr: "«\u00a0Qui est parvenu à connaître la pensée de Dieu, de façon à pouvoir l’instruire\u00a0»\u00a0? Mais nous, nous avons la pensée de Christ (1\u00a0Cor. 2:16)."}
   - {source: verses, anchor: "v-7b8691ac", file: "corpus/verses/verses-22.md", line: 1225, dyu: "Dɔ tora ka fara Yezu kundama n’a hakili kan. A koo diyara Ala ni mɔgɔw ye.—Luka 2:52.", fr: "Jésus continuait à progresser en sagesse et à se développer physiquement, et il avait de plus en plus la faveur de Dieu et des hommes (Luc 2:52)."}
   - {source: verses, anchor: "v-c21060f8", file: "corpus/verses/verses-22.md", line: 1305, dyu: "Ne hakili b’i ka kɛtaw la, Masaba, ne hakili be i ka fɔlɔfɔlɔ kabakow la.—Zab. 77:12.", fr: "Je me souviendrai des œuvres de Jah\u00a0; je me souviendrai de tes actes prodigieux d’autrefois (Ps. 77:11)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
+  - {source: udhr, anchor: "udhr-1", file: "corpus/udhr/bm/udhr.md", line: 17, dyu: "Hadamaden bɛɛ danmakɛɲɛnen bɛ bange, danbe ni josira la. Hakili ni taasi b’u bɛɛ la, wa u ka ka…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
 ---
 
 ## hakili
@@ -39,7 +39,7 @@ x-attestations:
 - esprit, intelligence, mémoire, sagesse
     - *ex.* hakilijakabɔ — réflexion - hakilima = intelligence - hakilimaya = sagesse, prudence
     - *ex.* hakili wuli — s’affoler ; - hakili sigi = rassurer, tranquilliser
-    - *ex.* a hakili ka di — il est intelligent ; - a hakili bòra = il a oublié
+    - *ex.* a hakili ka di — il est intelligent ; - a hakili bɔra = il a oublié
     - *ex.* a ye hakili sɔrɔ — il est devenu sage
 
 ## hákili

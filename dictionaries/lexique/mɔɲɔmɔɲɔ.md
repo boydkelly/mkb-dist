@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɔɲɔmɔɲɔ — mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ"
-description: "Forme écrite mɔɲɔmɔɲɔ : mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ (personal, bamadaba ; 3 entrées, 4 sens)."
+description: "Forme écrite mɔɲɔmɔɲɔ : mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ (julakan, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "mɔɲɔnmɔɲɔn"
   - "mɔ̀ɲɔmɔɲɔ"
   - "mɔ́ɲɔmɔɲɔ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## mɔ̀ɲɔmɔɲɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) mettre en débris, en poussière
     - *ex.* a ka fiyɛ mɔɲɔmɔɲɔ. — Il a mis en débris la calebasse.

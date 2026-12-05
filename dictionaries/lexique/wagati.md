@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wagati — waati, wagati, wagáti"
-description: "Forme écrite wagati : waati, wagati, wagáti (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite wagati : waati, wagati, wagáti (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "waati"
   - "wagati"
   - "wagáti"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p292-13", file: "corpus/proverbs/proverbs.md", line: 1286, dyu: "Ko bɛɛ n'a tuma, ko bɛ n'a wagati.", fr: "Chaque chose a son temps, chaque chose a son moment."}
   - {source: proverbs, anchor: "pothers-93", file: "corpus/proverbs/proverbs.md", line: 1291, dyu: "Ko bɛɛ n'a wagati", fr: "Chaque chose en son temps"}
@@ -30,13 +30,13 @@ x-attestations:
   - {source: verses, anchor: "v-8d5f49a4", file: "corpus/verses/verses-22.md", line: 1240, dyu: "Ni laban waati sera, worodugu ɲafan fɛ masacɛ bena kɛlɛ daminɛ [ni saheli ɲafan fɛ masacɛ] ye.—…", fr: "Au temps de la fin, le roi du Sud engagera le combat avec lui [le roi du Nord] par une poussée (Dan. 11:40)."}
   - {source: verses, anchor: "v-78844d49", file: "corpus/verses/verses-22.md", line: 1380, dyu: "Ne nii tɔɔrɔnin lo. Masaba, o bena ban waati jumɛn?—Zab. 6:4.", fr: "Je suis extrêmement troublé, et je te demande, ô Dieu\u00a0: jusqu’à quand cela durera-\u200bt-\u200bil\u00a0? (Ps. 6:3)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sula.md", line: 7, dyu: "Sama tun b’a ta denmuso furura o wagati ra.", fr: "L’éléphant voulait donner sa fille à celui qui arriverait à lancer son bâton dans l’arbre aux épines sans qu’il s’y accroche."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## wagáti
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - moment
     - *ex.* wagati dama dama kɔfɛ… — quelque temps après…

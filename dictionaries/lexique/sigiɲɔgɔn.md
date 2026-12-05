@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sigiɲɔgɔn — sigiɲɔgɔn, sìgiɲɔgɔn"
-description: "Forme écrite sigiɲɔgɔn : sigiɲɔgɔn, sìgiɲɔgɔn (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sigiɲɔgɔn : sigiɲɔgɔn, sìgiɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "siginyogon"
 x-surfaces:
   - "sigiɲɔgɔn"
   - "sìgiɲɔgɔn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sigiɲɔgɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - voisin, coohabitant
 

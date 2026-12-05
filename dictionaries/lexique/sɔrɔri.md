@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔrɔri"
-description: "Entrée du lexique (personal) : sɔrɔri, 1 sens."
+description: "Entrée du lexique (julakan) : sɔrɔri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,7 +13,7 @@ x-langs: [dyu]
 x-form: "sɔrɔri"
 x-form-loose: "sorori"
 x-surfaces: ["sɔrɔri"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-11", file: "corpus/syllabaire/dyu/syllabaire.md", line: 65, dyu: "A ka sɔrɔri kɛ kosɛbɛ.", fr: "Il a beaucoup gagné."}
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 84, dyu: "A ma sɔrɔri kɛ bi.", fr: "Il n'a pas eu de gain aujourd'hui."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## sɔrɔri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) gain, bénéfice
 

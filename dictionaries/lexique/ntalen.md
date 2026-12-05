@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ntalen — ntalen, ntàlen, ntàlon, talen"
-description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "ntàlen"
   - "ntàlon"
   - "talen"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/dimi.md", line: 3, dyu: "Ntalen kelen ye ! N k’a tigɛ k’a bla."}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/jaradenw.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## ntàlen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) conte, proverbe
   - araignée

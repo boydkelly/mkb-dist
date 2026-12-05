@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisi — sisi, sìsi"
-description: "Forme écrite sisi : sisi, sìsi (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite sisi : sisi, sìsi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "sisi"
 x-surfaces:
   - "sisi"
   - "sìsi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-6", file: "corpus/proverbs/proverbs.md", line: 151, dyu: "Badenyakɛlɛ bɛ sisi bɔ, nka a tɛ mana.", fr: "Une dispute entre frères fait de la fumée mais ne s'enflamme pas."}
   - {source: proverbs, anchor: "pothers-66", file: "corpus/proverbs/proverbs.md", line: 3266, dyu: "Ta ma mɛnɛ, sisi ma bɔ.", fr: "Ni feu, ni fumée."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## sìsi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fumée
     - *ex.* sisi bɛ don n ɲa na. — La fumée me pique les yeux.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sonzannin — sonsanin, sonzani, sonzanni, sozani, sònzannin"
-description: "Forme écrite sonzannin : sonsanin, sonzani, sonzanni, sozani, sònzannin (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite sonzannin : sonsanin, sonzani, sonzanni, sozani, sònzannin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "sonzanni"
   - "sozani"
   - "sònzannin"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p302-9", file: "corpus/proverbs/proverbs.md", line: 526, dyu: "Dɔ ta sonzannin ye dɔ ta sama ye.", fr: "Un lapin chez certains vaut un éléphant chez d'autres."}
   - {source: proverbs, anchor: "p309-5", file: "corpus/proverbs/proverbs.md", line: 901, dyu: "Hali n'i jugu ye sonzannin ye, a lɔn ko a bɛ bori.", fr: "Même si ton ennemi est un lièvre, reconnais au moins qu'il sait courir."}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## sònzannin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lièvre, lapin
     - *ex.* mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na. — On ne gaspille pas sa cartouche pour éléphant sur un lapin.

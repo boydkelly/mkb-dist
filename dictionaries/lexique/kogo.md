@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kogo — kogo, kógo, kóko"
-description: "Forme écrite kogo : kogo, kógo, kóko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kogo : kogo, kógo, kóko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "kogo"
   - "kógo"
   - "kóko"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-18", file: "corpus/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
 ---
 
 ## kógo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mûr
     - *ex.* kogo barika fanba bɛ bɔ a jusigi barika lo la. — un mûr fort dépend de sa fondation.

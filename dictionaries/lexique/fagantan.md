@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fagantan — faantan, fagantan, fàantan, fàgantan"
-description: "Forme écrite fagantan : faantan, fagantan, fàantan, fàgantan (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite fagantan : faantan, fagantan, fàantan, fàgantan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "fagantan"
   - "fàantan"
   - "fàgantan"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 331, dyu: "Ali facɛ tun ye fagantan ye.", fr: "Le père d'Ali était pauvre."}
   - {source: proverbs, anchor: "p307-19", file: "corpus/proverbs/proverbs.md", line: 656, dyu: "Fagantan ta karafe ye a kanadereke ye.", fr: "Le mors du pauvre c'est la chemise qu'il porte."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## fàgantan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pauvre
     - *ex.* fagantan muso lo. — C'est la femme d'un pauvre.

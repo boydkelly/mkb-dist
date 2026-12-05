@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɔgɔkɔrɔbaya — màa kɔrɔ ba ya, mɔgɔkɔrɔbaya, mɔ̀gɔkɔrɔbaya"
-description: "Forme écrite mɔgɔkɔrɔbaya : màa kɔrɔ ba ya, mɔgɔkɔrɔbaya, mɔ̀gɔkɔrɔbaya (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite mɔgɔkɔrɔbaya : màa kɔrɔ ba ya, mɔgɔkɔrɔbaya, mɔ̀gɔkɔrɔbaya (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "màa kɔrɔ ba ya"
   - "mɔgɔkɔrɔbaya"
   - "mɔ̀gɔkɔrɔbaya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## mɔgɔkɔrɔbaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) vieillesse
     - *cf. syn.* kɔ́rɔya

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sogo — sogo, sògo"
-description: "Forme écrite sogo : sogo, sògo (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite sogo : sogo, sògo (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "sogo"
 x-surfaces:
   - "sogo"
   - "sògo"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 135, dyu: "O kɔ, a ka sogo kɛ na ra k'a tobi.", fr: "Ensuite elle a mis de la viande dans la sauce pour la faire cuire."}
   - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 144, dyu: "Ni seri banna, a bɛ saga mina k'a siri k'a kanna tigɛ ni muru ye k'a sogo tigɛ tigɛ k'a di Fati…", fr: "A la fin de la prière, il prend le mouton, l'attache et l'égorge avec un couteau. Ensuite il découpe la viande et la donne à Fatimata."}
@@ -32,7 +32,7 @@ x-attestations:
 
 ## sògo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - viande
     - *ex.* sogo bɛ kɛ na la. — On met de la viande dans la sauce.

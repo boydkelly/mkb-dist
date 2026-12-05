@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "danfara — danfara, dànfara"
-description: "Forme écrite danfara : danfara, dànfara (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite danfara : danfara, dànfara (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "danfara"
 x-surfaces:
   - "danfara"
   - "dànfara"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-fa7ad5ad", file: "corpus/verses/verses-22.md", line: 910, dyu: "Danfara te siya wɛrɛ ni zuwifu cɛ, kɛnɛkɛnɛninw ni kɛnɛkɛnɛbaliw cɛ, lonanw ni siyajuguw cɛ, jɔ…", fr: "Il n’y a plus ni Grec ni Juif, ni circoncision ni incirconcision, ni étranger, ni Scythe, ni esclave, ni homme libre\u00a0; mais Christ est toutes choses et en tout (Col. 3:11)."}
 ---
 
 ## danfara
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - différence
     - *ex.* lemuru ani lemuru kumu danfara ye juman ye ? — Quelle est la différence entre une orange et un citron ?

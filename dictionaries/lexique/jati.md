@@ -4,7 +4,7 @@ title: "jati — jàte, jàti"
 description: "Forme écrite jati : jàte, jàti (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,8 @@ x-attestations:
   - {source: verses, anchor: "v-c87a620c", file: "corpus/verses/verses-22.md", line: 1235, dyu: "A m’a jati foyi ye.—1 Sam. 17:42.", fr: "Il se moqua de lui avec mépris (1\u00a0Sam. 17:42)."}
   - {source: verses, anchor: "v-3636f164", file: "corpus/verses/verses-22.md", line: 1260, dyu: "Kanuya min be badenya la, o sababu la, aw ka ɲɔgɔn minɛ, k’aw tɔɲɔgɔnw jati k’u ka fisa n’aw ye…", fr: "Aimez-\u200bvous comme les membres d’une famille et ayez une tendre affection les uns pour les autres. Soyez toujours les premiers à vous honorer les uns les autres (Rom. 12:10)."}
   - {source: verses, anchor: "v-582779f7", file: "corpus/verses/verses-22.md", line: 1330, dyu: "Mɔgɔ minw b’aw ɲafɛ Matigi ka sira la, . . . aw ka olu jati kosɔbɛ.—1 Tes. 5:12.", fr: "Témoignez du respect à ceux qui […] vous guident dans le Seigneur (1\u00a0Thess. 5:12)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
 ---
 
 ## jàti

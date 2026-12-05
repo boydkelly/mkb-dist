@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɛ — dɛ, dɛ́"
-description: "Forme écrite dɛ : dɛ, dɛ́ (personal, youssouf, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite dɛ : dɛ, dɛ́ (julakan, youssouf, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "de"
 x-surfaces:
   - "dɛ"
   - "dɛ́"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 176, dyu: "Musa ko, «I yɛrɛ kɔrɔsi o ! Bese da ka di dɛ !»", fr: "Moussa dit : «Fais bien attention ! La machette est très tranchante.»"}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## dɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (part. phr.) part. phr. dɛ
     - *ex.* kana a kɛ dɛ ! — Ne le fais pas surtout !

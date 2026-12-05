@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɛn — dìɲɛ, jɛn, jɛ̀n"
-description: "Forme écrite jɛn : dìɲɛ, jɛn, jɛ̀n (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite jɛn : dìɲɛ, jɛn, jɛ̀n (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dìɲɛ"
   - "jɛn"
   - "jɛ̀n"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-7", file: "corpus/proverbs/proverbs.md", line: 751, dyu: "Fɛn min nana i kama o tɛ i jɛn.", fr: "Ce qui est venu rien que pour toi, ne te manquera jamais."}
   - {source: proverbs, anchor: "p309-13", file: "corpus/proverbs/proverbs.md", line: 951, dyu: "I bɛ mɔgɔ dɔ jɛn muru, ka na muru n'a kala bɛɛ di dɔwɛrɛ ma.", fr: "Tu refuses de donner le couteau à quelqu'un mais tu donnes et le couteau, et sa manche à un autre."}
@@ -38,17 +38,17 @@ x-attestations:
   - {source: verses, anchor: "v-7ba31bc2", file: "corpus/verses/verses-22.md", line: 1455, dyu: "U be binjugu tigɛ k’a jɛni cogo min na, o koo ɲɔgɔn bena kɛ diɲɛ laban tuma na.—Mat. 13:40.", fr: "La mauvaise herbe est ramassée et brûlée\u00a0: c’est ce qui arrivera dans la période finale du monde (Mat. 13:40)."}
   - {source: verses, anchor: "v-9ebabd29", file: "corpus/verses/verses-22.md", line: 1490, dyu: "Ne kɔni bena to n’aw ye loon o loon fɔɔ ka taga diɲɛ wili.—Mat. 28:20.", fr: "Je serai avec vous tous les jours jusqu’à la période finale du monde (Mat. 28:20)."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sunguru.md", line: 16, dyu: "Sanbaratigi ko : « Aw ye na, an bɛ jɛn ka an senw don ne ta sanbara kɔnɔ", fr: "Celui qui avait la chaussure dit\u00a0: «\u00a0Mettons ensemble nos pieds dans ma"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 21, dyu: "Wa mɔgɔ tɛ minɛ i bɔyɔrɔ ma, o dabolo mana kɛ fɛn o fɛn ye politiki ni sariya la ani diɲɛ kɔnɔ:…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/bm/udhr.md", line: 21, dyu: "Wa mɔgɔ tɛ minɛ i bɔyɔrɔ ma, o dabolo mana kɛ fɛn o fɛn ye politiki ni sariya la ani diɲɛ kɔnɔ:…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 108, dyu: "2. Ladamuni ka kan ka ɲesin mɔgɔ bɛrɛya yiriwali ma, hadamaden josiraw matarafali ni hɔrɔɲa baj…", fr: "2. L’éducation doit viser au plein épanouissement de la personnalité humaine et au renforcement du respect des droits de l’homme et des libertés fondamentales. Elle doit favoriser la compréhension, la tolérance et l’amitié entre toutes les nations et tous les groupes raciaux ou religieux, ainsi que le développement des activités des Nations Unies pour le maintien de la paix."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 11, dyu: "K’à mìna à mà Dúnya’ jàmanaw kà à ŋàniya kó ù bé jɛn ní Tɔnba yé kà mɔgɔya’ hákɛyaw látànga à ɲ…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## jɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) unir, être ensemble
     - *ex.* origin ex — trans ex

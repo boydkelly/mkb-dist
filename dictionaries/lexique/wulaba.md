@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wulaba — wulaba, wúlaba, wúlɛ ba"
-description: "Forme écrite wulaba : wulaba, wúlaba, wúlɛ ba (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite wulaba : wulaba, wúlaba, wúlɛ ba (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "wulaba"
   - "wúlaba"
   - "wúlɛ ba"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## wulaba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - grande forêt
 

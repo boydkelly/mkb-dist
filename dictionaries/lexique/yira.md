@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yira — yira, yìra"
-description: "Forme écrite yira : yira, yìra (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite yira : yira, yìra (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "yira"
 x-surfaces:
   - "yira"
   - "yìra"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 229, dyu: "A tagara o mɔgɔ yira Fatimata ra.", fr: "Elle est allée montrer cette personne à Fatimata."}
   - {source: proverbs, anchor: "p305-24", file: "corpus/proverbs/proverbs.md", line: 276, dyu: "Borokanden tɛ so ci, nka a b'a yira a cibagaw ra.", fr: "Un doigt ne peut pas détruire la maison, mais il peut la montrer à ceux qui détruisent."}
@@ -37,16 +37,16 @@ x-attestations:
   - {source: verses, anchor: "v-0a640f64", file: "corpus/verses/verses-22.md", line: 1470, dyu: "An [ka kanuya] yira tiɲɛ na n’an ka kɛwaliw ye.—1 Zan 3:18.", fr: "Aimons […] par des actes et avec sincérité (1\u00a0Jean 3:18)."}
   - {source: verses, anchor: "v-a8bef0db", file: "corpus/verses/verses-22.md", line: 1475, dyu: "[Ala ] ye koo nata yira masacɛ Nabukodonozɔri la.—Dan. 2:28.", fr: "[Dieu] a fait connaître au roi Nabuchodonosor ce qui doit arriver (Dan. 2:28)."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/jaradenw.md", line: 12, dyu: "Sonsani ko : « Ayiwa, ni an tagara, n bɛna teregban ɲagban yira i ra. »", fr: "Le lièvre dit\u00a0: «\u00a0Viens, je vais te montrer ce que c’est.\u00a0»"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## yìra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) montrer
     - *ex.* fani nunu yira n na. — montre-moi ces pagnes.

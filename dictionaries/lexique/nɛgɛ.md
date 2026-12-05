@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛgɛ — nɛgɛ, nɛ̀gɛ"
-description: "Forme écrite nɛgɛ : nɛgɛ, nɛ̀gɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nɛgɛ : nɛgɛ, nɛ̀gɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "nege"
 x-surfaces:
   - "nɛgɛ"
   - "nɛ̀gɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-9", file: "corpus/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
   - {source: proverbs, anchor: "p296-9", file: "corpus/proverbs/proverbs.md", line: 2471, dyu: "Nɛgɛ tigɛyɔrɔ ye numuntogo ye.", fr: "C'est dans la forge qu'on coupe le fer."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## nɛ̀gɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fer
     - *ex.* nɛgɛlaman — en fer

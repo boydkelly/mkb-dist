@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "funu — funu, fùnu, fúnu, fúnun"
-description: "Forme écrite funu : funu, fùnu, fúnu, fúnun (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite funu : funu, fùnu, fúnu, fúnun (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "fùnu"
   - "fúnu"
   - "fúnun"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## fùnu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - enfler, gonfler
     - *ex.* a sen fununa. — Son pied a enflé.

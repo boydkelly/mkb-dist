@@ -4,7 +4,7 @@ title: "fɔlɔn — flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn"
 description: "Forme écrite fɔlɔn : flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,8 +26,8 @@ x-attestations:
   - {source: verses, anchor: "v-76988639", file: "corpus/verses/verses-22.md", line: 325, dyu: "Wajibi lo kibaru diman ka fɔ siyaw bɛɛ ye fɔlɔ.—Mariki 13:10.", fr: "Il faut […] que la bonne nouvelle soit prêchée à toutes les nations (Marc 13:10)."}
   - {source: verses, anchor: "v-083bc906", file: "corpus/verses/verses-22.md", line: 800, dyu: "Ala ka masaya . . . ɲini fɔlɔ.—Mat. 6:33.", fr: "Cherchez d’abord le Royaume (Mat. 6:33)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 109, dyu: "3. Bangebagaw fɔlɔ de sago bɛ u denw ladamucogo sugandili la.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 109, dyu: "3. Bangebagaw fɔlɔ de sago bɛ u denw ladamucogo sugandili la.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## fɔ̀lɔn

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔgɔ — dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ"
-description: "Forme écrite dɔgɔ : dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite dɔgɔ : dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "jwa"
   - "jwá"
   - "lɔ́gɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-01", file: "corpus/syllabaire/dyu/syllabaire.md", line: 6, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
   - {source: syllabaire, anchor: "segment-05", file: "corpus/syllabaire/dyu/syllabaire.md", line: 24, dyu: "Ali bɛ kaba feere lɔgɔ ra.", fr: "Ali vend des sacs de maïs au marché."}
@@ -60,7 +60,7 @@ x-attestations:
 
 ## dɔ́gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jeune, cadet
     - *ex.* Musa ka dɔgɔ. — Moussa est jeune.

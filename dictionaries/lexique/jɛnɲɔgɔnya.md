@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɛnɲɔgɔnya"
-description: "Entrée du lexique (personal) : jɛnɲɔgɔnya, 1 sens."
+description: "Entrée du lexique (julakan) : jɛnɲɔgɔnya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "jɛnɲɔgɔnya"
 x-form-loose: "jennyogonya"
 x-surfaces: ["jɛnɲɔgɔnya"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## jɛnɲɔgɔnya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) camaraderie, compagnie
 

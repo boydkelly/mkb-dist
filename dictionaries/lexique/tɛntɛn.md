@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɛntɛn — tɛntɛn, tɛ́ntɛn"
-description: "Forme écrite tɛntɛn : tɛntɛn, tɛ́ntɛn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tɛntɛn : tɛntɛn, tɛ́ntɛn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "tenten"
 x-surfaces:
   - "tɛntɛn"
   - "tɛ́ntɛn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## tɛ́ntɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tamiser
     - *ex.* muso ka mugu tɛntɛn. — La femme a tamisé la poudre.

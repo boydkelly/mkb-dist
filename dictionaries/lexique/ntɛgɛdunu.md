@@ -4,7 +4,7 @@ title: "ntɛ̀gɛdunu"
 description: "Entrée du lexique (bamadaba) : ntɛ̀gɛdunu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

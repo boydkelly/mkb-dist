@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "barika — barika, bárika, bárka"
-description: "Forme écrite barika : barika, bárika, bárka (personal, coulibaly, sante, bamadaba ; 5 entrées, 9 sens)."
+description: "Forme écrite barika : barika, bárika, bárka (julakan, coulibaly, sante, bamadaba ; 5 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "barika"
   - "bárika"
   - "bárka"
-x-dicts: [personal, coulibaly, sante, bamadaba]
+x-dicts: [julakan, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-52101b3c", file: "corpus/verses/verses-22.md", line: 10, dyu: "Kabini i denmisɛn tuma, i ye Ala ka kuma lɔn, min be se ka hakilitigiya d’i ma, min barika la m…", fr: "Depuis ta toute petite enfance tu connais les écrits sacrés, qui peuvent te rendre sage pour le salut grâce à la foi en Christ Jésus (2\u00a0Tim. 3:15)."}
   - {source: verses, anchor: "v-b4d9b6fb", file: "corpus/verses/verses-22.md", line: 135, dyu: "Siya dɔ nana don ne ka jamana kɔnɔ. U ka ca, barika b’u la!—Zowɛli 1:6.", fr: "Une nation a envahi mon pays, puissante et sans nombre (Joël 1:6)."}
@@ -39,7 +39,7 @@ x-attestations:
 
 ## bárika
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bénédiction, graĉe, force
     - *ex.* Ala barika la. — Dieu merci.

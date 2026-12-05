@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yuguyugu — yuguyugu, yógoyogo, yúguyugu"
-description: "Forme écrite yuguyugu : yuguyugu, yógoyogo, yúguyugu (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite yuguyugu : yuguyugu, yógoyogo, yúguyugu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "yuguyugu"
   - "yógoyogo"
   - "yúguyugu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## yúguyugu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - secouer
     - *ex.* a ka yiri yuguyugu ka yiriden laben. — Il a secoué l'arbre pour faire tomber les fruits.

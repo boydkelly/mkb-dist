@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kumaden — kumaden, kúmaden"
-description: "Forme écrite kumaden : kumaden, kúmaden (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kumaden : kumaden, kúmaden (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "kumaden"
 x-surfaces:
   - "kumaden"
   - "kúmaden"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kumaden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mot
     - *cf.* kúma

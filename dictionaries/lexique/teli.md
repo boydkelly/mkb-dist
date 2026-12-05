@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "teli — teli, teliya, téli, télin, tɛ́li"
-description: "Forme écrite teli : teli, teliya, téli, télin, tɛ́li (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite teli : teli, teliya, téli, télin, tɛ́li (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "téli"
   - "télin"
   - "tɛ́li"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-39", file: "corpus/proverbs/proverbs.md", line: 2476, dyu: "Ngalon ka teli, nga tiɲɛ le bɛ laban.", fr: "Le mensonge est rapide, mais c'est la vérité qui finira."}
   - {source: verses, anchor: "v-4e9d45a3", file: "corpus/verses/verses-22.md", line: 40, dyu: "Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.", fr: "Sois toujours prêt à écouter, lent à parler (Jacq. 1:19)."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## téli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) rapide
     - *ex.* i senna ka teli wa ? — Est-ce que tu es rapide ?

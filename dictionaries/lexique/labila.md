@@ -4,7 +4,7 @@ title: "labila — lábìla, rɔ́ bìla"
 description: "Forme écrite labila : lábìla, rɔ́ bìla (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "rɔ́ bìla"
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## lábìla

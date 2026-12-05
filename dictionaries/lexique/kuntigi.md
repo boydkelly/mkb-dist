@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kuntigi — kuntigi, kùntigi"
-description: "Forme écrite kuntigi : kuntigi, kùntigi (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kuntigi : kuntigi, kùntigi (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kuntigi"
 x-surfaces:
   - "kuntigi"
   - "kùntigi"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-34", file: "corpus/proverbs/proverbs.md", line: 1506, dyu: "Kun tɛ ci kuntigi yɛrɛ kɔ !", fr: "On ne peut pas caser la tête en l'absence de son propriétaire."}
   - {source: verses, anchor: "v-305aa0cf", file: "corpus/verses/verses-22.md", line: 865, dyu: "Muso fana kuntigi y’a cɛɛ ye.—1 Kor. 11:3.", fr: "Le chef de la femme, c’est l’homme (1\u00a0Cor. 11:3)."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## kuntigi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) patron, chef
     - *ex.* ne bɛna sɛbɛw ci n kuntigi ma. — Je vais envoyer les documents à mon patron.

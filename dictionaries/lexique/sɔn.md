@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔn — sɔn, sɔ̀n, sɔ́n"
-description: "Forme écrite sɔn : sɔn, sɔ̀n, sɔ́n (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
+description: "Forme écrite sɔn : sɔn, sɔ̀n, sɔ́n (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sɔn"
   - "sɔ̀n"
   - "sɔ́n"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 230, dyu: "Fatimata ko, «Sɔn lɔ !»", fr: "Fatimata dit : « C'est un voleur ! »"}
@@ -34,12 +34,12 @@ x-attestations:
   - {source: verses, anchor: "v-a261a76b", file: "corpus/verses/verses-22.md", line: 520, dyu: "Mɔgɔ si te se ka sɔn ne ma ni n Faa sababu tɛ.—Zan 6:44.", fr: "Personne ne peut venir vers moi, si le Père […] ne l’attire (Jean 6:44)."}
   - {source: verses, anchor: "v-32e33929", file: "corpus/verses/verses-22.md", line: 1315, dyu: "E kɔni kalanna koo minw na, ani ka sɔn u ma, jija k’o minɛ ka ɲa.—2 Tim. 3:14.", fr: "Reste attaché aux choses que tu as apprises et dont on t’a convaincu (2\u00a0Tim. 3:14)."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 35, dyu: "3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?", fr: "3. Accepteriez-vous d’aider gratuitement votre ami\u00a0? Pourquoi\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
 ---
 
 ## sɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - antilope
     - *ex.* Sɔn bɛ pan, a den te ŋunuman. — L’antilope saute, son petit ne va pas ramper.
@@ -47,7 +47,7 @@ x-attestations:
 
 ## sɔ̀n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) cœur, caractère
     - *ex.* a sɔn ka ɲi. — Il est bon (honnête).

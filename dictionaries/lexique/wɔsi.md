@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wɔsi — wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi"
-description: "Forme écrite wɔsi : wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi (personal, youssouf, sante, bamadaba ; 5 entrées, 7 sens)."
+description: "Forme écrite wɔsi : wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi (julakan, youssouf, sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "wɔɔsi"
   - "wɔ̀si"
   - "wɔ̀ɔsi"
-x-dicts: [personal, youssouf, sante, bamadaba]
+x-dicts: [julakan, youssouf, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
   - {source: proverbs, anchor: "p294-5", file: "corpus/proverbs/proverbs.md", line: 1721, dyu: "Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.", fr: "On peut gémir par exprès, mais on ne peut pas transpirer par exprès."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## wɔ̀si
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) sueur
     - *ex.* wɔsi tun bɛ jigira a ɲɛw la. — La sueur tombait sur les yeux.

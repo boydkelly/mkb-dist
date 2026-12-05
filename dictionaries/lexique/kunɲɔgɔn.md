@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunɲɔgɔn — kunnyɔgɔn, kùnɲwan, kùnɲɔgɔn"
-description: "Forme écrite kunɲɔgɔn : kunnyɔgɔn, kùnɲwan, kùnɲɔgɔn (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kunɲɔgɔn : kunnyɔgɔn, kùnɲwan, kùnɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "kunnyɔgɔn"
   - "kùnɲwan"
   - "kùnɲɔgɔn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kùnɲɔgɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - semaine
 

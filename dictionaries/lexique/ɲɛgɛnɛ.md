@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɛgɛnɛ — nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ"
-description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (personal, sante, bamadaba ; 3 entrées, 4 sens)."
+description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "ɲɛgɛnɛ"
   - "ɲɛkɛnɛ"
   - "ɲɛ́gɛnɛ"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p295-16", file: "corpus/proverbs/proverbs.md", line: 1986, dyu: "Mɔgɔ tɛ ɲɛgɛnɛ kɛ, banba ye bɔ o ra ka i mina.", fr: "On ne peut pas uriner et qu'un crocodile en sort pour vous attraper."}
 ---
 
 ## ɲɛ́gɛnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) urine
 - (v) uriner
@@ -36,7 +36,7 @@ x-attestations:
 *sante (bm)*
 
 - Urine
-    - *ex.* ɲɛgɛnɛ kɛ — nyèkènè kè = uriner
+    - *ex.* ɲɛgɛnɛ kɛ — ɲɛkɛnɛ kɛ = uriner
 
 ## ɲɛ́gɛnɛ
 

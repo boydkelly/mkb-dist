@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛgɛsɛgɛli — sɛgɛsɛgɛli, sɛ́gɛsɛgɛli"
-description: "Forme écrite sɛgɛsɛgɛli : sɛgɛsɛgɛli, sɛ́gɛsɛgɛli (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sɛgɛsɛgɛli : sɛgɛsɛgɛli, sɛ́gɛsɛgɛli (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "segesegeli"
 x-surfaces:
   - "sɛgɛsɛgɛli"
   - "sɛ́gɛsɛgɛli"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sɛgɛsɛgɛli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) analyse
 

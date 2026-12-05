@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔnɔ — fɔnɔ, fɔɔnɔ, fɔɔnɔn, fɔ́nɔ, fɔ́ɔnɔn"
-description: "Forme écrite fɔnɔ : fɔnɔ, fɔɔnɔ, fɔɔnɔn, fɔ́nɔ, fɔ́ɔnɔn (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite fɔnɔ : fɔnɔ, fɔɔnɔ, fɔɔnɔn, fɔ́nɔ, fɔ́ɔnɔn (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,12 +18,12 @@ x-surfaces:
   - "fɔɔnɔn"
   - "fɔ́nɔ"
   - "fɔ́ɔnɔn"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## fɔ́nɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vomir
     - *ex.* ni sumaya bɛ den na, a bɛ fɔɔnɔ. — Quand un enfant a le paludisme, il vomit.

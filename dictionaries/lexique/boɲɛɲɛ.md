@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bòɲɛɲɛ"
-description: "Entrée du lexique (bamadaba) : bòɲɛɲɛ, 1 sens."
+title: "boɲɛɲɛ — boɲɛɲɛ, bòɲɛɲɛ"
+description: "Forme écrite boɲɛɲɛ : boɲɛɲɛ, bòɲɛɲɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -12,9 +12,17 @@ x-lang: bm
 x-langs: [bm]
 x-form: "boɲɛɲɛ"
 x-form-loose: "bonyenye"
-x-surfaces: ["bòɲɛɲɛ"]
-x-dicts: [bamadaba]
+x-surfaces:
+  - "boɲɛɲɛ"
+  - "bòɲɛɲɛ"
+x-dicts: [sante, bamadaba]
 ---
+
+## boɲɛɲɛ
+
+*sante (bm)*
+
+- entérite
 
 ## bòɲɛɲɛ
 

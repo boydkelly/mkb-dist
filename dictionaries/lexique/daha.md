@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "daha — da, daha"
-description: "Forme écrite daha : da, daha (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite daha : da, daha (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,14 +14,14 @@ x-form: "daha"
 x-surfaces:
   - "da"
   - "daha"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p306-7", file: "corpus/proverbs/proverbs.md", line: 376, dyu: "Daha kumunin lo kabini a fitinin.", fr: "L'oseille est acide depuis qu'il n'est qu'une petite plante."}
 ---
 
 ## daha
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oseille
     - *ex.* daha kumunin le kabini a fitini. — L'oseille est acide depuis qu'il est une petite plante.

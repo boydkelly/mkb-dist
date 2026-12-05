@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "saga — saga, sàga"
-description: "Forme écrite saga : saga, sàga (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite saga : saga, sàga (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "saga"
 x-surfaces:
   - "saga"
   - "sàga"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-10", file: "corpus/syllabaire/dyu/syllabaire.md", line: 54, dyu: "Ali tagara saga san lɔgɔ ra.", fr: "Ali est allé acheter un mouton au marché."}
   - {source: syllabaire, anchor: "segment-10", file: "corpus/syllabaire/dyu/syllabaire.md", line: 55, dyu: "A ka saga sama.", fr: "Il a tiré le mouton."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## sàga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mouton
     - *ex.* sagajigi — bélier

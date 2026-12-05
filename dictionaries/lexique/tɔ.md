@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔ — tɔ, tɔ̀"
-description: "Forme écrite tɔ : tɔ, tɔ̀ (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tɔ : tɔ, tɔ̀ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "to"
 x-surfaces:
   - "tɔ"
   - "tɔ̀"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
@@ -25,13 +25,13 @@ x-attestations:
   - {source: proverbs, anchor: "p300-17", file: "corpus/proverbs/proverbs.md", line: 3291, dyu: "Tiga torinin kelen bɛ a tɔ bɛɛ gwoya mɔgɔ da ra.", fr: "Un seul grain d'arachide pourri rend tous les autres mauvais dans la bouche."}
   - {source: verses, anchor: "v-74ca7e42", file: "corpus/verses/verses-22.md", line: 280, dyu: "A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.", fr: "Ce royaume […] pulvérisera tous ces royaumes et y mettra fin (Dan. 2:44)."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 24, dyu: "Bakɔrɔni min tora kɔ fɛ, ale ka jɛgɛ den fla tɔ ta ka o kɛ a sago ye.", fr: "Le bouc, qui restait, dévora les deux carpes, puis il chercha de l’argile blanche dont il s’enduisit le corps."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 90, dyu: "Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/dyu/udhr.md", line: 90, dyu: "Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
 ---
 
 ## tɔ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - reste, autre
     - *ex.* A ka ŋi, nanfɛn tɔw bɛ n fɛ so kɔnɔ — C'est bon, j'ai les autres ingrédients à la maison.

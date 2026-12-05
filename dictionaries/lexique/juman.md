@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "juman — juman, jumɛn, jùman, júman"
-description: "Forme écrite juman : juman, jumɛn, jùman, júman (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite juman : juman, jumɛn, jùman, júman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "jumɛn"
   - "jùman"
   - "júman"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: verses, anchor: "v-9e9eed37", file: "corpus/verses/verses-22.md", line: 1245, dyu: "Suuw bena kɛ cogo di ka kunun? U bena kunun ni farisogo sifa jumɛn ye?—1 Kor. 15:35.", fr: "Comment les morts doivent-\u200bils être ressuscités\u00a0? Oui, avec quelle sorte de corps\u00a0? (1\u00a0Cor. 15:35)."}
   - {source: verses, anchor: "v-78844d49", file: "corpus/verses/verses-22.md", line: 1380, dyu: "Ne nii tɔɔrɔnin lo. Masaba, o bena ban waati jumɛn?—Zab. 6:4.", fr: "Je suis extrêmement troublé, et je te demande, ô Dieu\u00a0: jusqu’à quand cela durera-\u200bt-\u200bil\u00a0? (Ps. 6:3)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## júman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - quel(le)
     - *ex.* i bɛ juman le fɛ ? — Lequel prèfère tu ?

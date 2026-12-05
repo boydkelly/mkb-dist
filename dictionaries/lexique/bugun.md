@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bugun — bugun, bùgu, bùgun, búgun, dúgun"
-description: "Forme écrite bugun : bugun, bùgu, bùgun, búgun, dúgun (personal, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
+description: "Forme écrite bugun : bugun, bùgu, bùgun, búgun, dúgun (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,19 +17,19 @@ x-surfaces:
   - "bùgun"
   - "búgun"
   - "dúgun"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## búgun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) augmenter de volume
     - *ex.* ne bɛ malo bugunta fɛ. — Je veux du riz qui augmente de volume.
 
 ## bùgun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) brouillard, moissure
     - *ex.* bugun ka ca bi. — Il y a beaucoup de brouillard aujourd'hui.
@@ -71,7 +71,7 @@ x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 - gonfler
 - augmenter de population
 - se multipliersensation de brouillard visuel.
-    - *cf. syn.* bugunjè
+    - *cf. syn.* bugunjɛ
 
 ## bùgun
 

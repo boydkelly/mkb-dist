@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yiri — jiri, yiri, yíri"
-description: "Forme écrite yiri : jiri, yiri, yíri (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite yiri : jiri, yiri, yíri (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "jiri"
   - "yiri"
   - "yíri"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 175, dyu: "Ali ka bese ta ko a bɛna yiri tigɛ.", fr: "Ali a pris la machette dans l'intention de couper le bois."}
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 183, dyu: "O tagara so kɔnɔ. O ma taga ni yiri foyi ye.", fr: "Ils sont allés à la maison sans un morceau de bois."}
@@ -34,7 +34,7 @@ x-attestations:
 
 ## yíri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - arbre, bois
     - *ex.* u ma sɔn an ka yiribon lɔ yen. — Ils n'ont pas voulu que nous construisions de maison de bois là-bas.

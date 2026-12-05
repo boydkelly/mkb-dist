@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fani — fani, fàni"
-description: "Forme écrite fani : fani, fàni (personal, youssouf, coulibaly ; 3 entrées, 4 sens)."
+description: "Forme écrite fani : fani, fàni (julakan, youssouf, coulibaly ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "fani"
 x-surfaces:
   - "fani"
   - "fàni"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 151, dyu: "Ali ko a bɛ taga fani san lɔgɔ ra.", fr: "Ali décide d'aller acheter des pagnes au marché."}
   - {source: syllabaire, anchor: "segment-22", file: "corpus/syllabaire/dyu/syllabaire.md", line: 154, dyu: "Ali ko, «N bɛ fani le fɛ.»", fr: "Ali dit : « Je veux un pagne. »"}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## fàni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) pagne, tissu
     - *ex.* i faniw bɔ. — Déshabille toi.

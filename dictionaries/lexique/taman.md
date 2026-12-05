@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "taman — tama, taman, tamanda, tàma(n), tàman"
-description: "Forme écrite taman : tama, taman, tamanda, tàma(n), tàman (personal, coulibaly, sante ; 3 entrées, 4 sens)."
+description: "Forme écrite taman : tama, taman, tamanda, tàma(n), tàman (julakan, coulibaly, sante ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "tamanda"
   - "tàma(n)"
   - "tàman"
-x-dicts: [personal, coulibaly, sante]
+x-dicts: [julakan, coulibaly, sante]
 ---
 
 ## tàman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lance
 

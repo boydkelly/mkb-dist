@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bolokolon — bolokolon, bólokolon"
-description: "Forme écrite bolokolon : bolokolon, bólokolon (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite bolokolon : bolokolon, bólokolon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "bolokolon"
 x-surfaces:
   - "bolokolon"
   - "bólokolon"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## bólokolon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mains vides, pauvre
     - *ex.* a taga ra foro la a bólokolon — Il est allé au champ les mains vides.

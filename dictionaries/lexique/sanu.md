@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sanu — sanu, sánu"
-description: "Forme écrite sanu : sanu, sánu (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sanu : sanu, sánu (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sanu"
 x-surfaces:
   - "sanu"
   - "sánu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sánu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - or
     - *ex.* bololanɛgɛ nin tɛ sanulaman ye. — Ce bracelet n'est pas en or.

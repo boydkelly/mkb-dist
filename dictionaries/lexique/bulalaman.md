@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bulalaman — bulalaman, búlalaman"
-description: "Forme écrite bulalaman : bulalaman, búlalaman (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite bulalaman : bulalaman, búlalaman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "bulalaman"
 x-surfaces:
   - "bulalaman"
   - "búlalaman"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## búlalaman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bleue
     - *ex.* a ya dereke bɛ bulalaman. — Sa chemise est bleue.

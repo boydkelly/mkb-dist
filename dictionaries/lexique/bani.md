@@ -4,7 +4,7 @@ title: "bani — bá, bán, báni, bánni"
 description: "Forme écrite bani : bá, bán, báni, bánni (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -42,7 +42,7 @@ x-attestations:
   - {source: verses, anchor: "v-78844d49", file: "corpus/verses/verses-22.md", line: 1380, dyu: "Ne nii tɔɔrɔnin lo. Masaba, o bena ban waati jumɛn?—Zab. 6:4.", fr: "Je suis extrêmement troublé, et je te demande, ô Dieu\u00a0: jusqu’à quand cela durera-\u200bt-\u200bil\u00a0? (Ps. 6:3)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 7, dyu: "O ka mɔnnin kɛ fɔ ka taga tere ban. O ma foyi sɔrɔ jɛgɛ den saba kɔ."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 28, dyu: "Cɛ wurira ka taga a sɔrɔ sogo mɔnna ka ban, ko bɛɛ dakaɲana.", fr: "Qui, des deux, pensez-vous, est le plus fort\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## báni

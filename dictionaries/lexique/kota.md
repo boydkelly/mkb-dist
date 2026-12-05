@@ -4,7 +4,7 @@ title: "kòta"
 description: "Entrée du lexique (bamadaba) : kòta, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "kota"
 x-surfaces: ["kòta"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 121, dyu: "3. O jow ni hɔrɔnɲasira ninnu tɛ boli cogo si la min be Kabilatɔn kuntilennaw n’a daliluw kota.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 121, dyu: "3. O jow ni hɔrɔnɲasira ninnu tɛ boli cogo si la min be Kabilatɔn kuntilennaw n’a daliluw kota.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
 ---
 
 ## kòta

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sukarobana"
-description: "Entrée du lexique (personal) : sukarobana, 1 sens."
+description: "Entrée du lexique (julakan) : sukarobana, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "sukarobana"
 x-surfaces: ["sukarobana"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sukarobana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - diabète
 

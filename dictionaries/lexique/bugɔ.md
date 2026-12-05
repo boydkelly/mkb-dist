@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bugɔ — bugɔ, bùgɔ"
-description: "Forme écrite bugɔ : bugɔ, bùgɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite bugɔ : bugɔ, bùgɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "bugo"
 x-surfaces:
   - "bugɔ"
   - "bùgɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 297, dyu: "A pɛrɛnna a muso kunna k'i pan ko a bɛna muso bugɔ.", fr: "Il cria sur sa femme et sauta pour la frapper."}
   - {source: proverbs, anchor: "p306-20", file: "corpus/proverbs/proverbs.md", line: 2226, dyu: "N'i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sekɔ dinga kɔnɔ.", fr: "Si tu tapes l'animal qui en train de sortir du trou il y retourne."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## bùgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - frapper
     - *ex.* Musa k'a den bugɔ. — Moussa a frappé son enfant.

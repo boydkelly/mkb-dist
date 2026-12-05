@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nimisa — nimisa, nimisi, nìmisa, nímisa, nímisi"
-description: "Forme écrite nimisa : nimisa, nimisi, nìmisa, nímisa, nímisi (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite nimisa : nimisa, nimisi, nìmisa, nímisa, nímisi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "nìmisa"
   - "nímisa"
   - "nímisi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-20", file: "corpus/proverbs/proverbs.md", line: 726, dyu: "Fɛn min firibaga tɛ nimisa, o tɔmɔbaga tɛ ɲagari.", fr: "Ce que quelqu'un a jeté sans regret, celui qui le ramasse n'aura pas de joie."}
   - {source: proverbs, anchor: "pothers-13", file: "corpus/proverbs/proverbs.md", line: 1966, dyu: "Mɔgɔ tɛ ko kɛ ka nimisa.", fr: "On ne faire rien pour avoir des remords."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## nìmisa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - regretter
     - *ex.* n ka min kɛ n ma nimisa a la. — Je n'ai pas regretté de ce que j'ai fait.

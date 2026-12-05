@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɛrɛyɛrɛ — yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ"
-description: "Forme écrite yɛrɛyɛrɛ : yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 9 sens)."
+description: "Forme écrite yɛrɛyɛrɛ : yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "yɛrɛyɛrɛ"
   - "yɛ̀rɛyɛ̀rɛ"
   - "yɛ́rɛyɛrɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 180, dyu: "Ali dimina fo a bɛ yɛrɛyɛrɛ.", fr: "Ali s'est fâché au point qu'il tremblait."}
 ---
 
 ## yɛ́rɛyɛrɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) trembler
     - *ex.* a siranna kojugu fɛ a yɛrɛyɛrɛla. — Il a eu si peur qu'il s'est mis à trembler.

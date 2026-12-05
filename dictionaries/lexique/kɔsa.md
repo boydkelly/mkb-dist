@@ -4,7 +4,7 @@ title: "kɔsa — kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà"
 description: "Forme écrite kɔsa : kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà (sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

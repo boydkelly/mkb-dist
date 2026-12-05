@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ngɔnɔ — ngɔnɔ, ngɔ̀nɔ"
-description: "Forme écrite ngɔnɔ : ngɔnɔ, ngɔ̀nɔ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+description: "Forme écrite ngɔnɔ : ngɔnɔ, ngɔ̀nɔ (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "ngono"
 x-surfaces:
   - "ngɔnɔ"
   - "ngɔ̀nɔ"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 ---
 
 ## ngɔ̀nɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - gorge
 
@@ -41,5 +41,5 @@ x-dicts: [personal, youssouf, coulibaly, sante]
 *sante (bm)*
 
 - Gorge
-    - *cf. syn.* ngòki
+    - *cf. syn.* ngɔki
 

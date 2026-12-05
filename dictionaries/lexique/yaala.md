@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yaala — yaala, yáala"
-description: "Forme écrite yaala : yaala, yáala (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
+description: "Forme écrite yaala : yaala, yáala (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "yaala"
 x-surfaces:
   - "yaala"
   - "yáala"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-28", file: "corpus/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
   - {source: proverbs, anchor: "p393-23", file: "corpus/proverbs/proverbs.md", line: 1516, dyu: "Kunkolo min bɛ yaala o bɛ bɛn n'a cibaga ye lon dɔ.", fr: "Tête qui se promène trop, rencontrera un jour son casseur."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## yáala
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) se promener
     - *ex.* a tun yaalala dugu kɔnɔ. — Il s'étaient promené dans le village.

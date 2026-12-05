@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwiliya"
-description: "Entrée du lexique (personal) : gwiliya, 2 sens."
+description: "Entrée du lexique (julakan) : gwiliya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "gwiliya"
 x-surfaces: ["gwiliya"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## gwiliya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) s'alourdir
     - *ex.* a gwiliyala sisan. — Il a pris du poids maintenant.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɛbɛ — dɛbɛ, dɛ̀bɛ, dɛ́bɛ"
-description: "Forme écrite dɛbɛ : dɛbɛ, dɛ̀bɛ, dɛ́bɛ (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite dɛbɛ : dɛbɛ, dɛ̀bɛ, dɛ́bɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "dɛbɛ"
   - "dɛ̀bɛ"
   - "dɛ́bɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## dɛ̀bɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - natte
     - *ex.* a bɛ sunɔgɔla dɛbɛ kan. — Il dort sur la natte.

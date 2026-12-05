@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tugun-kɔ — ortho, tugun… kɔ"
-description: "Forme écrite tugun-kɔ : ortho, tugun… kɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite tugun-kɔ : ortho, tugun… kɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "tugun-ko"
 x-surfaces:
   - "ortho"
   - "tugun… kɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## tugun… kɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) suivre
     - *ex.* wulu bɛ tugun a ya tigi kɔ. — le chien suit son maître.

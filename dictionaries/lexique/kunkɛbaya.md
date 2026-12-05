@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunkɛbaya"
-description: "Entrée du lexique (personal) : kunkɛbaya, 1 sens."
+description: "Entrée du lexique (julakan) : kunkɛbaya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kunkɛbaya"
 x-form-loose: "kunkebaya"
 x-surfaces: ["kunkɛbaya"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kunkɛbaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) orgeuil
     - *cf.* kuncɛba

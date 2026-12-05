@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "misɛli — miseni, misɛli, míseni, mísɛli"
-description: "Forme écrite misɛli : miseni, misɛli, míseni, mísɛli (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite misɛli : miseni, misɛli, míseni, mísɛli (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "misɛli"
   - "míseni"
   - "mísɛli"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## mísɛli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - aiguille
 

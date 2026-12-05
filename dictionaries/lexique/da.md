@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "da — d', da, dà, dá, dán"
-description: "Forme écrite da : d', da, dà, dá, dán (personal, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 16 sens)."
+description: "Forme écrite da : d', da, dà, dá, dán (julakan, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dà"
   - "dá"
   - "dán"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 176, dyu: "Musa ko, «I yɛrɛ kɔrɔsi o ! Bese da ka di dɛ !»", fr: "Moussa dit : «Fais bien attention ! La machette est très tranchante.»"}
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 346, dyu: "A bɛ jese dan ka a kɛ tagafe ye.", fr: "Il tisse du fil et en fait des pagnes."}
@@ -82,19 +82,19 @@ x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 45, dyu: "A tagara don dingaba dɔ kɔnɔ, Jara lɔra o dinga da ra.", fr: "Elle s’engouffra dans un grand trou."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 35, dyu: "2. Mun kosɔn kanbelen saba bɛɛ b’a fɛ ka sunguru sɔrɔ o dan na sisan ?", fr: "2. Les trois jeunes gens partageaient la jeune femme avant leur aventure."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 30, dyu: "Mɔgɔ si ni man kan ka ɲangata ; dannajuguya ɲangini wali danbelakari ɲagagini man kan ka da i k…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-5", file: "corpus/udhr/bm/udhr.md", line: 30, dyu: "Mɔgɔ si ni man kan ka ɲangata ; dannajuguya ɲangini wali danbelakari ɲagagini man kan ka da i k…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/bm/udhr.md", line: 45, dyu: "Bɛɛ jo bɛ k’i fɛla da kɛnɛ kan kiirida tilennen bagabagabali kɔrɔ, a ka jo ni jalaki bɔ ɲɔgɔn n…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 48, dyu: "1. Ko mana da mɔgɔ la, i tɛ minɛ sɔntigi ye fo kiiri k’i jalaki bange kɛnɛ kan i lapasalisira b…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
 ---
 
 ## dá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (suff) ouverture, bord, limite
     - *ex.* jolida — plaie
@@ -169,7 +169,7 @@ x-attestations:
 
 - bouchesyphilis endémique
     - *ex.* a da ka di — a da ka misen = a dalaka ka tya = c’est un bavard
-    - *cf. syn.* danyè = dasumalen = syphilis endémique
+    - *cf. syn.* daɲɛ = dasumalen = syphilis endémique
 
 ## dà
 

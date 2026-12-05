@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛgɛn — nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn"
-description: "Forme écrite nɛgɛn : nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite nɛgɛn : nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "nɛ̀gɛ"
   - "nɛ̀gɛn"
   - "nɛ́gɛn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-9", file: "corpus/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
   - {source: proverbs, anchor: "p296-9", file: "corpus/proverbs/proverbs.md", line: 2471, dyu: "Nɛgɛ tigɛyɔrɔ ye numuntogo ye.", fr: "C'est dans la forge qu'on coupe le fer."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## nɛ̀gɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - flatter
     - *ex.* a ka den nɛgɛn. — Il a flatté l'enfant.

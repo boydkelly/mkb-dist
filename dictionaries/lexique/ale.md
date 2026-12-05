@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ale — ale, àle, àlê, ɛ̀"
-description: "Forme écrite ale : ale, àle, àlê, ɛ̀ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ale : ale, àle, àlê, ɛ̀ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "àle"
   - "àlê"
   - "ɛ̀"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 228, dyu: "Muso k'a fɔ Fatimata ye ko ale ka kɔlɔn san mɔgɔ dɔ fɛ.", fr: "Cette femme dit à Fatimata qu'elle a acheté le mortier à quelqu'un."}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
@@ -46,13 +46,13 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 16, dyu: "O bɛ ale gbɛn ka bɔ yi.", fr: "Tous lancèrent leurs bâtons… jusqu’au tour du lièvre."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 18, dyu: "O bɛ ale gbɛn ka bɔ yi."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
 ---
 
 ## àle
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 3è s. emph.) elle, elle…; lui, il…
     - *ex.* ne tɛ, ale le ka bon nɔgɔ. — Ce n'est pas moi, mais lui qui a sali la maison.

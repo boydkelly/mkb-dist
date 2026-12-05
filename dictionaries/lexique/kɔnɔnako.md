@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔnako — kɔnɔnako, kɔ́nɔnako"
-description: "Forme écrite kɔnɔnako : kɔnɔnako, kɔ́nɔnako (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite kɔnɔnako : kɔnɔnako, kɔ́nɔnako (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,14 +15,14 @@ x-form-loose: "kononako"
 x-surfaces:
   - "kɔnɔnako"
   - "kɔ́nɔnako"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: verses, anchor: "v-f6994487", file: "corpus/verses/verses-22.md", line: 95, dyu: "N’an kɔnɔnako b’an jalaki.—1 Zan 3:20.", fr: "Dieu est plus grand que notre cœur (1\u00a0Jean 3:20)."}
 ---
 
 ## kɔ́nɔnako
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - intention
 

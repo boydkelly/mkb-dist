@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛgɛso — nɛgɛso, nɛ̀gɛso"
-description: "Forme écrite nɛgɛso : nɛgɛso, nɛ̀gɛso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nɛgɛso : nɛgɛso, nɛ̀gɛso (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "negeso"
 x-surfaces:
   - "nɛgɛso"
   - "nɛ̀gɛso"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 71, dyu: "A ka nɛgɛso kula san.", fr: "II a acheté un nouveau vélo."}
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 74, dyu: "Musa ka Minata ta nɛgɛso ra.", fr: "Moussa a pris Minata sur le vélo."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## nɛ̀gɛso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bicyclette
     - *ex.* nɛgɛsotigi bɛ min? — Ou se trouve le propriétaire de vélo?

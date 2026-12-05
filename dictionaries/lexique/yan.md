@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yan — yan, yàn"
-description: "Forme écrite yan : yan, yàn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite yan : yan, yàn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "yan"
 x-surfaces:
   - "yan"
   - "yàn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
   - {source: proverbs, anchor: "p302-30", file: "corpus/proverbs/proverbs.md", line: 2166, dyu: "N'i k'a fɔ i sɔn ma ko « n' kɔnɔ yan, » n'i mɛnna a b'i sɛgɛrɛ.", fr: "Si tu dis à ton caractère : « Attends-moi ici !» si tu dures trop, il va te rejoindre."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## yàn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) ici
     - *ex.* o tɛ yan. — Ils ne sont pas ici.

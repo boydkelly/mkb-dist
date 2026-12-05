@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɛkɛ"
-description: "Entrée du lexique (personal) : lɛkɛ, 1 sens."
+description: "Entrée du lexique (julakan) : lɛkɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "lɛkɛ"
 x-form-loose: "leke"
 x-surfaces: ["lɛkɛ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## lɛkɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sandale en caoutchou
     - *ex.* N ya lɛkɛ tigɛla. — Ma sandale est coupée.

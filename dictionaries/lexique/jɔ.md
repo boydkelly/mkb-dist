@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɔ — dɔ̀, jɔ, jɔ̀, jɔ́, jɔ́n"
-description: "Forme écrite jɔ : dɔ̀, jɔ, jɔ̀, jɔ́, jɔ́n (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite jɔ : dɔ̀, jɔ, jɔ̀, jɔ́, jɔ́n (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "jɔ̀"
   - "jɔ́"
   - "jɔ́n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-77", file: "corpus/proverbs/proverbs.md", line: 291, dyu: "Bɔrɔ lankolon tɛ jɔ.", fr: "Un sac vide ne tient pas debout."}
   - {source: proverbs, anchor: "pothers-56", file: "corpus/proverbs/proverbs.md", line: 421, dyu: "Den wolo ka fisa ni jɔn san ye.", fr: "Donner naissance à un enfant est mieux qu'acheter un esclave."}
@@ -33,13 +33,13 @@ x-attestations:
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 78, dyu: "4. « Min ma jɔn o tɛ fɔn » O kɛra can ye wa ?", fr: "4. Le proverbe «\u00a0Qui ne se plaint pas ne perd pas\u00a0» est-il vrai ici\u00a0?"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/sunguru.md", line: 34, dyu: "1. Jɔn le ka sunguru di nin kanbelen saba ma ?", fr: "1. Qui est-ce qui avait donné cette jeune femme à ces trois jeunes gens\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/bm/udhr.md", line: 27, dyu: "Mɔgɔ si tɛ kɛ jɔn ye, wali bolokɔnɔmɔgɔ. Jɔnɲa ni jɔnjago jan o jan kɔnnen don.", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
 ---
 
 ## jɔ́
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - filet
 

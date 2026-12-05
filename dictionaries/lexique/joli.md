@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "joli — joli, jolida, jori, jòli, jóli, jólida"
-description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "jòli"
   - "jóli"
   - "jólida"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
   - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 320, dyu: "Fatimata ko, «N b'a feere jori jori ?»", fr: "Fatimata demanda : « À combien je vends le tas ? »"}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## jòli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - combien
     - *ex.* joli bɛ i kun / bolo ? — Tu as combien (d'argent) sur toi ?

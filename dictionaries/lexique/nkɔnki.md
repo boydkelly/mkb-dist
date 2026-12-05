@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nkɔnki — nkɔnki, nkɔ̀nki"
-description: "Forme écrite nkɔnki : nkɔnki, nkɔ̀nki (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite nkɔnki : nkɔnki, nkɔ̀nki (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nkonki"
 x-surfaces:
   - "nkɔnki"
   - "nkɔ̀nki"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## nkɔ̀nki
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - instrument à cordes
     - *ex.* jeli bɛ nkɔni fɔ. — Le griot joue à la cora.

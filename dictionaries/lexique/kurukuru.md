@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kurukuru — kurukuru, kùrukuru, kúrukuru"
-description: "Forme écrite kurukuru : kurukuru, kùrukuru, kúrukuru (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite kurukuru : kurukuru, kùrukuru, kúrukuru (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "kurukuru"
   - "kùrukuru"
   - "kúrukuru"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## kùrukuru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - plier, replier, plier plusiers fois
     - *ex.* a ka fani cɛ ka kurukuru. — Elle a détendu le pagne afin de le replier.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "waganden — waganden, waganin, wáganden, wáganin"
-description: "Forme écrite waganden : waganden, waganin, wáganden, wáganin (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite waganden : waganden, waganin, wáganden, wáganin (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "waganin"
   - "wáganden"
   - "wáganin"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## wáganden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chaise, tabouret
 

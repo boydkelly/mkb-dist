@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲabɔ — nyabɔ, ɲabɔ, ɲàbɔ"
-description: "Forme écrite ɲabɔ : nyabɔ, ɲabɔ, ɲàbɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲabɔ : nyabɔ, ɲabɔ, ɲàbɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,14 +16,14 @@ x-surfaces:
   - "nyabɔ"
   - "ɲabɔ"
   - "ɲàbɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p292-11", file: "corpus/proverbs/proverbs.md", line: 1316, dyu: "Kofitininkɛ bɛ mɔgɔ fadencɛ ɲadon i ra. Kobakɛ bɛ mɔgɔ fadencɛ ɲabɔ i ra.", fr: "Faire des choses médiocres fait que tes frères te méprisent. Faire de grandes choses fait que tes frères te respectent."}
 ---
 
 ## ɲàbɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - admirer
     - *ex.* sennamanw bɛ ɲabɔ mobilitigiw fɛ. — Les piétons envient les automobilistes.

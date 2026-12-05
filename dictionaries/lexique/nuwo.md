@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nuwo — nuwo, nún wo, núwo"
-description: "Forme écrite nuwo : nuwo, nún wo, núwo (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite nuwo : nuwo, nún wo, núwo (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "nuwo"
   - "nún wo"
   - "núwo"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## nuwo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - narine
 

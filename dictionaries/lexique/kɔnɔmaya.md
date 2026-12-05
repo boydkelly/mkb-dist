@@ -4,7 +4,7 @@ title: "kɔ́nɔmaya"
 description: "Entrée du lexique (bamadaba) : kɔ́nɔmaya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "konomaya"
 x-surfaces: ["kɔ́nɔmaya"]
 x-dicts: [bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
 ---
 
 ## kɔ́nɔmaya

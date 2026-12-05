@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɛgɛn — nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn"
-description: "Forme écrite ɲɛgɛn : nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn (personal, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite ɲɛgɛn : nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "ɲɛgɛn"
   - "ɲɛ̀gɛn"
   - "ɲɛ́gɛn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 59, dyu: "Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.", fr: "Le bouc essaya d’entrer par le trou d’un écoulement de douche."}
 ---
 
 ## ɲɛ́gɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - douche, urinoir
     - *ex.* ɲɛgɛn bɛ mini? — Ou sont les toilettes?

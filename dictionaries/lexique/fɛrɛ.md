@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɛrɛ — fɛrɛ, fɛ̀rɛ, fɛ́rɛ"
-description: "Forme écrite fɛrɛ : fɛrɛ, fɛ̀rɛ, fɛ́rɛ (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite fɛrɛ : fɛrɛ, fɛ̀rɛ, fɛ́rɛ (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,15 +16,15 @@ x-surfaces:
   - "fɛrɛ"
   - "fɛ̀rɛ"
   - "fɛ́rɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
 ---
 
 ## fɛ́rɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tranquillité, être à l'aise.
     - *ex.* ni kɛlɛ t'i kan, fɛrɛ b'i la i ya so. — Quand il n'y a pas de guerre chez toi, la tranquillité est chez toi.

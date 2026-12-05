@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dagwolo — dagbolo, dágwolo"
-description: "Forme écrite dagwolo : dagbolo, dágwolo (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite dagwolo : dagbolo, dágwolo (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "dagwolo"
 x-surfaces:
   - "dagbolo"
   - "dágwolo"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## dágwolo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lèvre
     - *ex.* dágwolo san fɛ ta — lèvre supérieur

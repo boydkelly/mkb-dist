@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hami — hami, hámi"
-description: "Forme écrite hami : hami, hámi (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite hami : hami, hámi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "hami"
 x-surfaces:
   - "hami"
   - "hámi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 340, dyu: "Ali ta hami ko banna.", fr: "Les soucis d'Ali prirent fin."}
 ---
 
 ## hámi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - s'inquiéter, avoir des soucis
     - *ex.* n bɛ hami musoko la. — J'ai des soucis pour le problème de femme.

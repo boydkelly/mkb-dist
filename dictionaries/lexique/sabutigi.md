@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sabutigi — sabutigi, sábutigi"
-description: "Forme écrite sabutigi : sabutigi, sábutigi (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sabutigi : sabutigi, sábutigi (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sabutigi"
 x-surfaces:
   - "sabutigi"
   - "sábutigi"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sabutigi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - querelleur
     - *cf.* sábu

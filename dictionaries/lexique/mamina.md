@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mamina — mamina, mámina"
-description: "Forme écrite mamina : mamina, mámina (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite mamina : mamina, mámina (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "mamina"
 x-surfaces:
   - "mamina"
   - "mámina"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## mámina
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - retenir d'avance, fiancer
 

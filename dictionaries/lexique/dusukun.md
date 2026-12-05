@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dusukun — dusukun, dùsukun"
-description: "Forme écrite dusukun : dusukun, dùsukun (personal, sante, bamadaba ; 3 entrées, 4 sens)."
+description: "Forme écrite dusukun : dusukun, dùsukun (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "dusukun"
 x-surfaces:
   - "dusukun"
   - "dùsukun"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-09bc9f31", file: "corpus/verses/verses-22.md", line: 1105, dyu: "Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…", fr: "Je louerai Dieu de tout mon cœur dans le groupe des hommes droits et dans l’assemblée (Ps. 111:1)."}
 ---
 
 ## dusukun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) conscience
     - *cf.* jùsu

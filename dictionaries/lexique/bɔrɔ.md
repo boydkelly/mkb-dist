@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔrɔ — bwɛ̀rɛ, bɔrɔ, bɔ̀rɔ, bɔ̀rɛ"
-description: "Forme écrite bɔrɔ : bwɛ̀rɛ, bɔrɔ, bɔ̀rɔ, bɔ̀rɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite bɔrɔ : bwɛ̀rɛ, bɔrɔ, bɔ̀rɔ, bɔ̀rɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "bɔrɔ"
   - "bɔ̀rɔ"
   - "bɔ̀rɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-04", file: "corpus/syllabaire/dyu/syllabaire.md", line: 19, dyu: "Kaba bɛ bɔrɔ kɔnɔ.", fr: "Le maïs est dans les sacs."}
   - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 123, dyu: "A ka buru san k'a bila bɔrɔ kɔnɔ.", fr: "Il a acheté le pain et l'a mis dans un sac."}
@@ -35,7 +35,7 @@ x-attestations:
 
 ## bɔ̀rɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sac
     - *ex.* garange bɛ sigi lɔgɔfɛba la ka samaraw ladine ani a bɛ bɔrɔw kalan fana. — Le cordonnier est au grand marché, il fabrique des chaussures et il coud aussi des sacs.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sogofeereyɔrɔ — sogofeereyɔrɔ, sògofeereyɔrɔ"
-description: "Forme écrite sogofeereyɔrɔ : sogofeereyɔrɔ, sògofeereyɔrɔ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sogofeereyɔrɔ : sogofeereyɔrɔ, sògofeereyɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "sogofeereyoro"
 x-surfaces:
   - "sogofeereyɔrɔ"
   - "sògofeereyɔrɔ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sogofeereyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - boucherie
     - *ex.* Aminata le k'i ya sogofeereyɔɔrɔ yira n na. — C'est Aminata qui m'a montré votre boucherie.

@@ -4,7 +4,7 @@ title: "wolobana — wolobana, wólobana"
 description: "Forme écrite wolobana : wolobana, wólobana (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 
 - toutes les affections de l’accouchement
 - maladie de la femme
-    - *cf. syn.* jubatòkònòdimi, gankekènè
+    - *cf. syn.* jubatɔkɔnɔdimi, gankekɛnɛ
 
 ## wólobana
 

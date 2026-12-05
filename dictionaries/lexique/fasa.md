@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fasa — fasa, fasa juru, fàsa, fàsan, pàsa, pàsan"
-description: "Forme écrite fasa : fasa, fasa juru, fàsa, fàsan, pàsa, pàsan (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 11 sens)."
+description: "Forme écrite fasa : fasa, fasa juru, fàsa, fàsan, pàsa, pàsan (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,14 +18,14 @@ x-surfaces:
   - "fàsan"
   - "pàsa"
   - "pàsan"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-3", file: "corpus/proverbs/proverbs.md", line: 1681, dyu: "Mɔgɔ bɛ fasa k'a sɔrɔ bana tɛ i ra.", fr: "L'homme peut maigrir sans être malade."}
 ---
 
 ## fàsa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) muscle, nerf
     - *ex.* a fasa ka gwɛlɛ. — Ses nerfs sont solides (résistants).

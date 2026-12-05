@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "flancɛ — flancɛ, flàncɛ"
-description: "Forme écrite flancɛ : flancɛ, flàncɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite flancɛ : flancɛ, flàncɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "flance"
 x-surfaces:
   - "flancɛ"
   - "flàncɛ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## flàncɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - distance, fontière
     - *ex.* a flancɛ man jan ka bɔ yan ka taga Abijan. — La distance entre ici et Abidjan n'est pas longue.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɛrɛmahɔrɔnya — yɛ̀rɛmahɔrɔnya, yɛ́rɛmahɔrɔnya"
-description: "Forme écrite yɛrɛmahɔrɔnya : yɛ̀rɛmahɔrɔnya, yɛ́rɛmahɔrɔnya (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite yɛrɛmahɔrɔnya : yɛ̀rɛmahɔrɔnya, yɛ́rɛmahɔrɔnya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "yeremahoronya"
 x-surfaces:
   - "yɛ̀rɛmahɔrɔnya"
   - "yɛ́rɛmahɔrɔnya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## yɛ́rɛmahɔrɔnya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) indépendance
 

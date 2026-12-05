@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nanfɛn — nanfɛn, nánfɛn"
-description: "Forme écrite nanfɛn : nanfɛn, nánfɛn (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite nanfɛn : nanfɛn, nánfɛn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nanfen"
 x-surfaces:
   - "nanfɛn"
   - "nánfɛn"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nánfɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pl.) condiments, ingrédients
     - *ex.* musow tagala nanfɛn lɔgɔ la. — Les femmes sont parties au marché de légumes.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ta — ta, tà, tá, tága, ya"
-description: "Forme écrite ta : ta, tà, tá, tága, ya (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 14 sens)."
+description: "Forme écrite ta : ta, tà, tá, tága, ya (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 14 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "tá"
   - "tága"
   - "ya"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-01", file: "corpus/syllabaire/dyu/syllabaire.md", line: 6, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
   - {source: syllabaire, anchor: "segment-06", file: "corpus/syllabaire/dyu/syllabaire.md", line: 30, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
@@ -248,23 +248,23 @@ x-attestations:
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/sunguru.md", line: 25, dyu: "Dubalentigi ko : « Ne ta le ye sunguru ye. » Sanbaratigi ko : « Ne ta le ye", fr: "Le porteur du miroir dit\u00a0: «\u00a0C’est ma femme\u00a0!» Le propriétaire de la"}
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/sunguru.md", line: 26, dyu: "sunguru ye. » Flatigi ko : « Ne ta le ye sunguru ye. »", fr: "chaussure dit\u00a0: «\u00a0C’est ma femme\u00a0!» Celui qui avait les médicaments dit la"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/sunguru.md", line: 29, dyu: "O mɔgɔ saba ra, sunguru bɛ kɛ jɔn ta le ye ?", fr: "De ces trois jeunes gens, à qui doit revenir la jeune femme\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 71, dyu: "1. Mɔgɔ kélen, wálima jɛkúlu’, bɛɛ ká kán ni táya’ ye, bɛɛ tá ye i tá ye.", fr: "1. Toute personne, aussi bien seule qu’en collectivité, a droit à la propriété."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 120, dyu: "3. O hákɛyaw ni n-tá-ye-n-yɛrɛ-ye’ te bɛn cógo sí la, ní ù be Dúnya’ tɔnba’ ya sàriyaw sɔsɔ.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 10, dyu: "K’à mìna à mà dúnya’ mùmɛ sáratikan’ ná, Dúnya’ Jàmanaw yá tɔnba’ màntonw bɛɛ kà à yìra kó ù lá…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-15", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 71, dyu: "1. Mɔgɔ kélen, wálima jɛkúlu’, bɛɛ ká kán ni táya’ ye, bɛɛ tá ye i tá ye.", fr: "1. Toute personne, aussi bien seule qu’en collectivité, a droit à la propriété."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: udhr, anchor: "udhr-18", file: "corpus/udhr/dyu/udhr.md", line: 75, dyu: "Míiriya’ mín ká dí i ye, i hákili’ kà fɛn’ mín mìna, díina’ mín ká dí i ye, ò bɛnna bɛɛ ye ; ò …", fr: "Toute personne a droit à la liberté de pensée, de conscience et de religion ; ce droit implique la liberté de changer de religion ou de conviction ainsi que la liberté de manifester sa religion ou sa conviction, seule ou en commun, tant en public qu’en privé, par l’enseignement, les pratiques, le culte et l’accomplissement des rites."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 120, dyu: "3. O hákɛyaw ni n-tá-ye-n-yɛrɛ-ye’ te bɛn cógo sí la, ní ù be Dúnya’ tɔnba’ ya sàriyaw sɔsɔ.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
 ---
 
 ## tá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pron p.) mien, sien, nôtre, vôtre
     - *ex.* jɔn ta le ! — C'est à qui ?
@@ -276,7 +276,7 @@ x-attestations:
 
 ## tà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) prendre, emporter
     - *ex.* a ka min ta, n ta le. — Ce qu'il a pris, est le mien.
@@ -315,15 +315,6 @@ x-attestations:
     - *ex.* malo dɔrɔmɛ looru ta d'a ma — Donne lui pour vingt-cinq francs de riz
     - *ex.* i be joli ta fɛ ? looru ta — Tu en veux pour combien ? pour ving-cinq francs
 
-## tà
-
-*coulibaly (dyu)*
-
-- prendre, emporter
-    - *ex.* a ka wari bɛɛ ta — Il a pris tout l'argent
-    - *ex.* na a ta k'a nyun — Viens le prendre pour le charger sur ta tête
-    - *ex.* sogo ta ka na — Apporte de la viande
-
 ## tá
 
 *coulibaly (dyu)*
@@ -335,6 +326,15 @@ x-attestations:
   - partir
     - *ex.* a taara yɔrɔ jan — Il est parti loin
     - *ex.* i tagayɔrɔ ka jan wa ? — Est-ce que tu vas loin ? (Litt L'endroit où tu pars est-il loin ?)
+
+## tà
+
+*coulibaly (dyu)*
+
+- prendre, emporter
+    - *ex.* a ka wari bɛɛ ta — Il a pris tout l'argent
+    - *ex.* na a ta k'a nyun — Viens le prendre pour le charger sur ta tête
+    - *ex.* sogo ta ka na — Apporte de la viande
 
 ## ta
 

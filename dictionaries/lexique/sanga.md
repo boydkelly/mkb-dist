@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sanga — sanga, sànga, sánga"
-description: "Forme écrite sanga : sanga, sànga, sánga (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
+description: "Forme écrite sanga : sanga, sànga, sánga (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "sanga"
   - "sànga"
   - "sánga"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## sánga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - succès
     - *ex.* Musa ka sanga sɔrɔ. — Moussa a eu du succès.
@@ -29,7 +29,7 @@ x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
 
 ## sànga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - funérailles
     - *ex.* ɲinan tɛ taga jakuma sanga fo. — Le souris ne va pas assister aux funérailles du chat.

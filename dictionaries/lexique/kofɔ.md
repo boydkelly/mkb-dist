@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kofɔ — kofɔ, kófɔ"
-description: "Forme écrite kofɔ : kofɔ, kófɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kofɔ : kofɔ, kófɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "kofo"
 x-surfaces:
   - "kofɔ"
   - "kófɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kófɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - annoncer
     - *ex.* bɔyɔrɔko bɛ se ka diyako kofɔ wa ? — La provenance peut-elle annoncer la race ?

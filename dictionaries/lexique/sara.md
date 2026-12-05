@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sara — sara, sàra, sára"
-description: "Forme écrite sara : sara, sàra, sára (personal, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 18 sens)."
+description: "Forme écrite sara : sara, sàra, sára (julakan, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "sara"
   - "sàra"
   - "sára"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
@@ -30,17 +30,17 @@ x-attestations:
   - {source: verses, anchor: "v-f6c0622e", file: "corpus/verses/verses-22.md", line: 1480, dyu: "Aw ka boli ten fana ka o sara nin sɔrɔ.—1 Kor. 9:24.", fr: "Courez de manière à gagner le prix (1\u00a0Cor. 9:24)."}
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/jaradenw.md", line: 27, dyu: "A ta jaraden sara.", fr: "Le lionceau mourut."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 13, dyu: "na. » A ka flɛri kɛ ka a ye ko sunguru sara. A ko : « Eee ! Sunguru sara !»", fr: "vais regarder dans mon miroir.\u00a0» Il regarda et vit que la jeune femme"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/bm/udhr.md", line: 100, dyu: "Bɛɛ ka kan i lafiɲɛ ni ɲɛnajɛ ye, ani baarawaati dannen hakɛ la, ani waati ni waati sɛgɛnnabɔ m…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 94, dyu: "2. Mɔgɔ’ ni mɔgɔ’ mín ya báara’ ye kélen ye, òlugu ká kán ni sàra kélen ye, wólomali te mín na.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/dyu/udhr.md", line: 95, dyu: "3. Báarakɛla’ bɛɛ ká kán ni sàra ye, mín be bɛn à ya báara’ kíima’ mà, àni mín be à màko’ ɲà, m…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## sára
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - charme
     - *ex.* sara b'a la. — Elle a le charme.
@@ -48,7 +48,7 @@ x-attestations:
 
 ## sàra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) payer
     - *ex.* o ma malofeerelaw sara fɔlɔ. — On n'a pas encore payé les veneurs de riz.

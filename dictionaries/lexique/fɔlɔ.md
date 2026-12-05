@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔlɔ — fɔlɔ, fɔ́lɔ"
-description: "Forme écrite fɔlɔ : fɔlɔ, fɔ́lɔ (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 8 sens)."
+description: "Forme écrite fɔlɔ : fɔlɔ, fɔ́lɔ (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "folo"
 x-surfaces:
   - "fɔlɔ"
   - "fɔ́lɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p298-28", file: "corpus/proverbs/proverbs.md", line: 701, dyu: "Fɛn fɔlɔ le ye fɛn fɔlɔ ye, ni min bɔra o kɔ, a bɛ fɔ ko dɔwɛrɛ bɔra.", fr: "La première chose est vraiment la première, Ce qui vient après, on dit : « un autre »."}
   - {source: proverbs, anchor: "p309-22", file: "corpus/proverbs/proverbs.md", line: 2256, dyu: "N'i ka i den wele ko sama, a bɛ yiri fɔlɔ min kari, o bɛ ben ele yɛrɛ le kan.", fr: "Si tu appelles ton fils « Eléphant », le premier arbre qu'il va faire tomber, tombera sur toi-même."}
@@ -24,13 +24,13 @@ x-attestations:
   - {source: verses, anchor: "v-76988639", file: "corpus/verses/verses-22.md", line: 325, dyu: "Wajibi lo kibaru diman ka fɔ siyaw bɛɛ ye fɔlɔ.—Mariki 13:10.", fr: "Il faut […] que la bonne nouvelle soit prêchée à toutes les nations (Marc 13:10)."}
   - {source: verses, anchor: "v-083bc906", file: "corpus/verses/verses-22.md", line: 800, dyu: "Ala ka masaya . . . ɲini fɔlɔ.—Mat. 6:33.", fr: "Cherchez d’abord le Royaume (Mat. 6:33)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 109, dyu: "3. Bangebagaw fɔlɔ de sago bɛ u denw ladamucogo sugandili la.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 109, dyu: "3. Bangebagaw fɔlɔ de sago bɛ u denw ladamucogo sugandili la.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## fɔ́lɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) encore
     - *ex.* i ya mobili, n m'a ye fɔlɔ. — Je n'ai pas encore vu ta voiture.

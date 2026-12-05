@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲini — nyini, ɲini, ɲín', ɲíni"
-description: "Forme écrite ɲini : nyini, ɲini, ɲín', ɲíni (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲini : nyini, ɲini, ɲín', ɲíni (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ɲini"
   - "ɲín'"
   - "ɲíni"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 306, dyu: "A wurira ko a bɛ taga baara ɲini Abijan.", fr: "Il décida d'aller chercher du travail à Abidjan."}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
@@ -38,14 +38,14 @@ x-attestations:
   - {source: verses, anchor: "v-c789368f", file: "corpus/verses/verses-22.md", line: 1410, dyu: "I bena mɔgɔw le ɲini Ala ye.—Luka 5:10.", fr: "Ce sont des hommes que tu prendras vivants (Luc 5:10)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 73, dyu: "Ayiwa, o ka bara dɔ ɲini ka na a sigi Sura kɔrɔ ko Sura ye kasi ka bara fa.", fr: "La lionne suça le sel."}
   - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/bm/udhr.md", line: 79, dyu: "Bɛɛ sago bɛ i miiriya la, ani i kakilila jirali; o la i tɛ bagabaga k’a da i miiriya kan, wa i …", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-28", file: "corpus/udhr/bm/udhr.md", line: 116, dyu: "Bɛɛ jo bɛ k’a ɲini labɛn ka kɛ maaya la ani jamanaw cɛ la, min b’a to josira ni hɔrɔnɲa baju mi…", fr: "Toute personne a droit à ce que règne, sur le plan social et sur le plan international, un ordre tel que les droits et libertés énoncés dans la présente Déclaration puissent y trouver plein effet."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 58, dyu: "1. ɲánimabori’ ɲá, mín ye kà siran i ní’ ɲá kà i yɛrɛ ɲíni, à be bɛn bɛɛ ye i ye dògotu ɲíni, k…", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
 ---
 
 ## ɲíni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) chercher
     - *ex.* a ka baara ɲini nka a ma foyi sɔrɔ. — Il a cherché du travail mais il n'en a pas trouvé.

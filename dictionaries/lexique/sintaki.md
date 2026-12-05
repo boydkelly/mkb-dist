@@ -4,7 +4,7 @@ title: "sintaki — sindaki, sintaki, sitaki, síntàkí"
 description: "Forme écrite sintaki : sindaki, sintaki, sitaki, síntàkí (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-dicts: [sante, bamadaba]
 - gonflement douloureux d’un testicule
 - mammite
 - orchite
-    - *cf. syn.* kilipèren, sindimi
+    - *cf. syn.* kilipɛren, sindimi
 
 ## síntàkí
 

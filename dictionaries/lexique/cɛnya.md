@@ -4,7 +4,7 @@ title: "cɛnya"
 description: "Entrée du lexique (sante) : cɛnya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,5 +22,5 @@ x-dicts: [sante]
 
 - beauté physique
     - *ex.* a cɛ ka ɲi — il est beau, gentil, joli
-    - *cf. syn.* cènyi
+    - *cf. syn.* cɛɲi
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dulon — búlon, dulon, dúlon, gúlon"
-description: "Forme écrite dulon : búlon, dulon, dúlon, gúlon (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite dulon : búlon, dulon, dúlon, gúlon (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "dulon"
   - "dúlon"
   - "gúlon"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## dulon
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pendre
     - *ex.* donsocɛ ka marfa dulon a kaman na. — le chasseur a pendu le fusil sur son épaule.

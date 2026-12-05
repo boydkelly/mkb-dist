@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sonya — sonya, sonyan, sunya, sònya, sònyɛ, sùnya"
-description: "Forme écrite sonya : sonya, sonyan, sunya, sònya, sònyɛ, sùnya (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sonya : sonya, sonyan, sunya, sònya, sònyɛ, sùnya (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,14 +18,14 @@ x-surfaces:
   - "sònya"
   - "sònyɛ"
   - "sùnya"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p297-20", file: "corpus/proverbs/proverbs.md", line: 2231, dyu: "N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.", fr: "Si tu voles la flûte d'un autochtone, c'est que tu iras la jouer ailleurs."}
 ---
 
 ## sònya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - voler
     - *ex.* a ka dereke fila sonya Musa fɛ. / a ka Musa ta dereke fila sonya. — Il a volé deux chemises à Moussa.

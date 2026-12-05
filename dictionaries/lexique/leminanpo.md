@@ -4,7 +4,7 @@ title: "leminanpo — leminanpo, leminenpo, liminanbo, lèminanpo"
 description: "Forme écrite leminanpo : leminanpo, leminenpo, liminanbo, lèminanpo (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-dicts: [sante, bamadaba]
 - maladie se manifestant par des démangeaisons au niveau de l’anus et sur les organes génitaux
 - dysenterie
 - infection génitale de la femme
-    - *cf. syn.* kònònakelebeni, julajolini
+    - *cf. syn.* kɔnɔnakelebeni, julajolini
 
 ## lèminanpo
 

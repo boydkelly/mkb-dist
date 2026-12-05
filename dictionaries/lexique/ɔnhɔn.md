@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɔnhɔn — ɔnhɔn, ɔnɔn, ɔ̀nhɔn, ɔ̀nhɔ́n, ɔ́nhɔ̀n"
-description: "Forme écrite ɔnhɔn : ɔnhɔn, ɔnɔn, ɔ̀nhɔn, ɔ̀nhɔ́n, ɔ́nhɔ̀n (personal, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite ɔnhɔn : ɔnhɔn, ɔnɔn, ɔ̀nhɔn, ɔ̀nhɔ́n, ɔ́nhɔ̀n (julakan, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "ɔ̀nhɔn"
   - "ɔ̀nhɔ́n"
   - "ɔ́nhɔ̀n"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 63, dyu: "Suruku ko : « ɔnhɔn. »", fr: "La hyène dit\u00a0: «\u00a0Oui\u00a0!»"}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/subagaya.md", line: 15, dyu: "Muso ko : « ɔnhɔn. »", fr: "Elle dit\u00a0: «\u00a0Oui, je le suis.\u00a0»"}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## ɔ́nhɔ̀n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) non
     - *ex.* a nan na wa ? ɔnɔn, a ma na. — Il est venu ? Non, il n'est pas venu.
@@ -36,7 +36,7 @@ x-attestations:
 
 ## ɔ̀nhɔ́n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) oui
     - *ex.* a nan na wa ? ɔnhɔn, a nan na. — Il est venu ? Oui, il est venu.

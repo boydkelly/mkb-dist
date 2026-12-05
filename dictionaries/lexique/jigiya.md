@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jigiya — jigiya, jìgiya"
-description: "Forme écrite jigiya : jigiya, jìgiya (personal, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jigiya : jigiya, jìgiya (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "jigiya"
 x-surfaces:
   - "jigiya"
   - "jìgiya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## jigiya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - espérance
     - *cf.* jìgi

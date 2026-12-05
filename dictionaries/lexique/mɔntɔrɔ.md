@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɔntɔrɔ"
-description: "Entrée du lexique (personal) : mɔntɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : mɔntɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "mɔntɔrɔ"
 x-form-loose: "montoro"
 x-surfaces: ["mɔntɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## mɔntɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - montre
     - *ex.* mɔntɔrɔ sɔngo ka ca de! — Le prix de la montre est élevé!

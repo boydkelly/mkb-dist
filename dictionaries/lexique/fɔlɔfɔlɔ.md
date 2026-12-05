@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔlɔfɔlɔ — fɔlɔfɔlɔ, fɔ́lɔfɔlɔ"
-description: "Forme écrite fɔlɔfɔlɔ : fɔlɔfɔlɔ, fɔ́lɔfɔlɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fɔlɔfɔlɔ : fɔlɔfɔlɔ, fɔ́lɔfɔlɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "folofolo"
 x-surfaces:
   - "fɔlɔfɔlɔ"
   - "fɔ́lɔfɔlɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 382, dyu: "Fɔlɔfɔlɔ, Kpɔn tun ye duguba ye.", fr: "Dans l'ancien temps, Kong était une grande ville."}
   - {source: verses, anchor: "v-80c5feae", file: "corpus/verses/verses-22.md", line: 380, dyu: "Koo minw bɛɛ tun fɔra Ala ka kuma na kabini fɔlɔfɔlɔ, o fɔra ka hakili d’an ma.—Ɔrɔm. 15:4.", fr: "Toutes les choses qui ont été écrites autrefois ont été écrites pour nous instruire (Rom. 15:4)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## fɔ́lɔfɔlɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - autrefois, jadis
     - *ex.* fɔlɔfɔlɔ mɔgɔw tun bɛ tagama sen na. — Autrefois les gens voyageaient à pied.

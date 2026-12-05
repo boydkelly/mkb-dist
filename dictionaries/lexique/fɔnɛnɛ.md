@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɔnɛnɛ — fɔnɛ, fɔnɛnɛ"
-description: "Forme écrite fɔnɛnɛ : fɔnɛ, fɔnɛnɛ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite fɔnɛnɛ : fɔnɛ, fɔnɛnɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "fonene"
 x-surfaces:
   - "fɔnɛ"
   - "fɔnɛnɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## fɔnɛnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) harmattan
     - *cf. syn.* nɛnɛ waagati

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛni — neni, nɛni, nɛnin, nɛ̀ni"
-description: "Forme écrite nɛni : neni, nɛni, nɛnin, nɛ̀ni (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite nɛni : neni, nɛni, nɛnin, nɛ̀ni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,7 +17,7 @@ x-surfaces:
   - "nɛni"
   - "nɛnin"
   - "nɛ̀ni"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p296-22", file: "corpus/proverbs/proverbs.md", line: 2041, dyu: "Mɔgɔ, n'i worora, i bɛ nɛni, i bɛ kɔrɔfɔ.", fr: "Homme, si tu nais, tu seras insulté, tu seras frappé."}
   - {source: proverbs, anchor: "p297-15", file: "corpus/proverbs/proverbs.md", line: 2351, dyu: "N'i ka tuganin ye a ka duga fa nɛni, a jatigicɛ ye kɔnɔsogolon le ye.", fr: "Si tu vois que la tourterelle insulte le vautour, c'est qu'elle a l'autruche comme tuteur."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## nɛ̀ni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - insulter
     - *ex.* Mɔgɔ, n’i worora, i bɛ nɛni, i bɛ kɔrɔfɔ. — Homme, si tu nais, tu seras insulté, tu seras critiqué.

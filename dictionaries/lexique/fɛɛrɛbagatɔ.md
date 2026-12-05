@@ -4,7 +4,7 @@ title: "fɛɛrɛbagatɔ — fyɛ́rɛ baa tɔ, fɛ́ɛrɛ baa tɔ, fɛ́ɛrɛbag
 description: "Forme écrite fɛɛrɛbagatɔ : fyɛ́rɛ baa tɔ, fɛ́ɛrɛ baa tɔ, fɛ́ɛrɛbagatɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

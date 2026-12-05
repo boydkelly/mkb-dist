@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kɔgɔɲɛ — kwàɲɛ, kɔ̀gɔɲɛ"
-description: "Forme écrite kɔgɔɲɛ : kwàɲɛ, kɔ̀gɔɲɛ (bamadaba ; 1 entrées, 1 sens)."
+title: "kɔgɔɲɛ — kwaɲɛ, kwàɲɛ, kɔgɔɲɛ, kɔ̀gɔɲɛ"
+description: "Forme écrite kɔgɔɲɛ : kwaɲɛ, kwàɲɛ, kɔgɔɲɛ, kɔ̀gɔɲɛ (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -13,10 +13,20 @@ x-langs: [bm]
 x-form: "kɔgɔɲɛ"
 x-form-loose: "kogonye"
 x-surfaces:
+  - "kwaɲɛ"
   - "kwàɲɛ"
+  - "kɔgɔɲɛ"
   - "kɔ̀gɔɲɛ"
-x-dicts: [bamadaba]
+x-dicts: [sante, bamadaba]
 ---
+
+## kɔgɔɲɛ
+
+*sante (bm)*
+
+- cor au pied, œil de perdrix
+- durillon, cor
+- œil de perdrix
 
 ## kɔ̀gɔɲɛ
 

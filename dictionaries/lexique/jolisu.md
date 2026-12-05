@@ -4,7 +4,7 @@ title: "jolisu — jolisu, jòlisu"
 description: "Forme écrite jolisu : jolisu, jòlisu (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

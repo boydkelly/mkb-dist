@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jatigɛ — jatigɛ, jàtigɛ, jàtìgɛ"
-description: "Forme écrite jatigɛ : jatigɛ, jàtigɛ, jàtìgɛ (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite jatigɛ : jatigɛ, jàtigɛ, jàtìgɛ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "jatigɛ"
   - "jàtigɛ"
   - "jàtìgɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## jatigɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - effrayer
     - *ex.* a jatigɛla — il a été effrayé

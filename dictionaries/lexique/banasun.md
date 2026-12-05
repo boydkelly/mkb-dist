@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "banasun — banasun, bànasun"
-description: "Forme écrite banasun : banasun, bànasun (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite banasun : banasun, bànasun (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "banasun"
 x-surfaces:
   - "banasun"
   - "bànasun"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bànasun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fromager
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baarakɛyɔrɔ"
-description: "Entrée du lexique (personal) : baarakɛyɔrɔ, 1 sens."
+description: "Entrée du lexique (julakan) : baarakɛyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "baarakɛyɔrɔ"
 x-form-loose: "baarakeyoro"
 x-surfaces: ["baarakɛyɔrɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## baarakɛyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) lieu de travail
     - *ex.* a bɛ baarakɛyɔrɔ la. — Il est au travail.

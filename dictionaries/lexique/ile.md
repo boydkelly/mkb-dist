@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ile — ile, íle"
-description: "Forme écrite ile : ile, íle (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite ile : ile, íle (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "ile"
 x-surfaces:
   - "ile"
   - "íle"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 242, dyu: "Ali ko muso ma ko, «Muso, ile tɛ silama ye, jogo ɲuman tɛ i ra. N bɛ kuma kelen fɔ i ye : Ni mɔ…", fr: "Ali lui dit : « Femme, tu n'es pas une bonne musulmane. Tu n'as pas bon caractère. Je vais te dire une chose. Si tu mets de la poussière dans les yeux de tous tes compagnons de jeu, pour finir, tu n'en aura plus.»"}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## íle
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 2è s. emph.) toi, tu…
     - *ex.* ile nan na le. — C'est toi qui es venu.

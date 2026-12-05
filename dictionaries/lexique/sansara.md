@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sansara — sansara, sánsara"
-description: "Forme écrite sansara : sansara, sánsara (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sansara : sansara, sánsara (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sansara"
 x-surfaces:
   - "sansara"
   - "sánsara"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sánsara
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cage à volaille
     - *ex.* sisɛ bɔ la sansara kɔnɔ. — La poule est sorti de la cage.

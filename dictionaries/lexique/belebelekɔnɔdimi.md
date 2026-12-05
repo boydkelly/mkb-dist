@@ -4,7 +4,7 @@ title: "belebelekɔnɔdimi — belebele, belebelekɔnɔdimi, kɔnɔbelebele"
 description: "Forme écrite belebelekɔnɔdimi : belebele, belebelekɔnɔdimi, kɔnɔbelebele (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -27,7 +27,7 @@ x-attestations:
 *sante (bm)*
 
 - Douleur de la paroi abdominale
-    - *cf. syn.* wolokòròda, sogoniwolocèdimi, nyòmòkòrobiri
+    - *cf. syn.* wolokɔrɔda, sogoniwolocɛdimi, ɲɔmɔkɔrobiri
 
 ## Attestations
 

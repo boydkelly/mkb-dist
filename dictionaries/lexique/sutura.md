@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sutura — sutura, sùtura"
-description: "Forme écrite sutura : sutura, sùtura (personal, youssouf, coulibaly, sante ; 4 entrées, 5 sens)."
+description: "Forme écrite sutura : sutura, sùtura (julakan, youssouf, coulibaly, sante ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "sutura"
 x-surfaces:
   - "sutura"
   - "sùtura"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
 ---
 
 ## sùtura
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) protéger l'honneur
     - *ex.* a kɛ Ala kosɔn ka n sutura. — Fais le à cause de Dieu pour me protéger.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yɛlɛ — yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ"
-description: "Forme écrite yɛlɛ : yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
+description: "Forme écrite yɛlɛ : yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "yɛ̀lɛ"
   - "yɛ̀lɛn"
   - "yɛ́lɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 389, dyu: "A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.", fr: "En tissant, ses pieds montaient et descendaient."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## yɛ́lɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - se moquer de
     - *ex.* cɛ min ben na, musow bɛ yɛlɛ a ma. — Les femmes se moquent de l'homme qui est tombé.
@@ -38,7 +38,7 @@ x-attestations:
 
 ## yɛ̀lɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - monter
     - *ex.* denin yɛlɛ la yiri la. — Le gamin est monté dans l'arbre.

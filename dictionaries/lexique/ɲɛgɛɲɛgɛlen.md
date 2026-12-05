@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɛgɛɲɛgɛlen — ɲɛgɛɲɛgɛlen, ɲɛgɛɲɛgɛman"
-description: "Forme écrite ɲɛgɛɲɛgɛlen : ɲɛgɛɲɛgɛlen, ɲɛgɛɲɛgɛman (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲɛgɛɲɛgɛlen : ɲɛgɛɲɛgɛlen, ɲɛgɛɲɛgɛman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nyegenyegelen"
 x-surfaces:
   - "ɲɛgɛɲɛgɛlen"
   - "ɲɛgɛɲɛgɛman"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲɛgɛɲɛgɛlen
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - multicolore
     - *ex.* misiw kulɛri ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen. — Il y a plusieurs couleurs de vaches, les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi.

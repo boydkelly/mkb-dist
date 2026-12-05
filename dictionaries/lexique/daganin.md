@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "daganin — dagalen, dagalen , daganin"
-description: "Forme écrite daganin : dagalen, dagalen , daganin (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite daganin : dagalen, dagalen , daganin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "dagalen"
   - "dagalen "
   - "daganin"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## daganin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - permis, autorisé, suffisant
     - *ex.* daganin tɛ — Ce n'est pas suffisant.

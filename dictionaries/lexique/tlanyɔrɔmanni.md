@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tlanyɔrɔmanni — tlanyɔrɔman, tlanyɔrɔmanni, tlányɔrɔman(ni), tlányɔrɔmanni"
-description: "Forme écrite tlanyɔrɔmanni : tlanyɔrɔman, tlanyɔrɔmanni, tlányɔrɔman(ni), tlányɔrɔmanni (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite tlanyɔrɔmanni : tlanyɔrɔman, tlanyɔrɔmanni, tlányɔrɔman(ni), tlányɔrɔmanni (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "tlanyɔrɔmanni"
   - "tlányɔrɔman(ni)"
   - "tlányɔrɔmanni"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## tlányɔrɔmanni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - division
 

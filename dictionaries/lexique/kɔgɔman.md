@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔgɔman"
-description: "Entrée du lexique (personal) : kɔgɔman, 1 sens."
+description: "Entrée du lexique (julakan) : kɔgɔman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kɔgɔman"
 x-form-loose: "kogoman"
 x-surfaces: ["kɔgɔman"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kɔgɔman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - salé
     - *cf.* kɔ̀gɔ

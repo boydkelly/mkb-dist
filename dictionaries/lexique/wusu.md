@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wusu — wusi, wusu, wúsu"
-description: "Forme écrite wusu : wusi, wusu, wúsu (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite wusu : wusi, wusu, wúsu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "wusi"
   - "wusu"
   - "wúsu"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## wúsu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fumer, encenser
     - *ex.* loon o loon a bɛ bon wusu. — Chaque jour il encense la maison.

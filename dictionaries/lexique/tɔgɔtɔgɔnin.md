@@ -4,7 +4,7 @@ title: "tɔgɔtɔgɔnin — cuwacuwani, njownjowani, twatwanin, twàtwanin, tɔg
 description: "Forme écrite tɔgɔtɔgɔnin : cuwacuwani, njownjowani, twatwanin, twàtwanin, tɔgɔtɔgɔnin, tɔkɔtɔkɔni, tɔ̀gɔtɔgɔnin (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,7 @@ x-dicts: [sante, bamadaba]
 
 - dysenterie
 - rectocolites hémorragiques.
-    - *cf. syn.* bobilenkè
+    - *cf. syn.* bobilenkɛ
 
 ## tɔ̀gɔtɔgɔnin
 

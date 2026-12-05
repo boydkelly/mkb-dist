@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jusu — dusu, dusukun, jusu, jùsu"
-description: "Forme écrite jusu : dusu, dusukun, jusu, jùsu (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite jusu : dusu, dusukun, jusu, jùsu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "dusukun"
   - "jusu"
   - "jùsu"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 278, dyu: "Fatimata ni Ali jusu sumana.", fr: "Fatimata et Ali eurent le coeur satisfait."}
   - {source: proverbs, anchor: "p307-16", file: "corpus/proverbs/proverbs.md", line: 1141, dyu: "Jusu le bɛ kɛlɛ kɛ.", fr: "C'est avec le cœur qu'on se bat."}
@@ -25,12 +25,12 @@ x-attestations:
   - {source: verses, anchor: "v-09bc9f31", file: "corpus/verses/verses-22.md", line: 1105, dyu: "Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…", fr: "Je louerai Dieu de tout mon cœur dans le groupe des hommes droits et dans l’assemblée (Ps. 111:1)."}
   - {source: verses, anchor: "v-5d2e0dbd", file: "corpus/verses/verses-22.md", line: 1180, dyu: "Mɔgɔ b’a tɔɲɔgɔn filɛ a ɲaa ma dama, nga ne, [Jehova] be dusu le filɛ.—1 Sam. 16:7.", fr: "Un homme voit ce qui est visible, mais Dieu, lui, voit ce qu’il y a dans le cœur (1\u00a0Sam. 16:7)."}
   - {source: verses, anchor: "v-fc25e955", file: "corpus/verses/verses-22.md", line: 1285, dyu: "Kana kɔn k’i dusu gwan, bari dusugwan ye nalomanw ta ye.—Waaj. 7:9.", fr: "Ne te vexe pas pour un rien, car la susceptibilité loge chez les stupides (Eccl. 7:9)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
 ---
 
 ## jùsu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - coeur
     - *ex.* jusu tiɲɛ — coeur gâté

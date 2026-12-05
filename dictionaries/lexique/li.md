@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "li — li, lì, lí"
-description: "Forme écrite li : li, lì, lí (personal, youssouf, coulibaly ; 6 entrées, 6 sens)."
+description: "Forme écrite li : li, lì, lí (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "li"
   - "lì"
   - "lí"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-09", file: "corpus/syllabaire/dyu/syllabaire.md", line: 50, dyu: "Ali bɛ li ni lɔgɔ san.", fr: "Ali vend du miel et du bois."}
   - {source: proverbs, anchor: "p393-20", file: "corpus/proverbs/proverbs.md", line: 1501, dyu: "Kun bɛ li nka kunnadiya tɛ li.", fr: "On peut raser la tête, mais on ne peut pas raser le chance (qui est dans la tête)."}
@@ -27,14 +27,14 @@ x-attestations:
 
 ## lí
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - miel
     - *cf. syn.* liden
 
 ## lì
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - raser
     - *ex.* bonbosi li koɲuman — bien rasé

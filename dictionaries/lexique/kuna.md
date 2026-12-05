@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kuna — kuna, kunan, kúna, kúnan"
-description: "Forme écrite kuna : kuna, kunan, kúna, kúnan (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
+description: "Forme écrite kuna : kuna, kunan, kúna, kúnan (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "kunan"
   - "kúna"
   - "kúnan"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p310-6", file: "corpus/proverbs/proverbs.md", line: 1016, dyu: "Jalayiri ka bon ni jalayiri ye, nka jalayiri man kuna ni jalayiri ye.", fr: "Un cailcédrat peut être plus gros qu'un autre cailcédrat, mais un cailcédrat n'est pas plus amère qu'un autre cailcédrat."}
 ---
 
 ## kúna
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) lèpre
     - *ex.* kunatɔ — lépreux
@@ -64,7 +64,7 @@ x-attestations:
 
 - lèpre amputante
 - lèpre tuberculoïde.
-    - *cf. syn.* kòròkòrò, farilòfen
+    - *cf. syn.* kɔrɔkɔrɔ, farilɔfen
 
 ## kúna
 

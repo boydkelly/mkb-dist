@@ -4,7 +4,7 @@ title: "kɔnɔwalaki — kɔnɔwalaki, kɔ́nɔwalaki"
 description: "Forme écrite kɔnɔwalaki : kɔnɔwalaki, kɔ́nɔwalaki (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - coliques sèches
-    - *cf. syn.* kònòwalakili
+    - *cf. syn.* kɔnɔwalakili
 
 ## kɔ́nɔwalaki
 

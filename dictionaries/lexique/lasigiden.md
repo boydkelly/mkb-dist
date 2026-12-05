@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lasigiden — lasigiden, làasigi den, làsigiden, lásigiden"
-description: "Forme écrite lasigiden : lasigiden, làasigi den, làsigiden, lásigiden (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite lasigiden : lasigiden, làasigi den, làsigiden, lásigiden (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "làasigi den"
   - "làsigiden"
   - "lásigiden"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## lásigiden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ambassadeur
     - *ex.* lasigidenso — ambassade

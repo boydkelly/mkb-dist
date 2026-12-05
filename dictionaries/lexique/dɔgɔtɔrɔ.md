@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔgɔtɔrɔ — dɔgɔtɔrɔ, dɔgɔtɔrɔcɛ, dɔtɔrɔ"
-description: "Forme écrite dɔgɔtɔrɔ : dɔgɔtɔrɔ, dɔgɔtɔrɔcɛ, dɔtɔrɔ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite dɔgɔtɔrɔ : dɔgɔtɔrɔ, dɔgɔtɔrɔcɛ, dɔtɔrɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "dɔgɔtɔrɔ"
   - "dɔgɔtɔrɔcɛ"
   - "dɔtɔrɔ"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## dɔgɔtɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - médecin
     - *ex.* dɔgɔtɔrɔ bɛ se k’i ya bana flakɛ. — Le médecin peut soigner ta maladie.

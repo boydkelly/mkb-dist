@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "madimi"
-description: "Entrée du lexique (personal, sante) : madimi, 3 sens."
+description: "Entrée du lexique (julakan, sante) : madimi, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -12,12 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "madimi"
 x-surfaces: ["madimi"]
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 ---
 
 ## madimi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - blesser
     - *ex.* den madimina a sen na. — L'enfant s'est blessé au pied.

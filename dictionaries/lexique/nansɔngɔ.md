@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nansɔngɔ"
-description: "Entrée du lexique (personal) : nansɔngɔ, 1 sens."
+description: "Entrée du lexique (julakan) : nansɔngɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "nansɔngɔ"
 x-form-loose: "nansongo"
 x-surfaces: ["nansɔngɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nansɔngɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dépenses de cuisine
     - *ex.* Muso bɛ se ka a cɛ dɛmɛ ka bon sara, walima ka nansɔngɔ dafa. — Une femme peut aider son mari a payer la maison ou bien combler les dépenses de la cuisine.

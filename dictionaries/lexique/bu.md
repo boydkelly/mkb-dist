@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bu — bu, bù, bú"
-description: "Forme écrite bu : bu, bù, bú (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite bu : bu, bù, bú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "bu"
   - "bù"
   - "bú"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## bú
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) chair
     - *ex.* sogo bu ni kolo kun tɛ kelen ye. — la chair de l'animal est différente de son os.

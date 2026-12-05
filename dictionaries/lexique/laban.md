@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "laban — laban, lában"
-description: "Forme écrite laban : laban, lában (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite laban : laban, lában (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "laban"
 x-surfaces:
   - "laban"
   - "lában"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-33", file: "corpus/proverbs/proverbs.md", line: 131, dyu: "An ye taga, an ye taga, a laban ye bori ye.", fr: "Marchons vite ! Marchons vite ! C'est qu'on finira par courir."}
   - {source: proverbs, anchor: "pothers-39", file: "corpus/proverbs/proverbs.md", line: 2476, dyu: "Ngalon ka teli, nga tiɲɛ le bɛ laban.", fr: "Le mensonge est rapide, mais c'est la vérité qui finira."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## lában
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dernier
     - *ex.* a laban… — Finalement…

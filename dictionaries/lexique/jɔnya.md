@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɔnya — jɔnya, jɔ̀nya"
-description: "Forme écrite jɔnya : jɔnya, jɔ̀nya (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite jɔnya : jɔnya, jɔ̀nya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "jonya"
 x-surfaces:
   - "jɔnya"
   - "jɔ̀nya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
+  - {source: udhr, anchor: "udhr-4", file: "corpus/udhr/dyu/udhr.md", line: 26, dyu: "Mɔgɔ sí te sé kà mìna kà í kɛ jɔn ye wálima kà í kɛ bólokɔnɔmɔgɔ ye, jɔnya’ bánna, jɔnféere’ bá…", fr: "Nul ne sera tenu en esclavage ni en servitude ; l’esclavage et la traite des esclaves sont interdits sous toutes leurs formes."}
 ---
 
 ## jɔnya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - esclavage
     - *cf.* jɔ́n

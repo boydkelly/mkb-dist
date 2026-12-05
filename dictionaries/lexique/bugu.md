@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bugu — bugu, bùgu"
-description: "Forme écrite bugu : bugu, bùgu (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite bugu : bugu, bùgu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "bugu"
 x-surfaces:
   - "bugu"
   - "bùgu"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## bùgu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - paillote / case / hutte
     - *ex.* jara a taga la i bugu jigine yɛrɛ kɛrɛfɛ. — Le lion est allé à son case à côte même du grenier.

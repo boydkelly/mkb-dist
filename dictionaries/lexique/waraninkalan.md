@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "waraninkalan — waraninkalan, wára kalan, wáraninkalan"
-description: "Forme écrite waraninkalan : waraninkalan, wára kalan, wáraninkalan (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite waraninkalan : waraninkalan, wára kalan, wáraninkalan (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "waraninkalan"
   - "wára kalan"
   - "wáraninkalan"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## waraninkalan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - panthère
 

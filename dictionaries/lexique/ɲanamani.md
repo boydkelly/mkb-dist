@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanamani — nyanamani, nyanamini, ɲanamani, ɲanamini, ɲánamani"
-description: "Forme écrite ɲanamani : nyanamani, nyanamini, ɲanamani, ɲanamini, ɲánamani (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲanamani : nyanamani, nyanamini, ɲanamani, ɲanamini, ɲánamani (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -18,12 +18,12 @@ x-surfaces:
   - "ɲanamani"
   - "ɲanamini"
   - "ɲánamani"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲánamani
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vertige
     - *ex.* ni b'a fɛ ka kɔn ɲanamini ma, i b'i sonsori. — Si tu sens venir la vertige, accroupis-toi.

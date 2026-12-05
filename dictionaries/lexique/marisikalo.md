@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "marisikalo"
-description: "Entrée du lexique (personal) : marisikalo, 1 sens."
+description: "Entrée du lexique (julakan) : marisikalo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "marisikalo"
 x-surfaces: ["marisikalo"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## marisikalo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mars
     - *cf. syn.* funtenikalo

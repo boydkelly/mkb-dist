@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔrɔmɛ — dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null"
-description: "Forme écrite dɔrɔmɛ : dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dɔrɔmɛ : dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "dɔ̀rɔmɛ"
   - "dɔ́rɔmɛ"
   - "null"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## dɔ̀rɔmɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cinq francs
     - *ex.* malo dɔrɔmɛ mugan ta d’a ma. — Donne-lui du riz pour cent francs.

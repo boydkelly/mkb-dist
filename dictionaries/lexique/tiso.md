@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tiso — tiso, tìso, tìson"
-description: "Forme écrite tiso : tiso, tìso, tìson (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tiso : tiso, tìso, tìson (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "tiso"
   - "tìso"
   - "tìson"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## tiso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - éternuer
 

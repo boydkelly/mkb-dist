@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ja — ja, jà"
-description: "Forme écrite ja : ja, jà (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
+description: "Forme écrite ja : ja, jà (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "ja"
 x-surfaces:
   - "ja"
   - "jà"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
   - {source: proverbs, anchor: "p302-17", file: "corpus/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## jà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sécher
     - *ex.* u ka fani bla tere la ko a bɛ ja. — Ils ont mis le linge au soleil pour qu'il sèche.

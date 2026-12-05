@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔɲɔgɔn — tɔnyɔgɔn, tɔɲɔgɔn, tɔ̀ɲɔgɔn, tɔ̀ɲɔɔn"
-description: "Forme écrite tɔɲɔgɔn : tɔnyɔgɔn, tɔɲɔgɔn, tɔ̀ɲɔgɔn, tɔ̀ɲɔɔn (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite tɔɲɔgɔn : tɔnyɔgɔn, tɔɲɔgɔn, tɔ̀ɲɔgɔn, tɔ̀ɲɔɔn (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "tɔɲɔgɔn"
   - "tɔ̀ɲɔgɔn"
   - "tɔ̀ɲɔɔn"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-60ca3cac", file: "corpus/verses/verses-22.md", line: 140, dyu: "Aw k’aw yɛrɛ majigi k’aw tɔɲɔgɔn filɛ ko a ka fisa n’aw ye.—Filip. 2:3.", fr: "Avec humilité, considérez les autres comme supérieurs à vous (Phil. 2:3)."}
   - {source: verses, anchor: "v-de0e2693", file: "corpus/verses/verses-22.md", line: 300, dyu: "Ne deenw, an kan’a fɔ an daa la dɔrɔn ko an tɔɲɔgɔn koo ka di an ye. Nga an k’a yira tiɲɛ na n’…", fr: "Petits enfants, nous devons aimer, non seulement en paroles ou par des discours, mais par des actes et avec sincérité (1\u00a0Jean 3:18)."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## tɔ̀ɲɔgɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - camarade
 

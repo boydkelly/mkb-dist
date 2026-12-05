@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "landa — landa, lànda"
-description: "Forme écrite landa : landa, lànda (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite landa : landa, lànda (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "landa"
 x-surfaces:
   - "landa"
   - "lànda"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## lànda
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - règle, coutume
     - *cf. syn.* kokɔrɔ

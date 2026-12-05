@@ -4,7 +4,7 @@ title: "dala — bìla, dlà, dàla, dá rɔ, dála"
 description: "Forme écrite dala : bìla, dlà, dàla, dá rɔ, dála (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -26,8 +26,8 @@ x-attestations:
   - {source: proverbs, anchor: "pothers-21", file: "corpus/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
   - {source: proverbs, anchor: "pothers-11", file: "corpus/proverbs/proverbs.md", line: 1891, dyu: "Mɔgɔ tɛ bolo jɛgɛ bila a se kɔrɔ jɛgɛ ɲɛ.", fr: "On ne laisse pas le poisson qui se trouve dans le main pour prendre celui qui est entre tes pieds."}
   - {source: verses, anchor: "v-206e274b", file: "corpus/verses/verses-22.md", line: 340, dyu: "Ne tena i to i kelen, n tena i bila abada.—Eburuw 13:5.", fr: "Je ne te quitterai jamais, et je ne t’abandonnerai jamais (Héb. 13:5)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## dàla

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛgɛ — sɛgɛ, sɛ̀gɛ, sɛ́gɛ, sɛ́gɛn"
-description: "Forme écrite sɛgɛ : sɛgɛ, sɛ̀gɛ, sɛ́gɛ, sɛ́gɛn (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite sɛgɛ : sɛgɛ, sɛ̀gɛ, sɛ́gɛ, sɛ́gɛn (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sɛ̀gɛ"
   - "sɛ́gɛ"
   - "sɛ́gɛn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-85", file: "corpus/proverbs/proverbs.md", line: 216, dyu: "Bila n kɔrɔ tɛ sɛgɛ", fr: "Quiconque épargne ne souffrira pas"}
   - {source: proverbs, anchor: "p299-2", file: "corpus/proverbs/proverbs.md", line: 761, dyu: "Fɛn saba furura fɛn saba ma, ka fɛn saba woro : sigi ka fagantanya woro, tagama ka sɛgɛ woro, w…", fr: "Trois se sont mariés à trois, pour mettre au monde trois : l'oisiveté a mis au monde la pauvreté, la marche a mis au monde la fatigue, la sueur a mis au monde le gain."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## sɛ̀gɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) fatiguer
     - *ex.* n tɛ fɛ k'i sɛgɛ. — Je ne veux pas te fatiquer.

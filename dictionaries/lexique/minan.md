@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "minan — minan, mìnan"
-description: "Forme écrite minan : minan, mìnan (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite minan : minan, mìnan (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "minan"
 x-surfaces:
   - "minan"
   - "mìnan"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-30", file: "corpus/proverbs/proverbs.md", line: 506, dyu: "Domuni diman diya tɛ lɔn, fɔ n'a banna minan kɔnɔ.", fr: "On ne connait le bon goût de la nourriture, que lorsqu'il finit dans la marmite."}
   - {source: proverbs, anchor: "p303", file: "corpus/proverbs/proverbs.md", line: 1586, dyu: "Masacɛ dɔ ko a ta jɔncɛ ma ko a ye nan ni fɛn dɔ ye min ka jugu ka tɛmɛ danfɛn bɛɛ kan ; jɔncɛ …", fr: "Un roi dit a son serviteur de lui apporter ce qu'il ya de plus mauvais ; le serviteur lui apporta une langue dans un plat. Le roi lui demanda de lui apporter ce qu'il ya de plus beau, Le serviteur lui apporta une autre langue. Dites moi ce que cela veut dire, si vous êtes intelligent !"}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## mìnan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - affaire, ustensile
     - *ex.* Awa taga ra minanw ko kɔda la. — Awa est allée laver les ustensiles au bord du marigot.

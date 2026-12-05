@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "furasansɛbɛ"
-description: "Entrée du lexique (personal) : furasansɛbɛ, 1 sens."
+description: "Entrée du lexique (julakan) : furasansɛbɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "furasansɛbɛ"
 x-form-loose: "furasansebe"
 x-surfaces: ["furasansɛbɛ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## furasansɛbɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ordonnance
     - *ex.* dɔtɔrɔcɛ ka furasansɛbɛ d'a ma janko a ya bana furakɛ. — le docteur lui a donné une ordonnance pour guérir sa maladie.

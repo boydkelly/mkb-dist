@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cikan — cikan, cíkan"
-description: "Forme écrite cikan : cikan, cíkan (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite cikan : cikan, cíkan (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "cikan"
 x-surfaces:
   - "cikan"
   - "cíkan"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## cíkan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - message, mission
 

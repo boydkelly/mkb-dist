@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔgɔya-ye — nɔgɔya… bolo., nɔgɔya… ye."
-description: "Forme écrite nɔgɔya-ye : nɔgɔya… bolo., nɔgɔya… ye. (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite nɔgɔya-ye : nɔgɔya… bolo., nɔgɔya… ye. (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nogoya-ye"
 x-surfaces:
   - "nɔgɔya… bolo."
   - "nɔgɔya… ye."
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nɔgɔya… ye.
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - faciliter à
     - *ex.* ne bɛ se ka kow nɔgɔya i bolo. — Je peux te faciliter les choses.

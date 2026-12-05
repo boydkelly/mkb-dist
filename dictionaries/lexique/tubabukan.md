@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tubabukan — fransekan, tubabukan, tùbabukan"
-description: "Forme écrite tubabukan : fransekan, tubabukan, tùbabukan (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite tubabukan : fransekan, tubabukan, tùbabukan (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "fransekan"
   - "tubabukan"
   - "tùbabukan"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## tubabukan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - français
     - *ex.* n ma lɔn a bɛ fɔ di tubabukan na. — Je ne sais pas comment le dire en français.

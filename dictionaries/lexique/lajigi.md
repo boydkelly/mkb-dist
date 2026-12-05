@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lajigi — lajigi, làjigi, majigi, màjigi"
-description: "Forme écrite lajigi : lajigi, làjigi, majigi, màjigi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lajigi : lajigi, làjigi, majigi, màjigi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "làjigi"
   - "majigi"
   - "màjigi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: verses, anchor: "v-60ca3cac", file: "corpus/verses/verses-22.md", line: 140, dyu: "Aw k’aw yɛrɛ majigi k’aw tɔɲɔgɔn filɛ ko a ka fisa n’aw ye.—Filip. 2:3.", fr: "Avec humilité, considérez les autres comme supérieurs à vous (Phil. 2:3)."}
   - {source: verses, anchor: "v-02d82602", file: "corpus/verses/verses-22.md", line: 460, dyu: "Ne b’a fɔ aw bɛɛ ye ko aw kana aw yɛrɛ boɲa k’a dama tɛmɛ, aw k’aw yɛrɛ majigi.—Ɔrɔm. 12:3.", fr: "Je dis à chacun d’entre vous de ne pas penser de lui-\u200bmême plus qu’il ne faut penser, mais de penser de manière équilibrée (Rom. 12:3)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## làjigi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - baisser, faire descendre, abaisser
     - *ex.* i ka arajo mankan lajigi dɛ. — Tu a abaissé la voix de la radio.

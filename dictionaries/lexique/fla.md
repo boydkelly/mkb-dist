@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fla — fila, fla, flà, flá, fula, fura, fúla"
-description: "Forme écrite fla : fila, fla, flà, flá, fula, fura, fúla (personal, youssouf, coulibaly ; 6 entrées, 6 sens)."
+description: "Forme écrite fla : fila, fla, flà, flá, fula, fura, fúla (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -19,7 +19,7 @@ x-surfaces:
   - "fula"
   - "fura"
   - "fúla"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 277, dyu: "A ka fla bɛɛ di minkɛ, den kɛnɛyara.", fr: "Quand elle lui eut administré tout le médicament, l'enfant fut guéri."}
@@ -64,19 +64,19 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 29, dyu: "O fla ra, juman le ka farin ?"}
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/subagaya.md", line: 34, dyu: "1. O mɔgɔ fla tun ye subaga kɔgɔninw ye wa ?", fr: "1. Les deux étaient-ils de grands sorciers\u00a0?"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## fla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - peuhl
     - *cf. syn.* flacɛ
 
 ## flá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - médicament / soins
     - *ex.* farafin furaw ani tubabu furaw, o tɛ kɛlɛn ye. — les médicaments africains et européens sont différents.

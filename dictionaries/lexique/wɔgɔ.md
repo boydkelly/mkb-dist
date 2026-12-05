@@ -4,7 +4,7 @@ title: "wɔgɔ — wɔgɔ, wɔ̀gɔ"
 description: "Forme écrite wɔgɔ : wɔgɔ, wɔ̀gɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Vomir
-    - *ex.* wɔgɔnbɛ — wògòmè = fouiller
+    - *ex.* wɔgɔnbɛ — wɔgɔmɛ = fouiller
     - *ex.* wɔgɔli — vomissement
     - *ex.* banabagatɔ wɔgɔra — le malade a vomi
 

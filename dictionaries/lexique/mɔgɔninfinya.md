@@ -4,7 +4,7 @@ title: "mɔgɔninfinya — màa nin fin ya, mɔ̀gɔninfinya"
 description: "Forme écrite mɔgɔninfinya : màa nin fin ya, mɔ̀gɔninfinya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

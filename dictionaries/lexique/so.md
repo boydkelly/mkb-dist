@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "so — so, soo, sò, só"
-description: "Forme écrite so : so, soo, sò, só (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite so : so, soo, sò, só (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "soo"
   - "sò"
   - "só"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 83, dyu: "A bɛ so kɔnɔ.", fr: "Il est à la maison."}
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 105, dyu: "A nana n'a ye so kɔnɔ k'a susu.", fr: "Elle l'a apporté à la maison et l'a pilé."}
@@ -50,19 +50,19 @@ x-attestations:
 
 ## só
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - maison, cours, village
     - *ex.* so mɔgɔ do? — Et le gens de la maison?
     - *ex.* O bɛ bɛɛ don so kɔnɔ. — Ils sont tous entrees à la maison.
     - *ex.* saan o saan Mosiw bɛ taga so. — Tous les ans les Mossi rentrent au pays.
-    - *ex.* ka taga so, o bɛ diya n ye kosobɛ. — J'aime bien aller au village.
+    - *ex.* ka taga so, o bɛ diya n ye kosɔbɛ. — J'aime bien aller au village.
     - *ex.* Mɔgɔ min bɛ na i ya so o ka fisa n'i ye. — Celui qui vient chez toi est mieux que toi.
     - *cf. syn.* lu
 
 ## sò
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cheval
     - *ex.* a yɛlɛ la so kan. — Il est monté sur le cheval.

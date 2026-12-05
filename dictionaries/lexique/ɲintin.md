@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲintin — nyintin, ɲintin, ɲìntin"
-description: "Forme écrite ɲintin : nyintin, ɲintin, ɲìntin (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲintin : nyintin, ɲintin, ɲìntin (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "nyintin"
   - "ɲintin"
   - "ɲìntin"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ɲìntin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jarre percée de petits trous servant à la cuisson à la vapeur
 

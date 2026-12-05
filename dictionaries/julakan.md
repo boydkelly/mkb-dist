@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]
@@ -598,7 +598,7 @@ pos: v
 > *Exemple :* basi tɛ.\
 > | Pas de soucis.
 
-> *Exemple :* ji ma glasi kosobɛ. baasi tɛ, dɔ di n ma.\
+> *Exemple :* ji ma glasi kosɔbɛ. baasi tɛ, dɔ di n ma.\
 > | L'eau n'est pas très fraiche. Ça ne fait rien, donne m'en.
 
 > *Exemple :* sabari! basi tɛ!\
@@ -1531,7 +1531,7 @@ pos: n
 
 ### cinnɔ
 * morsure
-> *Exemple :* sa cinnɔ bɛ mɔgɔ dimi kosobɛ.\
+> *Exemple :* sa cinnɔ bɛ mɔgɔ dimi kosɔbɛ.\
 > | Une morsure de serpent fait beaucoup souffrir.
  - *cf. syn.* cinda
 
@@ -2428,7 +2428,7 @@ pos: v
 > | Il a mis l'igname dans la marmite.
 pos: part. 
 * et ?
-> *Exemple :* i ka kɛnɛ  ? n ka kɛnɛ kosobɛ. i bamuso don ? ale fana ka kɛnɛ.\
+> *Exemple :* i ka kɛnɛ  ? n ka kɛnɛ kosɔbɛ. i bamuso don ? ale fana ka kɛnɛ.\
 > | Comment vas tu ? Je vais bien. Et ta mère ? Elle va bien aussi.
 
 > *Exemple :* Musa bɛ min ? a bɛ lukɔnɔ. Idrisa don ? a bɛ n facɛ fɛ.\
@@ -2765,6 +2765,10 @@ pos: n.
 > *Exemple :* a dusuma ka gwo.\
 > | Il est de mauvaise humeur.
  - *cf. syn.* dusuba
+
+### dute
+pos: n 
+* thé
 
 ## E
 
@@ -4603,7 +4607,7 @@ pos: n
 > | Madou et Moussa ont la même taille.
 pos: v 
 * grandir
-> *Exemple :* saan fila nin kɔnɔ, Musa janyana kosobɛ.\
+> *Exemple :* saan fila nin kɔnɔ, Musa janyana kosɔbɛ.\
 > | Ces deux dernières années, Moussa a beaucoup grandi.
 
 ### jàra | jara
@@ -5936,7 +5940,7 @@ pos: vs. adj
 > *Exemple :* Ala bɛ mɔgɔ kisi min bɛ koɲuman kɛ.\
 > | Dieu sauve celui qui fait du bien.
 
-### kiti | ortho
+### kiti | kiti
 pos: n 
 * procès, jugement
 > *Exemple :* Kíti tɛ dugakɔrɔ ni wulusu cɛ.\
@@ -6698,6 +6702,7 @@ pos: v
 > | Ils les ont accueilles.
 
 ### kúnbiri | kunbiri
+pos: n 
 * genou
 
 ### kuncɛba
@@ -6720,6 +6725,7 @@ pos: n.
  - *cf. syn.* kunkoya
 
 ### kùnkolo | kunkolo
+pos: n 
 * tête
 > *Exemple :* n kunkolo bɛ n dimi.\
 > | J'ai mal à la tête.
@@ -10801,7 +10807,7 @@ pos: adv
 > *Exemple :* saan o saan Mosiw bɛ taga so.\
 > | Tous les ans les Mossi rentrent au pays.
 
-> *Exemple :* ka taga so, o bɛ diya n ye kosobɛ.\
+> *Exemple :* ka taga so, o bɛ diya n ye kosɔbɛ.\
 > | J'aime bien aller au village.
 
 > *Exemple :* Mɔgɔ min bɛ na i ya so o ka fisa n'i ye.\
@@ -11217,7 +11223,7 @@ pos: vs.
 > *Exemple :* i ya portable ka suma kojugu.\
 > | Ton portable est trop lent.
 2. refroidir
-> *Exemple :* ji ma suma kosobɛ. baasi t'a la. dɔ di n ma.\
+> *Exemple :* ji ma suma kosɔbɛ. baasi t'a la. dɔ di n ma.\
 > | L'eau n'est pas très fraîche, pas de soucie, donnes-moi en.
 
 > *Exemple :* i jusu suma kɛ !\

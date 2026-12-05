@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisan — shinsan, shisan, sisan, sishan, sísan, sísàn"
-description: "Forme écrite sisan : shinsan, shisan, sisan, sishan, sísan, sísàn (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite sisan : shinsan, shisan, sisan, sishan, sísan, sísàn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "sishan"
   - "sísan"
   - "sísàn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
   - {source: verses, anchor: "v-44079587", file: "corpus/verses/verses-22.md", line: 1030, dyu: "Sisan n’ balimaw, aw ye to ninsɔndiya la, ka to ka yɛlɛmaniw kɛ.—2 Kor. 13:11, NW.", fr: "Enfin, frères, continuez à vous réjouir, à vous laisser redresser (2\u00a0Cor. 13:11)."}
@@ -32,7 +32,7 @@ x-attestations:
 
 ## sisan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) maintenant, à l'instant
     - *ex.* sisan an ka kan ka baara kɛ ! — On doit travailler maintenant !

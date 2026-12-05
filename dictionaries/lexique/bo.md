@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bo — bo, bò"
-description: "Forme écrite bo : bo, bò (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite bo : bo, bò (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "bo"
 x-surfaces:
   - "bo"
   - "bò"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-7", file: "corpus/proverbs/proverbs.md", line: 236, dyu: "Bo kɛra le mako ye selidaga ra.", fr: "La personne qui veut aller a la selle a besoin de bouilloire."}
   - {source: proverbs, anchor: "p310-4", file: "corpus/proverbs/proverbs.md", line: 1001, dyu: "I tɛna ɲa bo min cɛ kɔ, i kana to sisɛw y'a yɛrɛgɛ.", fr: "Les excréments que tu devras ramasser à tout prix, ne laisse les poules l'éparpiller."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## bò
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - excrément
     - *ex.* a ka bo kɛ — il a déféqué.

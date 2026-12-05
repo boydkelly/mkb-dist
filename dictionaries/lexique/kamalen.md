@@ -4,7 +4,7 @@ title: "kamalen — kamalen, kámalen"
 description: "Forme écrite kamalen : kamalen, kámalen (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - jeune homme
-    - *ex.* kamalenba — galant, coquet, coureur, don juankamalenkòrò = homme en pleine force de l’âge (+ ou - 25 à 40 ans)
+    - *ex.* kamalenba — galant, coquet, coureur, don juankamalenkɔrɔ = homme en pleine force de l’âge (+ ou - 25 à 40 ans)
     - *ex.* kamalennin — adolescent ou jeune homme (+ ou - 15 à 25 ans)
     - *ex.* kamalenya — condition de jeune homme, bravoure : impudicité
 - autres sens : amant

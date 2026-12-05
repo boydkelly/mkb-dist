@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bori — boli, bori, bòri"
-description: "Forme écrite bori : boli, bori, bòri (personal, youssouf ; 2 entrées, 3 sens)."
+description: "Forme écrite bori : boli, bori, bòri (julakan, youssouf ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "boli"
   - "bori"
   - "bòri"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 217, dyu: "Cɛ siranna, a ka ɲɔ firi ka bori.", fr: "L'homme prit peur. Il abandonna le mil et s'enfuit."}
   - {source: proverbs, anchor: "p291-33", file: "corpus/proverbs/proverbs.md", line: 131, dyu: "An ye taga, an ye taga, a laban ye bori ye.", fr: "Marchons vite ! Marchons vite ! C'est qu'on finira par courir."}
@@ -33,13 +33,13 @@ x-attestations:
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 17, dyu: "Wuru ka flɛri kɛ, ka ma nɔgɔ den kelen ta, o min ye jɛgɛw ra kunbaba ye, ka bori damina."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 19, dyu: "A ko : « Min ma bori lɔn o ka hakirilɔn. »"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 20, dyu: "O le tun ye Wuru bori kan ye."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 121, dyu: "3. O jow ni hɔrɔnɲasira ninnu tɛ boli cogo si la min be Kabilatɔn kuntilennaw n’a daliluw kota.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 121, dyu: "3. O jow ni hɔrɔnɲasira ninnu tɛ boli cogo si la min be Kabilatɔn kuntilennaw n’a daliluw kota.", fr: "3. Ces droits et libertés ne pourront, en aucun cas, s’exercer contrairement aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/dyu/udhr.md", line: 59, dyu: "2. Kà kójugu’ kɛ sàriya’ ká kán kà i nɔ’ mìna mín na, wálima mín be dúnya’ sàriyaba’ sɔsɔ, kó i…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
 ---
 
 ## bòri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) courir, fuire
     - *ex.* a bori la fɔɔ Wodiene — Il a fui jusqu'à Odienné.

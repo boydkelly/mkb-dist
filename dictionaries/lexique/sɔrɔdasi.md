@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɔrɔdasi — sòrodasi, sɔrasi, sɔrɔdasi, sɔ̀rasi, sɔ̀rɔdasi"
-description: "Forme écrite sɔrɔdasi : sòrodasi, sɔrasi, sɔrɔdasi, sɔ̀rasi, sɔ̀rɔdasi (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sɔrɔdasi : sòrodasi, sɔrasi, sɔrɔdasi, sɔ̀rasi, sɔ̀rɔdasi (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "sɔrɔdasi"
   - "sɔ̀rasi"
   - "sɔ̀rɔdasi"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sɔrɔdasi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - soldat
     - *cf. syn.* kɛlɛden

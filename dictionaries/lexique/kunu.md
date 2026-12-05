@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunu — kunu, kunun, kùnu, kùnun, kúnu, kúnun"
-description: "Forme écrite kunu : kunu, kunun, kùnu, kùnun, kúnu, kúnun (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite kunu : kunu, kunun, kùnu, kùnun, kúnu, kúnun (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "kùnun"
   - "kúnu"
   - "kúnun"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 104, dyu: "Kunu sɔgɔma, Fatimata tagara kaba san lɔgɔ ra.", fr: "Hier matin, Fatimata est allée acheter du maïs au marché."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 133, dyu: "Kunu, Fatimata tagara lɔgɔ tigɛ ka na n'a ye so kɔnɔ.", fr: "Hier Fatimata est allée couper du bois pour le rapporter à la maison."}
@@ -38,7 +38,7 @@ x-attestations:
 
 ## kúnu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - hier
     - *ex.* kunu, a ka samara san. — Hier, j'ai acheté des chaussures.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɛ — jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́"
-description: "Forme écrite lɛ : jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite lɛ : jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,19 +20,19 @@ x-surfaces:
   - "lɛ̀"
   - "lɛ̀ɛ"
   - "lɛ́"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## lɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - porc
     - *ex.* lɛsogo — viande de porc
 
 ## lɛ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - porc
     - *cf. syn.* jɛ, lɛ, kɔkɔti

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ée"
-description: "Entrée du lexique (personal, bamadaba) : ée, 2 sens."
+description: "Entrée du lexique (julakan, bamadaba) : ée, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -12,7 +12,7 @@ tags:
 x-langs: [bm, dyu]
 x-form: "ee"
 x-surfaces: ["ée"]
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 170, dyu: "A k'a fɔ dugukɔnɔ mɔgɔw bɛɛ ye ko, «Ee, sɛnɛ kɔni ka di dɛ ! Dugukoro tɛ mɔgɔ janfa.»", fr: "Il a clamé devant les gens du village : « Ah ! Cultiver est certainement une bonne chose ! »"}
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## ée
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - eh
 

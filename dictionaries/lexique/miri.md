@@ -4,7 +4,7 @@ title: "miri — miri, mìri"
 description: "Forme écrite miri : miri, mìri (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - pensée, réflexion ; penser, réfléchir FORME(S)
-- USUELLE(S). : • i bè mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
+- USUELLE(S). : • i bɛ mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
 
 ## mìri
 

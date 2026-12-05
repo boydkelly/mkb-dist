@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "piyan"
-description: "Entrée du lexique (personal) : piyan, 1 sens."
+description: "Entrée du lexique (julakan) : piyan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,14 +12,14 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "piyan"
 x-surfaces: ["piyan"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 298, dyu: "Pantalon farara piyan !", fr: "Le pantalon se déchira \"pain\" !"}
 ---
 
 ## piyan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adv) (idéophone) bruit de déchirure
 

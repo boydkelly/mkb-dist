@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "loko — loko, lòko, lóko"
-description: "Forme écrite loko : loko, lòko, lóko (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite loko : loko, lòko, lóko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "loko"
   - "lòko"
   - "lóko"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## lóko
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - l'affaire de masque
     - *ex.* loko tɛ muso donko ye. — L'affaire de masque n'est pas l'affaire de la femme.

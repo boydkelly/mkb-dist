@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baranda — baranda, bàranda"
-description: "Forme écrite baranda : baranda, bàranda (personal, youssouf, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite baranda : baranda, bàranda (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "baranda"
 x-surfaces:
   - "baranda"
   - "bàranda"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 ---
 
 ## baranda
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - banane
     - *ex.* baranda fɔ cogo di bambanakan na ? Nimisa. — Commment dire banane en Bambara ? Nimisa.

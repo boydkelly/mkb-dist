@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sanjida"
-description: "Entrée du lexique (personal) : sanjida, 1 sens."
+description: "Entrée du lexique (julakan) : sanjida, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "sanjida"
 x-surfaces: ["sanjida"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sanjida
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - âge
     - *ex.* n sanjida ye bi saba (ye). — J'ai trente ans.

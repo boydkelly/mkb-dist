@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lakɔliden — lakɔliden, làkɔliden"
-description: "Forme écrite lakɔliden : lakɔliden, làkɔliden (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite lakɔliden : lakɔliden, làkɔliden (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "lakoliden"
 x-surfaces:
   - "lakɔliden"
   - "làkɔliden"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## lakɔliden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - élève
     - *ex.* a dɔgɔcɛ tericɛ ye lakɔliden ye. — l'ami de son petit frère est élève.

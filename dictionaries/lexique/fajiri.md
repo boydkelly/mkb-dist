@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fajiri — fajiri, fájiri, fáyiri"
-description: "Forme écrite fajiri : fajiri, fájiri, fáyiri (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite fajiri : fajiri, fájiri, fáyiri (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "fajiri"
   - "fájiri"
   - "fáyiri"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## fajiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - 1ie prière
 

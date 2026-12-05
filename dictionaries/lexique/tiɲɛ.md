@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tiɲɛ — ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn"
-description: "Forme écrite tiɲɛ : ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn (personal, bamadaba ; 3 entrées, 4 sens)."
+description: "Forme écrite tiɲɛ : ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn (julakan, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,7 @@ x-surfaces:
   - "tíyɛn"
   - "tíɲɛ"
   - "tíɲɛn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-25", file: "corpus/proverbs/proverbs.md", line: 11, dyu: "« A' y'a mina, a b'a da ra », o ye tiɲɛ ye, nka « a' y'a mina a b'a kɔnɔ », o ye faninya ye.", fr: "« Saisissez le, il a ça dans sa bouche !» Cela peut être vrai. Mais « Saisissez-le, il a ça dans son ventre !» C'est pas fondé."}
   - {source: proverbs, anchor: "p393-17", file: "corpus/proverbs/proverbs.md", line: 41, dyu: "« Kuma, mun le ka i ɲa ?» « N'fɔcogo !» « Kuma, mun le ka i tiɲɛ ?» « N'fɔcogo !»", fr: "Pourquoi la parole t'a rendue bonne ? — La manière de dire !, pourquoi la parole t'a rendue mauvaise ? — La manière de dire !"}
@@ -44,7 +44,7 @@ x-attestations:
   - {source: proverbs, anchor: "p298-16", file: "corpus/proverbs/proverbs.md", line: 2861, dyu: "Nɔnɔ tɛ dɛgɛ tiɲɛ.", fr: "Le lait ne gâte pas dégué."}
   - {source: proverbs, anchor: "p298-19", file: "corpus/proverbs/proverbs.md", line: 2881, dyu: "Ɲafɛn tiɲɛ, tiɲɛfɛn fana tɛ ɲa.", fr: "Ce qui est destiné à reussir ne se gâte pas, ce qui est destiné à être gâté, ne réussit pas."}
   - {source: proverbs, anchor: "pothers-58", file: "corpus/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
-  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn joona.", fr: "Avec le temps la vérité sera connue."}
   - {source: proverbs, anchor: "p301-5", file: "corpus/proverbs/proverbs.md", line: 3226, dyu: "Surugu kelen le bɛ surugu tɔ bɛɛ tɔgɔ cɛn.", fr: "C'est une seule hyène qui gâte le nom de toutes les autres hyènes."}
   - {source: proverbs, anchor: "p300-20", file: "corpus/proverbs/proverbs.md", line: 3311, dyu: "Tiɲɛ ye naloman boda flɛ ye, nka « n bɛ taga n' somɔgɔw wele ka na », i bena a sɔrɔ ko naloman …", fr: "Regarder l'anus du sot, c'est vrai, mais dire : « Je vais chercher mes parents pour venir le regarder !» vous viendrez trouver que le sot est parti !"}
   - {source: proverbs, anchor: "p298-5", file: "corpus/proverbs/proverbs.md", line: 3326, dyu: "Tiɲɛn bɛ mɔgɔ ɲa wulen, nka a t'a ci.", fr: "La vérité rougit les yeux, mais elle ne les casse pas."}
@@ -58,14 +58,14 @@ x-attestations:
   - {source: verses, anchor: "v-ef015843", file: "corpus/verses/verses-22.md", line: 1440, dyu: "N’aw ye ne ka kuma bato, aw be kɛ n ka kalandenw ye tiɲɛ na. O la, aw bena tiɲɛ lɔn, o tiɲɛ le …", fr: "Si vous restez attachés à mes paroles, vous êtes vraiment mes disciples, et vous connaîtrez la vérité, et la vérité vous libérera (Jean 8:31, 32)."}
   - {source: verses, anchor: "v-0a640f64", file: "corpus/verses/verses-22.md", line: 1470, dyu: "An [ka kanuya] yira tiɲɛ na n’an ka kɛwaliw ye.—1 Zan 3:18.", fr: "Aimons […] par des actes et avec sincérité (1\u00a0Jean 3:18)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 78, dyu: "4. « Min ma jɔn o tɛ fɔn » O kɛra can ye wa ?", fr: "4. Le proverbe «\u00a0Qui ne se plaint pas ne perd pas\u00a0» est-il vrai ici\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-8", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## tíɲɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) héritage
     - *ex.* tiɲɛ tɛ mɔgɔ fila kɛlɛkun bɔ, sabu tiɲɛ bɛ tiɲɛ. — Ça ne vaut pas la peine pour deux individus de se battre à cause de l'héritage, parce que l'héritage s'abîme.

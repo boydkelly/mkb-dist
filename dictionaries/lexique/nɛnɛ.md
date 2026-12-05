@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛnɛ — nɛnɛ, nɛ̀nɛ, nɛ́gɛnɛgɛ, nɛ́nɛ, nɛ́ɛnɛ"
-description: "Forme écrite nɛnɛ : nɛnɛ, nɛ̀nɛ, nɛ́gɛnɛgɛ, nɛ́nɛ, nɛ́ɛnɛ (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite nɛnɛ : nɛnɛ, nɛ̀nɛ, nɛ́gɛnɛgɛ, nɛ́nɛ, nɛ́ɛnɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,19 +18,19 @@ x-surfaces:
   - "nɛ́gɛnɛgɛ"
   - "nɛ́nɛ"
   - "nɛ́ɛnɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## nɛ́nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - gouter
     - *ex.* i bɛ tigana nɛnɛ ni kɔgɔ b'a la. — Goûte la sauce arachide (pour voir) si elle est salée.
 
 ## nɛ̀nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - froid
     - *ex.* nɛnɛ waagati man di mɔgɔ caaman ye. — Beaucoup de gens n'aiment pas l'harmattan.

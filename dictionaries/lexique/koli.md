@@ -4,7 +4,7 @@ title: "koli — koli, kòli"
 description: "Forme écrite koli : koli, kòli (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 
 - action de laver
     - *ex.* i tɛgɛ ko — se laver les mains
-    - *ex.* i nyɛ ko — se laver la figure
+    - *ex.* i ɲɛ ko — se laver la figure
     - *ex.* a bɛ koli la — il est en train de se laver
 
 ## kòli

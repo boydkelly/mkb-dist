@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔgɔ — lɔgɔ, lɔ́gɔ"
-description: "Forme écrite lɔgɔ : lɔgɔ, lɔ́gɔ (personal, youssouf, coulibaly ; 7 entrées, 7 sens)."
+description: "Forme écrite lɔgɔ : lɔgɔ, lɔ́gɔ (julakan, youssouf, coulibaly ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "logo"
 x-surfaces:
   - "lɔgɔ"
   - "lɔ́gɔ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-01", file: "corpus/syllabaire/dyu/syllabaire.md", line: 6, dyu: "Ali bɛ taga lɔgɔ ra.", fr: "Ali va au marché."}
   - {source: syllabaire, anchor: "segment-05", file: "corpus/syllabaire/dyu/syllabaire.md", line: 24, dyu: "Ali bɛ kaba feere lɔgɔ ra.", fr: "Ali vend des sacs de maïs au marché."}
@@ -52,7 +52,7 @@ x-attestations:
 
 ## lɔ́gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - envie
     - *ex.* nin lɔgɔ bɛ ne la. — J'ai envie de ça.

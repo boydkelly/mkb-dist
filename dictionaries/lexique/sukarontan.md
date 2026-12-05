@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sukarontan"
-description: "Entrée du lexique (personal) : sukarontan, 1 sens."
+description: "Entrée du lexique (julakan) : sukarontan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "sukarontan"
 x-surfaces: ["sukarontan"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sukarontan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - non-sucré
     - *cf.* sukaro, -man, -ntan

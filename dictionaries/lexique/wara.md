@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wara — wara, wára"
-description: "Forme écrite wara : wara, wára (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite wara : wara, wára (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "wara"
 x-surfaces:
   - "wara"
   - "wára"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 248, dyu: "A ka lɔgɔ tigɛ ka ban, a ka wara ye.", fr: "Quand elle eut fini de couper le bois, elle vit un lion."}
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 251, dyu: "Dɔnsɔcɛ tagara wara nɔ fɛ.", fr: "Le chasseur alla à la poursuite du lion."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## wára
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fauve, chat sauvage male, tigre
     - *cf.* jara

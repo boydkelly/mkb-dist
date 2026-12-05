@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɔgɔnye — ɲwánye, ɲɔgɔnye, ɲɔ́gɔnye"
-description: "Forme écrite ɲɔgɔnye : ɲwánye, ɲɔgɔnye, ɲɔ́gɔnye (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲɔgɔnye : ɲwánye, ɲɔgɔnye, ɲɔ́gɔnye (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "ɲwánye"
   - "ɲɔgɔnye"
   - "ɲɔ́gɔnye"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## ɲɔgɔnye
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) se réunir
     - *ex.* An bɛ taga ɲɔgɔɲe kɛ dɔtɔrɔso la. — Nous allons pour une réunion avec le docteur.

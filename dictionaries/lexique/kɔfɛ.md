@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔfɛ — kɔfɛ, kɔ́fɛ, kɔ́fɛ̀"
-description: "Forme écrite kɔfɛ : kɔfɛ, kɔ́fɛ, kɔ́fɛ̀ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔfɛ : kɔfɛ, kɔ́fɛ, kɔ́fɛ̀ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "kɔfɛ"
   - "kɔ́fɛ"
   - "kɔ́fɛ̀"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-edc9c91a", file: "corpus/verses/verses-22.md", line: 350, dyu: "Piyɛri hakili jigira Yezu ka kuma na . . . Piyɛri bɔra luu kɔfɛ ka kasi kosɔbɛ.—Mat. 26:75.", fr: "Pierre se souvint que Jésus avait dit\u00a0: «\u00a0[…] Tu me renieras trois fois.\u00a0» Et il sortit et pleura amèrement (Mat. 26:75)."}
 ---
 
 ## kɔ́fɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - derrière  après, ensuite
     - *ex.* sigilan b'i kɔ fɛ. — Le siège est derrière toi.

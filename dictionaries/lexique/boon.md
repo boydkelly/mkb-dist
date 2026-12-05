@@ -4,7 +4,7 @@ title: "boon"
 description: "Entrée du lexique (sante) : boon, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,5 +20,5 @@ x-dicts: [sante]
 *sante (bm)*
 
 - toute atteinte infectieuse de la peau avec ulcération et enflure d’allure chronique.
-- ex. : sekòrò, causée par les gens
+- ex. : sekɔrɔ, causée par les gens
 

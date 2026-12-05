@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "balɔntan"
-description: "Entrée du lexique (personal) : balɔntan, 1 sens."
+description: "Entrée du lexique (julakan) : balɔntan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "balɔntan"
 x-form-loose: "balontan"
 x-surfaces: ["balɔntan"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## balɔntan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) football / match
     - *ex.* balɔntan banna dɔrɔn, jama bɔ la. — Des le match terminé, la foule est sortie.

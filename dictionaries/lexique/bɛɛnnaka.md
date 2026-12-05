@@ -4,7 +4,7 @@ title: "bɛɛnnaka — bɛ́n na ka, bɛ́ɛnnaka"
 description: "Forme écrite bɛɛnnaka : bɛ́n na ka, bɛ́ɛnnaka (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

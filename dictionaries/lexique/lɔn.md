@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔn — lɔn, lɔ́n"
-description: "Forme écrite lɔn : lɔn, lɔ́n (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lɔn : lɔn, lɔ́n (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "lon"
 x-surfaces:
   - "lɔn"
   - "lɔ́n"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 222, dyu: "Musa bɛ numuya lɔn.", fr: "Moussa connaît le métier de forgeron."}
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 223, dyu: "Lɔn dɔ, Wari tun tɛ Musa fɛ.", fr: "Un jour, Moussa manquait d'argent."}
@@ -66,7 +66,7 @@ x-attestations:
   - {source: proverbs, anchor: "p304-28", file: "corpus/proverbs/proverbs.md", line: 2831, dyu: "Ni tu ma gwasi a kɔnɔnɔfɛn tɛ lɔn.", fr: "Tant qu'on ne frappe dans le buisson on ne sait pas ce qu'il y a dedans."}
   - {source: proverbs, anchor: "p298-23", file: "corpus/proverbs/proverbs.md", line: 2876, dyu: "Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.", fr: "L'œil ne porte pas de bagage, mais il sait reconnaître un bagage lourd."}
   - {source: proverbs, anchor: "pothers-58", file: "corpus/proverbs/proverbs.md", line: 3061, dyu: "Sigi ka mɛɛn, tiɲɛ bɛ lɔn.", fr: "S'assoir longtemps fait connaître la vérité."}
-  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn jɔɔna.", fr: "Avec le temps la vérité sera connue."}
+  - {source: proverbs, anchor: "pothers-23", file: "corpus/proverbs/proverbs.md", line: 3066, dyu: "Sigi ka mɛɛn, tiɲɛ lɔn joona.", fr: "Avec le temps la vérité sera connue."}
   - {source: proverbs, anchor: "p292-22", file: "corpus/proverbs/proverbs.md", line: 3091, dyu: "Sirakɔgɔmaw le bɛ ɲɔgɔn kinyɔrɔ lɔn.", fr: "C'est les tortues elles même qui savent où se mordre."}
   - {source: proverbs, anchor: "p301-15", file: "corpus/proverbs/proverbs.md", line: 3171, dyu: "Su min bɛ diya, o bɛ lɔn kabini a wulada.", fr: "Quand la nuit va être bonne on le reconnait dans la soirée."}
   - {source: proverbs, anchor: "p300-8", file: "corpus/proverbs/proverbs.md", line: 3191, dyu: "Sula tɛ wuru kɔdimitɔ lɔn.", fr: "Le singe ne cherche pas à savoir si le chien a mal au dos ou non."}
@@ -94,12 +94,12 @@ x-attestations:
   - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 48, dyu: "Aw k’a lɔn ko Tinba kɔni ye dinga sogira wara yɛrɛ le ye.", fr: "La lionne demanda à l’oryctérope\u00a0: «\u00a0Viens élargir ce trou pour en faire sortir la hyène.\u00a0»"}
   - {source: contes, anchor: "segment-12", file: "corpus/contes/other/dyu/jaradenw.md", line: 77, dyu: "Kabini o lon na, Suruku ko ale ka teregban ɲagban lɔn sisan.", fr: "Depuis ce jour la hyène sait ce qu’est l’ennui de midi."}
   - {source: contes, anchor: "segment-14", file: "corpus/contes/other/dyu/jaradenw.md", line: 86, dyu: "2. Sonsani k’a lɔn cogo di ko o bɛna bɛn ni Jara ye teregban fɛ ?", fr: "2. Comment le lièvre savait-il qu’ils rencontreraient la lionne à midi\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
 ---
 
 ## lɔ́n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) savoir
     - *ex.* n ma lɔn. — Je ne sais pas.

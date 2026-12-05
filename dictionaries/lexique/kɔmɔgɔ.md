@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔmɔgɔ — kɔmɔgɔ, kɔ́ maa, kɔ́mɔgɔ"
-description: "Forme écrite kɔmɔgɔ : kɔmɔgɔ, kɔ́ maa, kɔ́mɔgɔ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔmɔgɔ : kɔmɔgɔ, kɔ́ maa, kɔ́mɔgɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "kɔmɔgɔ"
   - "kɔ́ maa"
   - "kɔ́mɔgɔ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kɔmɔgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - descendant, héritier
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "man — man, mán"
-description: "Forme écrite man : man, mán (personal, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite man : man, mán (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "man"
 x-surfaces:
   - "man"
   - "mán"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 265, dyu: "Ali nana ko, « Fatimata, i kana sɔn ka den to a kelen na. O man ɲi.»", fr: "Ali vint et dit : «Fatimata, ne laisse pas l'enfant tout seul. Ce n'est pas bien. »"}
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 272, dyu: "Fatimata borira ka taga den ta ko, «Ali, na den flɛ ! A man kɛnɛ !»", fr: "Fatimata courut prendre l'enfant et dit : «Ali, viens voir l'enfant. Elle est malade. »"}
@@ -41,21 +41,21 @@ x-attestations:
   - {source: verses, anchor: "v-4b814127", file: "corpus/verses/verses-22.md", line: 175, dyu: "Sutana dimininba jigira aw fɛ. A b’a lɔn ko a halakilon tɔɔ man jan tugu.—Yir. 12:12.", fr: "Le Diable est descendu vers vous en grande fureur, sachant qu’il lui reste peu de temps (Rév. 12:12)."}
   - {source: verses, anchor: "v-2de838bf", file: "corpus/verses/verses-22.md", line: 455, dyu: "N’aw dɔ dɛsɛnin lo hakilitigiya la, o tigi k’a daali Ala fɛ, a ben’a d’a ma. A tigɛ man gwɛlɛ, …", fr: "Si […] l’un de vous manque de sagesse, qu’il la demande constamment à Dieu, car il donne à tous généreusement et sans faire de reproche, et elle lui sera donnée (Jacq. 1:5)."}
   - {source: verses, anchor: "v-b796e860", file: "corpus/verses/verses-22.md", line: 575, dyu: "Masacɛ hakili be i ko jii woyota Masaba bolo. Yɔrɔ min man’a diya, a b’a ɲasin yen.—Talenw 21:1.", fr: "Le cœur d’un roi est comme des ruisseaux d’eau dans la main de Dieu. Il le dirige partout où il veut (Prov. 21:1)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 30, dyu: "Mɔgɔ si ni man kan ka ɲangata ; dannajuguya ɲangini wali danbelakari ɲagagini man kan ka da i k…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 60, dyu: "2. I man kan n’o josira ye n’i nɔminɛkun ye ko jugu kɛli de ye jaati forobasariya la walima kɛw…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 29, dyu: "A mán kán mɔgɔ sí ye jàngáta, wálima kà làjába, wálima kà à ní tɔrɔ, níjuguya’ dànmátɛmɛ’ fɛ, f…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-5", file: "corpus/udhr/bm/udhr.md", line: 30, dyu: "Mɔgɔ si ni man kan ka ɲangata ; dannajuguya ɲangini wali danbelakari ɲagagini man kan ka da i k…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 59, dyu: "1. Bɛɛ jo don ka bɔ mafiɲɛya kɔrɔ ka taga i kun kalifa yɔrɔ wɛrɛ, wa o jamana wɛrɛ man kan k’i …", fr: "1. Devant la persécution, toute personne a le droit de chercher asile et de bénéficier de l’asile en d’autres pays."}
+  - {source: udhr, anchor: "udhr-14", file: "corpus/udhr/bm/udhr.md", line: 60, dyu: "2. I man kan n’o josira ye n’i nɔminɛkun ye ko jugu kɛli de ye jaati forobasariya la walima kɛw…", fr: "2. Ce droit ne peut être invoqué dans le cas de poursuites réellement fondées sur un crime de droit commun ou sur des agissements contraires aux buts et aux principes des Nations Unies."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/bm/udhr.md", line: 107, dyu: "1. Mɔgɔ bɛɛ ka kan ni kalan ye. Sara man kan ka bɔ kalan na, kalanbaju kɔni na fiyew. Kalanbaju…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
+  - {source: udhr, anchor: "udhr-5", file: "corpus/udhr/dyu/udhr.md", line: 29, dyu: "A mán kán mɔgɔ sí ye jàngáta, wálima kà làjába, wálima kà à ní tɔrɔ, níjuguya’ dànmátɛmɛ’ fɛ, f…", fr: "Nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants."}
+  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/dyu/udhr.md", line: 41, dyu: "A mán kán mɔgɔ sí ye mina, wálima kà dòn kàso’ la, wálima kà à gbɛn kà bɔ à fàso’ la, kà à sɔrɔ…", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
+  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 82, dyu: "2. A te se kà wájibiya mɔgɔ si kán, kó i ye kɛ tɔn dɔ tɔnden ye kà à sɔrɔ à mán dí i ye.", fr: "2. Nul ne peut être obligé de faire partie d’une association."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 106, dyu: "1. Bɛɛ ká kán ni kàlan’ ye. Sàra mán kán kà bɔ ò kàlan’ nà, i n’àfɔ kàlan’ dùgumála’ fó kà tága…", fr: "1. Toute personne a droit à l’éducation. L’éducation doit être gratuite, au moins en ce qui concerne l’enseignement élémentaire et fondamental. L’enseignement élémentaire est obligatoire. L’enseignement technique et professionnel doit être généralisé ; l’accès aux études supérieures doit être ouvert en pleine égalité à tous en fonction de leur mérite."}
 ---
 
 ## mán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (mq. en. adj. nég.) ne pas
     - *ex.* a muso man kɛnɛ — Sa femme ne va pas bien.

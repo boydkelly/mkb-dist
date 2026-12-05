@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "degi — degi, dègi"
-description: "Forme écrite degi : degi, dègi (personal, youssouf, coulibaly ; 4 entrées, 4 sens)."
+description: "Forme écrite degi : degi, dègi (julakan, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "degi"
 x-surfaces:
   - "degi"
   - "dègi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p295-1", file: "corpus/proverbs/proverbs.md", line: 1916, dyu: "Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.", fr: "On n'apprend pas au vieux singe à décortiquer les arachides."}
   - {source: proverbs, anchor: "p301-7", file: "corpus/proverbs/proverbs.md", line: 3241, dyu: "Surugu ko, ko mɔgɔ ka kan k'i yɛrɛ degi sensabatagama ra, lon dɔ kosɔn.", fr: "L'hyène dit qu'il est bon d'apprendre à marcher à trois pattes, en prévision de certains jours."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## dègi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - apprendre, étudier
     - *ex.* a bɛ degila sɛbɛli la / a bɛ sebɛli degila. — Il apprend à écrire.

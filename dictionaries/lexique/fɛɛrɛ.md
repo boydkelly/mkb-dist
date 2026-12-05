@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fɛɛrɛ — fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ́ɛrɛ"
-description: "Forme écrite fɛɛrɛ : fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ́ɛrɛ (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite fɛɛrɛ : fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ́ɛrɛ (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,22 +19,22 @@ x-surfaces:
   - "fɛ̀ɛrɛ"
   - "fɛ́ɛrɔ"
   - "fɛ́ɛrɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 351, dyu: "A bɛ fani ɲuman caman dan, a bɛ se fɛɛrɛ ra kosɛbɛ.", fr: "Il fait beaucoup de beaux pagnes. C'est un homme d'une grande adresse."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
 ---
 
 ## fɛ́ɛrɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - manque d'habit
     - *ex.* fɛɛrɛ bɛ n na. — Je manque d'habits.
 
 ## fɛ̀ɛrɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - astuce / solution
     - *ex.* a bɛ fɛɛrɛ ɲinina wariko la. — Il est en train de chercher une astuce pour l'argent.

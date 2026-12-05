@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hejitaga"
-description: "Entrée du lexique (personal) : hejitaga, 1 sens."
+description: "Entrée du lexique (julakan) : hejitaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "hejitaga"
 x-surfaces: ["hejitaga"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
@@ -21,7 +21,7 @@ x-attestations:
 
 ## hejitaga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) pèlerinage à la mècque
 

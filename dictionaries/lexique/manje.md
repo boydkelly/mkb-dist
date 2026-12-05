@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "manje — manje, mánje"
-description: "Forme écrite manje : manje, mánje (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite manje : manje, mánje (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "manje"
 x-surfaces:
   - "manje"
   - "mánje"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## manje
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - payaye
     - *ex.* manje ni mangoro tɛ kelen ye. — Les papayes et mangues ne sont pas pareils.

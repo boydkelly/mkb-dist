@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yeele — yeele, yèele, yéele"
-description: "Forme écrite yeele : yeele, yèele, yéele (personal, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite yeele : yeele, yèele, yéele (julakan, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "yeele"
   - "yèele"
   - "yéele"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 ---
 
 ## yèele
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fondre
     - *ex.* tere bɛ turu yeele. — Le soleil fond l'huile.

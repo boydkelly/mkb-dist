@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jinamoriya"
-description: "Entrée du lexique (personal) : jinamoriya, 1 sens."
+description: "Entrée du lexique (julakan) : jinamoriya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "jinamoriya"
 x-surfaces: ["jinamoriya"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## jinamoriya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) magie
     - *ex.* subagamuso bɛ jinamoriya kow kɛ. — La sorcière pratique la magie.

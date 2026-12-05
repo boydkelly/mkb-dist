@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛnɛ — sɛnɛ, sɛ̀nɛ, sɛ́nɛ"
-description: "Forme écrite sɛnɛ : sɛnɛ, sɛ̀nɛ, sɛ́nɛ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite sɛnɛ : sɛnɛ, sɛ̀nɛ, sɛ́nɛ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "sɛnɛ"
   - "sɛ̀nɛ"
   - "sɛ́nɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-11", file: "corpus/syllabaire/dyu/syllabaire.md", line: 61, dyu: "A ka sɔsɔ ni kaba sɛnɛ.", fr: "Il a cultivé des haricots et du maïs."}
   - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 69, dyu: "Musa ka kɔrɔni sɛnɛ.", fr: "Moussa a planté du coton."}
@@ -35,7 +35,7 @@ x-attestations:
 
 ## sɛ̀nɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) culture
     - *ex.* malo sɛnɛ baara ka bon. — La culture du riz demande beaucoup de travail.

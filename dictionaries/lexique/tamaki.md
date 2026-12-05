@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tamaki — tamaki, tàmaki, tànbaki"
-description: "Forme écrite tamaki : tamaki, tàmaki, tànbaki (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tamaki : tamaki, tàmaki, tànbaki (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "tamaki"
   - "tàmaki"
   - "tànbaki"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## tàmaki
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - craindre
     - *ex.* n tɛ tamaki mɔgɔ si la. — Je ne crains personne.

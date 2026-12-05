@@ -4,7 +4,7 @@ title: "furakɛla — furakɛla, fúrakɛla"
 description: "Forme écrite furakɛla : furakɛla, fúrakɛla (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - infirmier, guérisseur
-    - *cf. syn.* furakèlikèla = furakèla = infirmier = guérisseur
+    - *cf. syn.* furakɛlikɛla = furakɛla = infirmier = guérisseur
 
 ## fúrakɛla
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sunɔgɔ — sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ"
-description: "Forme écrite sunɔgɔ : sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ (personal, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
+description: "Forme écrite sunɔgɔ : sinɔgɔ, sunaa, sunɔgɔ, sìnɔgɔ, sùnɔgɔ (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "sunɔgɔ"
   - "sìnɔgɔ"
   - "sùnɔgɔ"
-x-dicts: [personal, youssouf, coulibaly, sante]
+x-dicts: [julakan, youssouf, coulibaly, sante]
 x-attestations:
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 109, dyu: "O kɔ, a lara ka sunɔgɔ.", fr: "Ensuite il s'est couché et s'est endormi."}
   - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 138, dyu: "A ka domuni kɛ ka la ka sunɔgɔ.", fr: "Il a mangé, puis il s'est endormi."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## sùnɔgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dormir
     - *ex.* n ka kalo lenen kɛ, n tɛ se ka sunɔgɔ. — Pendant un mois, je n'ai pas pu dormir.
@@ -69,7 +69,7 @@ x-attestations:
 *sante (bm)*
 
 - dormir, sommeil
-    - *ex.* sunɔgɔ b’a nyɛ na — il a sommeil
+    - *ex.* sunɔgɔ b’a ɲɛ na — il a sommeil
     - *ex.* i ma sunɔgɔ ban ? — tu ne dors pas encore ?
 
 ## Attestations

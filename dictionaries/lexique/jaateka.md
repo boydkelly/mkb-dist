@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jaateka — jaateka, jaatika, jàateka"
-description: "Forme écrite jaateka : jaateka, jaatika, jàateka (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite jaateka : jaateka, jaatika, jàateka (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "jaateka"
   - "jaatika"
   - "jàateka"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## jàateka
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - préscisément, exactement
     - *ex.* jaateka ale lo. — Exactement c'est lui.

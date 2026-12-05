@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "alamisa — alamisa, àlamisa"
-description: "Forme écrite alamisa : alamisa, àlamisa (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite alamisa : alamisa, àlamisa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "alamisa"
 x-surfaces:
   - "alamisa"
   - "àlamisa"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## àlamisa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jeudi
     - *ex.* Tuma caman na, furu caman bɛ siri alamisalon. — Les mariages ont lieu souvent le jeudi.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dafuruku — dafuru, dafuruku, dá furugu, dáfuruku"
-description: "Forme écrite dafuruku : dafuru, dafuruku, dá furugu, dáfuruku (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite dafuruku : dafuru, dafuruku, dá furugu, dáfuruku (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "dafuruku"
   - "dá furugu"
   - "dáfuruku"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## dafuruku
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - joue
     - *cf. syn.* jegwu, dabrana, kènken

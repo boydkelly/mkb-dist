@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lakɔliso — lakɔli, lakɔliso, lakɔriso, làkɔliso"
-description: "Forme écrite lakɔliso : lakɔli, lakɔliso, lakɔriso, làkɔliso (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite lakɔliso : lakɔli, lakɔliso, lakɔriso, làkɔliso (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "lakɔliso"
   - "lakɔriso"
   - "làkɔliso"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## lakɔliso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - école
     - *ex.* denw bɛ lakɔliso la. — Les enfants sont à l'école.

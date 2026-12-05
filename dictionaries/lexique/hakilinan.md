@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hakilinan"
-description: "Entrée du lexique (personal) : hakilinan, 1 sens."
+description: "Entrée du lexique (julakan) : hakilinan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "hakilinan"
 x-surfaces: ["hakilinan"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## hakilinan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - opinion
     - *ex.* ile hakilinan te se ka yɛlɛman. — Ton opinion ne peut pas changer.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɛɛ le bɛ nin ye."
-description: "Entrée du lexique (personal) : bɛɛ le bɛ nin ye., 1 sens."
+description: "Entrée du lexique (julakan) : bɛɛ le bɛ nin ye., 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "bɛɛ-le-bɛ-nin-ye"
 x-form-loose: "bee-le-be-nin-ye"
 x-surfaces: ["bɛɛ le bɛ nin ye."]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bɛɛ le bɛ nin ye.
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp.) venir juste de…
     - *ex.* a tagatɔ bɛɛ le bɛ nin ye. — Il vient de partir.

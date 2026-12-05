@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "suma — siman, suma, sùma, sùman, súma"
-description: "Forme écrite suma : siman, suma, sùma, sùman, súma (personal, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 18 sens)."
+description: "Forme écrite suma : siman, suma, sùma, sùman, súma (julakan, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sùma"
   - "sùman"
   - "súma"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 169, dyu: "A ka siman sɔrɔ kosɛbɛ.", fr: "Il a fait de bonnes récoltes."}
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
@@ -38,7 +38,7 @@ x-attestations:
 
 ## suma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - récolte
     - *ex.* a ka siman sɔrɔ kosɔbɛ. — Ses récoltes étaient bonnes.
@@ -46,7 +46,7 @@ x-attestations:
 
 ## súma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) odeur
     - *ex.* na nin suma ka di dɛ ! — L'odeur de cette sauce est vraiment agréable !
@@ -57,13 +57,13 @@ x-attestations:
 
 ## sùma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) lent
     - *ex.* nɛgɛso ka suma ni mobili ye. — La bicyclette est plus lente que la voiture.
     - *ex.* i ya portable ka suma kojugu. — Ton portable est trop lent.
   - refroidir
-    - *ex.* ji ma suma kosobɛ. baasi t'a la. dɔ di n ma. — L'eau n'est pas très fraîche, pas de soucie, donnes-moi en.
+    - *ex.* ji ma suma kosɔbɛ. baasi t'a la. dɔ di n ma. — L'eau n'est pas très fraîche, pas de soucie, donnes-moi en.
     - *ex.* i jusu suma kɛ ! — Calme-toi donc !
     - *ex.* i bɛ ji to dɔɔnin a bɛ suma ! — Laisse un peu l'eau refroidir !
 

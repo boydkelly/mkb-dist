@@ -4,7 +4,7 @@ title: "cɛn — can, càn, cɛn, cɛ̀n, cɛ̀ncɛn, cɛ́n, kɛ̀n, kɛ̀ɲɛ"
 description: "Forme écrite cɛn : can, càn, cɛn, cɛ̀n, cɛ̀ncɛn, cɛ́n, kɛ̀n, kɛ̀ɲɛ (youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -35,10 +35,10 @@ x-attestations:
   - {source: verses, anchor: "v-ec7d2afa", file: "corpus/verses/verses-22.md", line: 905, dyu: "Aw ye ne tɔgɔba min cɛn siya wɛrɛw cɛma, ne bena nɔɔrɔ la o kan.—Ezek. 36:23.", fr: "Je sanctifierai bel et bien mon grand nom, qui était profané parmi les nations (Ézéch. 36:23)."}
   - {source: verses, anchor: "v-d15654d3", file: "corpus/verses/verses-22.md", line: 1350, dyu: "Ala y’a ka sagakulu min kalifa aw ma, aw k’o kɔlɔsi ka ɲa ni dusuɲuman ye ka kɛɲɛ ni Ala sago y…", fr: "Prenez soin du troupeau de Dieu qui vous est confié, veillant bien sur lui, non par contrainte, mais de bon cœur devant Dieu (1\u00a0Pierre 5:2)."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 78, dyu: "4. « Min ma jɔn o tɛ fɔn » O kɛra can ye wa ?", fr: "4. Le proverbe «\u00a0Qui ne se plaint pas ne perd pas\u00a0» est-il vrai ici\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 95, dyu: "2. Baaraw mana kɛɲɛ, saraw ka kan ka kɛɲɛ ; mɔgɔ ma bɔ mɔgɔ la, bɛɛ ka kan o la.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
+  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 95, dyu: "2. Baaraw mana kɛɲɛ, saraw ka kan ka kɛɲɛ ; mɔgɔ ma bɔ mɔgɔ la, bɛɛ ka kan o la.", fr: "2. Tous ont droit, sans aucune discrimination, à un salaire égal pour un travail égal."}
+  - {source: udhr, anchor: "udhr-8", file: "corpus/udhr/dyu/udhr.md", line: 38, dyu: "A be bɛn mɔgɔ bɛɛ ye cɛn yɛrɛ l, í ye í ya jàmana’ sàriyaso’ màgbɛn, sàriya’ mín ɲásininin bɛ ò…", fr: "Toute personne a droit à un recours effectif devant les juridictions nationales compétentes contre les actes violant les droits fondamentaux qui lui sont reconnus par la constitution ou par la loi."}
+  - {source: udhr, anchor: "udhr-10", file: "corpus/udhr/dyu/udhr.md", line: 44, dyu: "A ká kán mɔgɔ’ bɛɛ ye, bɛɛ fána ká kán ò lá, ni bèn kɛra i kán, i ya kiti ye tigɛ námara te min…", fr: "Toute personne a droit, en pleine égalité, à ce que sa cause soit entendue équitablement et publiquement par un tribunal indépendant et impartial, qui décidera, soit de ses droits et obligations, soit du bien fondé de toute accusation en matière pénale dirigée contre elle."}
+  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/dyu/udhr.md", line: 51, dyu: "A te bɛn mɔgɔ sí ye i sèn’ dòn mɔgɔ gbɛrɛ ya ɲánamaya’ kóɲaw la, à ya sókɔnɔ kóɲaw la, àni kà à…", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## cɛ́n

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lajɛ — lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ"
-description: "Forme écrite lajɛ : lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
+description: "Forme écrite lajɛ : lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,14 +22,14 @@ x-surfaces:
   - "lájɛn"
   - "lájɛ̀"
   - "rɔ́ jɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## lájɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - regarder, examiner
     - *ex.* farmasitigi ka furasansɛbɛ lajɛ koɲuman. — Le pharmacien a examiné l'ordonnance avec attention.
@@ -37,7 +37,7 @@ x-attestations:
 
 ## làjɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - réunir, rassembler
     - *ex.* mɔgɔw ka ɲɔgɔn lajɛn lukɔnɔ. — Les gens se sont regroupés dans la cour.

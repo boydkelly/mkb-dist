@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jɛgɛ — jɛgɛ, jɛ́gɛ"
-description: "Forme écrite jɛgɛ : jɛgɛ, jɛ́gɛ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite jɛgɛ : jɛgɛ, jɛ́gɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "jege"
 x-surfaces:
   - "jɛgɛ"
   - "jɛ́gɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
   - {source: proverbs, anchor: "p297-23", file: "corpus/proverbs/proverbs.md", line: 1056, dyu: "Jɛgɛ bɔra Zan ta jɔ ra, ka don N'Golo ta jɔ ra, a bɛɛ ye kelen ye.", fr: "Le poisson a quitté le filet de Jean, pour entrer dans celui de Paul, tout est pareil."}
@@ -41,7 +41,7 @@ x-attestations:
 
 ## jɛ́gɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poisson
     - *ex.* jɛgɛ ma di ni sogo ye wa? — Est-ce que tu n'aimes pas mieux le poisson que la viande?

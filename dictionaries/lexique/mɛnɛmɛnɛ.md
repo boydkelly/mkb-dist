@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɛnɛmɛnɛ — mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ"
-description: "Forme écrite mɛnɛmɛnɛ : mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite mɛnɛmɛnɛ : mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "mɛnɛmɛnɛ"
   - "mɛ̀nɛmɛnɛ"
   - "mɛ́nɛmɛnɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## mɛ̀nɛmɛnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - briller
     - *ex.* kalo bɛ mɛnɛmɛnena — La lune est en train de briller.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɛgɛ — tɛgɛ, tɛ́gɛ"
-description: "Forme écrite tɛgɛ : tɛgɛ, tɛ́gɛ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite tɛgɛ : tɛgɛ, tɛ́gɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "tege"
 x-surfaces:
   - "tɛgɛ"
   - "tɛ́gɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## tɛ́gɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - paume
     - *ex.* a tɛgɛ ka gwɛlɛ dɛ ! — Il est très avare!

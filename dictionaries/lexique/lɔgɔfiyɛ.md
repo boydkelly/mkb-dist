@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lɔgɔfiyɛ — lɔgɔfiyɛ, lɔgɔfɛ, lɔgɔyɛ"
-description: "Forme écrite lɔgɔfiyɛ : lɔgɔfiyɛ, lɔgɔfɛ, lɔgɔyɛ (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite lɔgɔfiyɛ : lɔgɔfiyɛ, lɔgɔfɛ, lɔgɔyɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "lɔgɔfiyɛ"
   - "lɔgɔfɛ"
   - "lɔgɔyɛ"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-08", file: "corpus/syllabaire/dyu/syllabaire.md", line: 43, dyu: "A bɛ lɔgɔ san lɔgɔfɛ ra.", fr: "Elle achète du bois au marché."}
   - {source: syllabaire, anchor: "segment-09", file: "corpus/syllabaire/dyu/syllabaire.md", line: 48, dyu: "Ali ni Fatimata bɛ taga lɔgɔfɛ ra.", fr: "Ali et Fatimat vont au marché."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## lɔgɔfiyɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - marché
     - *ex.* fani ko sani i bɛ taga lɔgɔfiyɛ la. — Lave les pagnes avant d'aller au marché.

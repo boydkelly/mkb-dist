@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sinamuso — sinamuso, sìnamuso"
-description: "Forme écrite sinamuso : sinamuso, sìnamuso (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sinamuso : sinamuso, sìnamuso (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "sinamuso"
 x-surfaces:
   - "sinamuso"
   - "sìnamuso"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p296-14", file: "corpus/proverbs/proverbs.md", line: 2126, dyu: "N'i bamuso n'a sinamuso bɛ kɛrɛ ra, i sago ye ko i bamuso y'a ben.", fr: "Si ta mère et sa rivale se battent, ton souhait est que ta mère la fasse tomber."}
 ---
 
 ## sìnamuso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - coépouse
 

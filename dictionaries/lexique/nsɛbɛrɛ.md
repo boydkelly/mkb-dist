@@ -4,7 +4,7 @@ title: "nsɛbɛrɛ — nsɛbɛrɛ, nsɛ́bɛrɛ"
 description: "Forme écrite nsɛbɛrɛ : nsɛbɛrɛ, nsɛ́bɛrɛ (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [sante, bamadaba]
 
 - ténia
 - ver solitaire
-    - *cf. syn.* ntòron
+    - *cf. syn.* ntɔron
 
 ## nsɛ́bɛrɛ
 

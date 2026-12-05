@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "den — den, dè, dèn, dén"
-description: "Forme écrite den : den, dè, dèn, dén (personal, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
+description: "Forme écrite den : den, dè, dèn, dén (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "dè"
   - "dèn"
   - "dén"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 201, dyu: "O ka san saba kɛ o ma den sɔrɔ.", fr: "Après trois ans, ils n'avaient pas encore eu d'enfant."}
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
@@ -68,16 +68,16 @@ x-attestations:
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/jaradenw.md", line: 16, dyu: "O tagara se, Sonsani ko : « Suruku, jara ta den kelen ta, ne fana bɛ kelen ta. »", fr: "«\u00a0Hyène, tu prends l’un des petits de la lionne et moi je prends l’autre.\u00a0»"}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 37, dyu: "Ale k’a ta den ɲanaman bɔ k’a di Jara ma.", fr: "Le lièvre remit son lionceau vivant à la lionne."}
   - {source: contes, anchor: "segment-07", file: "corpus/contes/other/dyu/jaradenw.md", line: 38, dyu: "O ko Suruku y’a ta den bɔ.", fr: "Quant à la hyène, son lionceau était mort."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 104, dyu: "2. Bange ni deɲa ka kan ni dɛmɛn ni ladonni kɛrɛnkɛrɛnnen ye. Den o den, a kɛra furu den ye o, …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
+  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/bm/udhr.md", line: 91, dyu: "Bɛɛ ye maaya den ye minkɛ, bɛɛ ka kan ni ɲɛsuma ye maaya kɔnɔ ; jamana ka magan ni jamanaw cɛ ɲ…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/bm/udhr.md", line: 104, dyu: "2. Bange ni deɲa ka kan ni dɛmɛn ni ladonni kɛrɛnkɛrɛnnen ye. Den o den, a kɛra furu den ye o, …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
+  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/dyu/udhr.md", line: 103, dyu: "2. Mùsow ya kɔnɔmaya’ ni dénw ya dénmisɛnya’ ká kán ní dɛmɛ ni màgbɛn kɛrɛnkɛrɛnnin ye. A kɛra …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
+  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## dén
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) enfant
     - *ex.* denmuso — fille

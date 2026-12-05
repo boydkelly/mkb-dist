@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔri — tori, tɔri"
-description: "Forme écrite tɔri : tori, tɔri (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite tɔri : tori, tɔri (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "tori"
 x-surfaces:
   - "tori"
   - "tɔri"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p393-15", file: "corpus/proverbs/proverbs.md", line: 1441, dyu: "Kukala tɛ tori fɛ, nka Ala b'a fifa.", fr: "Le crapaud n'a pas de queue, mais Dieu le souffle."}
   - {source: proverbs, anchor: "p298-6", file: "corpus/proverbs/proverbs.md", line: 2946, dyu: "O b'a fɔ tɔri ma yɔrɔ min ko « Bagayɔgɔ », o ye a buguyɔrɔ ye.", fr: "Le moment où on peut (remercier) le crapaud et lui dire : « Bakayoko » c'est le moment où il se couche."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## tɔri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - crapeau
     - *ex.* tɔri n’a kɔnɔfɛn bɛɛ ye duga ta ye. — Le crapaud appartient au vautour, avec tout ce qu'il contient.

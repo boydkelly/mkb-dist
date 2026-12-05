@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "susu — susu, sùsu, súsu"
-description: "Forme écrite susu : susu, sùsu, súsu (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite susu : susu, sùsu, súsu (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "susu"
   - "sùsu"
   - "súsu"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 97, dyu: "Minata ka ku susu, ka kuto kɛ.", fr: "Minata a pilé l'igname pour faire du foutou d'igname."}
   - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 105, dyu: "A nana n'a ye so kɔnɔ k'a susu.", fr: "Elle l'a apporté à la maison et l'a pilé."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## sùsu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - piler
     - *ex.* Minata ka ku susu ka kuto kɛ. — Minata a pilé l'igame pour faire le foutou d'igname.
@@ -54,7 +54,7 @@ x-attestations:
 
 - Bégayer
     - *ex.* susuli — bégaiement
-    - *ex.* susubagatɔ — susubaatò = bègue
+    - *ex.* susubagatɔ — susubaatɔ = bègue
 
 ## sùsu
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwolo — gbolo, gwòlo"
-description: "Forme écrite gwolo : gbolo, gwòlo (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite gwolo : gbolo, gwòlo (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "gwolo"
 x-surfaces:
   - "gbolo"
   - "gwòlo"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p291-30", file: "corpus/proverbs/proverbs.md", line: 91, dyu: "Ala ka gwolo o gwolo dan, a gwanlon bɛ yi, a sumalon bɛ yi.", fr: "Chaque peau que Dieu a créée a son jour où il est froid, et son jour où il est chaud."}
   - {source: proverbs, anchor: "p295-18", file: "corpus/proverbs/proverbs.md", line: 966, dyu: "I gwolo tɛ se yɔrɔ min na n'i ko i b'a sama k'a se yi, a bɛ faran.", fr: "Là où ta peau n'arrive pas, si tu veux la tirer pour y arriver à tous prix, elle va se déchirer."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## gwòlo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - peau
     - *ex.* samaraw, bololabɔrɔw, kunkololabɔrɔw, gwolo bɛ kɛ ka nin bɛɛ ladinɛ. — chausseurs, sacs à main, chapeaux, tous sont fabriqués avec la cuire.

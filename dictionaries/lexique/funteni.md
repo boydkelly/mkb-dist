@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "funteni — funteni, fùnteni"
-description: "Forme écrite funteni : funteni, fùnteni (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite funteni : funteni, fùnteni (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "funteni"
 x-surfaces:
   - "funteni"
   - "fùnteni"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## fùnteni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chaleur
     - *ex.* funteni bɛ bi. — Il fait chaud aujourd'hui.

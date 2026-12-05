@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sinikɛnɛ — sinikɛnɛ, sínikɛnɛ, sínin kɛnɛ"
-description: "Forme écrite sinikɛnɛ : sinikɛnɛ, sínikɛnɛ, sínin kɛnɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sinikɛnɛ : sinikɛnɛ, sínikɛnɛ, sínin kɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "sinikɛnɛ"
   - "sínikɛnɛ"
   - "sínin kɛnɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sínikɛnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - après-demain
     - *ex.* sinikɛnɛ n'Ala sɔnna, an b'a ɲanabɔ. — Après-demain, si Dieu le veut, nous réglerons cela.

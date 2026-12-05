@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "balɔn — balɔn, bálɔn"
-description: "Forme écrite balɔn : balɔn, bálɔn (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite balɔn : balɔn, bálɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "balon"
 x-surfaces:
   - "balɔn"
   - "bálɔn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## balɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ballon
     - *ex.* dencɛw bɛ balɔn tan. — Les garçons joient au football.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisɛmɛnɛwara — null, sisɛmɛnɛwara"
-description: "Forme écrite sisɛmɛnɛwara : null, sisɛmɛnɛwara (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite sisɛmɛnɛwara : null, sisɛmɛnɛwara (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "sisemenewara"
 x-surfaces:
   - "null"
   - "sisɛmɛnɛwara"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 ---
 
 ## sisɛmɛnɛwara
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mangouste
     - *cf. syn.* wata juba

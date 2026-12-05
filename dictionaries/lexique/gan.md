@@ -4,7 +4,7 @@ title: "gan — gwàn, gwán, gàn, gán"
 description: "Forme écrite gan : gwàn, gwán, gàn, gán (bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

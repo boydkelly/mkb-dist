@@ -4,7 +4,7 @@ title: "balaɲamakɔnɔdimi"
 description: "Entrée du lexique (sante) : balaɲamakɔnɔdimi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -21,5 +21,5 @@ x-dicts: [sante]
 *sante (bm)*
 
 - syndrome dysentérique colites hémorragiques
-    - *cf. syn.* tògòtògòni, bobilenkè
+    - *cf. syn.* tɔgɔtɔgɔni, bobilenkɛ
 

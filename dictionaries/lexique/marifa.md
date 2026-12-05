@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "marifa — marfa, marifa, màrafa, màrfa, màrifa"
-description: "Forme écrite marifa : marfa, marifa, màrafa, màrfa, màrifa (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite marifa : marfa, marifa, màrafa, màrfa, màrifa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "màrafa"
   - "màrfa"
   - "màrifa"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## màrifa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fusil
     - *ex.* donsocɛ ka sɔgɔ faga ni marfa ye. — Le chasseur a tué l'animal avec un fusil.

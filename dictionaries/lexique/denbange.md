@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "denbange — bangeli, denbange"
-description: "Forme écrite denbange : bangeli, denbange (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite denbange : bangeli, denbange (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "denbange"
 x-surfaces:
   - "bangeli"
   - "denbange"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## denbange
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - acouchement
     - *cf.* bànge

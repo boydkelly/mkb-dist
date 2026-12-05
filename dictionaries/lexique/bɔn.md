@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔn — bɔn, bɔ̀n, bɔ́n"
-description: "Forme écrite bɔn : bɔn, bɔ̀n, bɔ́n (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite bɔn : bɔn, bɔ̀n, bɔ́n (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bɔn"
   - "bɔ̀n"
   - "bɔ́n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 263, dyu: "A borira ka dɔn bɔn kɔnɔ ka den ta.", fr: "Elle entra en courant dans la maison et prit l'enfant."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## bɔ̀n
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) renverser
     - *ex.* a ka ji bɔn lukɔnɔ. — Il a renversé de l'eau dans la concession.

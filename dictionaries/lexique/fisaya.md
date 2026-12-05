@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fisaya — fisaya, fìsaya"
-description: "Forme écrite fisaya : fisaya, fìsaya (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fisaya : fisaya, fìsaya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "fisaya"
 x-surfaces:
   - "fisaya"
   - "fìsaya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
 ---
 
 ## fisaya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) améliorer
     - *ex.* a fisayala. — Ça va mieux.

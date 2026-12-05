@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sibiri — sibiri, sibiridon, síbiri"
-description: "Forme écrite sibiri : sibiri, sibiridon, síbiri (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite sibiri : sibiri, sibiridon, síbiri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "sibiri"
   - "sibiridon"
   - "síbiri"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## síbiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - samedi
     - *ex.* sibiri su ka di bɛɛ ye. — Tout le monde aime samedi soir.

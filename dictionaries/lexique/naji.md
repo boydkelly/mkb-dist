@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "naji — naji, nanji, náji"
-description: "Forme écrite naji : naji, nanji, náji (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite naji : naji, nanji, náji (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "naji"
   - "nanji"
   - "náji"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p310-12", file: "corpus/proverbs/proverbs.md", line: 1066, dyu: "Jɛgɛ ka ji lɔn, nka nanji ko tɛ.", fr: "Le poisson sait nager dans l'eau, mais pas dans l'eau de la sauce."}
   - {source: proverbs, anchor: "p297-17", file: "corpus/proverbs/proverbs.md", line: 2276, dyu: "N'i ka jebagatɔ ta nanji min, n'i ma fɔ den bɔra a fa fɛ, i n'a fɔ a bɔra a ba fɛ.", fr: "Si tu bois la sauce de la femme qui vient d'accoucher, ou tu diras que l'enfant ressemble à son père, ou tu diras qu'il ressemble à sa mère."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## naji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sauce claire
     - *ex.* naji — bouillon

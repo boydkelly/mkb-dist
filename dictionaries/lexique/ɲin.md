@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲin — nyin, ɲi, ɲin, ɲín"
-description: "Forme écrite ɲin : nyin, ɲi, ɲin, ɲín (personal, sante ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲin : nyin, ɲi, ɲin, ɲín (julakan, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ɲi"
   - "ɲin"
   - "ɲín"
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 x-attestations:
   - {source: proverbs, anchor: "p294-23", file: "corpus/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
   - {source: proverbs, anchor: "p298-25", file: "corpus/proverbs/proverbs.md", line: 2896, dyu: "Ɲin gwɛra, nka basi b'a jukɔrɔ.", fr: "La dent est blanche, mais il y a du sang (rouge) en bas."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## ɲín
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dent
     - *ex.* a ɲin bɛ n dimi(na) kojugu. — J'ai très mal aux dents.

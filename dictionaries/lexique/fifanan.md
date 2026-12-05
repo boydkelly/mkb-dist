@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fifanan — fifanan, fìfanan"
-description: "Forme écrite fifanan : fifanan, fìfanan (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite fifanan : fifanan, fìfanan (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "fifanan"
 x-surfaces:
   - "fifanan"
   - "fìfanan"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## fifanan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - évantail
     - *ex.* a ka fifanan sɔrɔ ka tasuma fifa. — Il a trouvé un éventail pour éventer le feu.

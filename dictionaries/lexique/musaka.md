@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "musaka — musaka, mùsaka"
-description: "Forme écrite musaka : musaka, mùsaka (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite musaka : musaka, mùsaka (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "musaka"
 x-surfaces:
   - "musaka"
   - "mùsaka"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## musaka
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - dépense
     - *ex.* cɛ ya baara ye dɔrɔn ka domuni ni lu musakaw ɲini ka a ya denbaya ladiya. — Le devoir de l'homme et de satisfaire sa famille en pourvoyant la nourriture et dépenses de la maison.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "é"
-description: "Entrée du lexique (personal, coulibaly, bamadaba) : é, 3 sens."
+description: "Entrée du lexique (julakan, coulibaly, bamadaba) : é, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -12,7 +12,7 @@ tags:
 x-langs: [bm, dyu]
 x-form: "e"
 x-surfaces: ["é"]
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-af324dbf", file: "corpus/verses/verses-22.md", line: 370, dyu: "E k’i ka koow to Masaba [Jehova] bolo, a bena i dɛmɛ.—Zab. 55:23.", fr: "Jette ton fardeau sur Dieu, et il te soutiendra (Ps. 55:22)."}
   - {source: verses, anchor: "v-5f9ab9b3", file: "corpus/verses/verses-22.md", line: 440, dyu: "Saya, e ka see be min? Saya, e ka fariyayɔrɔ be min?—1 Kor. 15:55.", fr: "Mort, où est ta victoire\u00a0? Mort, où est ton aiguillon\u00a0? (1\u00a0Cor. 15:55)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## é
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pr. 2è s.) tu, ton
     - *cf. syn.* í

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔnkɔnɔ — tɔnkɔnɔ, tɔ́nkɔnɔ"
-description: "Forme écrite tɔnkɔnɔ : tɔnkɔnɔ, tɔ́nkɔnɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tɔnkɔnɔ : tɔnkɔnɔ, tɔ́nkɔnɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "tonkono"
 x-surfaces:
   - "tɔnkɔnɔ"
   - "tɔ́nkɔnɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## tɔnkɔnɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - canard
     - *cf. syn.* dɔku

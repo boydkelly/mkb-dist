@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sii — shi, si, sii, siya, sìi, sí(i), síi"
-description: "Forme écrite sii : shi, si, sii, siya, sìi, sí(i), síi (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite sii : shi, si, sii, siya, sìi, sí(i), síi (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "sìi"
   - "sí(i)"
   - "síi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-b4d9b6fb", file: "corpus/verses/verses-22.md", line: 135, dyu: "Siya dɔ nana don ne ka jamana kɔnɔ. U ka ca, barika b’u la!—Zowɛli 1:6.", fr: "Une nation a envahi mon pays, puissante et sans nombre (Joël 1:6)."}
   - {source: verses, anchor: "v-e4ead2d9", file: "corpus/verses/verses-22.md", line: 655, dyu: "O waati la sa, i ka siya fɛɛn o fɛɛn tɔgɔ mana ye Ala ka sɛbɛ kɔnɔ, olu bɛɛ bena kisi.—Dan. 12:…", fr: "Durant ce temps-\u200blà, ton peuple échappera, tous ceux dont le nom est écrit dans le livre (Dan. 12:1)."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## sii
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) race, tribu, espèce
     - *ex.* bɔyɔrɔko bɛ se ka siyako kofɔ wa ? — La provenance peut-elle annoncer la race ?
@@ -39,13 +39,13 @@ x-attestations:
 
 ## síi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poil
 
 ## sìi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - vie, àge, durée
     - *ex.* n'i ka si jan sɔrɔ, ole bɛ mɔnɛ bɔ. — Quand tu trouves une longue vie, cela permet la vengeance.

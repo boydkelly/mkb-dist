@@ -4,7 +4,7 @@ title: "kabafin — kabafin, kàbafin"
 description: "Forme écrite kabafin : kabafin, kàbafin (youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

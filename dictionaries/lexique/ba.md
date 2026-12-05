@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ba — ba, baa, bà, bá"
-description: "Forme écrite ba : ba, baa, bà, bá (personal, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
+description: "Forme écrite ba : ba, baa, bà, bá (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "baa"
   - "bà"
   - "bá"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-3", file: "corpus/proverbs/proverbs.md", line: 141, dyu: "Ba degunin bɛ kinin kɛ.", fr: "Le cabri coincé peut mordre."}
   - {source: proverbs, anchor: "p305-4", file: "corpus/proverbs/proverbs.md", line: 146, dyu: "Ba min bɛ kasi, minlɔgɔ tɛ o ra.", fr: "Le cabri qui bêle n'a pas soif."}
@@ -34,7 +34,7 @@ x-attestations:
 
 ## ba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (suff.) grand
     - *ex.* sanjiba ben na. — la grande pluie est tombée.
@@ -43,7 +43,7 @@ x-attestations:
 
 ## bá
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fleuve / lac
     - *ex.* N'i ma ɲɛ i bɛ to ji la, i ka to ba la. — Si tu dois périr dans l'eau, rester au lac.
@@ -51,7 +51,7 @@ x-attestations:
 
 ## bà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - chèvre, caprin, (cabri)
     - *ex.* kongo baa — chèvre de montagne

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "meleke — meleke, méleke"
-description: "Forme écrite meleke : meleke, méleke (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite meleke : meleke, méleke (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "meleke"
 x-surfaces:
   - "meleke"
   - "méleke"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## méleke
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - enrouler
 

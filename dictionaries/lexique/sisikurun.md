@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisikurun — sisikurun, sìsikurun"
-description: "Forme écrite sisikurun : sisikurun, sìsikurun (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sisikurun : sisikurun, sìsikurun (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sisikurun"
 x-surfaces:
   - "sisikurun"
   - "sìsikurun"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sisikurun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bateau à moteur
     - *cf.* kúrun

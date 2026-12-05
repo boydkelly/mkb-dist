@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔmdɛtɛri"
-description: "Entrée du lexique (personal) : kɔmdɛtɛri, 1 sens."
+description: "Entrée du lexique (julakan) : kɔmdɛtɛri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kɔmdɛtɛri"
 x-form-loose: "komdeteri"
 x-surfaces: ["kɔmdɛtɛri"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kɔmdɛtɛri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pomme de terre
 

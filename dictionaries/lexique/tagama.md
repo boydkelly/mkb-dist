@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tagama — taama, tagama, tágama"
-description: "Forme écrite tagama : taama, tagama, tágama (personal, youssouf ; 2 entrées, 2 sens)."
+description: "Forme écrite tagama : taama, tagama, tágama (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "taama"
   - "tagama"
   - "tágama"
-x-dicts: [personal, youssouf]
+x-dicts: [julakan, youssouf]
 x-attestations:
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 258, dyu: "Fatimata ta den ka san kelen sɔrɔ tuma min na, lɔn dɔ Fatimata tun bɛ susuri kɛra kɛnɛ ma. A ta…", fr: "Quand l'enfant de Fatimata a atteint un an, un jour, elle pilait dehors et l'enfant apprenait à marcher."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 259, dyu: "Den wurira ka lɔ kɔ a bɛ tagama.", fr: "L'enfant se mit debout et essaya de marcher."}
@@ -26,14 +26,14 @@ x-attestations:
   - {source: proverbs, anchor: "p309-21", file: "corpus/proverbs/proverbs.md", line: 2246, dyu: "N'i ka fɛn min ye a bɛ tagama surugu kɔ fɛ su fɛ, a den lo.", fr: "Ce que tu vois marcher derrière l'hyène la nuit, c'est son petit."}
   - {source: verses, anchor: "v-9a08a9e5", file: "corpus/verses/verses-22.md", line: 1135, dyu: "An ka jija ka ɲɔgɔn dɛmɛ ka kanuya sira taama, ka koɲuman kɛ.—Eburuw 10:24.", fr: "Soucions-\u200bnous les uns des autres pour nous inciter à l’amour et aux belles œuvres (Héb. 10:24)."}
   - {source: verses, anchor: "v-eb355c82", file: "corpus/verses/verses-22.md", line: 1175, dyu: "Aw ka taama [Matigi] la ten. Aw ka kɛ Yesu la i ko jiri dili donnen, ka jiidi ale la, ka sabati…", fr: "Continuez à marcher en union avec [le Seigneur], enracinés et bâtis en lui, et devenus stables dans la foi (Col. 2:6,\u00a07)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/bm/udhr.md", line: 120, dyu: "2. Dan si tɛ josira taama ni hɔrɔnɲa tɔnɔbɔ la, fo sariya ka dan sigilen minnu kun ye ka tɔw jo…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/dyu/udhr.md", line: 54, dyu: "1. Kà tágama jàmana’ kɔnɔ, yɔrɔ ó yɔrɔ ká dí i ye, jàmana’ yɔrɔ’ mín ká dí i ye, kà sìgi yèn fá…", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
 ---
 
 ## tágama
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - marcher
     - *ex.* a den tɛ se tagama la fɔlɔ. — Son fils ne sait pas encore marcher.

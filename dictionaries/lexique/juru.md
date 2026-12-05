@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "juru — juru, jùru"
-description: "Forme écrite juru : juru, jùru (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite juru : juru, jùru (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "juru"
 x-surfaces:
   - "juru"
   - "jùru"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
   - {source: proverbs, anchor: "p310-28", file: "corpus/proverbs/proverbs.md", line: 1136, dyu: "Juru le ka misidennin n'a bamuso faran.", fr: "C'est la corde qui a séparé le veau de sa mère."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## jùru
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - corde, ficelle
   - piège

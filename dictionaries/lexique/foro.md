@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "foro — foro, fòro, fóro"
-description: "Forme écrite foro : foro, fòro, fóro (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite foro : foro, fòro, fóro (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "foro"
   - "fòro"
   - "fóro"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 214, dyu: "Musa ni Minata tagara ɲɔgɔn fɛ ta foro ra.", fr: "Moussa et Minata allèrent ensemble au champ."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## fòro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - champ
     - *ex.* a ya malo foro yɔrɔ ka jan dugu la. — Son champ de riz est loin de la ville.

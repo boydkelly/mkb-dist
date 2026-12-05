@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nisɔdiya — nisɔdiya, nìsɔdiya, nísɔdiya"
-description: "Forme écrite nisɔdiya : nisɔdiya, nìsɔdiya, nísɔdiya (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite nisɔdiya : nisɔdiya, nìsɔdiya, nísɔdiya (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "nisɔdiya"
   - "nìsɔdiya"
   - "nísɔdiya"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## nìsɔdiya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rendre gaie
     - *ex.* dɔrɔ bɛ mɔgɔ nisɔdiya. — L'alcool rend gaie.

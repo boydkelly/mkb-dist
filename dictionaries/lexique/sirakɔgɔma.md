@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sirakɔgɔma — sirakɔgɔma, sìrakɔgɔma"
-description: "Forme écrite sirakɔgɔma : sirakɔgɔma, sìrakɔgɔma (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite sirakɔgɔma : sirakɔgɔma, sìrakɔgɔma (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "sirakogoma"
 x-surfaces:
   - "sirakɔgɔma"
   - "sìrakɔgɔma"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## sirakɔgɔma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) tortue
     - *ex.* sirakɔgɔmaw le bɛ ɲɔgɔn kinyɔrɔ lɔn. — C'est les tortues qui savent où se mordre.

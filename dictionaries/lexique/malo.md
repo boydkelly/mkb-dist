@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "malo — malo, màlo"
-description: "Forme écrite malo : malo, màlo (personal, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite malo : malo, màlo (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "malo"
 x-surfaces:
   - "malo"
   - "màlo"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 89, dyu: "A ka malo sɛnɛ.", fr: "Il a cultivé du riz."}
   - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 90, dyu: "Misi nana malo ra.", fr: "Une vache est entrée dans le riz."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## màlo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) riz
     - *cf. syn.* kini

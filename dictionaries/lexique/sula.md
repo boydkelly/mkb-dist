@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sula — sula, sura, sòla, sùla, sùra"
-description: "Forme écrite sula : sula, sura, sòla, sùla, sùra (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sula : sula, sura, sòla, sùla, sùra (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "sòla"
   - "sùla"
   - "sùra"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p291-29", file: "corpus/proverbs/proverbs.md", line: 96, dyu: "Ala ka sula lɔn kojugukɛbaga ye, k'a to a kana yeri kɛ su fɛ.", fr: "Dieu sait que le singe est mauvais, c'est pourquoi il ne lui a pas permis de voir la nuit."}
   - {source: proverbs, anchor: "p300-13", file: "corpus/proverbs/proverbs.md", line: 1191, dyu: "Ka ɲɔgɔn siraratagama, sula ni wuru t'a teriya ma o bɔ.", fr: "L'amitié du singe et du chien n'arrive pas au point de se rendre visite souvent."}
@@ -44,7 +44,7 @@ x-attestations:
 
 ## sùla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - singe
     - *ex.* Sulaw tɛ ɲɔgɔn kɔnɔ kabakariyɔrɔ ra. — Les singes ne s'attendent pas pour commencer à manger le maïs.

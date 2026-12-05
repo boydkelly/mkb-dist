@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔɲɔ — kɔnyɔ, kɔ́ɲɔ, kɔ́ɲɛ"
-description: "Forme écrite kɔɲɔ : kɔnyɔ, kɔ́ɲɔ, kɔ́ɲɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔɲɔ : kɔnyɔ, kɔ́ɲɔ, kɔ́ɲɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,12 @@ x-surfaces:
   - "kɔnyɔ"
   - "kɔ́ɲɔ"
   - "kɔ́ɲɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kɔ́ɲɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mariage, noce
     - *ex.* kɔɲɔkura — nouveau marié

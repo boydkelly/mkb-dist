@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fasoden — fasoden, fàsoden"
-description: "Forme écrite fasoden : fasoden, fàsoden (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite fasoden : fasoden, fàsoden (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "fasoden"
 x-surfaces:
   - "fasoden"
   - "fàsoden"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## fasoden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - citoyen
     - *cf.* fàso

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "awirilikalo"
-description: "Entrée du lexique (personal) : awirilikalo, 1 sens."
+description: "Entrée du lexique (julakan) : awirilikalo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "awirilikalo"
 x-surfaces: ["awirilikalo"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## awirilikalo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avril
     - *cf. syn.* funtenibakalo

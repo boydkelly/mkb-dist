@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔmi — kɔmi, kɔ́mi"
-description: "Forme écrite kɔmi : kɔmi, kɔ́mi (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kɔmi : kɔmi, kɔ́mi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "komi"
 x-surfaces:
   - "kɔmi"
   - "kɔ́mi"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kɔ́mi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (conj) comme
     - *ex.* a bɛ kɔmi a man kɛnɛ. — On dirait qu'il est malade.

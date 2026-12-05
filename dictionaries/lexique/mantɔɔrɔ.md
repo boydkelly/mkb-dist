@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mantɔɔrɔ — mantɔɔrɔ, màntɔɔrɔ"
-description: "Forme écrite mantɔɔrɔ : mantɔɔrɔ, màntɔɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite mantɔɔrɔ : mantɔɔrɔ, màntɔɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "mantooro"
 x-surfaces:
   - "mantɔɔrɔ"
   - "màntɔɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## màntɔɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sévices, amertume
     - *ex.* Ala k'an kisi tele mantɔɔrɔ ma. — Que Dieu nous sauve contre les sévices de la journée.

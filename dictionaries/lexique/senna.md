@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "senna — senna, sènna, sénna"
-description: "Forme écrite senna : senna, sènna, sénna (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite senna : senna, sènna, sénna (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "senna"
   - "sènna"
   - "sénna"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p301-9", file: "corpus/proverbs/proverbs.md", line: 3246, dyu: "Surugu senna ka teri tabadagamin ma.", fr: "L'hyène n'a pas le temps de fumer une pipe."}
 ---
 
 ## sénna
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - victoire, domination
 

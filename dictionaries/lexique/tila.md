@@ -4,7 +4,7 @@ title: "tila — flá, tlá, tíla"
 description: "Forme écrite tila : flá, tlá, tíla (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -39,7 +39,7 @@ x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 29, dyu: "O fla ra, juman le ka farin ?"}
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/subagaya.md", line: 34, dyu: "1. O mɔgɔ fla tun ye subaga kɔgɔninw ye wa ?", fr: "1. Les deux étaient-ils de grands sorciers\u00a0?"}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 56, dyu: "2. Mɔgɔ tɛ bali ka bɔ i ka jamana wali jamana wɛrɛ kono, ka tila ka segin i ka jamana kɔnɔ.", fr: "2. Toute personne a le droit de quitter tout pays, y compris le sien, et de revenir dans son pays."}
+  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/bm/udhr.md", line: 56, dyu: "2. Mɔgɔ tɛ bali ka bɔ i ka jamana wali jamana wɛrɛ kono, ka tila ka segin i ka jamana kɔnɔ.", fr: "2. Toute personne a le droit de quitter tout pays, y compris le sien, et de revenir dans son pays."}
 ---
 
 ## tíla

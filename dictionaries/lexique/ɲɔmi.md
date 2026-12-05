@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɔmi — nyɔmi, ɲɔmi, ɲɔ́mi"
-description: "Forme écrite ɲɔmi : nyɔmi, ɲɔmi, ɲɔ́mi (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲɔmi : nyɔmi, ɲɔmi, ɲɔ́mi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "nyɔmi"
   - "ɲɔmi"
   - "ɲɔ́mi"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲɔ́mi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poux de tête
 

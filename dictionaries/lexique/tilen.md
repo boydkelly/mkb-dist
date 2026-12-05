@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tilen — tilen, tilén, tlèn, tlén, tìlen, tílen"
-description: "Forme écrite tilen : tilen, tilén, tlèn, tlén, tìlen, tílen (personal, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite tilen : tilen, tilén, tlèn, tlén, tìlen, tílen (julakan, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,14 +18,14 @@ x-surfaces:
   - "tlén"
   - "tìlen"
   - "tílen"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-4f16e84d", file: "corpus/verses/verses-22.md", line: 810, dyu: "I jija ka kɛ mɔgɔsɔbɛ ye Ala ɲakɔrɔ, baarakɛlasɔbɛ min te maloya fewu, min be tilen ka tiɲɛ fɔ.…", fr: "Fais tout ton possible pour te présenter à Dieu comme un homme approuvé, un ouvrier qui n’a aucune raison d’avoir honte, qui expose correctement la parole de la vérité (2\u00a0Tim. 2:15)."}
 ---
 
 ## tilén
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - être honnête
     - *ex.* i b'i tilen ka kow kɛ, ole ka ɲi. — Il est bien d'être honnête dans les affaires.

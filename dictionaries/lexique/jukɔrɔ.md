@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jukɔrɔ — jukɔrɔ, jùkɔrɔ"
-description: "Forme écrite jukɔrɔ : jukɔrɔ, jùkɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite jukɔrɔ : jukɔrɔ, jùkɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "jukoro"
 x-surfaces:
   - "jukɔrɔ"
   - "jùkɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
   - {source: proverbs, anchor: "pothers-21", file: "corpus/proverbs/proverbs.md", line: 1876, dyu: "Mɔgɔ t'a bolo kɔnɔ jɛgɛ bila a sen jukɔrɔ jɛgɛ ɲɛn.", fr: "Ne laissons pas le poison qui se trouve dans nos mains pour prendre celui qui se trouve sous notre pied."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## jùkɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - le dessous
     - *ex.* mobili jukɔrɔ tiɲɛna. — Le dessous de la voiture est abimé.

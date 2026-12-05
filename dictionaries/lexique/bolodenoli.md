@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bolodenoli — bolodenoli, bólodenoli"
-description: "Forme écrite bolodenoli : bolodenoli, bólodenoli (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite bolodenoli : bolodenoli, bólodenoli (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "bolodenoli"
 x-surfaces:
   - "bolodenoli"
   - "bólodenoli"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## bólodenoli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - circoncision, excision
     - *cf. syn.* kɛnɛsigiri, bolokoli, kɛnɛ, serijiladon

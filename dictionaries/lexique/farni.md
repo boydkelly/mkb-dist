@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "farni"
-description: "Entrée du lexique (personal) : farni, 1 sens."
+description: "Entrée du lexique (julakan) : farni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "farni"
 x-surfaces: ["farni"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## farni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - galette
     - *ex.* muso bɛ farni feere yen fɛ. — la femme vend des galettes la bas.

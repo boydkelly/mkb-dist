@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yanni — sanni, yanni, yàli, yànn', yànni"
-description: "Forme écrite yanni : sanni, yanni, yàli, yànn', yànni (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite yanni : sanni, yanni, yàli, yànn', yànni (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "yàli"
   - "yànn'"
   - "yànni"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 189, dyu: "Bi, o tun ma suguri domu sanni tere ye bɔ.", fr: "Aujourd'hui, ils n'avaient pas mangé le repas d'ouverture du jeûne avant le lever du soleil."}
   - {source: verses, anchor: "v-71bf4e01", file: "corpus/verses/verses-22.md", line: 590, dyu: "I hakili to i Danbaga la i kanbelenya waati la, sanni lonjuguw ka se, i ben’a fɔ minw na ko: “N…", fr: "Souviens-\u200btoi de ton Grand Créateur aux jours de ta jeunesse, avant que viennent les jours mauvais et qu’arrivent les années où tu diras\u00a0: «\u00a0Je\u00a0n’ai aucun plaisir à vivre\u00a0» (Eccl. 12:1)."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## yànni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avant que, avant de
     - *ex.* yanni o bɛ nan, an tun ban na baara la ka ban. — Avant qu'ils viennent, on avait déjà fini le travail.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kokɛta"
-description: "Entrée du lexique (personal) : kokɛta, 1 sens."
+description: "Entrée du lexique (julakan) : kokɛta, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kokɛta"
 x-form-loose: "koketa"
 x-surfaces: ["kokɛta"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kokɛta
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - action
     - *ex.* kokɛtaw bɛɛ — toutes les actions

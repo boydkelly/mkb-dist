@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisansisan — sisansisan, sìsansisan, sísansisan"
-description: "Forme écrite sisansisan : sisansisan, sìsansisan, sísansisan (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite sisansisan : sisansisan, sìsansisan, sísansisan (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "sisansisan"
   - "sìsansisan"
   - "sísansisan"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## sìsansisan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tout de suite
     - *ex.* taga dɔkɔtɔrɔcɛ sisansisan ! — Va tout de suite voir le docteur !

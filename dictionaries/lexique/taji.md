@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "taji — taji, táji"
-description: "Forme écrite taji : taji, táji (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite taji : taji, táji (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "taji"
 x-surfaces:
   - "taji"
   - "táji"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## taji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pétrole
     - *ex.* taji banna. o kɛ ra baasi ye. — Le pétrole est épuisé. C'est devenu grave.

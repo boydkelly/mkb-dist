@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔrɔn — dɔrɔn, dɔ̀rɔn, dɔ́rɔn, null"
-description: "Forme écrite dɔrɔn : dɔrɔn, dɔ̀rɔn, dɔ́rɔn, null (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite dɔrɔn : dɔrɔn, dɔ̀rɔn, dɔ́rɔn, null (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,14 @@ x-surfaces:
   - "dɔ̀rɔn"
   - "dɔ́rɔn"
   - "null"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-de0e2693", file: "corpus/verses/verses-22.md", line: 300, dyu: "Ne deenw, an kan’a fɔ an daa la dɔrɔn ko an tɔɲɔgɔn koo ka di an ye. Nga an k’a yira tiɲɛ na n’…", fr: "Petits enfants, nous devons aimer, non seulement en paroles ou par des discours, mais par des actes et avec sincérité (1\u00a0Jean 3:18)."}
 ---
 
 ## dɔ̀rɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - seulement
     - *ex.* ale dɔrɔn nan na. — Lui seul est venu.

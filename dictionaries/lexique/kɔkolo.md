@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔkolo — kɔkolo, kɔ́kolo"
-description: "Forme écrite kɔkolo : kɔkolo, kɔ́kolo (personal, sante, bamadaba ; 3 entrées, 4 sens)."
+description: "Forme écrite kɔkolo : kɔkolo, kɔ́kolo (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "kokolo"
 x-surfaces:
   - "kɔkolo"
   - "kɔ́kolo"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## kɔkolo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - colonne vertébrale
     - *cf.* kólo

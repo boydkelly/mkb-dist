@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wula — wula, wúla, wúlɛ"
-description: "Forme écrite wula : wula, wúla, wúlɛ (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite wula : wula, wúla, wúlɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "wula"
   - "wúla"
   - "wúlɛ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p296-21", file: "corpus/proverbs/proverbs.md", line: 2341, dyu: "N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.", fr: "Si tu mets la vieille femme au dos pendant toute la journée, et que dans la soirée tu la traînes à terre, c'est le fait de l'avoir traînée qu'elle va retenir."}
   - {source: proverbs, anchor: "pothers-67", file: "corpus/proverbs/proverbs.md", line: 3301, dyu: "Tinakɔn bɛ na wula fɛ.", fr: "Le regret vient à la fin de la journée."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## wúla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - après-midi, soir
     - *ex.* bi wula fɛ, mɔgɔ si tɛ baara kɛ. — Cet après-midi, personne ne travaille.

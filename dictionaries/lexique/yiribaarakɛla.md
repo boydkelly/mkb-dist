@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yiribaarakɛla — yiribaarakɛla, yirigwibila, yirinugulu"
-description: "Forme écrite yiribaarakɛla : yiribaarakɛla, yirigwibila, yirinugulu (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite yiribaarakɛla : yiribaarakɛla, yirigwibila, yirinugulu (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "yiribaarakɛla"
   - "yirigwibila"
   - "yirinugulu"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## yiribaarakɛla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - menuisier
     - *ex.* yiribaarakɛla bɛ yiiri baara. — Le menuisier travaille le bois.

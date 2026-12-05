@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ka sɔrɔ ka"
-description: "Entrée du lexique (personal) : ka sɔrɔ ka, 1 sens."
+description: "Entrée du lexique (julakan) : ka sɔrɔ ka, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "ka-sɔrɔ-ka"
 x-form-loose: "ka-soro-ka"
 x-surfaces: ["ka sɔrɔ ka"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ka sɔrɔ ka
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp.) avant de
     - *ex.* o ka baara bɛɛ kɛ ka sɔrɔ ka bɔ. — Ils ont fait tout le travail, avant de sortir

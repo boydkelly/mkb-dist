@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jigi — jigi, jìgi, jígi"
-description: "Forme écrite jigi : jigi, jìgi, jígi (personal, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite jigi : jigi, jìgi, jígi (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "jigi"
   - "jìgi"
   - "jígi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 389, dyu: "A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.", fr: "En tissant, ses pieds montaient et descendaient."}
   - {source: proverbs, anchor: "p295-36", file: "corpus/proverbs/proverbs.md", line: 71, dyu: "« Na n ɲu ! na n jigi !» Kunnankolon tagama le ɲɔgɔn tɛ.", fr: "« Venez me charger ! Venez me décharger !» Le mieux c'est de voyager sans bagages."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## jìgi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) descendre
     - *ex.* a jigila ka bɔ mobili kɔnɔ. — Il est descendu de la voiture.
@@ -98,7 +98,7 @@ x-attestations:
 *sante (bm)*
 
 - espoir, personne sur laquelle on compte
-    - *ex.* jigi kari — jigi waari = jigi tikè = jigi tiyèn = briser l’espoir
+    - *ex.* jigi kari — jigi waari = jigi tikɛ = jigi tiyɛn = briser l’espoir
     - *ex.* ne jigi tun tɛ i nali kan — je ne m’attendais pas à ta venue
     - *ex.* jigintanya — manque d’espoir
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cun — cun, cùn, cún"
-description: "Forme écrite cun : cun, cùn, cún (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite cun : cun, cùn, cún (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "cun"
   - "cùn"
   - "cún"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-17", file: "corpus/proverbs/proverbs.md", line: 1751, dyu: "Mɔgɔ ka kan ka i senkɔrɔyɔrɔ flɛ sani i ye cun.", fr: "On doit regarder par terre avant de sauter en bas."}
 ---
 
 ## cùn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sauter les pieds joints
     - *ex.* i cunna n kan. — Tu m'as surpris

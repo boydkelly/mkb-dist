@@ -31,7 +31,7 @@ possède son propre `index.md`.
 - [📚 Dictionnaires & lexiques (`dictionaries/`)](dictionaries/index.md) — Cinq dictionnaires
   compilés depuis les sources XDXF : `bamadaba` (11 488 entrées, bm/fr),
   `youssouf` (1 251, dyu/fr), `coulibaly` (1 083, dyu/fr), `sante` (1 817, bm/fr)
-  et `personal` (1 557, dyu/fr). Les entrées sont des titres `### vedette`,
+  et `julakan` (1 557, dyu/fr). Les entrées sont des titres `### vedette`,
   suivis de la glose et d'exemples dyu/fr. Pour un mot isolé, préférer le
   [lexique par forme écrite](dictionaries/lexique/) : un fichier par graphie
   repliée (`sò`/`só` → `so.md`, `sɔ` → `sɔ.md`), ~1 Ko au lieu de 2,6 Mo.

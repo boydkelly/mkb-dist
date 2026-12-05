@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jaba — jaba, jàba"
-description: "Forme écrite jaba : jaba, jàba (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite jaba : jaba, jàba (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "jaba"
 x-surfaces:
   - "jaba"
   - "jàba"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 237, dyu: "A bɛ jaba le jago.", fr: "Il fait le commerce de l'oignon."}
   - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 317, dyu: "Musa ka jaba sɛnɛ.", fr: "Moussa a cultivé des oignons."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## jàba
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oignon
     - *ex.* jaba ye joli ye ? — Combien côute l'ognion ?

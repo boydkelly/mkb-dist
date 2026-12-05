@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bere — bere, bère, bèri, bére"
-description: "Forme écrite bere : bere, bère, bèri, bére (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite bere : bere, bère, bèri, bére (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bère"
   - "bèri"
   - "bére"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-7", file: "corpus/proverbs/proverbs.md", line: 1811, dyu: "Mɔgɔ man kan ka bere to i boro, k'a to wuru ye i kin.", fr: "Il ne faut pas laisser le chien te mordre alors que tu as un bâton en main."}
   - {source: proverbs, anchor: "p298-35", file: "corpus/proverbs/proverbs.md", line: 2331, dyu: "N'i ka sa ye ka bere min to i boro i b'a faga ni o ye.", fr: "Le bâton que tu as en main au moment où tu vois le serpent, c'est avec celui là que tu le tues."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## bére
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - batôn
     - *ex.* a ka fatɔcɛ bugɔ ni bere ye. — Il a frappé le fou avec le bâton.

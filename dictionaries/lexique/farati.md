@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "farati — farati, fàrati, fàrti"
-description: "Forme écrite farati : farati, fàrati, fàrti (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite farati : farati, fàrati, fàrti (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "farati"
   - "fàrati"
   - "fàrti"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 ---
 
 ## farati
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - danger
     - *ex.* farati b'a la  ! — C'est dangéreux !

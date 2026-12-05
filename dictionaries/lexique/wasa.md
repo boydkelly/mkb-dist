@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wasa — wasa, wàsa"
-description: "Forme écrite wasa : wasa, wàsa (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite wasa : wasa, wàsa (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "wasa"
 x-surfaces:
   - "wasa"
   - "wàsa"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 85, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn i fàso’ kóɲaw ɲánabɔli’ la, à kɛra i yɛrɛbakun’ ye wálima i kà i …", fr: "1. Toute personne a le droit de prendre part à la direction des affaires publiques de son pays, soit directement, soit par l’intermédiaire de représentants librement choisis."}
 ---
 
 ## wàsa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - satisfaire
     - *ex.* a ya baara ka n wasa. — Son travail m'a satisfait.

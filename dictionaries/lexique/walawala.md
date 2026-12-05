@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "walawala — walawala, wálawala"
-description: "Forme écrite walawala : walawala, wálawala (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite walawala : walawala, wálawala (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "walawala"
 x-surfaces:
   - "walawala"
   - "wálawala"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## walawala
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - détailler
     - *ex.* n'i bɛ i ya kunkoya fɔ, n bena o walawala. — Si tu me dit tes soucis, je peux t'aider à les résoudre.

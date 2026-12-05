@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mangoro — mangoro, mángoro, mángòró"
-description: "Forme écrite mangoro : mangoro, mángoro, mángòró (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite mangoro : mangoro, mángoro, mángòró (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "mangoro"
   - "mángoro"
   - "mángòró"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## mángoro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mangue
 

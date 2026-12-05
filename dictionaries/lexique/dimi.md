@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dimi — dimi, dimiya, dìmi, dími, dímin"
-description: "Forme écrite dimi : dimi, dimiya, dìmi, dími, dímin (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite dimi : dimi, dimiya, dìmi, dími, dímin (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "dìmi"
   - "dími"
   - "dímin"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "pothers-3", file: "corpus/proverbs/proverbs.md", line: 491, dyu: "Dimi le bɛ dimi sa.", fr: "C'est le mal qui guérit le mal."}
   - {source: proverbs, anchor: "p297-25", file: "corpus/proverbs/proverbs.md", line: 2661, dyu: "Ni kɔnɔdimi kirisitigi yɛrɛ kɔnɔ k'a dimi, dɔwɛrɛ tɛ o ra, a ye daji kunu.", fr: "Si le maître des formules magiques a lui-même mal au ventre, il n'y a rien d'autre que d'avaler sa salive."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## dìmi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v.) faire mal
     - *ex.* samara nin bɛ n sen dimi. — Ces chaussures me font mal aux pieds.

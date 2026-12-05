@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nakan — dakan, nakan, nàkan"
-description: "Forme écrite nakan : dakan, nakan, nàkan (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite nakan : dakan, nakan, nàkan (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "dakan"
   - "nakan"
   - "nàkan"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p300-12", file: "corpus/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
   - {source: proverbs, anchor: "p295-25", file: "corpus/proverbs/proverbs.md", line: 2061, dyu: "Mɔgɔtigi nakan tɛ firi.", fr: "Quand le célébrité arrive on le sait."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## nàkan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - destin
     - *ex.* Ala k'a nakan diya. — Que Dieu rende son destin agréable.

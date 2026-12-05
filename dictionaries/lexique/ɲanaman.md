@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanaman — nyanaman, ɲanaman, ɲánaman"
-description: "Forme écrite ɲanaman : nyanaman, ɲanaman, ɲánaman (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲanaman : nyanaman, ɲanaman, ɲánaman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "nyanaman"
   - "ɲanaman"
   - "ɲánaman"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p302-26", file: "corpus/proverbs/proverbs.md", line: 1606, dyu: "Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.", fr: "C'est qu'on dit près du cadavre du lion on ne peut pas dire cela près de son vivant."}
   - {source: proverbs, anchor: "p291-12", file: "corpus/proverbs/proverbs.md", line: 2326, dyu: "N'i ka paraw ni bɔrɔkɔnɔbla bɛɛ kɛ kelen ye, i bena fɛn ɲanaman dɔ bla i yɛrɛ kun.", fr: "Si dès le premier coup de bâton tu mets l'animal dans le sac, tu finiras par mettre dans ton sac un animal encore vivant."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## ɲánaman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - de bonne qualité
     - *ex.* fani nin ɲanaman lo. — Ce pagne est de bonne qualité.

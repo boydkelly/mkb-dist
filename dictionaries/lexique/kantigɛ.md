@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kantigɛ — kannatigɛ, kantigɛ, kánnatigɛ, kántigɛ"
-description: "Forme écrite kantigɛ : kannatigɛ, kantigɛ, kánnatigɛ, kántigɛ (personal, youssouf, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kantigɛ : kannatigɛ, kantigɛ, kánnatigɛ, kántigɛ (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,12 @@ x-surfaces:
   - "kantigɛ"
   - "kánnatigɛ"
   - "kántigɛ"
-x-dicts: [personal, youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 ---
 
 ## kántigɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - égorger, couper le cou
 

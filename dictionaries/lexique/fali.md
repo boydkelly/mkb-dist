@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fali — fali, fàli"
-description: "Forme écrite fali : fali, fàli (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fali : fali, fàli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "fali"
 x-surfaces:
   - "fali"
   - "fàli"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-25", file: "corpus/proverbs/proverbs.md", line: 1361, dyu: "Kɔgɔ bɛ fali kɔ ra, a lɔgɔ b'a ra.", fr: "L'âne porte le sel sur son dos, et il en a envie."}
   - {source: proverbs, anchor: "p302-23", file: "corpus/proverbs/proverbs.md", line: 2631, dyu: "Ni juru bɛ so sen na, fali b'a dan bori ra.", fr: "Si le cheval a la corde au pied, même l'âne peut courir plus vite que lui."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## fàli
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - âne
     - *ex.* a kunkolo ka gwɛlɛ i n'a fɔ fali ta. — Il est entêté comme une âne.

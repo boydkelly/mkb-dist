@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛmɛ — kɛmɛ, kɛ̀mɛ"
-description: "Forme écrite kɛmɛ : kɛmɛ, kɛ̀mɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kɛmɛ : kɛmɛ, kɛ̀mɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-form-loose: "keme"
 x-surfaces:
   - "kɛmɛ"
   - "kɛ̀mɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 239, dyu: "Ali ko, «Jababɔrɔw ye waga kelen ni kɛmɛ saba saba.»", fr: "Ali dit : «Le sac d'oignons coûte 6.500F.»"}
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## kɛ̀mɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) cent
   - 500 F CFA

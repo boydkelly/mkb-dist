@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wɔɔrɔ — woɔrɔ, wɔɔrɔ, wɔ̀ɔrɔ, wɔ́ɔrɔ"
-description: "Forme écrite wɔɔrɔ : woɔrɔ, wɔɔrɔ, wɔ̀ɔrɔ, wɔ́ɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite wɔɔrɔ : woɔrɔ, wɔɔrɔ, wɔ̀ɔrɔ, wɔ́ɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "wɔɔrɔ"
   - "wɔ̀ɔrɔ"
   - "wɔ́ɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 307, dyu: "A ka karo wɔɔrɔ kɛ a ma baara sɔrɔ.", fr: "Il fit six mois sans trouver du travail."}
   - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 312, dyu: "A ka o tere wɔɔrɔ wari sɔrɔ minkɛ, a ka a ta minanw siri ka so sira mina ka taga daba ta ka sɛn…", fr: "Quand il eut le salaire de ces six jours, il fit ses bagages et prit le chemin du retour. Il alla prendre la daba et alla cultiver."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## wɔ̀ɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - six
     - *ex.* den wɔɔrɔ bɛ n fɛ. — J'ai six enfants.

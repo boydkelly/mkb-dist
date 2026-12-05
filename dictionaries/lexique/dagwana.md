@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dagwana"
-description: "Entrée du lexique (personal) : dagwana, 1 sens."
+description: "Entrée du lexique (julakan) : dagwana, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "dagwana"
 x-surfaces: ["dagwana"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## dagwana
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bègue
     - *ex.* ale dagwana le. — C'est un bègue.

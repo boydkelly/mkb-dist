@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "niyɔrɔ — niyɔrɔ, nìyɔrɔ, níyɔrɔ"
-description: "Forme écrite niyɔrɔ : niyɔrɔ, nìyɔrɔ, níyɔrɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite niyɔrɔ : niyɔrɔ, nìyɔrɔ, níyɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,14 @@ x-surfaces:
   - "niyɔrɔ"
   - "nìyɔrɔ"
   - "níyɔrɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
+  - {source: udhr, anchor: "udhr-27", file: "corpus/udhr/dyu/udhr.md", line: 111, dyu: "1. A be bɛn bɛɛ ye i sèn’ dòn, à ká dí i ye cógo’ mín na, i ya sìgida’ jàmalájɛkow ni ɲánagbɛw …", fr: "1. Toute personne a le droit de prendre part librement à la vie culturelle de la communauté, de jouir des arts et de participer au progrès scientifique et aux bienfaits qui en résultent."}
 ---
 
 ## níyɔrɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - part
     - *ex.* bamusoman ka bɛɛ ta niyɔrɔ d'a ma. — La mère a donné a chacun sa part.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "latien — latien, latiɲɛ, látien"
-description: "Forme écrite latien : latien, latiɲɛ, látien (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite latien : latien, latiɲɛ, látien (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-surfaces:
   - "latien"
   - "latiɲɛ"
   - "látien"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## látien
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tenir droit, corriger
     - *ex.* n bena i ya sɛbɛ latien. — Je vais corriger ton papier.

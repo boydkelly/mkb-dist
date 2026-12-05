@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛrɛmugulaman — nɛrɛmugu, nɛrɛmugulaman, nɛ̀rɛmugulaman"
-description: "Forme écrite nɛrɛmugulaman : nɛrɛmugu, nɛrɛmugulaman, nɛ̀rɛmugulaman (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite nɛrɛmugulaman : nɛrɛmugu, nɛrɛmugulaman, nɛ̀rɛmugulaman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,12 +16,12 @@ x-surfaces:
   - "nɛrɛmugu"
   - "nɛrɛmugulaman"
   - "nɛ̀rɛmugulaman"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nɛ̀rɛmugulaman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - jaune
 

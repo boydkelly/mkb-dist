@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tumu"
-description: "Entrée du lexique (personal, sante) : tumu, 2 sens."
+description: "Entrée du lexique (julakan, sante) : tumu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -12,12 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "tumu"
 x-surfaces: ["tumu"]
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 ---
 
 ## tumu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) vers
     - *ex.* n tɛ deli ka tumu domu. — Je n'ai pas l'habitude de manger des vers.

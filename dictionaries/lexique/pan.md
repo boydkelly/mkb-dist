@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "pan — gban, pan, pán"
-description: "Forme écrite pan : gban, pan, pán (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite pan : gban, pan, pán (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "gban"
   - "pan"
   - "pán"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 284, dyu: "Lon dɔ, Musa tagara a ta gbanforo ra ka taga a sɔrɔ sagaw bɛ gban domuna. Flacɛ siginin bɛ o kɛ…", fr: "Un jour, Moussa alla à son champ de gombo et trouva des moutons en train de manger le gombo, alors qu'un berger peul était assis à côté."}
   - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 297, dyu: "A pɛrɛnna a muso kunna k'i pan ko a bɛna muso bugɔ.", fr: "Il cria sur sa femme et sauta pour la frapper."}
@@ -31,7 +31,7 @@ x-attestations:
 
 ## pán
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - sauter
     - *ex.* wulu panna sigilan kan. — Le chien a sauté sur la chaise.

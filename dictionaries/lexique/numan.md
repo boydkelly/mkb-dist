@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "numan — numan, núman"
-description: "Forme écrite numan : numan, núman (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite numan : numan, núman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "numan"
 x-surfaces:
   - "numan"
   - "núman"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## núman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - à gauche, gauche
     - *ex.* a ben na k'a numansen kari. — Il est tombé et s'est cassé le pied gauche.

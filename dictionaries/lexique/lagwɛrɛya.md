@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lagwɛrɛya — lagwɛrɛya, lágwɛrɛya"
-description: "Forme écrite lagwɛrɛya : lagwɛrɛya, lágwɛrɛya (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite lagwɛrɛya : lagwɛrɛya, lágwɛrɛya (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "lagwereya"
 x-surfaces:
   - "lagwɛrɛya"
   - "lágwɛrɛya"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## lágwɛrɛya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rendre dur
     - *ex.* an kana duniɲa lagwɛrɛya ɲɔgɔn ma. — Ne nous compliquons pas la vie, l'un l'autre.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲɛminɛ — ɲɛminɛ, ɲɛ́mìnɛ"
-description: "Forme écrite ɲɛminɛ : ɲɛminɛ, ɲɛ́mìnɛ (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite ɲɛminɛ : ɲɛminɛ, ɲɛ́mìnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "nyemine"
 x-surfaces:
   - "ɲɛminɛ"
   - "ɲɛ́mìnɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## ɲɛminɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - guider
 

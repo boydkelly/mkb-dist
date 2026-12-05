@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hinɛ — hinɛ, hínɛ"
-description: "Forme écrite hinɛ : hinɛ, hínɛ (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite hinɛ : hinɛ, hínɛ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "hine"
 x-surfaces:
   - "hinɛ"
   - "hínɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## hínɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avoir pitié
     - *ex.* Ala ka hinɛ a la. — Que Dieu ait pitié de lui.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fanga — fanga, fwàn, fàa, fàan, fàgan, fànga"
-description: "Forme écrite fanga : fanga, fwàn, fàa, fàan, fàgan, fànga (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
+description: "Forme écrite fanga : fanga, fwàn, fàa, fàan, fàgan, fànga (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "fàan"
   - "fàgan"
   - "fànga"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p301-16", file: "corpus/proverbs/proverbs.md", line: 341, dyu: "Cɛnnikɛbaga ta fanga ka bon ni ɲanikɛbaga ta fanga ye.", fr: "Celui qui détruit a plus de force que celui qui construit."}
   - {source: verses, anchor: "v-2121718f", file: "corpus/verses/verses-22.md", line: 115, dyu: "Kanbelen ka fanga y’a ka kunnawolonfɛn ye.—Talenw 20:29.", fr: "La gloire des hommes jeunes, c’est leur force (Prov. 20:29)."}
@@ -39,15 +39,15 @@ x-attestations:
   - {source: verses, anchor: "v-0acf8b5b", file: "corpus/verses/verses-22.md", line: 1270, dyu: "N Faa . . . ye min fɔ ne ye, ne b’o le kɛ.—Zan 14:31.", fr: "Je fais exactement ce que le Père m’ordonne de faire (Jean 14:31)."}
   - {source: verses, anchor: "v-792965a7", file: "corpus/verses/verses-22.md", line: 1405, dyu: "Mɔgɔ min be sigasiga, o tigi bɔnin be baji fɛ, fɔɲɔ be min lamaga ka taga n’a ye faan bɛɛ.—Zaki…", fr: "Celui qui doute est comme une vague de la mer que le vent soulève et pousse dans un sens ou un autre (Jacq. 1:6)."}
   - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/subagaya.md", line: 37, dyu: "4. Subagaw ta fanga bɛ bɔ min le ?", fr: "4. D’où vient le pouvoir des sorciers\u00a0?"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/bm/udhr.md", line: 124, dyu: "Jɔyɔrɔ fɛn o fɛn dantigɛlen ye nin Dantigɛkan in kɔnɔ, Fanga wali jɛkulu wali mɔgɔ kelen sijo t…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 68, dyu: "3. Dénbaya dénbayaw kɛnin ɲɔgɔn kán, ò le ye sìgida’ ni màrada’ jù’ ye, wà à ká kán sìgida’ ni …", fr: "3. La famille est l’élément naturel et fondamental de la société et a droit à la protection de la société et de l’État."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## fànga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - force, puissance
     - *ex.* fanga b'a la. — Il est fort.

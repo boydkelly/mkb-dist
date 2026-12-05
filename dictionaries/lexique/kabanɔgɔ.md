@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kabanɔgɔ — kabanɔgɔ, kàbanɔgɔ"
-description: "Forme écrite kabanɔgɔ : kabanɔgɔ, kàbanɔgɔ (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kabanɔgɔ : kabanɔgɔ, kàbanɔgɔ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "kabanogo"
 x-surfaces:
   - "kabanɔgɔ"
   - "kàbanɔgɔ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kabanɔgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) nuage
     - *ex.* a flɛ sankolo la, kabanɔgɔ bɛ yen. — Regarde les nuages dans le ciel.

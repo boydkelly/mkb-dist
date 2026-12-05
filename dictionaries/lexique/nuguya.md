@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nuguya — nuguya, nùguya"
-description: "Forme écrite nuguya : nuguya, nùguya (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite nuguya : nuguya, nùguya (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "nuguya"
 x-surfaces:
   - "nuguya"
   - "nùguya"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## nùguya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - lisser
     - *ex.* a ka ɲɔ sin k'a nuguya — Il a écrasé le mil pour le rendre lisse.

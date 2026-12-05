@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sagadɛndɛbaga — sagadɛndɛbaga, sagadɛndɛla"
-description: "Forme écrite sagadɛndɛbaga : sagadɛndɛbaga, sagadɛndɛla (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite sagadɛndɛbaga : sagadɛndɛbaga, sagadɛndɛla (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "sagadendebaga"
 x-surfaces:
   - "sagadɛndɛbaga"
   - "sagadɛndɛla"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sagadɛndɛbaga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - berger
     - *cf. syn.* sagadendɛla

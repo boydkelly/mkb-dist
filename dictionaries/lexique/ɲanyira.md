@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲanyira — nyanyira, ɲanyira"
-description: "Forme écrite ɲanyira : nyanyira, ɲanyira (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite ɲanyira : nyanyira, ɲanyira (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,12 +15,12 @@ x-form-loose: "nyanyira"
 x-surfaces:
   - "nyanyira"
   - "ɲanyira"
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## ɲanyira
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) présenter / informer
     - *ex.* A ka Buaké teriw wele k'a ya Abijansigi ɲanyira o la. — il a apellé ses amis de Bouaké pour leur informer de son séjour à Abidjan.

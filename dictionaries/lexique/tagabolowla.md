@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tagabolowla"
-description: "Entrée du lexique (personal) : tagabolowla, 1 sens."
+description: "Entrée du lexique (julakan) : tagabolowla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "tagabolowla"
 x-surfaces: ["tagabolowla"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## tagabolowla
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fonctionnement
     - *ex.* Ile ma foyi faamu dunuɲa tagabolowla. — Tu ne comprends rien comment fonctionne le monde.

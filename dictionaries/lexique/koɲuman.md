@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "koɲuman — konyuman, koɲuman, kóɲuman"
-description: "Forme écrite koɲuman : konyuman, koɲuman, kóɲuman (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite koɲuman : konyuman, koɲuman, kóɲuman (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "konyuman"
   - "koɲuman"
   - "kóɲuman"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-1", file: "corpus/proverbs/proverbs.md", line: 1236, dyu: "Kanbele cɛsiri koɲuman bɛɛ tɛ kɛrɛkɛcɛ ye.", fr: "Tous les jeunes hommes aux ceintures bien attachées ne sont pas guerriers."}
   - {source: proverbs, anchor: "p298-2", file: "corpus/proverbs/proverbs.md", line: 1456, dyu: "Kuma fɔ koɲuman ni tiɲɛ tɛ kelen ye.", fr: "Parole bien dite, n'est pas égale à vérité."}
@@ -30,7 +30,7 @@ x-attestations:
 
 ## kóɲuman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - bien
     - *ex.* farmasitigi ka sɛbɛ lagjɛ koɲuman. — Le pharmacien a examiné l'ordonnance avec attention.

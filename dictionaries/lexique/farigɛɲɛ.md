@@ -1,22 +1,22 @@
 ---
 type: Lexeme
-title: "farigɛnyɛ"
-description: "Entrée du lexique (sante) : farigɛnyɛ, 1 sens."
+title: "farigɛɲɛ"
+description: "Entrée du lexique (sante) : farigɛɲɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
 x-lang: bm
 x-langs: [bm]
-x-form: "farigɛnyɛ"
+x-form: "farigɛɲɛ"
 x-form-loose: "farigenye"
-x-surfaces: ["farigɛnyɛ"]
+x-surfaces: ["farigɛɲɛ"]
 x-dicts: [sante]
 ---
 
-## farigɛnyɛ
+## farigɛɲɛ
 
 *sante (bm)*
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kama — gama, kama, kaman, kanma, kàma, kàman, kában, káma, kámà, kán mà, kánma"
-description: "Forme écrite kama : gama, kama, kaman, kanma, kàma, kàman, kában, káma, kámà, kán mà, kánma (personal, youssouf, coulibaly, bamadaba ; 9 entrées, 10 sens)."
+description: "Forme écrite kama : gama, kama, kaman, kanma, kàma, kàman, kában, káma, kámà, kán mà, kánma (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-surfaces:
   - "kámà"
   - "kán mà"
   - "kánma"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 330, dyu: "Ni dɔngikaro suruɲara cɛkɔrɔbaw bɛɛ bɛ labɛn hejitaga kama.", fr: "Au mois de \"dongi\", les vieux se préparent pour le pèlerinage."}
   - {source: proverbs, anchor: "p308-7", file: "corpus/proverbs/proverbs.md", line: 751, dyu: "Fɛn min nana i kama o tɛ i jɛn.", fr: "Ce qui est venu rien que pour toi, ne te manquera jamais."}
@@ -35,15 +35,15 @@ x-attestations:
   - {source: verses, anchor: "v-79a59880", file: "corpus/verses/verses-22.md", line: 855, dyu: "Ne tun be jamanadennin dɔ la kɔgɔji cɛma min tɔgɔ ko Patimɔsi, Ala ka kuma ni Yezu seereya kama…", fr: "J’étais sur l’île appelée Patmos pour avoir parlé de Dieu et témoigné au sujet de Jésus (Rév. 1:9)."}
   - {source: verses, anchor: "v-5a03e001", file: "corpus/verses/verses-22.md", line: 1150, dyu: "Ne Masaba [Jehova] ye aw ka Ala ye. Ne b’aw kalan aw ka nafa kama.—Ezayi 48:17.", fr: "Moi, Dieu, je suis ton Dieu, celui qui t’enseigne pour ton bien (Is. 48:17)."}
   - {source: verses, anchor: "v-99e0da5e", file: "corpus/verses/verses-22.md", line: 1265, dyu: "Aw te diɲɛ ta ye. . . . O le kama, diɲɛ mɔgɔw b’aw kɔniya. —Zan 15:19.", fr: "Comme vous ne faites pas partie du monde, […] le monde vous hait (Jean 15:19)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 8, dyu: "K’a d’a kan ko a tɛ ɲɛ fo hadamaden josiraw ka lakana sariyabatufanga de fe yaasa muruti kana k…", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 8, dyu: "K’à mìna à mà kó kà mɔgɔya’ hákɛ’ látanga ní sàriya’ sìgili’ yé sèn kán, ò yé wájibi yé wálasa …", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 8, dyu: "K’a d’a kan ko a tɛ ɲɛ fo hadamaden josiraw ka lakana sariyabatufanga de fe yaasa muruti kana k…", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 8, dyu: "K’à mìna à mà kó kà mɔgɔya’ hákɛ’ látanga ní sàriya’ sìgili’ yé sèn kán, ò yé wájibi yé wálasa …", fr: "Considérant qu’il est essentiel que les droits de l’homme soient protégés par un régime de droit pour que l’homme ne soit pas contraint, en suprême recours, à la révolte contre la tyrannie et l’oppression,"}
+  - {source: udhr, anchor: "udhr-19", file: "corpus/udhr/dyu/udhr.md", line: 78, dyu: "Hákilila’ mín ká dí mɔgɔ’ mín ye, ò bɛnna i ye, à fɔli’ kɛnɛ’ kán, ò dàgara i ye. O kɔrɔ’ ye kó…", fr: "Tout individu a droit à la liberté d’opinion et d’expression, ce qui implique le droit de ne pas être inquiété pour ses opinions et celui de chercher, de recevoir et de répandre, sans considérations de frontières, les informations et les idées par quelque moyen d’expression que ce soit."}
+  - {source: udhr, anchor: "udhr-29", file: "corpus/udhr/dyu/udhr.md", line: 119, dyu: "2. Dàn sí te mɔgɔ’ ya hákɛyaw’ ni à ya yɛrɛmabíla’ la, fó à dɔ bɛ kà i kɔrɔsi à kana mɔgɔ gbɛrɛ…", fr: "2. Dans l’exercice de ses droits et dans la jouissance de ses libertés, chacun n’est soumis qu’aux limitations établies par la loi exclusivement en vue d’assurer la reconnaissance et le respect des droits et libertés d’autrui et afin de satisfaire aux justes exigences de la morale, de l’ordre public et du bien‐être général dans une société démocratique."}
 ---
 
 ## káma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - à cause de
     - *ex.* o lo kama — À cause de cela.
@@ -58,7 +58,7 @@ x-attestations:
 
 ## kàma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - **gama** — épaule, aile
     - *ex.* Ni tɛgɛ ma tigɛ kama tɛ da jɔsi. — Lorsque la main est la, l’épaule n’essuie pas la bouche.

@@ -1,22 +1,22 @@
 ---
 type: Lexeme
-title: "koronyɛnyɛ"
-description: "Entrée du lexique (sante) : koronyɛnyɛ, 2 sens."
+title: "koroɲɛɲɛ"
+description: "Entrée du lexique (sante) : koroɲɛɲɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
 x-lang: bm
 x-langs: [bm]
-x-form: "koronyɛnyɛ"
+x-form: "koroɲɛɲɛ"
 x-form-loose: "koronyenye"
-x-surfaces: ["koronyɛnyɛ"]
+x-surfaces: ["koroɲɛɲɛ"]
 x-dicts: [sante]
 ---
 
-## koronyɛnyɛ
+## koroɲɛɲɛ
 
 *sante (bm)*
 

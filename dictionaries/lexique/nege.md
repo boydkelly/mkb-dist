@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nege — nege, nège"
-description: "Forme écrite nege : nege, nège (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nege : nege, nège (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "nege"
 x-surfaces:
   - "nege"
   - "nège"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## nège
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - désir
     - *ex.* jinege b'a la. — Il a envie de boire.

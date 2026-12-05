@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kuto"
-description: "Entrée du lexique (personal) : kuto, 1 sens."
+description: "Entrée du lexique (julakan) : kuto, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "kuto"
 x-surfaces: ["kuto"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 97, dyu: "Minata ka ku susu, ka kuto kɛ.", fr: "Minata a pilé l'igname pour faire du foutou d'igname."}
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 100, dyu: "O ka kuto domu.", fr: "Ils ont mangé le foutou."}
@@ -21,7 +21,7 @@ x-attestations:
 
 ## kuto
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) foutou (pâte d'igname)
 

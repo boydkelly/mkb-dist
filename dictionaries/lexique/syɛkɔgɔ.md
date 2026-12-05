@@ -4,7 +4,7 @@ title: "syɛkɔgɔ — shyɛ̀ kɔ̀gɔ, shɛ̀ kɔ̀gɔ, syɛ̀kɔ̀gɔ, sɛ̀ 
 description: "Forme écrite syɛkɔgɔ : shyɛ̀ kɔ̀gɔ, shɛ̀ kɔ̀gɔ, syɛ̀kɔ̀gɔ, sɛ̀ kɔ̀gɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm

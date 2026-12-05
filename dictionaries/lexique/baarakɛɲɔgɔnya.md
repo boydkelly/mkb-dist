@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baarakɛɲɔgɔnya — baarakɛɲɔgɔnya, báarakɛɲɔgɔnya"
-description: "Forme écrite baarakɛɲɔgɔnya : baarakɛɲɔgɔnya, báarakɛɲɔgɔnya (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite baarakɛɲɔgɔnya : baarakɛɲɔgɔnya, báarakɛɲɔgɔnya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "baarakenyogonya"
 x-surfaces:
   - "baarakɛɲɔgɔnya"
   - "báarakɛɲɔgɔnya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## baarakɛɲɔgɔnya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) coopération
 

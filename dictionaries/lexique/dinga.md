@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dinga — dinga, dìnga"
-description: "Forme écrite dinga : dinga, dìnga (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite dinga : dinga, dìnga (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "dinga"
 x-surfaces:
   - "dinga"
   - "dìnga"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p306-20", file: "corpus/proverbs/proverbs.md", line: 2226, dyu: "N'i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sekɔ dinga kɔnɔ.", fr: "Si tu tapes l'animal qui en train de sortir du trou il y retourne."}
   - {source: proverbs, anchor: "p302-11", file: "corpus/proverbs/proverbs.md", line: 2516, dyu: "Ni basa ku ma tigɛ a tɛ dinga yɔrɔ lɔn.", fr: "Tant qu'on ne coupe la queue du margouillat, il ne saura pas où est son trou."}
@@ -33,7 +33,7 @@ x-attestations:
 
 ## dìnga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - trou
     - *ex.* n'i bɛ dinga sɔgi, i bena ji sɔrɔ. — Si tu creuses un trou, tu trouveras de l'eau.

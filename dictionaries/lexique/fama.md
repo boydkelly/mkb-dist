@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fama — fama, fàma"
-description: "Forme écrite fama : fama, fàma (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite fama : fama, fàma (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "fama"
 x-surfaces:
   - "fama"
   - "fàma"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## fàma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - longue absence
     - *ex.* i ni fama. — (Salutation après une longue absence.)

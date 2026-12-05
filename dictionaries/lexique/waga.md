@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "waga — waa, waga, wàa, wàga, wága"
-description: "Forme écrite waga : waa, waga, wàa, wàga, wága (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 15 sens)."
+description: "Forme écrite waga : waa, waga, wàa, wàga, wága (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "wàa"
   - "wàga"
   - "wága"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 239, dyu: "Ali ko, «Jababɔrɔw ye waga kelen ni kɛmɛ saba saba.»", fr: "Ali dit : «Le sac d'oignons coûte 6.500F.»"}
   - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 66, dyu: "Ayiwa, Sura nana a ɲa waga dinga kɔnɔ, Suruku ka kɔgɔ kɛ Sura ɲa ra.", fr: "Le singe vint mettre ses yeux dans le trou."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## wága
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) mille
     - *ex.* muso waga kelen kunbɛn na lamɛri la. — Mille femmes se sont réunies à la mairie.
@@ -35,7 +35,7 @@ x-attestations:
 
 ## wàga
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) savane
 - (v) ouvrir largement

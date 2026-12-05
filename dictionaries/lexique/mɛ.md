@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mɛ — mɛ, mɛ́, mɛ́n"
-description: "Forme écrite mɛ : mɛ, mɛ́, mɛ́n (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite mɛ : mɛ, mɛ́, mɛ́n (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "mɛ"
   - "mɛ́"
   - "mɛ́n"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 218, dyu: "N'i k'a mɛn ko ɲɔ bɛ ɲɔbugu, ta kan le b'a ra.", fr: "Quand on dit qu'on trouve du mil à \"Milville\", il y a quand même des conditions pour en prendre."}
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 262, dyu: "Fatimata ka den kasikan mɛn.", fr: "Fatimata entendit les pleurs de l'en- fant."}
@@ -47,7 +47,7 @@ x-attestations:
 
 ## mɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (conj) mais
     - *cf. syn.* nka

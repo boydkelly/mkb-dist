@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "janya — janya, jànya"
-description: "Forme écrite janya : janya, jànya (personal, sante, bamadaba ; 4 entrées, 6 sens)."
+description: "Forme écrite janya : janya, jànya (julakan, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,20 +14,20 @@ x-form: "janya"
 x-surfaces:
   - "janya"
   - "jànya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-29", file: "corpus/proverbs/proverbs.md", line: 846, dyu: "Gban tɛ se ka janya a karibaga ma.", fr: "Le pied de gombo ne peut pas être trop long pour celui qui coupe le gombo."}
 ---
 
 ## janya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) longeur, hauteur, distance
     - *ex.* lɔgɔla ni so janya ye joli ye? — Quelle distance sépare le marché et la maison ?
     - *ex.* Madu ni Musa janya ye kelen ye. — Madou et Moussa ont la même taille.
 - (v) grandir
-    - *ex.* saan fila nin kɔnɔ, Musa janyana kosobɛ. — Ces deux dernières années, Moussa a beaucoup grandi.
+    - *ex.* saan fila nin kɔnɔ, Musa janyana kosɔbɛ. — Ces deux dernières années, Moussa a beaucoup grandi.
 
 ## janya
 

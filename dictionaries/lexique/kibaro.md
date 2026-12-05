@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kibaro — kibariya, kibaro, kibaroya, kibaruya, kìbaro, kíbaro"
-description: "Forme écrite kibaro : kibariya, kibaro, kibaroya, kibaruya, kìbaro, kíbaro (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kibaro : kibariya, kibaro, kibaroya, kibaruya, kìbaro, kíbaro (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "kibaruya"
   - "kìbaro"
   - "kíbaro"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## kìbaro
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - nouvelle
     - *ex.* mun kibaroya b'a fɛ a ka jamana na ? — Quelles nouvelles avez-vous de votre pays ?

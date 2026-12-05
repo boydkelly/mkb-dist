@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gwɛman — gbɛman, gwɛman"
-description: "Forme écrite gwɛman : gbɛman, gwɛman (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite gwɛman : gbɛman, gwɛman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-form-loose: "gweman"
 x-surfaces:
   - "gbɛman"
   - "gwɛman"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p305-30", file: "corpus/proverbs/proverbs.md", line: 306, dyu: "Cɛ fin bɛɛ tɛ numu ye, a gwɛman bɛɛ tɛ fla ye fana.", fr: "Tous les hommes noirs ne sont pas forgerons, tous les hommes clairs ne sont pas peulh."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
@@ -23,7 +23,7 @@ x-attestations:
 
 ## gwɛman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj) blanc
     - *ex.* a ka mobili gwɛman san. — Il a acheté une voiture blanche.

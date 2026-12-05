@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "foyi — foyi, fòyi"
-description: "Forme écrite foyi : foyi, fòyi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite foyi : foyi, fòyi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "foyi"
 x-surfaces:
   - "foyi"
   - "fòyi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 183, dyu: "O tagara so kɔnɔ. O ma taga ni yiri foyi ye.", fr: "Ils sont allés à la maison sans un morceau de bois."}
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 190, dyu: "O tun ma foyi min fana.", fr: "Ils n'avaient rien bu également."}
@@ -30,12 +30,12 @@ x-attestations:
   - {source: verses, anchor: "v-cbc5bfe3", file: "corpus/verses/verses-22.md", line: 885, dyu: "Ni ne sababu tɛ, aw te se ka foyi kɛ aw yɛrɛ ma.—Zan 15:5.", fr: "En dehors de moi, vous ne pouvez rien faire (Jean 15:5)."}
   - {source: verses, anchor: "v-c87a620c", file: "corpus/verses/verses-22.md", line: 1235, dyu: "A m’a jati foyi ye.—1 Sam. 17:42.", fr: "Il se moqua de lui avec mépris (1\u00a0Sam. 17:42)."}
   - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 7, dyu: "O ka mɔnnin kɛ fɔ ka taga tere ban. O ma foyi sɔrɔ jɛgɛ den saba kɔ."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## fòyi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rien
     - *ex.* a ma foyi fɔ. — Il n'a rien dit.

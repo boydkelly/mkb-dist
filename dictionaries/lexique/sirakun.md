@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sirakun — sirakun, sírakun"
-description: "Forme écrite sirakun : sirakun, sírakun (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sirakun : sirakun, sírakun (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "sirakun"
 x-surfaces:
   - "sirakun"
   - "sírakun"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## sirakun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fin de voie
     - *cf.* síra

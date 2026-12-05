@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "masiri — masiri, màsiri, màsìri"
-description: "Forme écrite masiri : masiri, màsiri, màsìri (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite masiri : masiri, màsiri, màsìri (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "masiri"
   - "màsiri"
   - "màsìri"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## màsiri
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - orner
     - *ex.* masacɛ k'a ya so masiri. — Le roi a orné son cheval.

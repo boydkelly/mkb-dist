@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "fɛngɛɲɛ — fɛ́ngɛngɛ, fɛ́ngɛɲɛ"
-description: "Forme écrite fɛngɛɲɛ : fɛ́ngɛngɛ, fɛ́ngɛɲɛ (bamadaba ; 1 entrées, 1 sens)."
+title: "fɛngɛɲɛ — fɛngɛɲɛ, fɛ́ngɛngɛ, fɛ́ngɛɲɛ"
+description: "Forme écrite fɛngɛɲɛ : fɛngɛɲɛ, fɛ́ngɛngɛ, fɛ́ngɛɲɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -13,10 +13,17 @@ x-langs: [bm]
 x-form: "fɛngɛɲɛ"
 x-form-loose: "fengenye"
 x-surfaces:
+  - "fɛngɛɲɛ"
   - "fɛ́ngɛngɛ"
   - "fɛ́ngɛɲɛ"
-x-dicts: [bamadaba]
+x-dicts: [sante, bamadaba]
 ---
+
+## fɛngɛɲɛ
+
+*sante (bm)*
+
+- fesse
 
 ## fɛ́ngɛɲɛ
 

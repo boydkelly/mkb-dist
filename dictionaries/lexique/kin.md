@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kin — cin, cìn, cín, kin, kìn"
-description: "Forme écrite kin : cin, cìn, cín, kin, kìn (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kin : cin, cìn, cín, kin, kìn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "cín"
   - "kin"
   - "kìn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 80, dyu: "Soso ka Ali kin.", fr: "Les moustiques ont piqué Ali.."}
   - {source: proverbs, anchor: "p304-7", file: "corpus/proverbs/proverbs.md", line: 1811, dyu: "Mɔgɔ man kan ka bere to i boro, k'a to wuru ye i kin.", fr: "Il ne faut pas laisser le chien te mordre alors que tu as un bâton en main."}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## kìn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - mordre, piquer
     - *ex.* vɔvɔni bɛ mɔgɔ kin. — le manbat vert mord l'homme.

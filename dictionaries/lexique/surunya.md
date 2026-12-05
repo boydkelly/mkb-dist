@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "surunya — ortho, surunya, sùrunya"
-description: "Forme écrite surunya : ortho, surunya, sùrunya (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite surunya : ortho, surunya, sùrunya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "ortho"
   - "surunya"
   - "sùrunya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p292-18", file: "corpus/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
 ---
 
 ## surunya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) rapprocher / raccourcir
     - *ex.* kafe tɛrɛti surunyana. — La vente du café est proche.

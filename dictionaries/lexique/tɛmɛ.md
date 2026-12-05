@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɛmɛ — timi, tìmi, tɛmɛ, tɛ̀mɛ, tɛ̀mɛn"
-description: "Forme écrite tɛmɛ : timi, tìmi, tɛmɛ, tɛ̀mɛ, tɛ̀mɛn (personal, youssouf, coulibaly, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite tɛmɛ : timi, tìmi, tɛmɛ, tɛ̀mɛ, tɛ̀mɛn (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "tɛmɛ"
   - "tɛ̀mɛ"
   - "tɛ̀mɛn"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 399, dyu: "Vali siginin bɛ, a bɛ vu lamaga. A nimɔgɔmuso nana tɛmɛ.", fr: "Vali était assis, en train d'actionner les soufflets, et sa belle-sœur vint à passer."}
   - {source: proverbs, anchor: "p307-14", file: "corpus/proverbs/proverbs.md", line: 566, dyu: "Dudunkan o, balankan o, susurikan ka di lonancɛ toro ra ka tɛmɛ nin bɛɛ kan.", fr: "Le son des tam-tams c'est bien, le son des balafons c'est bien, mais le meilleur son dans l'oreille de l'étranger c'est le bruit des pilons."}
@@ -38,12 +38,12 @@ x-attestations:
   - {source: verses, anchor: "v-10887229", file: "corpus/verses/verses-22.md", line: 1430, dyu: "An ka miiriya te fɛɛn yetaw kan, fɔɔ fɛɛn yebaliw. Fɛɛn minw be ye, olu be tɛmɛ, nga fɛɛn yebal…", fr: "Fixons nos yeux […] sur les choses […] qui ne se voient pas, car les choses qui se voient sont temporaires, mais celles qui ne se voient pas sont éternelles (2\u00a0Cor. 4:18)."}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/dimi.md", line: 39, dyu: "Suruku wurira ka tɛmɛ.", fr: "Le bouc lui donna un coup de fouet."}
   - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 74, dyu: "Ayiwa, ka o to o sɔsɔri ra, Suruku ka nɛgɛ ka bɔ, ka tɛmɛ n’a yɛrɛ ye.", fr: "Elle le trouva très bon."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## tɛ̀mɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) dépasser, excéder
     - *ex.* o bɛ tɛmɛ kɛmɛ fila kan. — Ça dépasse mille francs (200 x 50).

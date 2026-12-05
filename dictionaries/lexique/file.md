@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "file — file, flè, fìle"
-description: "Forme écrite file : file, flè, fìle (personal, coulibaly, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite file : file, flè, fìle (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-surfaces:
   - "file"
   - "flè"
   - "fìle"
-x-dicts: [personal, coulibaly, bamadaba]
+x-dicts: [julakan, coulibaly, bamadaba]
 ---
 
 ## fìle
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) flûte
     - *ex.* a ka file fiyɛ. — Il a joué la flûte.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "soso — soso, sòso"
-description: "Forme écrite soso : soso, sòso (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite soso : soso, sòso (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "soso"
 x-surfaces:
   - "soso"
   - "sòso"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-13", file: "corpus/syllabaire/dyu/syllabaire.md", line: 80, dyu: "Soso ka Ali kin.", fr: "Les moustiques ont piqué Ali.."}
 ---
 
 ## sòso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - moustique
     - *ex.* sosow ka n cin. — Les moustiques m'ont piqué.

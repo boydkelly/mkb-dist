@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "koo — koo, kó"
-description: "Forme écrite koo : koo, kó (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite koo : koo, kó (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,7 +14,7 @@ x-form: "koo"
 x-surfaces:
   - "koo"
   - "kó"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "pothers-49", file: "corpus/proverbs/proverbs.md", line: 366, dyu: "Daan bɛ koo bɛɛ ra.", fr: "Il y a une fin à toute chose."}
   - {source: proverbs, anchor: "pothers-57", file: "corpus/proverbs/proverbs.md", line: 1351, dyu: "Koo lajɛbali, tiɲɛ tɛ lɔn.", fr: "La véracité d'un chose non vérifié est inconnue."}
@@ -45,7 +45,7 @@ x-attestations:
 
 ## koo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - affaire
     - *ex.* kow bɛ di ? — Comment vont les affaires ?

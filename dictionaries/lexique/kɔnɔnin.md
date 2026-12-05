@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔnin — kɔnɔnin, kɔ̀nɔn, kɔ̀nɔnin"
-description: "Forme écrite kɔnɔnin : kɔnɔnin, kɔ̀nɔn, kɔ̀nɔnin (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite kɔnɔnin : kɔnɔnin, kɔ̀nɔn, kɔ̀nɔnin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -16,7 +16,7 @@ x-surfaces:
   - "kɔnɔnin"
   - "kɔ̀nɔn"
   - "kɔ̀nɔnin"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p306-12", file: "corpus/proverbs/proverbs.md", line: 396, dyu: "Degiri le bɛ kɔnɔnin se pan na.", fr: "C'est en apprenant que l'oiseau saura voler."}
   - {source: proverbs, anchor: "p310-2", file: "corpus/proverbs/proverbs.md", line: 626, dyu: "Ele ka kɔnɔnin min fan cɛ, dɔ ka o bamuso domu.", fr: "L'oiseau dont (tu te vantes d'avoir) ramassé les œufs, quelqu'un d'autre a mangé sa mère."}
@@ -28,7 +28,7 @@ x-attestations:
 
 ## kɔ̀nɔnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oiseau
     - *ex.* i ya bɛrɛ sela kɔnɔnin ma. — Tu a atteint l'oiseau avec ta pierre.

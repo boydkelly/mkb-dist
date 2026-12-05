@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔnafin — kɔnɔnafin, kɔ́nɔnafin"
-description: "Forme écrite kɔnɔnafin : kɔnɔnafin, kɔ́nɔnafin (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kɔnɔnafin : kɔnɔnafin, kɔ́nɔnafin (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "kononafin"
 x-surfaces:
   - "kɔnɔnafin"
   - "kɔ́nɔnafin"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## kɔnɔnafin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ȩtre dans l'embarras
     - *ex.* a kɔnɔnafinna a muso saya la. — La mort de sa femme l'a embarrassé.

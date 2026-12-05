@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kosɔn — kosɔn, kósɔn, kósɔ̀n, kɔ́sɔ̀n"
-description: "Forme écrite kosɔn : kosɔn, kósɔn, kósɔ̀n, kɔ́sɔ̀n (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite kosɔn : kosɔn, kósɔn, kósɔ̀n, kɔ́sɔ̀n (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "kósɔn"
   - "kósɔ̀n"
   - "kɔ́sɔ̀n"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p393-36", file: "corpus/proverbs/proverbs.md", line: 1701, dyu: "Mɔgɔ bɛ lon dɔ kɔlɔnnin sogi, lon dɔ minlɔgɔnin kosɔn.", fr: "On creuse un petit puits, pour la petite soif d'un jour."}
   - {source: proverbs, anchor: "p304-12", file: "corpus/proverbs/proverbs.md", line: 1806, dyu: "Mɔgɔ man kan k'a borokɔnɔ jɛgɛ firi a senkɔrɔta kosɔn.", fr: "Il ne faut pas jeter le poisson que tu as en main au profit de celui qui est à tes pieds."}
@@ -43,7 +43,7 @@ x-attestations:
 
 ## kósɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (pp) à cause de, grâce à
     - *ex.* a ma se ka na a dencɛ ta furuko kosɔn. — Il n'a pas pu venir à cause du mariage de son fils.

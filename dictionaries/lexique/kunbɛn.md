@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kunbɛn — kùnbɛn, kùnbɛ̀n"
-description: "Forme écrite kunbɛn : kùnbɛn, kùnbɛ̀n (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite kunbɛn : kùnbɛn, kùnbɛ̀n (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "kunben"
 x-surfaces:
   - "kùnbɛn"
   - "kùnbɛ̀n"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 42, dyu: "Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.", fr: "Le bouc prit un autre chemin."}
 ---
 
 ## kùnbɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) accueiller
     - *ex.* a tagala Musa kunbɛn. — Il est allé accueillir Moussa.

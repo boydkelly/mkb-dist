@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dogo — dogo, dògo"
-description: "Forme écrite dogo : dogo, dògo (personal, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite dogo : dogo, dògo (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "dogo"
 x-surfaces:
   - "dogo"
   - "dògo"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-29", file: "corpus/proverbs/proverbs.md", line: 511, dyu: "Dondokɔrɔ kunkolo tɛ dogo nan na.", fr: "La tête du vieux coq est toujours visible dans la sauce."}
   - {source: verses, anchor: "v-6b23d472", file: "corpus/verses/verses-22.md", line: 670, dyu: "Hakilitigi mana kojugu natɔ ye, a be dogo.—Talenw 22:3.", fr: "L’homme prudent voit le danger et se cache (Prov. 22:3)."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## dògo
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cacher
     - *ex.* a dogo la / a k'i dogo — Il s'est caché.

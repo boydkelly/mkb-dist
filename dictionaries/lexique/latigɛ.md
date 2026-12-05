@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "latigɛ — latigɛ, làtigɛ, látìgɛ, rɔ tigɛ, rɔ́ tìgɛ"
-description: "Forme écrite latigɛ : latigɛ, làtigɛ, látìgɛ, rɔ tigɛ, rɔ́ tìgɛ (personal, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite latigɛ : latigɛ, làtigɛ, látìgɛ, rɔ tigɛ, rɔ́ tìgɛ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,12 +18,12 @@ x-surfaces:
   - "látìgɛ"
   - "rɔ tigɛ"
   - "rɔ́ tìgɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## latigɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - décider, autoriser
     - *ex.* ni Ala ka ko min latigɛ, foyi tɛ se k’o bali. — Ce que Dieu a décidé, rien ne peut empêcher.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔnakow"
-description: "Entrée du lexique (personal) : kɔnɔnakow, 1 sens."
+description: "Entrée du lexique (julakan) : kɔnɔnakow, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "kɔnɔnakow"
 x-form-loose: "kononakow"
 x-surfaces: ["kɔnɔnakow"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## kɔnɔnakow
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - Table des matières
     - *ex.* zurunali kɔnɔnakow — Tables des matières du journal

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "konya — konya, kónya"
-description: "Forme écrite konya : konya, kónya (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite konya : konya, kónya (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "konya"
 x-surfaces:
   - "konya"
   - "kónya"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## kónya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) affaire
     - *cf. syn.* kó

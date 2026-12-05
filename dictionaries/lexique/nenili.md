@@ -4,7 +4,7 @@ title: "nenili — nenili, nènili"
 description: "Forme écrite nenili : nenili, nènili (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - injure, insulte, affront
-    - *ex.* neni — injurier, insulter.- nenili kèla = nenili bà = insulteur ;
+    - *ex.* neni — injurier, insulter.- nenili kɛla = nenili bà = insulteur ;
     - *ex.* a ye n’neni — il m’a injurié
 
 ## nènili

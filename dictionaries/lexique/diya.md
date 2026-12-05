@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "diya — diya, díya, ja, já"
-description: "Forme écrite diya : diya, díya, ja, já (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite diya : diya, díya, ja, já (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "díya"
   - "ja"
   - "já"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p304-3", file: "corpus/proverbs/proverbs.md", line: 251, dyu: "Bori ka di, nka kɔflɛ fana b'a diya.", fr: "Se sauver est bon, mais il faut regarder de temps en temps en arrière."}
   - {source: proverbs, anchor: "p306-21", file: "corpus/proverbs/proverbs.md", line: 496, dyu: "Diya ma fɛn min ɲa, kɛlɛ tɛ o ɲa.", fr: "La querelle ne peut pas arranger ce que la douceur n'a pas pu arranger."}
@@ -42,7 +42,7 @@ x-attestations:
 
 ## díya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - être bon, plaire
     - *ex.* i bɛ bananku le fɛ wala ku ? bananku bɛ diya n ye. — Tu veux du manioc ou de l'igname ? Le manioc me conviendra.

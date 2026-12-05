@@ -4,7 +4,7 @@ title: "bolo — bolo, bólo"
 description: "Forme écrite bolo : bolo, bólo (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -27,8 +27,8 @@ x-attestations:
   - {source: verses, anchor: "v-b796e860", file: "corpus/verses/verses-22.md", line: 575, dyu: "Masacɛ hakili be i ko jii woyota Masaba bolo. Yɔrɔ min man’a diya, a b’a ɲasin yen.—Talenw 21:1.", fr: "Le cœur d’un roi est comme des ruisseaux d’eau dans la main de Dieu. Il le dirige partout où il veut (Prov. 21:1)."}
   - {source: verses, anchor: "v-e20f2a27", file: "corpus/verses/verses-22.md", line: 985, dyu: "Ne ye tɔɔrɔ . . . sɔrɔ mɔgɔjuguw bolo Efɛzi dugu kɔnɔ.—1 Kor. 15:32.", fr: "J’ai combattu contre des bêtes sauvages à Éphèse (1\u00a0Cor. 15:32)."}
   - {source: verses, anchor: "v-e77a87b9", file: "corpus/verses/verses-22.md", line: 1505, dyu: "Aw k’aw ka haminakow bɛɛ to a bolo, bari a be janto aw la.—1 Piyɛri 5:7.", fr: "Déchargez-\u200bvous sur lui de toute votre inquiétude, parce qu’il se soucie de vous (1\u00a0Pierre 5:7)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
+  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## bólo

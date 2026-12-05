@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "yiran — yiran, yíran"
-description: "Forme écrite yiran : yiran, yíran (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite yiran : yiran, yíran (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "yiran"
 x-surfaces:
   - "yiran"
   - "yíran"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 ---
 
 ## yíran
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - frire
     - *ex.* Aïcha ka kafe min ni sisɛfan yiranni ye. — Aicha a pris son café avec une omelette.

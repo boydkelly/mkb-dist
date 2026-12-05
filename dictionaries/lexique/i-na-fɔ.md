@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "i n'a fɔ"
-description: "Entrée du lexique (personal) : i n'a fɔ, 1 sens."
+description: "Entrée du lexique (julakan) : i n'a fɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "i-na-fɔ"
 x-form-loose: "i-na-fo"
 x-surfaces: ["i n'a fɔ"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## i n'a fɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (exp) comme / par exemple
     - *ex.* i n'a fɔ misali la. — comme dans la mosqué…

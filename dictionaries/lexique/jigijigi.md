@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jigijigi — jigijigi, jìgijigi"
-description: "Forme écrite jigijigi : jigijigi, jìgijigi (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite jigijigi : jigijigi, jìgijigi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -14,14 +14,14 @@ x-form: "jigijigi"
 x-surfaces:
   - "jigijigi"
   - "jìgijigi"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p307-11", file: "corpus/proverbs/proverbs.md", line: 611, dyu: "Dunuɲa ye jigijigi caaman, ani yɛlɛyɛlɛ caaman ye.", fr: "La vie c'est beaucoup de montées et beaucoup de descentes."}
 ---
 
 ## jìgijigi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pente, descente
     - *ex.* jigijigisen / yɛlɛyɛlɛsen — escalier, échelle

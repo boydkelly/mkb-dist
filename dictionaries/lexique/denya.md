@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "denya — denya, dénya"
-description: "Forme écrite denya : denya, dénya (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite denya : denya, dénya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "denya"
 x-surfaces:
   - "denya"
   - "dénya"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## denya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - enfance
 

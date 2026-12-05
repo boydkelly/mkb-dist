@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲinɛ — nyana, nyɛna, ɲina, ɲinɛ, ɲìna, ɲìnan, ɲìnɛ, ɲínɛ, ɲɛ̀nɛ"
-description: "Forme écrite ɲinɛ : nyana, nyɛna, ɲina, ɲinɛ, ɲìna, ɲìnan, ɲìnɛ, ɲínɛ, ɲɛ̀nɛ (personal, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite ɲinɛ : nyana, nyɛna, ɲina, ɲinɛ, ɲìna, ɲìnan, ɲìnɛ, ɲínɛ, ɲɛ̀nɛ (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-surfaces:
   - "ɲìnɛ"
   - "ɲínɛ"
   - "ɲɛ̀nɛ"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 213, dyu: "Ɲinan ɲɔ nana kosɛbɛ.", fr: "Cette année, le mil a bien donné."}
   - {source: proverbs, anchor: "pothers-41", file: "corpus/proverbs/proverbs.md", line: 121, dyu: "An kana ɲinɛ an yɛrɛ kɔ.", fr: "N'oublions pas nous mêmes."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## ɲìnɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - oublier
     - *ex.* i kana ɲinɛ. — Il ne faut pas oublié.

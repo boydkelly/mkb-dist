@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "hɔrɔn — hɔrɔn, hɔ́rɔn"
-description: "Forme écrite hɔrɔn : hɔrɔn, hɔ́rɔn (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite hɔrɔn : hɔrɔn, hɔ́rɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "horon"
 x-surfaces:
   - "hɔrɔn"
   - "hɔ́rɔn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
+  - {source: udhr, anchor: "udhr-1", file: "corpus/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
 ---
 
 ## hɔ́rɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - homme libre, noble
     - *ex.* hɔrɔnya — liberté, noblesse

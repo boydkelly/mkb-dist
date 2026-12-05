@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sanji — sanji, sánji"
-description: "Forme écrite sanji : sanji, sánji (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite sanji : sanji, sánji (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "sanji"
 x-surfaces:
   - "sanji"
   - "sánji"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
   - {source: proverbs, anchor: "p298-10", file: "corpus/proverbs/proverbs.md", line: 2776, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## sánji
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - année
     - *ex.* i sanji bɛ joli ? — Quel âge as tu ?

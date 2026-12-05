@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiyentɔya — fiyentɔya, fyén tɔ ya, fíyentɔya"
-description: "Forme écrite fiyentɔya : fiyentɔya, fyén tɔ ya, fíyentɔya (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite fiyentɔya : fiyentɔya, fyén tɔ ya, fíyentɔya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "fiyentɔya"
   - "fyén tɔ ya"
   - "fíyentɔya"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p308-16", file: "corpus/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
   - {source: proverbs, anchor: "p308-17", file: "corpus/proverbs/proverbs.md", line: 806, dyu: "Fiyentɔya o, nanbaraya o, wurudennin ka nin bɛɛ kɛ ka tɛmɛn.", fr: "Vivre sans voir, sans marcher, le petit chiot a passé par toutes ces étapes."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## fiyentɔya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cécité
     - *ex.* Fiyentɔya ladegi man gwo. — Faire l’aveugle n’est pas difficile.

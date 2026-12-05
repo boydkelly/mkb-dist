@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ɲinan — nyinan, ɲinan, ɲìnan, ɲínan"
-description: "Forme écrite ɲinan : nyinan, ɲinan, ɲìnan, ɲínan (personal, sante ; 3 entrées, 3 sens)."
+description: "Forme écrite ɲinan : nyinan, ɲinan, ɲìnan, ɲínan (julakan, sante ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "ɲinan"
   - "ɲìnan"
   - "ɲínan"
-x-dicts: [personal, sante]
+x-dicts: [julakan, sante]
 x-attestations:
   - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 213, dyu: "Ɲinan ɲɔ nana kosɛbɛ.", fr: "Cette année, le mil a bien donné."}
   - {source: proverbs, anchor: "pothers-29", file: "corpus/proverbs/proverbs.md", line: 1991, dyu: "Mɔgɔ tɛ samara bɔ i ka sokɔnɔ ɲinan kanma.", fr: "On n'enlève pas sa chaussure pour courir après la souris de sa maison."}
@@ -27,7 +27,7 @@ x-attestations:
 
 ## ɲínan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - cette année
     - *ex.* a bɛ taga ɲinan le. — C'est cette année qu'il s'en va.
@@ -35,7 +35,7 @@ x-attestations:
 
 ## ɲìnan
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - souris
     - *ex.* n ɲinɛ na ɲinan ɲinaw kɔ. — J'ai oublié les souris de cette année.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "voca"
-description: "Entrée du lexique (personal) : voca, 1 sens."
+description: "Entrée du lexique (julakan) : voca, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "voca"
 x-surfaces: ["voca"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## voca
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - avocat
     - *ex.* voca nin ye joli ye? — Combien coûte cet avocat?

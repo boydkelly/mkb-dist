@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wele — weele, wele, wéele, wéle"
-description: "Forme écrite wele : weele, wele, wéele, wéle (personal, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite wele : weele, wele, wéele, wéle (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "wele"
   - "wéele"
   - "wéle"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
   - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 334, dyu: "A ka a balimaw bɛɛ wele ka o sigi ko o ye cogoya ɲini o facɛ ta hejitaga ko ra.", fr: "Il appela tous ses frères, les réunit et ils se concertèrent pour trouver une solution à ce problème de pèlerinage."}
@@ -36,7 +36,7 @@ x-attestations:
 
 ## wele
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - appeler
     - *ex.* n bena i weele sini sɔgɔma. — Je vais t'appeler demain matin.

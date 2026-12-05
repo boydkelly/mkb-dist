@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔgɔ — nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ"
-description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (personal, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "nɔ̀gɔ"
   - "nɔ̀gɔn"
   - "nɔ́gɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 266, dyu: "Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»", fr: "Fatimata dit : «Non, je ne ferai plus une chose pareille. »"}
   - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
@@ -34,7 +34,7 @@ x-attestations:
 
 ## nɔ́gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - salir
     - *ex.* ni fani nɔgɔla, i b'a ko. — Si le pagne est sali, lave le.
@@ -43,7 +43,7 @@ x-attestations:
 
 ## nɔ̀gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) facile
     - *ex.* a ka nɔgɔ. — C'est facile.
@@ -64,13 +64,6 @@ x-attestations:
 - facile
     - *ex.* o ka nɔgɔ — Ils sont faciles.
 
-## nɔ̀gɔ
-
-*coulibaly (dyu)*
-
-- facile
-    - *ex.* o ka nɔgɔ — Ils sont faciles
-
 ## nɔ́gɔ
 
 *coulibaly (dyu)*
@@ -78,6 +71,13 @@ x-attestations:
 - salir
     - *ex.* ni fani nɔgɔla, i b'a ko — Si le pagne est sali, tu le laves
   - saleté, engrais
+
+## nɔ̀gɔ
+
+*coulibaly (dyu)*
+
+- facile
+    - *ex.* o ka nɔgɔ — Ils sont faciles
 
 ## nɔgɔ
 

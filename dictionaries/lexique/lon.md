@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lon — lon, loon, lón"
-description: "Forme écrite lon : lon, loon, lón (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite lon : lon, loon, lón (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,7 +15,7 @@ x-surfaces:
   - "lon"
   - "loon"
   - "lón"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
   - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
@@ -46,7 +46,7 @@ x-attestations:
 
 ## lón
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) jour
     - *ex.* loon o loon sanji bɛ na. — Chaque jour il pleut.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sani — sani, saniman, sán', sáni, sánni, sánti, séni"
-description: "Forme écrite sani : sani, saniman, sán', sáni, sánni, sánti, séni (personal, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite sani : sani, saniman, sán', sáni, sánni, sánti, séni (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
   - "sánni"
   - "sánti"
   - "séni"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-03", file: "corpus/syllabaire/dyu/syllabaire.md", line: 14, dyu: "Minata bɛ kaba san.", fr: "Minata achète du maïs."}
   - {source: syllabaire, anchor: "segment-08", file: "corpus/syllabaire/dyu/syllabaire.md", line: 41, dyu: "Fatimata bɛ lɔgɔ san.", fr: "Fatimata achète du bois."}
@@ -70,7 +70,7 @@ x-attestations:
 
 ## sáni
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) propre
     - *ex.* fani ka sani. — Le pagne est propre.

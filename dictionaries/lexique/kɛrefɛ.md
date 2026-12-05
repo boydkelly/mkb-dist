@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɛrefɛ — gɛrefɛ, kɛrefɛ, kɛ̀re(+fɛ̀), kɛ̀refɛ̀"
-description: "Forme écrite kɛrefɛ : gɛrefɛ, kɛrefɛ, kɛ̀re(+fɛ̀), kɛ̀refɛ̀ (personal, coulibaly ; 2 entrées, 2 sens)."
+description: "Forme écrite kɛrefɛ : gɛrefɛ, kɛrefɛ, kɛ̀re(+fɛ̀), kɛ̀refɛ̀ (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -17,12 +17,12 @@ x-surfaces:
   - "kɛrefɛ"
   - "kɛ̀re(+fɛ̀)"
   - "kɛ̀refɛ̀"
-x-dicts: [personal, coulibaly]
+x-dicts: [julakan, coulibaly]
 ---
 
 ## kɛ̀refɛ̀
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - à côté de
     - *ex.* a bɛ sigi kɛrɛfɛ dugu. — Il habite la ville voisine.

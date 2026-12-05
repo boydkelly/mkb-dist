@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "diminin"
-description: "Entrée du lexique (personal) : diminin, 1 sens."
+description: "Entrée du lexique (julakan) : diminin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,7 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "diminin"
 x-surfaces: ["diminin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p297-6", file: "corpus/proverbs/proverbs.md", line: 471, dyu: "Dɛgɛminbaga da kurunin lo, nka a diminin tɛ.", fr: "Le buveur de dégué a la bouche bien fermée, mais il n'est fâché."}
   - {source: proverbs, anchor: "p294-23", file: "corpus/proverbs/proverbs.md", line: 1821, dyu: "Mɔgɔ min b'a fɔ i diminin ma ko i ye sabari, ni o ma kɛ i ɲin ye, i jugu tɛ.", fr: "Celui qui te dit de te calmer quand tu es fâché, même s'il n'est pas ton ami, il n'est pas ton ennemi."}
@@ -20,7 +20,7 @@ x-attestations:
 
 ## diminin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fâché
     - *ex.* N muso diminin bɛ n kɔrɔ sabu n ma a ya fani kura san. — Ma femme est fâcheé avec moi parce que je ne lui a pas acheté de nouveaux habilles.

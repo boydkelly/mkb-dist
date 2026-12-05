@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sabu — sabu, sabula, sáabu, sábi, sábu, sábula"
-description: "Forme écrite sabu : sabu, sabula, sáabu, sábi, sábu, sábula (personal, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite sabu : sabu, sabula, sáabu, sábi, sábu, sábula (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
   - "sábi"
   - "sábu"
   - "sábula"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-10", file: "corpus/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
   - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 57, dyu: "Sonsani k’o fɔ sabu a tun b’a fɛ ka Suruku lakisi.", fr: "«\u00a0Laissez-moi voir d’abord.\u00a0»"}
@@ -26,7 +26,7 @@ x-attestations:
 
 ## sábu
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (conj.) parce que
     - *ex.* a ma se ka na, sabu a ma mobili sara sɔrɔ. — Il n'a pu venir, parce qu'il na pas eu les frais de transport.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sa — sa, syɛn, syɛ̀n, sà, sá"
-description: "Forme écrite sa : sa, syɛn, syɛ̀n, sà, sá (personal, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
+description: "Forme écrite sa : sa, syɛn, syɛ̀n, sà, sá (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "syɛ̀n"
   - "sà"
   - "sá"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p302-18", file: "corpus/proverbs/proverbs.md", line: 166, dyu: "Bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !", fr: "Un porc-épic est mort, un autre porc-épic est mort, si le hérisson n'est pas un bâtard, c'est lui qui doit être le chef de village maintenant."}
   - {source: proverbs, anchor: "pothers-3", file: "corpus/proverbs/proverbs.md", line: 491, dyu: "Dimi le bɛ dimi sa.", fr: "C'est le mal qui guérit le mal."}
@@ -48,7 +48,7 @@ x-attestations:
 
 ## sà
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) finir
     - *ex.* ni kalo sara n bɛ taga so. — Après la fin du mois je rentre à la maison.

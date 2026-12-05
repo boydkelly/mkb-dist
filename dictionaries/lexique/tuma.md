@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tuma — tuma, tuman, tùma"
-description: "Forme écrite tuma : tuma, tuman, tùma (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite tuma : tuma, tuman, tùma (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "tuma"
   - "tuman"
   - "tùma"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 202, dyu: "Fatimata nana kɔnɔ ta tuma min na, a ka karo kɔnɔntɔn kɛ.", fr: "Quand enfin Fatimata fut enceinte, elle fit les neuf mois."}
   - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
@@ -35,14 +35,14 @@ x-attestations:
   - {source: verses, anchor: "v-fa0dfada", file: "corpus/verses/verses-22.md", line: 1140, dyu: "Ni suuw tena kunun, o tuma na: “An ka dumuni kɛ ka minni kɛ, bari sini an bena sa.”—1 Kor. 15:3…", fr: "Si les morts ne doivent pas être ressuscités, «\u00a0mangeons et buvons, car demain il nous faudra mourir\u00a0» (1\u00a0Cor. 15:32)."}
   - {source: verses, anchor: "v-b8fc99f2", file: "corpus/verses/verses-22.md", line: 1255, dyu: "N’u tilanna u ka seereya la tuma min na, sogo dɔ bena . . . u kɛlɛ. A bena se u kɔrɔ k’u faga.—…", fr: "Quand ils auront fini de rendre témoignage, la bête sauvage […] leur fera la guerre, les vaincra et les tuera (Rév. 11:7)."}
   - {source: verses, anchor: "v-7ba31bc2", file: "corpus/verses/verses-22.md", line: 1455, dyu: "U be binjugu tigɛ k’a jɛni cogo min na, o koo ɲɔgɔn bena kɛ diɲɛ laban tuma na.—Mat. 13:40.", fr: "La mauvaise herbe est ramassée et brûlée\u00a0: c’est ce qui arrivera dans la période finale du monde (Mat. 13:40)."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
+  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 48, dyu: "2. Mɔgɔ sí te se kà mìna kó la, kó’ mín kɛtuma’ kà à sɔrɔ kójugu tɛ i ya jàmana’ kɔnɔ, wálima d…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
+  - {source: udhr, anchor: "udhr-21", file: "corpus/udhr/dyu/udhr.md", line: 87, dyu: "3. Jàma’ ŋàniya’ le ye màrabólo’ ya fànga’ jù’ ye ; jàma’ be ò ŋàniyayíra’ lánkɛnɛmaya kàlafíli…", fr: "3. La volonté du peuple est le fondement de l’autorité des pouvoirs publics ; cette volonté doit s’exprimer par des élections honnêtes qui doivent avoir lieu périodiquement, au suffrage universel égal et au vote secret ou suivant une procédure équivalente assurant la liberté du vote."}
+  - {source: udhr, anchor: "udhr-24", file: "corpus/udhr/dyu/udhr.md", line: 99, dyu: "Bɛɛ ká kán ni làganfíya’ ni dàamu’ ye : ò be à yìra ko dàn ká kán kà ye báara’ kùntaga’ la, báa…", fr: "Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques."}
 ---
 
 ## tùma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) alors, à ce moment là
     - *ex.* o tuma kaba mɔna. — Alors le maïs était mûr.

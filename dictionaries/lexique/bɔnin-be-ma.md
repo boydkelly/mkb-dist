@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔnin be… ma"
-description: "Entrée du lexique (personal) : bɔnin be… ma, 1 sens."
+description: "Entrée du lexique (julakan) : bɔnin be… ma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "bɔnin-be-ma"
 x-form-loose: "bonin-be-ma"
 x-surfaces: ["bɔnin be… ma"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## bɔnin be… ma
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) ressembler à…
     - *ex.* a bɔnin bɛ wulu ma. — Il ressemble à un chien.

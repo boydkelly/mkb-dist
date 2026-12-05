@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "toron — tolon, toron, tóron"
-description: "Forme écrite toron : tolon, toron, tóron (personal, bamadaba ; 2 entrées, 3 sens)."
+description: "Forme écrite toron : tolon, toron, tóron (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,7 +15,7 @@ x-surfaces:
   - "tolon"
   - "toron"
   - "tóron"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p294-30", file: "corpus/proverbs/proverbs.md", line: 1906, dyu: "Mɔgɔ tɛ don sulaw ta toron na, ko dɔ kukala kana maga i ra.", fr: "On ne peut pas entrer dans le jeu des singes, sans que la queue de l'un ne te touche."}
   - {source: proverbs, anchor: "p301-22", file: "corpus/proverbs/proverbs.md", line: 3341, dyu: "Toron ni yɛrɛko le bɛ dugu diya.", fr: "C'est les jeux et le rire qui rendent le village intéressant."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## tóron
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n.) amusement, plaisanterie
     - *ex.* dɔn man di a ye, tolon man di a ye. — Il n'aime pas la danse et il n'aime pas s'amuser.

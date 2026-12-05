@@ -4,7 +4,7 @@ title: "fanaya — fanaya, fànaya"
 description: "Forme écrite fanaya : fanaya, fànaya (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Mensonge
-    - *cf. syn.* kalo, kalotikè, wuya
+    - *cf. syn.* kalo, kalotikɛ, wuya
 
 ## fànaya
 

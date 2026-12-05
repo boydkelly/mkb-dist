@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nanbaranin"
-description: "Entrée du lexique (personal) : nanbaranin, 1 sens."
+description: "Entrée du lexique (julakan) : nanbaranin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "nanbaranin"
 x-surfaces: ["nanbaranin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## nanbaranin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) paralysé
     - *ex.* mun le ka di nanbara ye, 'na n'bi ta' kɔ ? — Qu'est ce que le paralysé aime, si ce n'est 'viens que je te prenne!'

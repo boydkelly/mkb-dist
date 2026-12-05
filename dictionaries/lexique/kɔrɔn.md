@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔrɔn — kɔrɔn, kɔ́rɔn"
-description: "Forme écrite kɔrɔn : kɔrɔn, kɔ́rɔn (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite kɔrɔn : kɔrɔn, kɔ́rɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "koron"
 x-surfaces:
   - "kɔrɔn"
   - "kɔ́rɔn"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## kɔ́rɔn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - est
     - *cf. syn.* terebɔ

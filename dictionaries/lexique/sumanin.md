@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sumanin"
-description: "Entrée du lexique (personal) : sumanin, 1 sens."
+description: "Entrée du lexique (julakan) : sumanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "sumanin"
 x-surfaces: ["sumanin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sumanin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (adj.) calme
     - *ex.* cɛ nin sumanin lo. — Cet homme est calme.

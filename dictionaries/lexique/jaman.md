@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jaman — jaman, jáman"
-description: "Forme écrite jaman : jaman, jáman (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite jaman : jaman, jáman (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "jaman"
 x-surfaces:
   - "jaman"
   - "jáman"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 ---
 
 ## jáman
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (v) se fâcher / gronder
     - *ex.* À jaman na n kuna (kan) — Il m’a grondé (il m’a crié dessus)

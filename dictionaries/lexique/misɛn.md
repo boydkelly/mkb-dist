@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "misɛn — misɛn, mìsɛn"
-description: "Forme écrite misɛn : misɛn, mìsɛn (personal, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite misɛn : misɛn, mìsɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-form-loose: "misen"
 x-surfaces:
   - "misɛn"
   - "mìsɛn"
-x-dicts: [personal, bamadaba]
+x-dicts: [julakan, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p298-36", file: "corpus/proverbs/proverbs.md", line: 2961, dyu: "Sa ɲa ka misɛn, nka boro tɛ su a ra.", fr: "Le serpent a des petits yeux, mais on ne peut y mettre le doigt (en signe de mépris)."}
 ---
 
 ## misɛn
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - petit
     - *ex.* wari misɛn tɛ yan. — Il n'y a pas de monnaie.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nagasi — nagasi, nàgasi"
-description: "Forme écrite nagasi : nagasi, nàgasi (personal, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite nagasi : nagasi, nàgasi (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,14 +14,14 @@ x-form: "nagasi"
 x-surfaces:
   - "nagasi"
   - "nàgasi"
-x-dicts: [personal, sante, bamadaba]
+x-dicts: [julakan, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-74ca7e42", file: "corpus/verses/verses-22.md", line: 280, dyu: "A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.", fr: "Ce royaume […] pulvérisera tous ces royaumes et y mettra fin (Dan. 2:44)."}
 ---
 
 ## nagasi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - affaiblir
 

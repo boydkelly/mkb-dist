@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛgɛnɛgɛ — nɛgɛnɛgɛ, nɛ́gɛnɛgɛ"
-description: "Forme écrite nɛgɛnɛgɛ : nɛgɛnɛgɛ, nɛ́gɛnɛgɛ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite nɛgɛnɛgɛ : nɛgɛnɛgɛ, nɛ́gɛnɛgɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,12 @@ x-form-loose: "negenege"
 x-surfaces:
   - "nɛgɛnɛgɛ"
   - "nɛ́gɛnɛgɛ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
 ## nɛ́gɛnɛgɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - tromper
     - *ex.* muso ka Amadu nɛgɛnɛgɛ k'a ta wari mina a la. — La femme a trompé Amadou pour lui prendre son argent.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "lakɔlifa"
-description: "Entrée du lexique (personal) : lakɔlifa, 1 sens."
+description: "Entrée du lexique (julakan) : lakɔlifa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "lakɔlifa"
 x-form-loose: "lakolifa"
 x-surfaces: ["lakɔlifa"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## lakɔlifa
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - professeur
     - *ex.* lakɔlifa ka mobili san. — Le professeur a acheté une voiture.

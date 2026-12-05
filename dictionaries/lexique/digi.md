@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "digi — digi, dígi"
-description: "Forme écrite digi : digi, dígi (personal, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite digi : digi, dígi (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "digi"
 x-surfaces:
   - "digi"
   - "dígi"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
   - {source: proverbs, anchor: "pothers-83", file: "corpus/proverbs/proverbs.md", line: 481, dyu: "Digi dan ye danan ye", fr: "Tout à une limite (se dit dans un contexte d'exaspération)"}
@@ -23,13 +23,13 @@ x-attestations:
 
 ## digi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pousser, appuyer
 
 ## dígi
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - pousser, presser
     - *ex.* a ka mobili digi. — Il a poussé la voiture.

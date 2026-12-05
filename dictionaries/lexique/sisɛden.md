@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sisɛden"
-description: "Entrée du lexique (personal) : sisɛden, 1 sens."
+description: "Entrée du lexique (julakan) : sisɛden, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -13,12 +13,12 @@ x-langs: [dyu]
 x-form: "sisɛden"
 x-form-loose: "siseden"
 x-surfaces: ["sisɛden"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## sisɛden
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - poussin
     - *cf.* sìsɛ

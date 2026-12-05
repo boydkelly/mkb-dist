@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɔgɔ — bwà, bɔgɔ, bɔ̀gɔ"
-description: "Forme écrite bɔgɔ : bwà, bɔgɔ, bɔ̀gɔ (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite bɔgɔ : bwà, bɔgɔ, bɔ̀gɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -16,7 +16,7 @@ x-surfaces:
   - "bwà"
   - "bɔgɔ"
   - "bɔ̀gɔ"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
   - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
@@ -24,7 +24,7 @@ x-attestations:
 
 ## bɔ̀gɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - boue, terre
     - *ex.* bɔgɔlaman ye bɔgɔ min na. — Terreuse, c'est ce qui contient la terre.

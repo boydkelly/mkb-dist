@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dugumɛnɛnin — dugumɛnɛ, dugumɛnɛnin"
-description: "Forme écrite dugumɛnɛnin : dugumɛnɛ, dugumɛnɛnin (personal ; 1 entrées, 1 sens)."
+description: "Forme écrite dugumɛnɛnin : dugumɛnɛ, dugumɛnɛnin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,14 +15,14 @@ x-form-loose: "dugumenenin"
 x-surfaces:
   - "dugumɛnɛ"
   - "dugumɛnɛnin"
-x-dicts: [personal]
+x-dicts: [julakan]
 x-attestations:
   - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
 ---
 
 ## dugumɛnɛnin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - fourmi
     - *ex.* dugumɛnɛ siman — fourmi ailé

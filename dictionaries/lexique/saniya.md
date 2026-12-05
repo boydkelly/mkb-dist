@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "saniya — saniya, sàniya, sániya"
-description: "Forme écrite saniya : saniya, sàniya, sániya (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite saniya : saniya, sàniya, sániya (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,14 @@ x-surfaces:
   - "saniya"
   - "sàniya"
   - "sániya"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: verses, anchor: "v-ba76e4c1", file: "corpus/verses/verses-22.md", line: 1375, dyu: "I tɔgɔ ka saniya.—Mat. 6:9, Bible senuma.", fr: "Que ton nom soit sanctifié (Mat. 6:9)."}
 ---
 
 ## sàniya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rendre propre
     - *ex.* an k'an yɛrɛ saniya kenɛya kosɔn. — Rendons nous propre pour la santé.

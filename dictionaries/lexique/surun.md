@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "surun — surun, sùrun"
-description: "Forme écrite surun : surun, sùrun (personal, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite surun : surun, sùrun (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "surun"
 x-surfaces:
   - "surun"
   - "sùrun"
-x-dicts: [personal, youssouf, coulibaly, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p305-29", file: "corpus/proverbs/proverbs.md", line: 301, dyu: "Cɛ dɔ ka surun, nka a ta dereke kan tɛ mina dɛ !", fr: "Certains hommes sont courts, mais on ne peut pas attraper les colles de leur chemise."}
   - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
@@ -22,7 +22,7 @@ x-attestations:
 
 ## sùrun
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (vs.) court, de petite taille
     - *ex.* n ma surun ni bɛɛ ye. — Je ne suis pas le plus court.

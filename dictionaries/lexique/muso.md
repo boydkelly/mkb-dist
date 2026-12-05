@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "muso — muso, mùso"
-description: "Forme écrite muso : muso, mùso (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite muso : muso, mùso (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,7 +14,7 @@ x-form: "muso"
 x-surfaces:
   - "muso"
   - "mùso"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 96, dyu: "Musa ni a muso ka ku bɔ.", fr: "Moussa et sa femme ont récolté l'igname."}
   - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
@@ -34,7 +34,7 @@ x-attestations:
   - {source: proverbs, anchor: "p301-8", file: "corpus/proverbs/proverbs.md", line: 2816, dyu: "Ni surugu ka i muso ɲamɔgɔcɛ mina, mɔgɔ ma surugu ci, nka surugu ma kojugu kɛ.", fr: "Si l'hyène attrape l'amant de ta femme, personne n'a demandé ça à l'hyène, mais ce que l'hyène a fait là n'est pas mauvais."}
   - {source: proverbs, anchor: "p302-35", file: "corpus/proverbs/proverbs.md", line: 2856, dyu: "Nin muso cɛ ka ɲi ! A jogo ka ɲi, a cɛ ɲininka fɔlɔ dɛ !", fr: "Ah ! Cette femme est belle ! Elle a un bon caractère ! Pose la question à son mari d'abord."}
   - {source: proverbs, anchor: "p299-27", file: "corpus/proverbs/proverbs.md", line: 3131, dyu: "Sogomuso kɔnɔman, donsocɛ muso kɔnɔman, dɔ na kɛ dɔ ta nanji ye.", fr: "La femme enceinte de la proie, la femme enceinte du chasseur, l'un sera sauce pour l'autre."}
-  - {source: proverbs, anchor: "p301-6", file: "corpus/proverbs/proverbs.md", line: 3231, dyu: "Surugu ko : « serilon na muso bɛɛ cɛ kaɲi. »", fr: "L'hyène dit « le jour de la fête toutes les femmes sont belles. »"}
+  - {source: proverbs, anchor: "p301-6", file: "corpus/proverbs/proverbs.md", line: 3231, dyu: "Surugu ko : « serilon na muso bɛɛ cɛ ka ɲi. »", fr: "L'hyène dit « le jour de la fête toutes les femmes sont belles. »"}
   - {source: verses, anchor: "v-8ca42e3a", file: "corpus/verses/verses-22.md", line: 375, dyu: "Muso minw kɔrɔla, i ka olu [minɛ] i n’a fɔ i bamusow, muso minw ma kɔrɔ . . . i n’a fɔ i kɔrɔmu…", fr: "[Traite] les femmes d’âge mûr comme des mères, les jeunes femmes comme des sœurs (1\u00a0Tim. 5:2)."}
   - {source: verses, anchor: "v-305aa0cf", file: "corpus/verses/verses-22.md", line: 865, dyu: "Muso fana kuntigi y’a cɛɛ ye.—1 Kor. 11:3.", fr: "Le chef de la femme, c’est l’homme (1\u00a0Cor. 11:3)."}
   - {source: verses, anchor: "v-7e987a6f", file: "corpus/verses/verses-22.md", line: 1100, dyu: "Muso minw kɔrɔla, i ka olu ladi i n’a fɔ i bamusow, muso minw ma kɔrɔ, ka olu ladi i n’a fɔ i k…", fr: "Supplie […] les femmes d’âge mûr comme des mères, les jeunes femmes comme des sœurs, en toute pureté (1\u00a0Tim. 5:1,\u00a02)."}
@@ -54,16 +54,16 @@ x-attestations:
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 25, dyu: "Sonsani le ka muso sɔrɔ !", fr: "C’est Lièvre qui a gagné\u00a0!"}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 26, dyu: "Sonsani le ka muso sɔrɔ !»", fr: "C’est Lièvre qui a gagné\u00a0!»"}
   - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 27, dyu: "O ka muso belebele nin ta k’a di Sonsani ma ten fu.", fr: "Ainsi, l’éléphant donna cette énorme femme au lièvre."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
-  - {source: udhr, anchor: "", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 10, dyu: "K’a d’a kan ko Diɲe kabilatɔn y’a ɲaniya dantigɛ kokura, kabilaw Bɛnkansɛbɛn kɔnɔ, ko ale siril…", fr: "Considérant que dans la Charte les peuples des Nations Unies ont proclamé à nouveau leur foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité des droits des hommes et des femmes, et qu’ils se sont déclarés résolus à favoriser le progrès social et à instaurer de meilleures conditions de vie dans une liberté plus grande,"}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
+  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 19, dyu: "Mɔgɔ’ bɛɛ dɔ bɛ kà à lɔn kó í ká kán ní mɔgɔya hákɛyaw ní à hɔrɔnya kófɔnin’ bɛɛ ye nìn dàntigɛ…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
+  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
 ---
 
 ## mùso
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - (n) femme
     - *ex.* muso nin cɛ ka ɲi. — Cette femme est belle.
@@ -111,7 +111,7 @@ x-attestations:
 - femme
     - *ex.* musoba — brave femme (sens noble) = maîtresse (sens péjoratif)
     - *ex.* musobakɔrɔ — jeune femme qui a accompli toutes les coutumes spécialement celles qui suivent l’excision
-    - *ex.* musocɛ — mari ; muso cè/ salen = veuve
+    - *ex.* musocɛ — mari ; muso cɛ/ salen = veuve
     - *ex.* musokɛlɛ — accouchement difficile avec mort de la mère
 
 ## mùso

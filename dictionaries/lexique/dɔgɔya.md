@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔgɔya — dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette"
-description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (personal, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
   - "dɔ́gɔya"
   - "jwá ya"
   - "ta cadette"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: proverbs, anchor: "p309-19", file: "corpus/proverbs/proverbs.md", line: 2211, dyu: "N'i ka bon dɔ tuba wuri ka taga a biri dɔwɛrɛ kunna, n'a ma bonya a ma, a bɛ dɔgɔya a ma.", fr: "Si tu enlèves le toit d'une maison pour aller le mettre sur une autre, il sera ou trop large, ou trop étroit."}
   - {source: proverbs, anchor: "p291-20", file: "corpus/proverbs/proverbs.md", line: 2561, dyu: "Ni fɛn ka dɔgɔya yɔrɔ min a bɛ kari o yɔrɔ le ra.", fr: "Là où c'est mince, c'est là que ça se casse."}
@@ -29,7 +29,7 @@ x-attestations:
 
 ## dɔ̀gɔya
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - diminuer, sous-estimer
     - *ex.* i kana n dɔgɔya. — Ne me sous-estime pas.

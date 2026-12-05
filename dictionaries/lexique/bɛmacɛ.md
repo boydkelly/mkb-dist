@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bɛmacɛ — bɛmacɛ, bɛ́macɛ"
-description: "Forme écrite bɛmacɛ : bɛmacɛ, bɛ́macɛ (personal, youssouf, coulibaly ; 3 entrées, 3 sens)."
+description: "Forme écrite bɛmacɛ : bɛmacɛ, bɛ́macɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -15,14 +15,14 @@ x-form-loose: "bemace"
 x-surfaces:
   - "bɛmacɛ"
   - "bɛ́macɛ"
-x-dicts: [personal, youssouf, coulibaly]
+x-dicts: [julakan, youssouf, coulibaly]
 x-attestations:
   - {source: proverbs, anchor: "p301-18", file: "corpus/proverbs/proverbs.md", line: 3351, dyu: "Toto dinga sogibagajugu, lon dɔ i bɛ bɔ i bɛmacɛ dɔ sukoro kan.", fr: "Trop grand creuseur de trou de rat, un jour tu risques de déterrer les os d'un de tes ancêtres !"}
 ---
 
 ## bɛ́macɛ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - ancêtre
     - *ex.* totodinga sogibagajugu, lon dɔ i bɛ bɔ i bɛmacɛ dɔ sukoro kan. — Trop grand creuseur de trou de rat, un jour tu risques de déterrer les os d'un de tes ancêtres!

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "minnɔgɔ — minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ"
-description: "Forme écrite minnɔgɔ : minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite minnɔgɔ : minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
   - "minnɔgɔ"
   - "mìnaa"
   - "mìnnɔgɔ"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 x-attestations:
   - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
   - {source: proverbs, anchor: "p305-4", file: "corpus/proverbs/proverbs.md", line: 146, dyu: "Ba min bɛ kasi, minlɔgɔ tɛ o ra.", fr: "Le cabri qui bêle n'a pas soif."}
@@ -25,7 +25,7 @@ x-attestations:
 
 ## mìnnɔgɔ
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - soif
     - *ex.* banabagatɔ ko minnɔgɔ b'a la. — Le malade dit qu'il a soif.

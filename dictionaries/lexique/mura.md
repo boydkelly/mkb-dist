@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "mura — mura, múra"
-description: "Forme écrite mura : mura, múra (personal, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite mura : mura, múra (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,12 @@ x-form: "mura"
 x-surfaces:
   - "mura"
   - "múra"
-x-dicts: [personal, youssouf, coulibaly, sante, bamadaba]
+x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
 ## múra
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - rhume
     - *ex.* mura bɛ n na. — J'ai un rhume.

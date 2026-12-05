@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jamanin"
-description: "Entrée du lexique (personal) : jamanin, 1 sens."
+description: "Entrée du lexique (julakan) : jamanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-03T14:21:43Z"
+  at: "2026-12-05T12:15:24Z"
 tags:
   - lexique
   - dyu
@@ -12,12 +12,12 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "jamanin"
 x-surfaces: ["jamanin"]
-x-dicts: [personal]
+x-dicts: [julakan]
 ---
 
 ## jamanin
 
-*personal (dyu)*
+*julakan (dyu)*
 
 - coléreux
     - *ex.* musa jamanin bɛ. — Moussa est colérique.
