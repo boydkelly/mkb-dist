@@ -72,3 +72,15 @@ Raw file URLs work on both, so a single concept can be fetched without cloning:
 ```
 https://raw.githubusercontent.com/boydkelly/mkb-dist/main/dictionaries/lexique/mɔgɔya.md
 ```
+
+## Versions
+
+This repository carries the versions of the private `mkb` bundle: the tag here
+is the `mkb` tag, so `v0.3.3` means "`mkb` v0.3.3 with the non-redistributable
+material removed". Pin a tag when a cached copy would be a problem:
+
+```
+https://raw.githubusercontent.com/boydkelly/mkb-dist/v0.3.3/index.md
+```
+
+`main` is the newest publish; tags are added, never moved.
