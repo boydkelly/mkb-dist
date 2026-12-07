@@ -935,3 +935,7 @@ Nous regrettons cette décision qui pourrait entraver la diffusion dans l’espa
 De l’orthographe du mot dioula : il a été décidé que dans un texte français, on écrira désormais "dioula" et que la forme "jula" serait utilisé exclusivement dans les textes en dioula.
 
 L’ensemble des règles révisées en temps d’être rédigé sous forme d’articles avant d’être présenté à l’autorité politique pour officialisation.
+
+[^1]: Le contenu de la première version de cet article a été présenté au cours du séminaire organisé par la Sous commission national du dioula à Ouagadougou du 17 août au 9 septembre 1998. L’objectif du séminaire était la révision des règles orthographique du dioula.
+
+[^2]: Les participants au séminaire pour la révision des règles orthographique ont reconnu qu’ils rencontraient les mêmes difficultés.
