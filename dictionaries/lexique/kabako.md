@@ -4,7 +4,7 @@ title: "kabako — kabako, kàbako, kábako"
 description: "Forme écrite kabako : kabako, kàbako, kábako (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -50,3 +50,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (v vt) étonner
     - *ex.* nìn kìbaroya yé  à kábako kósɛbɛ ! — cette nouvelle l'a fort étonné !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

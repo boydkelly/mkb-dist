@@ -4,7 +4,7 @@ title: "ɲɛgɛnɛ — nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ"
 description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "ɲɛkɛnɛ"
   - "ɲɛ́gɛnɛ"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p295-16", file: "corpus/proverbs/proverbs.md", line: 1986, dyu: "Mɔgɔ tɛ ɲɛgɛnɛ kɛ, banba ye bɔ o ra ka i mina.", fr: "On ne peut pas uriner et qu'un crocodile en sort pour vous attraper."}
 ---
 
 ## ɲɛ́gɛnɛ
@@ -46,9 +44,4 @@ x-attestations:
     - *ex.* ɲɛ́gɛnɛ kɛ́ — uriner, pisser
     - *cf. syn.* súgunɛ, súgunɛ kɛ́, báwuli
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ tɛ ɲɛgɛnɛ kɛ, banba ye bɔ o ra ka i mina.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

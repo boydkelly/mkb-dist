@@ -4,7 +4,7 @@ title: "dusukun — dusukun, dùsukun"
 description: "Forme écrite dusukun : dusukun, dùsukun (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "dusukun"
   - "dùsukun"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-09bc9f31", file: "corpus/verses/verses-22.md", line: 1105, dyu: "Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…", fr: "Je louerai Dieu de tout mon cœur dans le groupe des hommes droits et dans l’assemblée (Ps. 111:1)."}
 ---
 
 ## dusukun
@@ -47,9 +45,4 @@ x-attestations:
     - *ex.* dùsukun b'á lá — elle a du courage
   - colère
 
-## Attestations
-
-### 📜 Versets
-
-- Ne na barika da Matigi ye ni ne dusukun bɛɛ ye, mɔgɔ tilennenw ani jamaba cɛma.—Zab. 111:1, Bib…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

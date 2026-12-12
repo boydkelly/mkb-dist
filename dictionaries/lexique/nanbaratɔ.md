@@ -4,7 +4,7 @@ title: "nanbaratɔ"
 description: "Entrée du lexique (julakan) : nanbaratɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "nanbaratɔ"
 x-form-loose: "nanbarato"
 x-surfaces: ["nanbaratɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p295-31", file: "corpus/proverbs/proverbs.md", line: 2081, dyu: "Mun le ka di nanbaratɔ ye, « na n b'i ta » kɔ ?", fr: "Qu'est ce que le paralysé aime, si ce n'est « viens que je te prenne !»"}
 ---
 
 ## nanbaratɔ
@@ -26,9 +24,4 @@ x-attestations:
     - *ex.* a ye nanbaratɔ ye. — C'est un escroc.
     - *cf. syn.* nanbara, namara
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mun le ka di nanbaratɔ ye, « na n b'i ta » kɔ ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

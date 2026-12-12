@@ -4,7 +4,7 @@ title: "bànakisɛtɔ"
 description: "Entrée du lexique (bamadaba) : bànakisɛtɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (adj) infecté
     - *ex.* bànakisɛtɔ cáman bɛ́ yèn mínnu t'á kàla mà k'ú mán kɛ́nɛ — beaucoup sont infectés tout en ignorant qu'ils sont  malades (Kb 10/06 p.2)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

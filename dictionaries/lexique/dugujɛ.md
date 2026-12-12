@@ -4,7 +4,7 @@ title: "dùgujɛ"
 description: "Entrée du lexique (bamadaba) : dùgujɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
     - *ex.* ò dùgujɛ, sú fɛ̀.. — le lendemain soir
     - *ex.* ù bɛ́ táa  syɔ̀ bɔ́  dón ní  dùgujɛ — ils vont tous les jours cueillir les haricots
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

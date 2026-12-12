@@ -4,7 +4,7 @@ title: "kundama — kundama, kùndama"
 description: "Forme écrite kundama : kundama, kùndama (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "kundama"
   - "kùndama"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-7b8691ac", file: "corpus/verses/verses-22.md", line: 1225, dyu: "Dɔ tora ka fara Yezu kundama n’a hakili kan. A koo diyara Ala ni mɔgɔw ye.—Luka 2:52.", fr: "Jésus continuait à progresser en sagesse et à se développer physiquement, et il avait de plus en plus la faveur de Dieu et des hommes (Luc 2:52)."}
 ---
 
 ## kundama
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) taille
 
-## Attestations
-
-### 📜 Versets
-
-- Dɔ tora ka fara Yezu kundama n’a hakili kan. A koo diyara Ala ni mɔgɔw ye.—Luka 2:52.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

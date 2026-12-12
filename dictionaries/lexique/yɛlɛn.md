@@ -4,7 +4,7 @@ title: "yɛlɛn — yɛlɛn, yɛ̀lɛ(n), yɛ̀lɛn"
 description: "Forme écrite yɛlɛn : yɛlɛn, yɛ̀lɛ(n), yɛ̀lɛn (julakan, coulibaly, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,6 @@ x-surfaces:
   - "yɛ̀lɛ(n)"
   - "yɛ̀lɛn"
 x-dicts: [julakan, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 389, dyu: "A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.", fr: "En tissant, ses pieds montaient et descendaient."}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 13, dyu: "Sula tagara yɛlɛn yiri kan ka sigi yi.", fr: "Personne ne le voyait."}
 ---
 
 ## yɛlɛn
@@ -58,15 +54,4 @@ x-attestations:
   - tendre
   - retrousser
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.
-
-- A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.
-
-### 🌿 Contes
-
-- Sula tagara yɛlɛn yiri kan ka sigi yi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

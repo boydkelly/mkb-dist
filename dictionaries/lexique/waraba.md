@@ -4,7 +4,7 @@ title: "waraba — waraba, wáraba"
 description: "Forme écrite waraba : waraba, wáraba (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "waraba"
   - "wáraba"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p302-26", file: "corpus/proverbs/proverbs.md", line: 1606, dyu: "Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.", fr: "C'est qu'on dit près du cadavre du lion on ne peut pas dire cela près de son vivant."}
 ---
 
 ## waraba
@@ -35,9 +33,4 @@ x-attestations:
 - (n) lion
     - *cf. syn.* jàra
 
-## Attestations
-
-### 💡 Proverbes
-
-- Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

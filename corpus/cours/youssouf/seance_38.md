@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 38 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -38,6 +38,7 @@ Bi tere la, mura, farigban, ɲindimi, torodimi, sumaya, tanshɔn, kɔnɔboli, su
 
 ## VOCABULAIRE
 
+<a id="vocabulaire"></a>
 **[glossary]**
 <!-- okf:glossary -->
 

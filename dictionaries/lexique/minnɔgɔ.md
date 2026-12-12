@@ -4,7 +4,7 @@ title: "minnɔgɔ — minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ"
 description: "Forme écrite minnɔgɔ : minlɔgɔ, minnɔgɔ, mìnaa, mìnnɔgɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,6 @@ x-surfaces:
   - "mìnaa"
   - "mìnnɔgɔ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 191, dyu: "Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.", fr: "Dans la journée, ils ont beaucoup souffert de la soif."}
-  - {source: proverbs, anchor: "p305-4", file: "corpus/proverbs/proverbs.md", line: 146, dyu: "Ba min bɛ kasi, minlɔgɔ tɛ o ra.", fr: "Le cabri qui bêle n'a pas soif."}
 ---
 
 ## mìnnɔgɔ
@@ -61,13 +58,4 @@ x-attestations:
 - (n) soif
     - *ex.* ò bɛ́  mìnnɔgɔ bìla  màa ná — ça donne soif
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Tere kɔnɔ, minnɔgɔ ka o tɔɔrɔ kosɛbɛ.
-
-### 💡 Proverbes
-
-- Ba min bɛ kasi, minlɔgɔ tɛ o ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

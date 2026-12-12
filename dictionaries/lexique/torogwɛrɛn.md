@@ -4,7 +4,7 @@ title: "torogwɛrɛn — torogwɛlɛ, torogwɛrɛn"
 description: "Forme écrite torogwɛrɛn : torogwɛlɛ, torogwɛrɛn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "torogwɛlɛ"
   - "torogwɛrɛn"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p301-21", file: "corpus/proverbs/proverbs.md", line: 3336, dyu: "Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.", fr: "Le sourd n'entend pas le ciel gronder, mais quand il pleut il le sait."}
 ---
 
 ## torogwɛrɛn
@@ -28,9 +26,4 @@ x-attestations:
     - *ex.* Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn. — Le sourd n’entend pas le ciel gronder, mais quand il pleut il le sait.
     - *cf. syn.* bobo
 
-## Attestations
-
-### 💡 Proverbes
-
-- Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

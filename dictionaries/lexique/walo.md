@@ -4,7 +4,7 @@ title: "walo — wàlo, wàlon"
 description: "Forme écrite walo : wàlo, wàlon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (v vt) écorner
     - *ex.* wòro kélen wálo  kà fɛ́ɛrɛn dí  né mà — divise la noix de cola et donne m'en un morceau
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

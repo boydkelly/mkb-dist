@@ -4,7 +4,7 @@ title: "ɲaamɛ — ɲàamɛ, ɲàmɛ, ɲáamu, ɲɔ̀gɔmɛ"
 description: "Forme écrite ɲaamɛ : ɲàamɛ, ɲàmɛ, ɲáamu, ɲɔ̀gɔmɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "ɲáamu"
   - "ɲɔ̀gɔmɛ"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p310-9", file: "corpus/proverbs/proverbs.md", line: 1526, dyu: "Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.", fr: "Le chameau voudrait bien se coucher sur le dos, mais sa bosse refuse."}
 ---
 
 ## ɲàamɛ
@@ -28,9 +26,4 @@ x-attestations:
 
 - (n) dromadaire
 
-## Attestations
-
-### 💡 Proverbes
-
-- Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

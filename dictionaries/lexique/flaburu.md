@@ -4,7 +4,7 @@ title: "flaburu — flaburu, fláburu"
 description: "Forme écrite flaburu : flaburu, fláburu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "flaburu"
   - "fláburu"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p296-18", file: "corpus/proverbs/proverbs.md", line: 2216, dyu: "N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.", fr: "Si tu enlèves l'acidité de l'oseille, ça devient une simple feuille."}
 ---
 
 ## fláburu
@@ -37,9 +35,4 @@ x-attestations:
 
 - feuille
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i ka da ta kumu bɔ a ra, a kɛra flaburu gwansan ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

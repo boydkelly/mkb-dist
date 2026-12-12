@@ -4,7 +4,7 @@ title: "alamisa — alamisa, àlamisa"
 description: "Forme écrite alamisa : alamisa, àlamisa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -43,3 +43,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (n) jeudi
     - *ex.* àlamisasu — mercredi soir (m à m : le soir du jeudi) (comme dans la Bible, la journée du jeudi commence par la nuit suivie du jour)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

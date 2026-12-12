@@ -4,7 +4,7 @@ title: "kanbele — kamelen, kanbele, kánbele"
 description: "Forme écrite kanbele : kamelen, kanbele, kánbele (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "kanbele"
   - "kánbele"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p292-1", file: "corpus/proverbs/proverbs.md", line: 1236, dyu: "Kanbele cɛsiri koɲuman bɛɛ tɛ kɛrɛkɛcɛ ye.", fr: "Tous les jeunes hommes aux ceintures bien attachées ne sont pas guerriers."}
 ---
 
 ## kánbele
@@ -40,9 +38,4 @@ x-attestations:
 
 - jeune homme
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kanbele cɛsiri koɲuman bɛɛ tɛ kɛrɛkɛcɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

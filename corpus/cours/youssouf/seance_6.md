@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 6 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -30,7 +30,45 @@ Il peut s’agir de simples habitudes quotidiennes, de reflexes acquis par expé
 
 La structure correspondant à l’expression de l’habituel est la suivante : Sujet + bɛ (auxiliaire) + objet + verbe
 
+<a id="premiere-structure"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |   |   |
+| --- | --- | --- | --- | --- |
+| N | bɛ | maro | domun |  |
+| Sujet | aux | objet | verbe |  |
+| Je |  | riz | manger | « je mange du riz » |
+
+<a id="premiere-structure-2"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |   |   |
+| --- | --- | --- | --- | --- |
+| Penda | bɛ | fani | feere |  |
+| Sujet | aux | objet | verbe |  |
+| Penda |  | pagne | vendre | « Penda vend des pagnes » |
+
+<a id="premiere-structure-3"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |   |   |
+| --- | --- | --- | --- | --- |
+| Ali dɔgɔcɛ | bɛ | nɔnɔ | min |  |
+| Sujet | aux | objet | verbe |  |
+| Ali cadet |  | lait | boire | « Le cadet d’Ali boit du lait » |
+
 Exemples suivis explications :
+
+<a id="premiere-structure-4"></a>
+**[table]**
+<!-- okf:table -->
+
+| (1) Youssouf bɛ seli. | Youssouf prie |
+| --- | --- |
+| (2) Coulibali tɛ sogo domun | Coulibaly ne mange pas de viande |
 
 Dans le premier exemple, le message implicite que l’on veut véhiculer est : « Youssouf est musulman et il effectue ses prières quotidiennes comme tout bon musulman ».
 Et non : « Youssouf est en train de prier ».
@@ -41,15 +79,85 @@ Ci-dessous des circonstants utilisés lors des échanges nécessitant l’emploi
 
 « Bɛɛ » correspond à « tous », « toutes », « tout »
 
+<a id="premiere-structure-5"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |
+| --- | --- | --- |
+| Lon bɛɛ | Tous les jours | Lon bɛɛ, silamanw bɛ seli |
+| Tɛnɛn bɛɛ | Tous les lundis | Tɛnɛn bɛɛ, a bɛ baara kɛ |
+| Kalo bɛɛ | Tous les mois | Kalo bɛɛ, Mahamane bɛ a ka sara ta |
+| San bɛɛ | Tous les ans | San bɛɛ, a bɛ mɔntɔrɔ kula san |
+
 Le « O » placé entre une forme dupliquée du circonstant traduit « Chaque »
 
+<a id="premiere-structure-6"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |
+| --- | --- | --- |
+| Lon o lon | Chaque jour | Lon o lon, Awa bɛ gwa kɛ so kɔnɔ |
+| Tɛnɛn o tɛnɛn | Chaque lundi | Tɛnɛn o tɛnɛn, n bɛ kafe min daraka la |
+| Kalo o kalo | Chaque mois | Kalo o kalo, Kadi bɛ a fakɛ saman wari la |
+| San o san | Chaque année | San o san, a bɛ saga san seliba la |
+| Juman o juman | Chaque vendredi | Juman o juman, a bɛ taga misiri la |
+
 « Dɔw » placé après un circonstant de temps traduit le caractère « occasionnel ou aléatoire » des actions décrites
+
+<a id="premiere-structure-7"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |
+| --- | --- | --- |
+| Tuman dɔw | Souvent, parfois | Tuman dɔw, Mahamane tɛ domuni kɛ terefɛ |
+| Wagati dɔw | Par moment | Wagati dɔw, Adam bɛ kini ni tennan domun |
+| Sinyɛn dɔw | Quelques fois | Sinyɛn dɔw, a tɛ taga baarakɛyɔrɔ la |
+| Tuman caman | Très souvent | Tuman caman, n bɛ kafe min baarakɛyɔrɔ la |
 
 ## Deuxième structure
 
 La disposition des éléments constitutifs des phrases que nous avons étudiées plus haut ne s’applique qu’aux verbes transitifs (qui impliquent nécessairement l’emploi d’un objet).
 Pour les verbes intransitifs (employés sans objet), on aura la structure suivante :
 Sujet + auxiliaire de l’inaccompli + verbe
+
+<a id="deuxieme-structure"></a>
+**[table]**
+<!-- okf:table -->
+
+| N | bɛ | bori |
+| --- | --- | --- |
+| Je | aux | courir « je cours » |
+
+<a id="deuxieme-structure-2"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |   |   |
+| --- | --- | --- | --- |
+| Penda | bɛ | Kuman |  |
+| Penda | aux | parler | « Penda parle » |
+| Musa tericɛ | bɛ | Yala | — |
+| Moussa ami | aux | se promener | « L’ami de Moussa se promène » |
+
+### Exercice :
+
+<!-- okf:exercise -->
+
+Traduire les phrases suivantes.
+
+1. L’ami de Siriki mange la banane
+2. Le petit frère de la femme de Moussa vend des oignons
+3. L’élève apprend le dioula
+4. Mon père ne conduit pas de voiture
+5. Madou ne porte pas de chemise
+6. Le fils du chauffeur chante
+7. Ali cultive du mil
+8. La mère de mon ami prépare la nourriture
+9. Mon professeur ne danse pas
+10. Les enfants jouent au ballon.
 
 ### Exercise:
 
@@ -76,6 +184,7 @@ Répondre à ces questions
 19. Abijankaw bɛ mun domun tuman caman?
 20. Farafinw bɛ den caman kɛ, tunyan wa wuya ?
 
+<a id="exercise"></a>
 **[glossary]**
 <!-- okf:glossary -->
 

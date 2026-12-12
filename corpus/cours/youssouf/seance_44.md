@@ -9,9 +9,10 @@ tags: []
 description: "SÉANCE 44 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
+x-term: ["complement-nominal"]
 ---
 
 # SÉANCE 44 COURS DE DIOULA
@@ -39,7 +40,20 @@ N’i k’o ɲininga, o b’a fɔ ko olugu nɔ tɛ.
 (si tu leur demande ils disent ce n'est pas leur faute)
 O b’a fɔ ko minanw sɔngɔ yɛlɛn na.
 
+<a id="baro-gw-l-a"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **jigi** :: décendre
+- **yɛlɛn** :: augmenter
+
 O b’a fɔ ko dɔ fara la mɔbilisara kan.
+
+<a id="baro-gw-l-a-2"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **fara** :: ajouter
 
 (fɛnw sɔngɔ yɛlɛna; dɔ fara la fɛn sɔngɔ kan)
 An bɛ wele bla ɲɛmɔgɔw ma o ye janto jamana na.
@@ -52,6 +66,7 @@ O ye jija ka faso wari lakanda, k’a lamara ka ɲa k’a kɛ ka hɛrɛ lase jam
 foyi man di adamadenw dɔw ye wari kɔ.
 foyi man di ne ye misi sɔgɔ kɔ
 
+<a id="baro-gw-l-a-3"></a>
 **[glossary]**
 <!-- okf:glossary -->
 
@@ -154,9 +169,15 @@ foyi man di ne ye misi sɔgɔ kɔ
 
 ### POINT DE GRAMMAIRE : LA POSSESSION, LES COMPLEMENTS DU NOM
 
+<!-- okf:grammar-point id=complement-nominal -->
+
 1. …ye…ta ye » = Appartenir
 2. « kɛ… ye » = devenir
 3. « ka ban »
+
+### EXERCICE : Donnez cinq (05) exemples pour chaque structure
+
+<!-- okf:exercise -->
 
 ### NYININGALI NINUGU JAABI
 

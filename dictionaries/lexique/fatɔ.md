@@ -4,7 +4,7 @@ title: "fatɔ — fatɔ, fàtɔ"
 description: "Forme écrite fatɔ : fatɔ, fàtɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "fatɔ"
   - "fàtɔ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-28", file: "corpus/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
-  - {source: proverbs, anchor: "p296-1", file: "corpus/proverbs/proverbs.md", line: 686, dyu: "Fatɔ laganviyara, nka a man kɛnɛ.", fr: "Le fou est libre, mais il est malade."}
 ---
 
 ## fàtɔ
@@ -58,11 +55,4 @@ x-attestations:
   - enragé
     - *ex.* ɲì tɛ́  fàtɔ lá — le fou n'a pas d'ami  (dicton)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.
-
-- Fatɔ laganviyara, nka a man kɛnɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

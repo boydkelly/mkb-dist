@@ -4,7 +4,7 @@ title: "ɔn-hɔn — ɔn-hɔn, ɔ̀n-hɔ́n"
 description: "Forme écrite ɔn-hɔn : ɔn-hɔn, ɔ̀n-hɔ́n (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -26,3 +26,4 @@ x-dicts: [youssouf]
     - *ex.* a nan na wa ?ɔn-hɔn a nan na — Il est venu ? Oui, il est venu.
     - *ex.* a ma nan wa ? ɔn-hɔn, a ma nan — Il n’est pas venu ? Non, il n’est venu (mot à mot - oui il n’est pas venu).
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

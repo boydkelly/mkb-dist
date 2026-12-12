@@ -4,7 +4,7 @@ title: "dafanin"
 description: "Entrée du lexique (julakan) : dafanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -13,8 +13,6 @@ x-langs: [dyu]
 x-form: "dafanin"
 x-surfaces: ["dafanin"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-33", file: "corpus/proverbs/proverbs.md", line: 2146, dyu: "N'i bɛ sogo domu ra, o ya sɔrɔ ko i ɲiiw dafanin le.", fr: "Seul celui qui a toutes ses dents peut manger des grillades."}
 ---
 
 ## dafanin
@@ -25,9 +23,4 @@ x-attestations:
     - *ex.* ne tɔgɔ dafanin ye Amidu Diabaté. — Mon nom complète est Amidu Diabaté.
     - *cf.* dáfa, yɛrɛ, kururu
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i bɛ sogo domu ra, o ya sɔrɔ ko i ɲiiw dafanin le.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "toto — toto, tòto"
 description: "Forme écrite toto : toto, tòto (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "toto"
   - "tòto"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p301-18", file: "corpus/proverbs/proverbs.md", line: 3351, dyu: "Toto dinga sogibagajugu, lon dɔ i bɛ bɔ i bɛmacɛ dɔ sukoro kan.", fr: "Trop grand creuseur de trou de rat, un jour tu risques de déterrer les os d'un de tes ancêtres !"}
 ---
 
 ## tòto
@@ -38,9 +36,4 @@ x-attestations:
 
 - rat
 
-## Attestations
-
-### 💡 Proverbes
-
-- Toto dinga sogibagajugu, lon dɔ i bɛ bɔ i bɛmacɛ dɔ sukoro kan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

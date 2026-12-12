@@ -4,7 +4,7 @@ title: "kɔrɔlabla — kɔrɔlabla, kɔ́rɔlabla"
 description: "Forme écrite kɔrɔlabla : kɔrɔlabla, kɔ́rɔlabla (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -39,3 +39,4 @@ x-dicts: [julakan, youssouf, coulibaly]
 - sous-vêtement
     - *ex.* i kana n kɛ a kɔrɔlabla ye, n'i ma n kɛ derekeba ye — Il ne faut pas me sous-estimer, quand tu ne peux pas me respecter
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

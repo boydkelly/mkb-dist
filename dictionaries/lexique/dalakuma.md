@@ -4,7 +4,7 @@ title: "dálakuma"
 description: "Entrée du lexique (bamadaba) : dálakuma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) parole
     - *ex.* Í yé í mùso dálakuma mìnɛ (gn 3, 17) — tu as écouté la suggestion de ta femme
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

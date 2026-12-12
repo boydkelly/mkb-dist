@@ -4,7 +4,7 @@ title: "cɛ̀kankan"
 description: "Entrée du lexique (bamadaba) : cɛ̀kankan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) petit calao à bec rouge
     - *cf. syn.* kɔ́ngɔngɔki, ntóolen
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sigiyɔrɔman — null, sigiyɔrɔman, sigiyɔrɔmanni, sìgiyɔrɔman"
 description: "Forme écrite sigiyɔrɔman : null, sigiyɔrɔman, sigiyɔrɔmanni, sìgiyɔrɔman (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -34,3 +34,4 @@ x-dicts: [julakan, youssouf]
 - multiplication
     - *ex.* looru sigiyɔrɔman looru ye mugan ni looru ye — Cinq fois cinq égale à vingt cinq.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

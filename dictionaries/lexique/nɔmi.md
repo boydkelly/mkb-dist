@@ -4,7 +4,7 @@ title: "nɔmi — nɔ̀mi, nɔ̀min"
 description: "Forme écrite nɔmi : nɔ̀mi, nɔ̀min (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -27,3 +27,4 @@ x-dicts: [bamadaba]
   - jambes arquées
   - chose arquée
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "lánùgu"
 description: "Entrée du lexique (bamadaba) : lánùgu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) faire pousser
     - *ex.* Í bɛ́ bín lánugu kà bágan bálo — c'est toi qui fais pousser l'herbe pour le bétail (ps 104, 14)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

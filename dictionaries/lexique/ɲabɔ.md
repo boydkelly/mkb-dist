@@ -4,7 +4,7 @@ title: "ɲabɔ — nyabɔ, ɲabɔ, ɲàbɔ"
 description: "Forme écrite ɲabɔ : nyabɔ, ɲabɔ, ɲàbɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "ɲabɔ"
   - "ɲàbɔ"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p292-11", file: "corpus/proverbs/proverbs.md", line: 1316, dyu: "Kofitininkɛ bɛ mɔgɔ fadencɛ ɲadon i ra. Kobakɛ bɛ mɔgɔ fadencɛ ɲabɔ i ra.", fr: "Faire des choses médiocres fait que tes frères te méprisent. Faire de grandes choses fait que tes frères te respectent."}
 ---
 
 ## ɲàbɔ
@@ -30,9 +28,4 @@ x-attestations:
     - *ex.* an ɲabɔ la musa fɛ. — Nous avons admiré Moussa.
     - *cf. syn.* nege, lɔgɔ
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kofitininkɛ bɛ mɔgɔ fadencɛ ɲadon i ra. Kobakɛ bɛ mɔgɔ fadencɛ ɲabɔ i ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

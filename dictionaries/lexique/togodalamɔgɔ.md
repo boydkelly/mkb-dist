@@ -4,7 +4,7 @@ title: "tógodalamɔgɔ"
 description: "Entrée du lexique (bamadaba) : tógodalamɔgɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) villageois
     - *ex.* ń'í y'á yé fànga dɔ́ɔnin bɛ́ bálikukalan ná, ò bɔ́ra tógodalamɔgɔ lá — si l'on constate que l'alphabétisation a quelque importance, elle est dûe aux paysans (kib 3/05 p.9)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dɔn — dɔn, dɔ̀n, dɔ́n"
 description: "Forme écrite dɔn : dɔn, dɔ̀n, dɔ́n (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,14 +17,6 @@ x-surfaces:
   - "dɔ̀n"
   - "dɔ́n"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
-  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 231, dyu: "O k'a mina ka taga a dɔn kaso ra.", fr: "On l'a pris et on est allé le mettre en prison."}
-  - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 263, dyu: "A borira ka dɔn bɔn kɔnɔ ka den ta.", fr: "Elle entra en courant dans la maison et prit l'enfant."}
-  - {source: proverbs, anchor: "p304-21", file: "corpus/proverbs/proverbs.md", line: 531, dyu: "Dɔn diyatuma le ye mɔgɔ bɔtuma ye dɔn na.", fr: "C'est lorsque la danse est agréable qu'il faut sortir de l'arène."}
-  - {source: proverbs, anchor: "p306-27", file: "corpus/proverbs/proverbs.md", line: 536, dyu: "Dɔn min ka teri ni marakadɔn ye, kirikirisiyɛn sen b'o ra.", fr: "Si une danse est plus rapide que la danse des maraka c'est que les danseurs doivent avoir un peu d'épilepsie."}
-  - {source: proverbs, anchor: "p294-29", file: "corpus/proverbs/proverbs.md", line: 1901, dyu: "Mɔgɔ tɛ den dɔn, k'a kɔsin i yɛrɛ ma.", fr: "On ne fait pas danser un bébé (sur les genoux) en ayant son dos vers soi-même."}
-  - {source: proverbs, anchor: "p300-6", file: "corpus/proverbs/proverbs.md", line: 2941, dyu: "Ŋanin firibaga bɛ ɲina, nka min k'a dɔn o tɛ ɲina.", fr: "Celui qui jette les épines oublie, mais celui qui les piétine n'oublie pas."}
 ---
 
 ## dɔ̀n
@@ -121,17 +113,4 @@ x-attestations:
     - *ex.* dɔ́n  nìn ná... — sache bien ceci ...
     - *ex.* né yɛ̀rɛ dɔ́n'ń bɛ́... — moi-même sais très bien que ...
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…
-
-- O k'a mina ka taga a dɔn kaso ra.
-
-### 💡 Proverbes
-
-- Dɔn diyatuma le ye mɔgɔ bɔtuma ye dɔn na.
-
-- Dɔn min ka teri ni marakadɔn ye, kirikirisiyɛn sen b'o ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

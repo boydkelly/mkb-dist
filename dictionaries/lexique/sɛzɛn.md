@@ -4,7 +4,7 @@ title: "sɛzɛn — sɛzɛn, sɛ̀zɛn"
 description: "Forme écrite sɛzɛn : sɛzɛn, sɛ̀zɛn (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [youssouf]
 - filtrer
     - *ex.* i bɛ ji sɛzɛn ka buruburu bɔ a la — Filtre l’eau pour en extraire les impurétés.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

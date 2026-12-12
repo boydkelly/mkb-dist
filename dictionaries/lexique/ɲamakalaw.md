@@ -4,7 +4,7 @@ title: "ɲamakalaw"
 description: "Entrée du lexique (julakan) : ɲamakalaw, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [julakan]
     - *ex.* jeliw, numuw, garangew, wolosow, olugu bɛɛ ye ɲamakalaw ye. — Les griots, les forgerons, les cordoniers, les esclaves de 2e génération, ils sont tous des membres de castes.
     - *cf. syn.* jeli, numu, garange, woloso
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

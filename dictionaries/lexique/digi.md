@@ -4,7 +4,7 @@ title: "digi — digi, dígi"
 description: "Forme écrite digi : digi, dígi (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,10 +15,6 @@ x-surfaces:
   - "digi"
   - "dígi"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 361, dyu: "A ka ji gban k'a sen digi digi n'a ye.", fr: "Il chauffa de l'eau pour masser son pied."}
-  - {source: proverbs, anchor: "pothers-83", file: "corpus/proverbs/proverbs.md", line: 481, dyu: "Digi dan ye danan ye", fr: "Tout à une limite (se dit dans un contexte d'exaspération)"}
-  - {source: proverbs, anchor: "p296-19", file: "corpus/proverbs/proverbs.md", line: 2366, dyu: "N'i ko mɔgɔ ma ko :« Ala ye i sara !» N'a digi ra a ra, i b'a sɔrɔ a ka min kɛ o ma ɲi le.", fr: "Si tu dis à quelqu'un « que Dieu te le rende !» Si ça lui fait mal, c'est que ce qu'il a fait est mauvais."}
 ---
 
 ## digi
@@ -26,6 +22,7 @@ x-attestations:
 *julakan (dyu)*
 
 - pousser, appuyer
+    - *ex.* n be bouton digi — j'appyuies sur le bouton
 
 ## dígi
 
@@ -88,15 +85,4 @@ x-attestations:
 
 - (n) digue
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ka ji gban k'a sen digi digi n'a ye.
-
-### 💡 Proverbes
-
-- Digi dan ye danan ye
-
-- N'i ko mɔgɔ ma ko :« Ala ye i sara !» N'a digi ra a ra, i b'a sɔrɔ a ka min kɛ o ma ɲi le.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

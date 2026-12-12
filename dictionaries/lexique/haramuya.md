@@ -4,7 +4,7 @@ title: "hàramuya"
 description: "Entrée du lexique (bamadaba) : hàramuya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* ù yé  sònyalikɛla gòsi fɔ́  à yé  sònyali hàramuya — ils ont battu le voleur au point qu'il a renoncé à voler
     - *ex.* ń'í má séli, ń b'í hàramuya ! — si tu ne te fais pas musulman, je ne fraie plus avec toi !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

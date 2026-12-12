@@ -4,7 +4,7 @@ title: "fama — fama, fàma"
 description: "Forme écrite fama : fama, fàma (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -64,3 +64,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (adj) qui a son père
     - *ex.* k'à fàma mɔ̀, k'à báma mɔ̀ ! — qu'il grandisse tout en gardant son père et sa mère !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

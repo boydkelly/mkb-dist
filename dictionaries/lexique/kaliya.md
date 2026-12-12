@@ -4,7 +4,7 @@ title: "kaliya — kaliya, káliya, kɛ́liya"
 description: "Forme écrite kaliya : kaliya, káliya, kɛ́liya (youssouf, sante, bamadaba ; 3 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [youssouf, sante, bamadaba]
 - (n) sensation de boule
     - *ex.* káliya.bɔ́.ta — hydrocèle; cystocèle des femmes : prolapsus utérin
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

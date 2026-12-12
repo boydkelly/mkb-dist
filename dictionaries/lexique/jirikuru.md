@@ -4,7 +4,7 @@ title: "jírikuru"
 description: "Entrée du lexique (bamadaba) : jírikuru, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) bûche
     - *ex.* jírikuru mɛ́n ó mɛ́n  jí rɔ́, à tɛ́ kɛ́  bàma yé : (pró) — si longtemps que reste dans l'eau la bûche, elle ne devient pas crocodile
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

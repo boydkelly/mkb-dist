@@ -4,7 +4,7 @@ title: "dun — dun, dùn, dún"
 description: "Forme écrite dun : dun, dùn, dún (julakan, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "dùn"
   - "dún"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-55", file: "corpus/proverbs/proverbs.md", line: 2481, dyu: "Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.", fr: "Si vous manger du miel ensemble quand l'eau de cailcédrat vient, il faut en boire ensemble."}
 ---
 
 ## dun
@@ -70,9 +68,4 @@ x-attestations:
   - rouler qn
     - *ex.* í yé  né dún — tu m'as roulé, tu m'as eu (sur le prix, le salaire ...)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni a ye li dun nɔgɔn fɛ, ni jalaji nana, a ka o min ɲɔgɔn fɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

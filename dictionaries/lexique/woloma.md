@@ -4,7 +4,7 @@ title: "woloma — woloma, woloman, wóloma, wóloman"
 description: "Forme écrite woloma : woloma, woloman, wóloma, wóloman (youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "wóloma"
   - "wóloman"
 x-dicts: [youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-8ab704cc", file: "corpus/verses/verses-22.md", line: 735, dyu: "Ala ye ne dencɛ Solomani le woloma.—1 Til. Kib. 29:1.", fr: "Mon fils Salomon [est] celui que Dieu a choisi (1\u00a0Chron. 29:1)."}
 ---
 
 ## wóloma
@@ -53,9 +51,4 @@ x-attestations:
   - bien parler
     - *ex.* à bɛ́  fúlakan wóloma kósɛbɛ — il parle très bien le peul
 
-## Attestations
-
-### 📜 Versets
-
-- Ala ye ne dencɛ Solomani le woloma.—1 Til. Kib. 29:1.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dugumɛnɛnin — dugumɛnɛ, dugumɛnɛnin"
 description: "Forme écrite dugumɛnɛnin : dugumɛnɛ, dugumɛnɛnin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "dugumɛnɛ"
   - "dugumɛnɛnin"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
 ---
 
 ## dugumɛnɛnin
@@ -30,9 +28,4 @@ x-attestations:
     - *cf. syn.* bibi
     - *cf.* bagabaga
 
-## Attestations
-
-### 💡 Proverbes
-
-- Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "balima — balima, bá den ma, bádema, bádima, bálema, bálima, bára
 description: "Forme écrite balima : balima, bá den ma, bádema, bádima, bálema, bálima, bárama (julakan, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,6 @@ x-surfaces:
   - "bálima"
   - "bárama"
 x-dicts: [julakan, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-4c9c831e", file: "corpus/verses/verses-22.md", line: 210, dyu: "[An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.", fr: "Nous avons trouvé des frères qui ont insisté pour que nous restions avec eux (Actes 28:14)."}
-  - {source: verses, anchor: "v-b364de60", file: "corpus/verses/verses-22.md", line: 390, dyu: "Aw k’aw yɛrɛ kɔlɔsi aw kana kɛ sababujugu [wala sentalonfɛn, NW] ye aw balima dɔ ma.—Ɔrɔm. 14:1…", fr: "Soyez bien décidés à ne pas placer devant un frère une pierre qui pourrait le faire trébucher (Rom. 14:13)."}
 ---
 
 ## bálima
@@ -67,11 +64,4 @@ x-attestations:
     - *ex.* á ní  Dában yé  bádenma yé — (les gens de) Daban et vous, vous êtes de la même grande famille
   - frère
 
-## Attestations
-
-### 📜 Versets
-
-- [An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.
-
-- Aw k’aw yɛrɛ kɔlɔsi aw kana kɛ sababujugu [wala sentalonfɛn, NW] ye aw balima dɔ ma.—Ɔrɔm. 14:1…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

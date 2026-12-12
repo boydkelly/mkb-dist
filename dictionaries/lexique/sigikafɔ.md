@@ -4,7 +4,7 @@ title: "sìgikafɔ"
 description: "Entrée du lexique (bamadaba) : sìgikafɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* sìgikafɔ nà kɛ́ Kódiwari kà yɛ̀lɛma dòn jàmana táabolosɛbɛn ná — il y aura une session en Côte d'Ivoire pour introduire un changement dans la Constitution (kb 8/04 p.10)
     - *ex.* sìgikafɔ má fɛ́n ó fɛ́n dílan kɛ̀lɛ t'ó dílan — ce que le dialogue n'a pu résoudre, la querelle ne le résoudra pas (kb 1/06 p.10)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

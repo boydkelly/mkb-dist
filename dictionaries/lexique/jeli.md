@@ -4,7 +4,7 @@ title: "jeli — jeli, jèli"
 description: "Forme écrite jeli : jeli, jèli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,11 +15,6 @@ x-surfaces:
   - "jeli"
   - "jèli"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
-  - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
-  - {source: proverbs, anchor: "p309-4", file: "corpus/proverbs/proverbs.md", line: 1851, dyu: "Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.", fr: "Il ya trois hommes dans le monde qui ne seront jamais riches : le griot muet, le chasseur qui tousse, le religieux qui ne prie pas."}
-  - {source: proverbs, anchor: "p291-21", file: "corpus/proverbs/proverbs.md", line: 2606, dyu: "Ni jeliya diyara jeli min na, o b' a yɛrɛ kɛ Kuyate ye.", fr: "Le Griot qui a bien réussi, se fait appeler Kouyaté."}
 ---
 
 ## jèli
@@ -55,15 +50,4 @@ x-attestations:
 
 - (n) griot
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.
-
-### 💡 Proverbes
-
-- Jeli tɛ malo, nka a tenda bɛ wɔsi.
-
-- Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

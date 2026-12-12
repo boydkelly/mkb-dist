@@ -4,7 +4,7 @@ title: "haminanko — hamiko, haminako, haminanko, hàmiko, hàminanko, háminan
 description: "Forme écrite haminanko : hamiko, haminako, haminanko, hàmiko, hàminanko, háminanko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "hàminanko"
   - "háminanko"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 333, dyu: "O kɛra Ali fɛ hamiko ye kosɛbɛ.", fr: "Cela causa beaucoup de soucis à Ali."}
 ---
 
 ## hàminanko
@@ -52,9 +50,4 @@ x-attestations:
 - (n) souci
   - désir
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O kɛra Ali fɛ hamiko ye kosɛbɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

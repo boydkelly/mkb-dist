@@ -4,7 +4,7 @@ title: "sɔmi — sòmi, sùmu, sɔmi, sɔ̀mi"
 description: "Forme écrite sɔmi : sòmi, sùmu, sɔmi, sɔ̀mi (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -78,3 +78,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
     - *ex.* ní bángebaa mín sɔ̀mi ká jàn, ò b'á dén dɔ́n kà bɔ́ ɲɔ́gɔn ná — le père ou la mère qui a bon flair sait distinguer parmi ses enfants (celui qui cache qc) (kb 1/06 p.8)
     - *ex.* ò kɛ́len mínkɛ, mɔ̀gɔ dɔ́ sɔ̀mi jànyana k'à yé kó : — alors certains se sont doutés et ont vu que (gendarmes et brigands) étaient de mèche (kb 7/05 p.3)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "Bambadaba - Dictionnaire électronique bambara-français"
 description: "Dictionnaire Bambara du Corpus bambara de référence"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 x-author: "Bailleul, Charles, Davydov, Artem, Erman, Anna, Maslinsky, Kirill, Méric, Jean-Jacques, Vydrin, Valentin"
 x-lang: bm
 x-langs: [bm, fr]
@@ -17,9 +17,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### á
 pos: intj 
-1. ah!
+1. surprise : ah !
  - surprise : ah !
-2. ah!
+2. réticence : ah ! [très bref]
  - réticence : ah ! [très bref]
 
 ### á
@@ -66,6 +66,7 @@ pos: intj
 ### àbarika | àbarka
 pos: intj 
 * merci
+ - ar: tabaraka : Dieu soit loué !
 > *Exemple :* bàba, àbarika !\
 > | Papa, merci !
 
@@ -99,6 +100,8 @@ pos: n
 
 ### Ála
 pos: n 
+ *(Comment: @type:source : ar: allah = Dieu)*
+
 1. Dieu
 > *Exemple :* Ála k' ì dɛ̀mɛ !\
 > | Que Dieu t'aide !
@@ -142,6 +145,7 @@ pos: n
 ### Ála Táala | Ála Táana | Álawutaala
 pos: n 
 * Tout-Puissant
+ - ar: alahuta'ala = Dieu qu'il est grand
 
 ### ála-ká-mìsi
 *[morphèmes: Ála:n:Dieu; ká:conj:POSS; mìsi:n:bovidé]*
@@ -236,6 +240,7 @@ pos: n
 ### álamani
 pos: n 
 * amende
+ - fr : à l'amende
 > *Exemple :* álamani bìn  mɔ̀gɔ kàn\
 > | imposer une amende à qn
 
@@ -261,6 +266,7 @@ pos: n
 ### àlamisa
 pos: n 
 * jeudi
+ - ar: al-hamis = 5ème jour
 > *Exemple :* àlamisasu\
 > | mercredi soir (m à m : le soir du jeudi) (comme dans la Bible, la journée du jeudi commence par la nuit suivie du jour)
 
@@ -343,6 +349,7 @@ pos: intj
 ### àlijɛnɛ | àlijinɛ | àlijana | àrijana | àljinɛ | àljana
 pos: n 
 * paradis
+ - ar: al-ganna : jardin, paradis
 
 ### àlijinɛden | àrijana den
 *[morphèmes: àlijinɛ:n:paradis; dén:n:enfant; àrijana:n:paradis; dén:n:enfant]*
@@ -353,6 +360,7 @@ pos: n
 ### àlikama | àlikaama
 pos: n 
 * blé
+ - ar: al-qamh= id.
 
 ### àlikamamugu | àlikaama mugu
 *[morphèmes: àlikama:n:blé; múgu:n:poudre; àlikaama:n:blé; múgu:n:poudre]*
@@ -368,6 +376,7 @@ pos: n
 ### àlimami
 pos: n 
 * imam
+ - ar: al-imam = id.
 
 ### àlimamiya
 *[morphèmes: àlimami:n:imam; ya:mrph:ABSTR]*
@@ -388,6 +397,7 @@ pos: n
 *[morphèmes: àlimɛti:n:allumette; kàla:n:tige]*
 pos: n 
 * allumette
+ - fr : allumette
  - *cf. syn.* tákala
 
 ### ámerikɛn
@@ -398,6 +408,7 @@ pos: n
 pos: n 
 * amen
  - mot à la fin de prière; réponse aux souhaits aux bénédictions (ainsi-soit-il !)
+ - ar: amin = id.
 > *Exemple :* k'àn sì  hɛ́rɛ lá !  -  àmiina !\
 > | bonne nuit !  -  ainsi soit-il !
 
@@ -454,6 +465,7 @@ pos: n
 ### àraba
 pos: n 
 * mercredi
+ - ar: al-arba`a' = 4ème jour
 > *Exemple :* àrabasu\
 > | mardi soir (m à m : soir du mercredi)
 
@@ -475,6 +487,7 @@ pos: n
 **Comment:** 7ème mois de l'année musulmane
 
 * Radjab
+ - ar: ar-ragab = id
 
 ### àrijabamakɔnɔ
 *[morphèmes: àrijaba:n:Radjab; mà:mrph:SUPER; kɔ̀nɔ:v:attendre]*
@@ -506,6 +519,7 @@ pos: pers
 ### áwirili
 pos: n 
 * avril
+ - fr : avril
 
 ### àwɔ́ | ɔ̀wɔ́ | àwá
 pos: intj 
@@ -522,6 +536,8 @@ pos: intj
 
 ### áyiwa | áyiw'
 pos: intj 
+ *(Comment: @type:source : ar: hayhat)*
+
 1. d'accord
  - bon
  - réponse positive à une permission demandée
@@ -595,14 +611,14 @@ pos: num
 pos: n 
 **Comment:** terme de respect
 
-1. "papa"
+1. ajouté à un qualificatif, il sert à désigner ou interpeller un des "pères" de la grande famille
  - ajouté à un qualificatif, il sert à désigner ou interpeller un des "pères" de la grande famille
 > *Exemple :* bàakɔrɔ\
 > | "papa âgé" (l'aîné des "pères")
 
 > *Exemple :* bàancinin\
 > | "petit" papa (le cadet des oncles paternels)
-2. "papa"
+2. ajouté à un prénom d'homme, il sert à désigner ou interpeller un homme de la génération de votre père
  - ajouté à un prénom d'homme, il sert à désigner ou interpeller un homme de la génération de votre père
 > *Exemple :* bàa Ngòlo\
 > | "père" Ngolo
@@ -632,6 +648,7 @@ pos: n
 pos: n 
 * bénédiction
  - protection
+ - ar: ba``ada = éloigner (le mal de) ?
 > *Exemple :* Ála kà  bàadɛ kɛ́  í yé !\
 > | Que Dieu t'accorde sa grâce !
 
@@ -890,6 +907,7 @@ pos: n
 pos: n 
 * mal
  - problème
+ - ar: ba's = id
 > *Exemple :* báasi tɛ́\
 > | d'accord, c'est entendu
 
@@ -1004,6 +1022,7 @@ pos: n
 ### báda | bádaa | báada
 pos: adv 
 * toujours
+ - ar: abadan : mêmes sens
 
 ### báda
 *[morphèmes: bá:n:fleuve; dá:n:bouche]*
@@ -1397,11 +1416,13 @@ pos: n
 pos: adj 
 * chiche
  - avare
+ - ar: bahil = id.
  - *cf. syn.* tɛ́gɛmagɛlɛn
 
 ### bàkilu | bàkiilu
 pos: n 
 * avare
+ - ar: bahil = id.
 
 ### bàkiluya
 *[morphèmes: bàkilu:n:avare; yá:mrph:ABSTR]*
@@ -1684,6 +1705,7 @@ pos: n
 ### bàlaka
 pos: v vi/vr 
 * se précipiter
+ - ar: balaqa = marcher avec rapidité
 > *Exemple :* à y'í bàlaka  kà bɔ́\
 > | il est sorti précipitamment
 
@@ -1790,6 +1812,8 @@ pos: onomat
 
 ### bàlawu
 pos: n 
+ *(Comment: @type:source : ar: balwa : calamité, détresse)*
+
 1. catastrophe
  - *cf. syn.* màsiba
 2. bagarre
@@ -1816,6 +1840,7 @@ pos: n
 ### bàlayi
 pos: n 
 * gratitude
+ - ar: bi-llahi = de par Dieu, grâce à Dieu ?
 > *Exemple :* kàrisa bàlayi ká dɔ́gɔ\
 > | un tel est peu reconnaissant
 
@@ -1883,6 +1908,7 @@ pos: n
 ### báliku
 pos: n 
 * adulte
+ - ar: balig = id.
 
 ### báliku
 pos: v vi 
@@ -2778,6 +2804,7 @@ pos: n
 pos: n 
 * plante myrrhe du Sénégal
  - (provenant de Commiphora africana)
+ - ar: bakur = encens ?
  - *cf. syn.* jɛ̀lankunandi
 
 ### bàrakɔrɔla
@@ -2886,6 +2913,8 @@ pos: n
 
 ### bárika | bárka
 pos: n 
+ *(Comment: @type:source : ar: baraka : bénédiction)*
+
 1. bénédiction
 2. vigueur
 > *Exemple :* bárika b'á lá\
@@ -3134,6 +3163,7 @@ pos: n
 pos: n 
 * tissu soyeux
  - damas
+ - fr : basane
 
 ### bàsan
 pos: v vt 
@@ -3328,9 +3358,12 @@ pos: n
 **Comment:** correspondance surtout en arabe
 
 * lettre
+ - ar: kataba = écrire
 
 ### bátɛmu
 pos: n 
+ *(Comment: @type:source : fr)*
+
 1. imposition du nom
  - (chez les musulmans ...)
 2. baptême
@@ -3466,6 +3499,7 @@ pos: n
 ### báwuli
 pos: v vi 
 * uriner
+ - ar: bawl = urine
  - *cf. syn.* ɲɛ́gɛnɛ kɛ́, súgunɛ kɛ́
 
 ### báya
@@ -4210,6 +4244,7 @@ pos: adj/n
 ### bɛ́rɛ
 pos: vq 
 * honnête
+ - ar: birr = action juste, bonne ?
 > *Exemple :* kàrisa ká bɛ́rɛ\
 > | un tel est un honnête homme
  - *cf. syn.* sɛ̀bɛ
@@ -4541,9 +4576,9 @@ pos: n
 ### bìlakorɔ | bila ko la
 *[morphèmes: bìla:v:mettre; kó:n:affaire; rɔ́:pp:IN; bìla:v:mettre; kó:n:affaire; lá:pp:dans]*
 pos: n 
-1. mêle-tout
+1. qui crée des histoires à ...
  - qui crée des histoires à ...
-2. mêle-tout
+2. qui s'occupe de ce qui ne lui regarde pas
  - qui s'occupe de ce qui ne lui regarde pas
 
 ### bìlakun | blà kun
@@ -4824,6 +4859,7 @@ pos: n
 pos: n 
 * démon
  - (être fantastique, habitant la brousse, projette des lueurs la nuit, éteint les phares ... ! )
+ - ar: iblis = démon
 
 ### bílisibalasa
 pos: v vt 
@@ -4850,12 +4886,14 @@ pos: n
 pos: n 
 * décalitre
  - (néologisme)
+ - fr
 
 ### bímɛtɛrɛ | bí mɛtrɛ
 *[morphèmes: bí:num:dizaine; mɛ́tɛrɛ:n:mètre; bí:num:dizaine; mɛtrɛ: n:mètre]*
 pos: n 
 * décamètre
  - (néologisme)
+ - fr
 
 ### bín
 pos: n 
@@ -5334,6 +5372,7 @@ pos: n
 pos: intj 
 * au nom de Dieu!
  - prononcée lentement : admiration
+ - ar: bismillah = au nom de Dieu (expression des musulmans)
 
 ### bìsimila
 pos: v 
@@ -5362,6 +5401,7 @@ pos: num
 ### bíye
 pos: n 
 * billet
+ - fr
 
 ### bìyɛn | bìɲɛ
 pos: n 
@@ -6084,9 +6124,19 @@ pos: n
 > | poignée de mil
 
 ### bólola
+*[morphèmes: bólo:n:bras; la:mrph:LOC; bólo:n:bras; lan:mrph:dans]*
 pos: n 
 **Comment:** ce que fait la main
 
+* ce que fait la main
+> *Exemple :* à bólola ká dí\
+> | il est habile, généreux
+
+> *Exemple :* à bólola ká fíɲɛ\
+> | il touche à tout
+
+> *Exemple :* í bólola ká júgu\
+> | tu travailles mal
 
 ### bólolabaara
 *[morphèmes: bólo:n:bras; la:mrph:POSS; báara:n:travail]*
@@ -7635,6 +7685,7 @@ pos: n
 ### búla
 pos: n 
 * boule d’indigo
+ - fr : boule / bleu
 
 ### búla
 pos: v vt 
@@ -7828,6 +7879,7 @@ pos: n
 *[morphèmes: ádamaden:n:humain; dén:n:enfant; hádamaden:n:humain; dén:n:enfant]*
 pos: n 
 * humain
+ - ar: ben = fils ?
 
 ### búnadamadenya
 *[morphèmes: búnadamaden:n:humain; ádamaden:n:humain; dén:n:enfant; ya:mrph:ABSTR]*
@@ -7996,11 +8048,11 @@ pos: n
 ### búranya
 *[morphèmes: búran:n:beaux-parent; ya:mrph:ABSTR]*
 pos: n 
-1. affinité
+1. entre le mari et les parents ou les aînés de son épouse
  - entre le mari et les parents ou les aînés de son épouse
-2. affinité
+2. entre la femme et les parents ou les aînés de son mari
  - entre la femme et les parents ou les aînés de son mari
-3. affinité
+3. manière de se traiter les uns les autres
  - manière de se traiter les uns les autres
 
 ### bùre | bùri | bùru
@@ -8174,6 +8226,7 @@ pos: n
 *[morphèmes: bùtiki:n:magasin; tìgi:n:maître]*
 pos: n 
 * petit commerçant
+ - fr : boutique
 
 ### búturu
 pos: n 
@@ -9740,6 +9793,7 @@ pos: v vi
 ### còori
 pos: n 
 * toit à deux pentes recouvert de paille
+ - fr : écurie ?
 
 ### córicori
 pos: onomat 
@@ -10153,6 +10207,7 @@ pos: n
 ### dáaba
 pos: n 
 * bétail
+ - ar: dabba = id.
 
 ### dàadala
 *[morphèmes: dàa:n:canari; dá:v:créer; la:mrph:AG PRM]*
@@ -10179,6 +10234,7 @@ pos: n
 pos: n 
 * joie durable
  - bonheur
+ - ar: adama = faire durer
 > *Exemple :* jɛ̀-k'à-fɔ́ yé  dàamu yé\
 > | c'est un plaisir de dialoguer
 
@@ -11106,6 +11162,7 @@ pos: n
 pos: n 
 * pain quotidien
  - nourriture
+ - ar: darahim = drachmes (métathèse)
 
 ### dájà
 *[morphèmes: dá:n:bouche; jà:v:sécher]*
@@ -11839,6 +11896,8 @@ pos: n
 
 ### dàlilu | dàlu
 pos: n 
+ *(Comment: @type:source : ar: dalil = indication)*
+
 1. raison
  - cause
 2. manière de faire
@@ -12767,6 +12826,7 @@ pos: n
 **Comment:** mauvais tour, sale coup
 
 * crasse
+ - fr : mettre dans de beaux draps ?
 > *Exemple :* dàra b'á lá\
 > | c'est risqué
 
@@ -12777,6 +12837,7 @@ pos: n
 pos: n 
 * influence
  - célébrité
+ - ar: daraga : degré, grade ?)
  - *cf. syn.* dáwula
 
 ### dárajama
@@ -13222,6 +13283,7 @@ pos: n
 **Comment:** néo.
 
 * thermomètre
+ - fr : degré
 
 ### dègun
 pos: v vt 
@@ -13368,9 +13430,9 @@ pos: n
 ### dénbajugu
 *[morphèmes: dén:n:enfant; bá:n:mère; júgu:vq/adj:mauvais]*
 pos: n 
-1. mère négligente
+1. mère qui n'éduque pas bien ses enfants
  - mère qui n'éduque pas bien ses enfants
-2. mère négligente
+2. mère qui refuse de s'occuper de ceux des autres
  - mère qui refuse de s'occuper de ceux des autres
 
 ### dénbatigi
@@ -13774,6 +13836,7 @@ pos: v vr
 ### désanburu
 pos: n 
 * décembre
+ - fr : décembre
 
 ### déwu
 pos: onomat 
@@ -14332,6 +14395,8 @@ pos: onomat
 
 ### díinɛ
 pos: n 
+ *(Comment: @type:source : ar: din = religion)*
+
 1. religion
 > *Exemple :* bɛ́ɛ ń'í ká díinɛ dòn\
 > | à chacun sa religion
@@ -14395,6 +14460,7 @@ pos: n
 ### dimasi
 pos: n 
 * dimanche
+ - fr.
 
 ### dími | dímin
 pos: n 
@@ -14497,6 +14563,7 @@ pos: n
 ### díɲɛ | díyɛn | jíɲɛ | jyɛ́n | dúnuɲɛ | dúɲa
 pos: n 
 * monde
+ - ar: dunya = monde
 > *Exemple :* díɲɛ ná !\
 > | jamais de la vie !
 
@@ -15748,6 +15815,7 @@ pos: n
 pos: n 
 * docteur
  - infirmier
+ - fr : docteur
 
 ### dɔ̀kɔtɔrɔfura | dɔ̀gɔtɔrɔ fura
 *[morphèmes: dɔ̀kɔtɔrɔ:n:infirmier; fúra:n:feuille; dɔ̀gɔtɔrɔ:n:infirmier; fúra:n:feuille]*
@@ -16104,6 +16172,7 @@ pos: n
 ### dɔ́rɔmɛ
 pos: n 
 * cinq francs CFA
+ - ar: dirham = drachme
  - *cf. syn.* dálasi
 
 ### dɔ́rɔn
@@ -16145,6 +16214,7 @@ pos: v
 ### dùba | dùgawu | dùwa | dùga | dùfa | dùbaa
 pos: n 
 * bénédiction
+ - ar: du`a' = invocation
 > *Exemple :* dùba tà\
 > | bénir qn, faire des bénédictions
 
@@ -16158,6 +16228,7 @@ pos: n
 ### dùba | dùga | dùfa
 pos: v vi 
 * bénir
+ - ar: du`a' = invocation
 > *Exemple :* dùba...kán\
 > | bénir qc
 
@@ -16922,6 +16993,7 @@ pos: n
 pos: n 
 * monde
  - (forme utilisée par les griots et les chanteuses traditionnelles)
+ - ar: dunya = id.
 > *Exemple :* ní  né tùn y'á dɔ́n  dúniya bɛ́ tàn...\
 > | si j'avais su que le monde était ainsi ...
 
@@ -16988,6 +17060,7 @@ pos: v
 pos: v vt 
 * apprendre par coeur
  - spécialement les sourates du Coran)
+ - ar: dars / durus = étude(s)
 
 ### dúrututu
 pos: onomat 
@@ -17492,12 +17565,14 @@ pos: v vt
 ### fàamu
 pos: n 
 * compréhension
+ - ar: fahm = id
 > *Exemple :* à fàamu mán gó\
 > | ce n'est pas difficile à comprendre
 
 ### fàamu
 pos: v vt 
 * comprendre
+ - ar
 > *Exemple :* á tɛ́  nìn ntàlen fàamu wá ?\
 > | vous ne comprenez pas ce proverbe ?
 
@@ -17513,6 +17588,7 @@ pos: ptcp
 pos: n 
 * intelligence vive
  - compréhension
+ - ar:
 > *Exemple :* fàamuya bɛ́  kàrisa lá\
 > | un tel est intelligent
 
@@ -17520,6 +17596,7 @@ pos: n
 *[morphèmes: fàamu:v:comprendre; ya:mrph:ABSTR]*
 pos: v vt 
 * comprendre
+ - ar:
 > *Exemple :* án kà  ɲɔ́gɔn fàamuya !\
 > | comprenons-nous bien !
 
@@ -17543,6 +17620,7 @@ pos: ptcp
 *[morphèmes: fàamu:v:compréhension; ya:mrph:ABSTR; li:mrph:NMLZ]*
 pos: n 
 * compréhension
+ - ar:
 > *Exemple :* sísan, ò làada cáman dábilara, ò bɛ́ sɔ̀rɔ  fàamuyali fɛ̀\
 > | maintenant, on a abandonné beaucoup de ces coutumes,c'est dû à une (meilleure) compréhension (des choses)
 
@@ -17605,6 +17683,7 @@ pos: onomat
 ### fáatu | fátu
 pos: v 
 * mourir
+ - ar: fat = passer
 
 ### fáatuli | fátu li
 *[morphèmes: fáatu:n:mourir; li:mrph:NMLZ; fátu:n:mourir; li:mrph:NMLZ]*
@@ -17773,6 +17852,8 @@ pos: n
 
 ### fájiri | fáyiri
 pos: n 
+ *(Comment: @type:source : ar: fajr : aube)*
+
 1. cinquième prière musulmane
  - avant le lever du soleil
 2. aube
@@ -18469,6 +18550,7 @@ pos: n
 ### fáradi
 pos: n 
 * barre de sel
+ - ar: ?
 > *Exemple :* háli ń'í yé  (kɔ̀gɔ)fáradi kɛ́  kà é ká sókɔnɔ fá, ń'í m'á kɛ́  ná ná, à tɛ́ tímiya\
 > | même si tu remplis ta case de barres de sel, si tu n'en mets pas dans lasauce, elle n'aura pas de goût (prov)
 
@@ -18696,6 +18778,7 @@ pos: n
 pos: n 
 * danger
  - risque
+ - ar: fart = excès, exagération
 > *Exemple :* fàrati b'á lá\
 > | c'est dangereux
 
@@ -18750,6 +18833,8 @@ pos: n
 
 ### fàrida
 pos: n 
+ *(Comment: @type:source : ar: farida = pratique religieuse facultative)*
+
 1. pratique religieuse surérogatoire
 2. menstrue
 
@@ -19144,6 +19229,7 @@ pos: v vi
 pos: n 
 * nature
  - façon
+ - fr : façon
 
 ### fásɔnya
 *[morphèmes: fásɔn:n:façon; ya:mrph:ABSTR]*
@@ -19176,6 +19262,7 @@ pos: n
 ### fàtawu
 pos: n 
 * faveur divine
+ - ar:
 > *Exemple :* Ála kà  fàtawu kɛ́  à rɔ́\
 > | que Dieu favorise (cette entreprise) !
 
@@ -19187,6 +19274,7 @@ pos: n
 ### fátiya
 pos: n 
 * formule de foi musulmane
+ - ar: id.
 
 ### fàtɔ
 *[morphèmes: fà:n:folie; tɔ:mrph:ST]*
@@ -19394,7 +19482,17 @@ pos: pp
 
 > *Exemple :* cɛ́sirilan mín bɛ́ díla  fúla fɛ̀\
 > | la ceinture que fabriquent les peuls ...
-7. pendant
+7. marque de l'objet désiré, voulu
+ - marque de l'objet désiré, voulu
+> *Exemple :* í bɛ́  mùn fɛ̀ ?\
+> | que veux-tu ? que désires-tu ?
+
+> *Exemple :* à bɛ́  kàrisa fɛ̀\
+> | il aime une telle /  elle aime un tel
+
+> *Exemple :* án b'á fɛ̀  kà táa Bàmakɔ\
+> | nous projetons d'aller à Bamako
+8. pendant
  - sens temporel indéterminé
 > *Exemple :* wúla fɛ̀\
 > | dans l'après-midi
@@ -19733,6 +19831,8 @@ pos: v vt
 
 ### fɛ́rɛ
 pos: n 
+ *(Comment: @type:source : ar: farah = joie, bonheur)*
+
 1. tranquillité
  - repos
 2. aisance
@@ -20100,6 +20200,7 @@ pos: n
 ### fíli
 pos: n 
 * fil électrique
+ - fr :fil
 
 ### fìli | flì
 pos: n 
@@ -20167,6 +20268,7 @@ pos: n
 *[morphèmes: fíli:n:fil; jùru:n:corde]*
 pos: n 
 * fil électrique
+ - fr :fil
  - *cf. syn.* kúranjuru
 
 ### fìlimako | flì ma ko
@@ -20620,6 +20722,8 @@ pos: n
 pos: v vt 
 **Comment:** l'un contre l'autre
 
+ *(Comment: @type:source : fr : physique ?)*
+
 * malmener
 
 ### físikifasaka
@@ -20646,6 +20750,7 @@ pos: v vt
 ### fítinɛ
 pos: n 
 * grande querelle
+ - ar: fitna = tentation, querelle
 
 ### fítinɛ
 pos: v vi 
@@ -20679,6 +20784,8 @@ pos: adj
 
 ### fìtiri
 pos: n 
+ *(Comment: @type:source : ar: fitr = rupture du jeûne)*
+
 1. prière musulmane
 2. crépuscule du soir
 > *Exemple :* ní  tìle nàna bìn  kà nà  í fàrikansi túnu  í lá, án b'á fɔ́  ò mà kó : fìtiri\
@@ -21053,11 +21160,11 @@ pos: n
 ### fòlikɛla
 *[morphèmes: fò:v:saluer; li:mrph:NMLZ; kɛ́:v:faire; la:mrph:AG PRM]*
 pos: n 
-1. parleur
+1. personne qui fait les condoléances
  - personne qui fait les condoléances
-2. parleur
+2. qui fait les salutations
  - qui fait les salutations
-3. parleur
+3. qui fait les remerciements
  - qui fait les remerciements
 
 ### fólo
@@ -21332,6 +21439,7 @@ pos: n
 pos: v vt 
 * mélanger par brassage
  - pétrir
+ - ar: faraka = frotter ?
 > *Exemple :* sɛ̀nɛkɛla bɛ́  fíni fóroki  k'à kìsɛ bɔ́\
 > | les paysans foulent l'éleusine pour l'égrener
 
@@ -21440,6 +21548,7 @@ pos: v
 ### fòto
 pos: n 
 * photo
+ - fr : photo
 > *Exemple :* fòto tà\
 > | prendre des photos, photographier
 
@@ -21991,6 +22100,7 @@ pos: n
 pos: n 
 * paresseux
  - vaurien
+ - ar: fagir / fuggar = id.
 
 ### fùgariya
 *[morphèmes: fùgari:n:vaurien; ya:mrph:ABSTR]*
@@ -22920,6 +23030,7 @@ pos: onomat
 pos: n 
 * poivre
  - arbuste (zone guinéenne)
+ - ar: fiffil = id.
 
 ### fyɛ́n | syɛ́n
 pos: n 
@@ -23592,6 +23703,8 @@ pos: n
 
 ### gàrijɛgɛ | gàrisɛgɛ | gàrjɛgɛ | gɛ̀rɛsɛgɛ | gàrasɛgɛ
 pos: n 
+ *(Comment: @type:source : ar: ar-rizq = subsistance, chance)*
+
 1. chance
 2. progéniture
 3. grossesse
@@ -23657,6 +23770,8 @@ pos: n
 
 ### gàsi | gàasi
 pos: n 
+ *(Comment: @type:source : ar: ba`s = mal ?)*
+
 1. tort
 2. offense
 3. gêne
@@ -23741,6 +23856,7 @@ pos: n
 ### gèjuma
 pos: n 
 * vendredi
+ - ar: gum`a = id.
  - *cf. syn.* wòjuma, júma, gèjumadon
 
 ### gèjumakan
@@ -23964,6 +24080,7 @@ pos: onomat
 ### gètere | gwètere
 pos: n 
 * soudard
+ - ar: qati` = voleur de grand chemin
 
 ### gétu | gwétu
 pos: onomat 
@@ -24571,6 +24688,7 @@ pos: n
 ### gómi
 pos: n 
 * amidon
+ - fr : gomme
 
 ### gònbo
 pos: n 
@@ -24675,6 +24793,7 @@ pos: n
 ### gòrobinɛ
 pos: n 
 * élégance
+ - fr : gros bonnet ?
 > *Exemple :* gòrobinɛ ní  fáyida !\
 > | quelle élégance ! )
  - *cf. syn.* jánjigiya
@@ -24861,6 +24980,7 @@ pos: v
 ### gɔ́rɔjigɛni
 pos: n 
 * homosexuel
+ - wolof *?
 
 ### gɔ́rɔjigɛniya
 *[morphèmes: gɔ́rɔjigɛni:n:homosexuel; ya:mrph:ABSTR]*
@@ -24908,6 +25028,7 @@ pos: n
 ### gùdɔrɔn
 pos: n 
 * asphalte
+ - fr.
 
 ### gúdu | gúdun
 pos: v vi 
@@ -25046,6 +25167,8 @@ pos: n
 
 ### háali
 pos: onomat 
+ *(Comment: @type:source : ar: haali = exact)*
+
 * tout à fait
  - très
 > *Exemple :* ń sɛ̀gɛnna háali !\
@@ -25064,7 +25187,9 @@ pos: v vi
 
 ### hàan | hàa
 pos: intj 
-* pas possible
+1. pas possible
+2. réponse à un appel femmes
+ - réponse à un appel femmes
 
 ### háaro
 pos: v vi 
@@ -25072,6 +25197,8 @@ pos: v vi
 
 ### hábada | ábada
 pos: adv 
+ *(Comment: @type:source : ar: abadan : mêmes sens)*
+
 1. jamais
  - (phrase négative)
 > *Exemple :* kàn'ó kɛ́ ábada !\
@@ -25091,6 +25218,7 @@ pos: n
 pos: n 
 * guide
  - ce qui sert de guide pour éviter l'errance, boussole ?
+ - ar: hadiya
 > *Exemple :* hádiya tà\
 > | perdre la tête, devenir fou
 
@@ -25102,6 +25230,8 @@ pos: v vi
 
 ### háju
 pos: n 
+ *(Comment: @type:source : ar: haga = choses nécessaires)*
+
 1. affaires
 2. (pré)occupations
 > *Exemple :* né háju ɲàna\
@@ -25109,6 +25239,8 @@ pos: n
 
 ### hákɛ
 pos: n 
+ *(Comment: @type:source : ar: haqq = droit)*
+
 1. niveau
  - mesure
 > *Exemple :* bɛ́  kó bɛ́ɛ lá\
@@ -25129,6 +25261,8 @@ pos: n
 
 ### hàkɛ
 pos: n 
+ *(Comment: @type:source : ar: didd al-haqq = à tort)*
+
 1. tort
  - (manquement aux règles de la morale sociale)
 2. péché
@@ -25212,6 +25346,8 @@ pos: n
 
 ### hákili
 pos: n 
+ *(Comment: @type:source : ar: `aql = idem)*
+
 1. esprit
 > *Exemple :* hákili wúli\
 > | affoler ; s'affoler
@@ -25433,6 +25569,8 @@ pos: v vt
 
 ### hàlaki
 pos: v vt 
+ *(Comment: @type:source : ar: halaka = périr)*
+
 1. corrompre
  - détruire
 2. diminuer
@@ -25447,6 +25585,8 @@ pos: n
 
 ### hàlala
 pos: adj/n 
+ *(Comment: @type:source : ar: halal = possession légitime)*
+
 1. propriété légitime
 > *Exemple :* nìn móbili yé  né hàlala yé\
 > | cette automobile m'appartient
@@ -25461,6 +25601,8 @@ pos: n
 
 ### háli | hál'
 pos: prt 
+ *(Comment: @type:source : ar: `ala kullihal = de toutes façons)*
+
 1. même
 > *Exemple :* háli bì\
 > | même maintenant, encore maintenant hali ni ...
@@ -25478,6 +25620,8 @@ pos: v vi
 
 ### hámi
 pos: n 
+ *(Comment: @type:source : ar: hamm = anxiété, souci)*
+
 1. souci
 2. chagrin
 3. désir
@@ -25525,6 +25669,7 @@ pos: v vt
 ### hàraki
 pos: n 
 * grand tricheur
+ - ar: harik = qui se refuse à faire ou à rendre ce qu'il doit
 
 ### hàrama
 pos: n 
@@ -25540,6 +25685,8 @@ pos: n
 
 ### hàramu
 pos: v vt 
+ *(Comment: @type:source : ar : haram = interdit)*
+
 1. interdire
  - considérer comme défendu, illicite, nuisible
 2. renoncer à
@@ -25575,6 +25722,8 @@ pos: v vt
 
 ### hásidi | hásigi
 pos: n 
+ *(Comment: @type:source : ar: hasid = jaloux)*
+
 1. jaloux
 2. méchant
  - *cf. syn.* ɲɛ́go
@@ -25589,10 +25738,12 @@ pos: n
 pos: intj 
 * parfait !
  - assurément
+ - ar: bil-haqq = idem
 
 ### háwuja
 pos: n 
 * boulversé
+ - ar: ahwaga = presser qn par le besoin = jà (mêmes expressions)
 > *Exemple :* né háwuja wúlila\
 > | j'ai été complètement bouleversé, très troublé, affolé
 
@@ -25616,6 +25767,7 @@ pos: n
 ### háwulɛ | háwula
 pos: n 
 * gourmandise
+ - ar: halwa =sucrerie ?
 
 ### háwulɛba
 *[morphèmes: háwulɛ:n:gourmandise; ba:mrph:AUGM]*
@@ -25647,10 +25799,12 @@ pos: n
 *[morphèmes: háwusa:n:haoussa; tɛ̀rɛn:n:train; háwusa:n:haoussa; trɛ̀n:n:train]*
 pos: n 
 * à pied
+ - fr: train
 
 ### háya
 pos: n 
 * verset coranique
+ - ar: aya = id
 > *Exemple :* háya dɔ́ b'á bólo, ń'á y'ó kɛ́, màa sí t'á sɔ̀rɔ  bòli lá\
 > | il a une formule magique, s'il la prononce, personne ne l'attrape à la course
 
@@ -25661,6 +25815,7 @@ pos: v vt
 ### háyida
 pos: n 
 * menstrue
+ - ar: hayda = menstruation
 > *Exemple :* à mùso tɛ̀mɛna  háyida kàn\
 > | sa femme est à la ménopause
 
@@ -25724,10 +25879,12 @@ pos: onomat
 ### hìjabu
 pos: n 
 * protection divine
+ - ar: hijab = charme, talisman protecteur
 
 ### híji
 pos: n 
 * pèlerinage
+ - ar: hagg = id.
 
 ### híji
 pos: v vi 
@@ -25736,6 +25893,7 @@ pos: v vi
 ### híjibu
 pos: n 
 * chapitre du Coran
+ - ar: ag-guz = id.
 
 ### híjiden
 *[morphèmes: híji:n:pèlerinage; dén:n:enfant]*
@@ -25755,6 +25913,8 @@ pos: v vi
 
 ### hínɛ
 pos: n 
+ *(Comment: @type:source : ar: hanna = id.)*
+
 1. compassion
  - pitié
 > *Exemple :* fàantan hínɛ dònna à lá\
@@ -25859,6 +26019,8 @@ pos: v vi
 
 ### hɔ́rɔn
 pos: adj/n 
+ *(Comment: @type:source : ar: hurr = id.)*
+
 1. homme libre
  - libre
  - (opposé à l'esclave : jɔ̀n)
@@ -25896,6 +26058,7 @@ pos: n
 pos: n 
 * égide
  - autorité
+ - ar: hukm = autorité, gouvernement, pouvoir
 
 ### hùn
 pos: intj 
@@ -25950,6 +26113,7 @@ pos: conj
 * ainsi
  - comme
  - amalgame ? de iko + komi
+ - fr : comme
 > *Exemple :* à bɛ́  íkomi fàtɔ\
 > | il est comme fou
  - *cf. syn.* íko, í ń'á fɔ́
@@ -26094,6 +26258,7 @@ pos: conj
 ### jáabi
 pos: n 
 * réponse
+ - ar: gawaba = id.
  - *cf. syn.* jáabili
 
 ### jáabi | láabi
@@ -26355,6 +26520,8 @@ pos: n
 
 ### jàhadi | jàhadu
 pos: n 
+ *(Comment: @type:source : ar: gihad = guerre sainte)*
+
 1. catastrophe
  - grand malheur
 > *Exemple :* ɲìna kɔ́ngɔ yé  jàhadi yé\
@@ -26365,6 +26532,7 @@ pos: n
 ### jàhanama | jàhanamɛ
 pos: n 
 * enfer
+ - ar: gahannam = id.
 
 ### jàhanamaden
 *[morphèmes: jàhanama:n:enfer; dén:n:enfant]*
@@ -26375,6 +26543,7 @@ pos: n
 pos: n 
 * voyou
  - imposteur
+ - ar: gahili = ignorant, païen
 
 ### jáhiliya
 *[morphèmes: jáhili:n:imposteur; ya:mrph:ABSTR]*
@@ -26393,6 +26562,8 @@ pos: n
 
 ### jáka | jága
 pos: n 
+ *(Comment: @type:source : ar: zakat = aumône légale (en général : le dixième))*
+
 1. aumône
  - dîme
  - (mentalité : l'aumône est faite pour éviter un malheur, obtenir qc ...)
@@ -26641,6 +26812,8 @@ pos: v vi
 
 ### jàma
 pos: n 
+ *(Comment: @type:source : ar: gama`a = groupe, foule)*
+
 1. assemblée
  - foule
 > *Exemple :* jàma ká bòn\
@@ -26734,6 +26907,7 @@ pos: n
 ### jàmu
 pos: v vt 
 * louer
+ - ar: jama`a = regrouper, recueillir ?
 > *Exemple :* jèli yé  à jàmu  fɔ́  à sìgilen wɔ̀sira\
 > | les griots ont chanté ses louanges au point qu'il en transpirait assis
 
@@ -26809,6 +26983,8 @@ pos: n
 
 ### jànaba
 pos: n 
+ *(Comment: @type:source : ar: janaba = se mettre à l'écart, avoir un écoulement de sperme)*
+
 1. toilette intime
  - (hommes ou femmes, ablutions musulmanes)
 2. coït
@@ -26817,6 +26993,7 @@ pos: n
 ### jànaja
 pos: n 
 * enterrement
+ - ar: janaza = funérailles
 
 ### jànba
 pos: n 
@@ -27037,6 +27214,8 @@ pos: n
 
 ### jàrabi
 pos: n 
+ *(Comment: @type:source : ar: dariba = être habitué))*
+
 1. passion
 2. habitude invétérée
 > *Exemple :* tàbadaamin jàrabi b'á lá, à tɛ́ sé  kà fára  à lá\
@@ -27651,6 +27830,7 @@ pos: n
 pos: n 
 * adultère
  - fornication
+ - ar: zina' = id.
 
 ### jɛ̀ngɛn | jɛ̀ngɛ
 pos: v 
@@ -27840,6 +28020,7 @@ pos: n
 pos: n 
 * cadavre d’animal
  - (non égorgé selon les rites)
+ - ar: gifa = cadavre
 
 ### jífa | júfa
 pos: v vi 
@@ -28067,6 +28248,7 @@ pos: v vt
 pos: v vt 
 * multiplier
  - accroître
+ - ar: gahada = s'efforcer ?
 > *Exemple :* gòni jíidira  kà gòni jíidi\
 > | la chaleur devint de plus en plus intense
  - *cf. syn.* cáya, búgun
@@ -28074,6 +28256,8 @@ pos: v vt
 ### jíjà
 *[morphèmes: jí:n:eau; jà:v:sécher]*
 pos: v 
+ *(Comment: @type:source : ar: gahada = s'efforcer)*
+
 1. être courageux
  - s'efforcer
 2. tendre
@@ -28207,6 +28391,7 @@ pos: n
 * génie
  - esprit
  - (bienfaisant ou malfaisant)
+ - ar: ginn = démon, génie
 
 ### jínɛbana
 *[morphèmes: jínɛ:n:esprit; bàna:n:maladie]*
@@ -29195,6 +29380,7 @@ pos: n
 ### jɔ̂n | jɔ́nni | jɔ́ni | jɛ́n | jɛ́nni | jénin
 pos: prn 
 * qui
+ - jɔnw
 > *Exemple :* jɔ̂n ní  jɔ̂n ?\
 > | qui et qui ? (dans le détail)
 
@@ -29681,6 +29867,7 @@ pos: v vt
 ### júma
 pos: n 
 * vendredi
+ - ar: gum`a = id.
  - *cf. syn.* júmadon, gèjuma
 
 ### júmadon
@@ -29707,6 +29894,7 @@ pos: n
 ### jùmɛn | jùmɛ | jùman | jɛ̀ɛn
 pos: prn 
 * lequel
+ - jùmɛw
 > *Exemple :* wáati jùmɛ ná ?\
 > | à quel moment ?
 
@@ -29849,6 +30037,7 @@ pos: n
 ### jùrumu
 pos: n 
 * péché
+ - ar: gurm = crime, faute
 > *Exemple :* jùrumu kɛ́ (dòn)\
 > | pécher
 
@@ -29944,6 +30133,7 @@ pos: n
 pos: v vt 
 * visiter
  - (un lieu saint, une tombe...; terme strictement musulman)
+ - ar: zawra = visite
 
 ## K
 
@@ -30010,6 +30200,7 @@ pos: n
 * infidèle
  - païen
  - (pour un musulman. Le terme est méprisant)
+ - ar: kafir = id
 
 ### káafiriya | káafri ya | káfiri ya
 *[morphèmes: káafiri:n:païen; ya:mrph:ABSTR; káafri:n:païen; ya:mrph:ABSTR; káfiri:n:païen; ya:mrph:ABSTR]*
@@ -30419,6 +30610,8 @@ pos: prep/conj
 
 ### kàbila | kàbla
 pos: n 
+ *(Comment: @type:source : ar: qabila = tribu)*
+
 1. lignage
  - grande famille
 2. région
@@ -30442,6 +30635,7 @@ pos: prep/conj
 pos: n 
 * sépulcre
  - tombeau
+ - ar: qabr = id.
  - *cf. syn.* sɛ̀lɛ
 
 ### káburudo | kábru do
@@ -30489,6 +30683,8 @@ pos: n
 
 ### kàfari
 pos: v vi 
+ *(Comment: @type:source : ar: gafara = pardonner)*
+
 1. expier
 2. pardonner
 
@@ -30819,6 +31015,8 @@ pos: vq
 
 ### kàlan
 pos: n 
+ *(Comment: @type:source : ar: qara'a = id.)*
+
 1. lecture
 > *Exemple :* à kàlan ká dí\
 > | c'est facile à lire
@@ -31031,6 +31229,7 @@ pos: n
 pos: n 
 * antimoine
  - pommade pour se farder
+ - ar: kuhl = id.
 
 ### kálesume
 pos: n 
@@ -31069,12 +31268,14 @@ pos: n
 * protection
  - garde
  - (ce qui est confié : personne, vie)
+ - ar: kallafa = charger de, confier à
 > *Exemple :* ń kàlifa b'í lá\
 > | tu es mon protecteur
 
 ### kàlifa | kàlfa
 pos: v vt 
 * confier
+ - ar
 > *Exemple :* à yé  mìsi kélen kàlifa  à mà\
 > | il lui a confié une vache
 
@@ -31096,6 +31297,7 @@ pos: n
 * plume
  - stylet
  - (en tige de graminée)
+ - ar: qalam = id.
 
 ### kálimukala | káalimu kala
 *[morphèmes: kálimu:n:stylet; kàla:n:tige; káalimu:n:stylet; kàla:n:tige]*
@@ -31187,6 +31389,7 @@ pos: n
 pos: n 
 * retraite
  - (au sens religieux)
+ - ar: halwa = id.
 > *Exemple :* à dònna  káluwa lá\
 > | il s'est retiré quelque temps (pour prier, méditer)
 
@@ -32388,6 +32591,7 @@ pos: v vr
 ### kàra
 pos: n 
 * jeu de cartes
+ - fr : carte ?
 > *Exemple :* kàra bɔ́\
 > | jouer aux cartes
 
@@ -32400,6 +32604,7 @@ pos: n
 pos: v vt 
 * obliger
  - forcer
+ - ar: karaba = oppresser
 > *Exemple :* tùma sébali tɛ́ káraba : (dícton)\
 > | quand le moment n'est pas arrivé, on ne peut le contraindre
 
@@ -32407,6 +32612,7 @@ pos: v vt
 pos: n 
 * carde
  - affinoir pour le coton
+ - fr : id
 
 ### káradaɲi
 *[morphèmes: kárada:n:carde; ɲí:n:dent]*
@@ -32442,6 +32648,7 @@ pos: n
 pos: n 
 * égard
  - respect
+ - ar: karama = id.
 > *Exemple :* kàrama dá  màa kàn\
 > | donner à qn des marques de respect
  - *cf. syn.* tànga, bònya, bíro
@@ -32449,6 +32656,8 @@ pos: n
 ### kàramɔgɔ | kàramaa
 *[morphèmes: mɔ̀gɔ:n:homme; màa:n:homme]*
 pos: n 
+ *(Comment: @type:source : ar: qara'a = lire)*
+
 1. instituteur
  - maître
 2. maître-chasseur
@@ -32696,6 +32905,8 @@ pos: n
 
 ### kàsaara
 pos: v vt 
+ *(Comment: @type:source : ar: qasara = contraindre ?)*
+
 1. accidenter
 2. mettre dans le pétrin
 > *Exemple :* à bɛ́  bɛ́ɛ kàsaara  sònyaliko lá\
@@ -32727,6 +32938,7 @@ pos: v vi
 pos: n 
 * quantité
  - total
+ - ar: kasaba = rassembler, acquérir
 > *Exemple :* wári kàsabi yé  jòli yé ?\
 > | à combien se monte le total de l'argent ?
 
@@ -32865,6 +33077,7 @@ pos: n
 ### kàso
 pos: n 
 * prison
+ - fr : cachot
  - *cf. syn.* kàsobon
 
 ### kàsoden
@@ -33028,6 +33241,7 @@ pos: v vt
 pos: n 
 * bonheur
  - paix
+ - ar: kayra = biens, bénédiction (mot récent, introduit par la radio)
  - *cf. syn.* hɛ́rɛ
 
 ### káyiti | káyite | káyeti
@@ -33695,6 +33909,7 @@ pos: n
 ### kɛ́mɛsu
 pos: n 
 * ciseaux
+ - ar: miqassun = id
 
 ### kɛ́minɛn | kɛ́ mina
 *[morphèmes: kɛ́:v:faire; mìnɛn:n:outils; kɛ́:v:faire; mìna:n:outils]*
@@ -34244,6 +34459,8 @@ pos: n
 
 ### kìbaru | kìbaro
 pos: n 
+ *(Comment: @type:source : ar: habar = id.)*
+
 1. nouvelle
 2. Kibaru
  - jurnal en langue bambara
@@ -34468,6 +34685,7 @@ pos: v vt
 ### kìribi | tìnbiriki
 pos: n 
 * soufre
+ - ar: kibrit = id.
 
 ### kìribi
 pos: v vt 
@@ -34749,6 +34967,7 @@ pos: v vt
 pos: v vt 
 * préserver
  - sauver
+ - ar: `,hallasa = id.
 > *Exemple :* Ála k'án kísi  kɔ́ngɔ mà !\
 > | que Dieu nous préserve de la famine !
 
@@ -34793,6 +35012,7 @@ pos: n
 ### kìtabu
 pos: n 
 * livre
+ - ar: kitab = id.
 
 ### kítikiti | kírikiri
 pos: onomat 
@@ -34801,6 +35021,7 @@ pos: onomat
 ### kíyama | àlkiyama
 pos: n 
 * l'au-delà
+ - ar: qiyama = résurrection finale ?
 
 ### kó
 pos: n 
@@ -35779,6 +36000,7 @@ pos: v vt
 pos: conj 
 * puisque
  - comme
+ - fr : comme = id
 
 ### komini
 pos: n 
@@ -36175,10 +36397,12 @@ pos: n
 pos: n 
 * panaché
  - mélange de boissons alcoolisées
+ - fr : corsé
 
 ### kòsa
 pos: n 
 * costume moderne
+ - fr: costard
 
 ### kòsa
 pos: v vi 
@@ -38760,6 +38984,7 @@ pos: n
 pos: adj/n 
 * dernier
  - récent
+ - ar: aqsa = le dernier
 > *Exemple :* kɔ́sa ìn ná\
 > | récemment
 
@@ -39012,6 +39237,8 @@ pos: n
 
 ### kúbe
 pos: n 
+ *(Comment: @type:source : ar: qub-ba = coupole)*
+
 1. administration
  - batiment administratif
 2. coupole
@@ -39052,6 +39279,7 @@ pos: onomat
 ### kùdu | kùtu | kùru
 pos: n 
 * cuiller
+ - wolof : kuddu = id.
 
 ### kúfin
 *[morphèmes: kú:n:queue; fìn:vq/adj:noir]*
@@ -39162,11 +39390,13 @@ pos: n
 * troupeau
  - bande
  - (souvent utilisé en composition kàmìkulu : troupeau de pintades)
+ - ar: kull = totalité
 
 ### kúlu
 pos: v vi 
 * être en nombre
  - grouper
+ - ar
 > *Exemple :* ù kúlula  ɲɔ́gɔn kàn\
 > | ils se sont regroupés
 
@@ -39223,6 +39453,7 @@ pos: n
 ### kúlukulu
 pos: v vi 
 * s'engouffrer
+ - ar:
 
 ### kúlukùtú
 pos: n 
@@ -41221,6 +41452,7 @@ pos: n
 ### kùranɛ | kùrana
 pos: n 
 * Coran
+ - ar: qur'an = id.
 > *Exemple :* à yé  kùranɛ jìgin\
 > | il connaît par coeur le Coran
 
@@ -41229,6 +41461,7 @@ pos: n
 pos: n 
 * fil électrique
  - ligne électrique
+ - fr : courant
 
 ### kúraya
 *[morphèmes: kúra:adj:nouveau; ya:mrph:ABSTR]*
@@ -41553,6 +41786,7 @@ pos: onomat
 pos: n 
 * 27ème nuit du ramadan
  - (où on lit le Coran, "nuit du destin")
+ - ar: qisasu l kitab = récits coraniques ?
 
 ### kútukutu
 pos: onomat 
@@ -41656,6 +41890,8 @@ pos: v vt
 
 ### làada
 pos: n 
+ *(Comment: @type:source : ar: al-`ada = habitude, coutume)*
+
 1. coutume
 > *Exemple :* án ká làada dòn\
 > | c'est notre tradition
@@ -41737,6 +41973,7 @@ pos: intj
 * phénoménal!
  - catastrophe!
  - exclamation.d'étonnement (admiration, joie, ou même : catastrophe)
+ - ar: la ilaha = il n'y a pas de divinité en dehors de Dieu ...
 
 ### làáji | làhaji
 pos: n 
@@ -41755,6 +41992,7 @@ pos: adv
 ### làaminɛ | làamɔnɛ
 pos: v vt 
 * attrister
+ - ar: alam = douleur / collusion de sens et de ton avec mɔnɛ = dépit ...
 
 ### láankanni
 pos: n 
@@ -41765,6 +42003,8 @@ pos: n
 
 ### làánsàrá
 pos: n 
+ *(Comment: @type:source : ar: al -`asr = id.)*
+
 1. l'après-midi
 2. deuxième prière musulmane
 
@@ -41967,6 +42207,7 @@ pos: v vt
 ### lábure
 pos: v vt 
 * labourer
+ - fr : id.
 
 ### láburentura
 *[morphèmes: lábure:v:labourer; ntúra:n:taureau]*
@@ -42226,6 +42467,7 @@ pos: v vt
 ### làfe
 pos: n 
 * désir
+ - wolof ?
 
 ### làfe
 pos: v vi 
@@ -42288,6 +42530,8 @@ pos: v vt
 
 ### làfiya | làfya
 pos: n 
+ *(Comment: @type:source : ar: al-'afia = repos)*
+
 1. paix
 2. calme
 3. libération
@@ -42299,6 +42543,7 @@ pos: n
 pos: v vi 
 * avoir du temps libre
  - se reposer
+ - ar: al-'afia = repos
 > *Exemple :* mɔ̀gɔ cáman hɛ́rɛlen, nká, í làfiya'ń tɛ́\
 > | beaucoup de gens sont heureux, mais ne sont pas à rien faire
 
@@ -42373,12 +42618,14 @@ pos: v vt
 ### làgare
 pos: n 
 * dernier-né
+ - ar: al-ahir = le dernier
  - *cf. syn.* sínnaban
 
 ### lágasa
 pos: n 
 * paresseux
  - vaurien
+ - ar: 'akis = méchant, rétif, mauvais caractère
 
 ### lágɛ̀lɛya | rɔ́ gɛ̀lɛ ya | lá gwɛ̀lɛ ya | rɔ́ gwɛ̀lɛ ya
 *[morphèmes: lá:mrph:CAUS; gɛ̀lɛ ya:v:durcir; gɛ̀lɛ:vq/adj:dur; ya:mrph:DEQU; rɔ́:mrph:IN; gɛ̀lɛ ya:v:durcir; gɛ̀lɛ:vq/adj:dur; ya:mrph:DEQU; lá:mrph:CAUS; gwɛ̀lɛ ya:v:durcir; gwɛ̀lɛ:vq/adj:dur; ya:mrph:DEQU; rɔ́:mrph:IN; gwɛ̀lɛ ya:v:durcir; gwɛ̀lɛ:vq/adj:dur; ya:mrph:DEQU]*
@@ -42417,6 +42664,8 @@ pos: v vt
 
 ### làhaala | làhaara | làhala
 pos: n 
+ *(Comment: @type:source : ar: al-halat = état, condition)*
+
 1. aspect
 > *Exemple :* à làhaala ká júgu !\
 > | il est laid ! il est méchant !
@@ -42442,6 +42691,7 @@ pos: n
 pos: n 
 * l'autre monde
  - vie future
+ - ar: al-uhra = id.
 
 ### láharaka
 *[morphèmes: láhara:n:vie future; ka:mrph:GENT]*
@@ -42640,6 +42890,7 @@ pos: n
 pos: v vt 
 * divulguer
  - raconter
+ - ar: haka = raconter
 > *Exemple :* ...lákali...yé\
 > | annoncer qc à qn
 
@@ -42710,6 +42961,7 @@ pos: v vt
 pos: v vt 
 * critiquer
  - se moquer
+ - ar: haqara = mépriser
 
 ### lákari | lánkari
 pos: n 
@@ -42761,6 +43013,7 @@ pos: v vt
 pos: adj/n 
 * authentique
  - vrai
+ - ar: al-haqiqa = vérité
 
 ### lákili
 *[morphèmes: lá:mrph:CAUS; kíli:v:appeler]*
@@ -42824,6 +43077,7 @@ pos: v vt
 ### làkɔli | lèkɔli
 pos: n 
 * école
+ - fr : id.
 
 ### làkɔliba
 *[morphèmes: làkɔli:n:école; ba:mrph:AUGM]*
@@ -43678,6 +43932,7 @@ pos: v vt
 pos: n 
 * bonne odeur
  - parfum
+ - fr: l'eau de Cologne)
 
 ### látila | lá tla
 *[morphèmes: lá:mrph:CAUS; tíla:v:diviser; lá:mrph:CAUS; tlá:v:diviser]*
@@ -43946,11 +44201,13 @@ pos: onomat
 ### láyi
 pos: n 
 * ail
+ - fr: id.
 
 ### láyidu | láhidu
 pos: n 
 * accord
  - promesse
+ - ar: wa`ada / ya`i du = promettre
 > *Exemple :* láyidu tá  màa yé\
 > | faire une promesse à qn
 
@@ -44121,6 +44378,7 @@ pos: v vt
 pos: n 
 * vanité
  - arrogance
+ - fr : faire le malin ? ce n'est pourtant pas un mot récent !
 
 ### lɛ̀npɛn
 pos: n 
@@ -44177,6 +44435,8 @@ pos: n
 
 ### lìmana | làmaana
 pos: n 
+ *(Comment: @type:source : ar: àl-iman = foi)*
+
 1. foi
  - confiance
 2. ami
@@ -44193,6 +44453,7 @@ pos: n
 * confiance
  - foi
  - (un ami, en Dieu...= piété)
+ - ar: àl-iman = foi
 
 ### lìmaniya | lèmineya
 *[morphèmes: ya:mrph:ABSTR; ya:mrph:ABSTR]*
@@ -44330,6 +44591,7 @@ pos: v vt
 pos: n 
 * poignée de nourriture
  - bouchée
+ - ar: luqma = bouchée
 
 ### lɔ́gɔmaya
 *[morphèmes: lɔ́gɔma:n:bouchée; ya:mrph:ABSTR]*
@@ -44359,6 +44621,7 @@ pos: n
 ### lúulu
 pos: n 
 * diamant
+ - ar: lu'lu' = perle
 
 ### lúulukisɛ
 *[morphèmes: lúulu:n:diamant; kìsɛ:n:grain]*
@@ -44374,6 +44637,7 @@ pos: n
 pos: v vt 
 * louer
  - (appartement, voiture ...)
+ - fr : louage
 
 ## M
 
@@ -44549,6 +44813,8 @@ pos: n
 
 ### máana
 pos: n 
+ *(Comment: @type:source : ar: ma`nan = signification, exposé)*
+
 1. histoire
  - exposé
 > *Exemple :* án kà  Bàmakɔ sìgi máana bɔ́ !\
@@ -45244,6 +45510,7 @@ pos: v vt
 pos: v vt 
 * mystifier
  - berner
+ - ar: mallasa = caresser
 > *Exemple :* cɛ̀ndala b'á fɔ́ : "Wá ! né tɛ́na  í málasa...\
 > | le devin lui dit :" Bon ! je ne vais pas te bercer d'illusions ..."
 
@@ -46144,6 +46411,7 @@ pos: intj
 **Comment:** réponse joyeuse à un salut hommes
 
 * salut
+ - ar: marhaban = bienvenue
  - *cf. syn.* nbá
 
 ### màraka | màrka
@@ -46171,6 +46439,7 @@ pos: n
 *[morphèmes: fɛ́n:n:chose]*
 pos: n 
 * arme
+ - ar: marman = cible
 
 ### màramɔgɔ
 *[morphèmes: màra:v:garder; mɔ̀gɔ:n:homme]*
@@ -46201,6 +46470,7 @@ pos: n
 ### màrasi
 pos: n 
 * jeu de cartes
+ - fr : mariage = jeu de carte
 > *Exemple :* màrasi bɔ́\
 > | jouer aux cartes
 
@@ -46227,6 +46497,7 @@ pos: n
 ### màrifa | màrfa | màrafa
 pos: n 
 * fusil
+ - ar: midfa` = id.
 > *Exemple :* màrifa cì\
 > | tirer un coup de fusil
 
@@ -46249,6 +46520,7 @@ pos: n
 ### márisi
 pos: n 
 * mars
+ - fr : mars
 
 ### mása | mánsa
 pos: n 
@@ -46557,6 +46829,8 @@ pos: v vt
 
 ### màtarafa
 pos: v vt 
+ *(Comment: @type:source : ar: muta`arafa = connu par fréquentation assidue)*
+
 1. fréquenter
  - assidûment qc, qn ...
 > *Exemple :* ń'í yé  sòn màtarafa, í nà kɛ́  sòn yé\
@@ -46666,6 +46940,7 @@ pos: v vt
 ### mɛ́
 pos: n 
 * mai
+ - fr : mai
 
 ### mɛ́ | mɛ́n
 pos: v vt 
@@ -46749,6 +47024,7 @@ pos: v vi
 pos: n 
 * ange
  - (sens proche d'ange gardien)
+ - ar: malak = id.
 > *Exemple :* kàrisa mɛ̀lɛkɛ ká gɛ̀lɛn\
 > | un tel ne réussit pas dans la vie
 
@@ -46854,6 +47130,7 @@ pos: adj
 ### mɛ́rɛkɛ
 pos: n 
 * riz blanc
+ - fr : américain
 
 ### mɛ́rɛnkɛ | mɛ́rɛkɛ | bɛ́rɛnkɛ
 pos: v vt 
@@ -46896,6 +47173,7 @@ pos: n
 *[morphèmes: mɛ́tɛrɛ:n:mètre; kɛ́nɛ:n:clarté]*
 pos: n 
 * mètre carré
+ - fr :mètre
 
 ### míbi
 pos: n 
@@ -46959,6 +47237,7 @@ pos: n
 **Comment:** balance du bien et du mal
 
 * balance
+ - ar: mizan = balance
 > *Exemple :* Ála máa à bìlara  míjani ná !\
 > | Que Dieu mette (ta bonne action) dans la balance ! (remerciement)
 
@@ -47305,6 +47584,7 @@ pos: v vt ?
 ### mísɛli
 pos: n 
 * aiguille
+ - ar: misalla = longue aiguille
 
 ### mísɛliju
 *[morphèmes: mísɛli:n:aiguille; jù:n:derrière]*
@@ -47422,11 +47702,13 @@ pos: n
 ### mísika | míska
 pos: n 
 * mangue
+ - fr : muscat
 
 ### mìsikinɛ
 pos: adj 
 * misérable
  - pauvre
+ - ar: miskin = id.
 
 ### mìsikolonbaga
 *[morphèmes: mìsi:n:bovidé; kólon:adj:vide; bàga:n:poison]*
@@ -47460,6 +47742,8 @@ pos: n
 
 ### mìsiri
 pos: n 
+ *(Comment: @type:source : ar: masgid = id. / en peul : misade)*
+
 1. mosquée
 2. bar
 
@@ -47504,6 +47788,7 @@ pos: n
 ### móbili
 pos: n 
 * automobile
+ - fr : id.
 
 ### móbilibolila
 *[morphèmes: móbili:n:automobile; bòli:v:courir; la:mrph:AG PRM]*
@@ -47545,6 +47830,8 @@ pos: n
 
 ### móri | mɔ́ri
 pos: n 
+ *(Comment: @type:source : ar: murabit = id.)*
+
 1. marabout
  - (personne : devin, guérisseur musulman)
 2. musulman
@@ -48133,6 +48420,7 @@ pos: v vt
 * masser
  - presser
  - fortement
+ - ar: masaha = masser
 > *Exemple :* mùso bɛ́  fìni mɔ́si k'à jí bɔ́\
 > | la femme essore le linge
 
@@ -48208,6 +48496,7 @@ pos: n
 ### múge
 pos: n 
 * babouche
+ - ar: (gur) muq = id.
 
 ### múgɛde
 pos: intj 
@@ -48655,6 +48944,7 @@ pos: v vt
 **Comment:** hypocritement
 
 * flatter
+ - ar: musalaha = compromis, conciliation, composition
  - *cf. syn.* nɛ́gɛn
 
 ### músɛmusɛ
@@ -48932,6 +49222,7 @@ pos: n
 **Comment:** de tête
 
 * foulard
+ - fr : mouchoir
 > *Exemple :* mùsɔrɔ bɛ́ sìri  mùso kùn ná\
 > | les femmes attachent le foulard sur leur tête
 
@@ -48949,6 +49240,7 @@ pos: v vi
 pos: n 
 * mesure pour l'or
  - (environ 4 gr)
+ - ar: mitqal = poids
 
 ### múutu
 pos: v vi 
@@ -49122,6 +49414,7 @@ pos: n
 pos: adj/n 
 * indiscret
  - rapporteur
+ - ar: mu]nafiq = hypocrite
 > *Exemple :* náafigi bɛ́  mɔ̀gɔ bìla  ɲɔ́gɔn ná\
 > | le rapporteur crée la zizanie
 
@@ -49171,6 +49464,7 @@ pos: intj
 **Comment:** réponse à un appel : marque l'attention ; réponse à un conteur : invitation à poursuivre
 
 * oui
+ - ar: na`am = id.
 > *Exemple :* à yé  nàamu náminɛ\
 > | il lui a répondu "j'écoute"
 
@@ -49239,6 +49533,7 @@ pos: n
 * saint
  - prophète
  - (les musulmans donnent ce titre à Jésus : nàbi Isa )
+ - ar: nabi = prophète
 
 ### nábulu
 *[morphèmes: ná:n:sauce; búlu:n:feuille]*
@@ -49259,6 +49554,7 @@ pos: n
 pos: n 
 * utilité
  - profit
+ - ar: naf` = profit
 > *Exemple :* nàfa b'á lá\
 > | c'est utile
 
@@ -49268,6 +49564,7 @@ pos: n
 ### nàfa
 pos: v vt 
 * être utile
+ - ar
 
 ### nàfalan
 *[morphèmes: nàfa:v:être utile; lan:mrph:INSTR]*
@@ -49390,6 +49687,7 @@ pos: v vr
 pos: v vt 
 * dilapider
  - ruiner
+ - ar: naqasa = décroître, diminuer
 > *Exemple :* à y'á ká nàfolo nàgasi\
 > | il a dilapidé ses biens
  - *cf. syn.* hàlaki
@@ -49625,6 +49923,7 @@ pos: n
 pos: n 
 * torsade
  - de fils métalliques (de couleurs différentes)
+ - ar: nuhas ahmar = airain
 
 ### námisɛn
 *[morphèmes: ná:n:sauce; mìsɛn:vq:petit]*
@@ -49684,6 +49983,7 @@ pos: ptcp
 ### nànaye
 pos: n 
 * menthe
+ - ar: na`na` = id
 
 ### nàńbìla
 *[morphèmes: nà:v:venir; ń:pers:je; bìla:v:mettre]*
@@ -49694,6 +49994,7 @@ pos: n
 ### nànginɛ | nàngina
 pos: n 
 * cretonne
+ - fr : La Guinée
 
 ### Nangoloko
 pos: n 
@@ -49741,6 +50042,8 @@ pos: n
 
 ### nànsara | nàsara
 pos: n 
+ *(Comment: @type:source : ar: nasara = nazaréen)*
+
 1. blanc
  - européen
 2. chrétien
@@ -49893,6 +50196,7 @@ pos: intj
 
 * salut
  - du type :
+ - ar: marhaban = bienvenue
 > *Exemple :* í ní...í ní  wúla ! -nbá ! í ní  wúla !\
 > | - Bonsoir ! - "nba'', Bonsoir !
 
@@ -50420,6 +50724,8 @@ pos: adj/n
 
 ### nɛ́ɛma | nɛ́ɛmɛ
 pos: n 
+ *(Comment: @type:source : ar: ni`ma = bienfait, faveur)*
+
 1. bonheur
 2. bien-être
 3. fraîcheur agréable
@@ -50429,6 +50735,7 @@ pos: n
 ### nɛ́ɛma
 pos: v vt 
 * rendre heureux
+ - ar
 > *Exemple :* Ála máa  à nɛ́ɛmana !\
 > | Que Dieu l'accueille parmi les bienheureux !
 
@@ -51576,6 +51883,7 @@ pos: n
 pos: dtm/prn 
 * DEM
  - ce, ceci, celui-ci, celle-ci, cet, cette
+ - nìnnu
 > *Exemple :* nìn só\
 > | cette maison
 
@@ -52627,6 +52935,7 @@ pos: intj
 ### nòwanburu
 pos: n 
 * novembre
+ - fr : novembre
 
 ### nɔ́ | nɔ́n
 pos: v vt 
@@ -53377,6 +53686,7 @@ pos: adj/n
 ### npére
 pos: v vi 
 * être premier
+ - fr : premier
 
 ### npéreketenin | npɔ́rɔkɔnin | npɔ́rɔkɔtɔlen | ncírikitinin
 pos: adj 
@@ -53438,6 +53748,7 @@ pos: n
 ### npíri
 pos: adj/n 
 * champion
+ - wolof = lutteur de profession ?
 
 ### npíri
 pos: n 
@@ -54240,6 +54551,7 @@ pos: n
 ### ntɛ̀nɛ | ntɛ̀nɛn
 pos: n 
 * lundi
+ - ar: al-itnayn = 2 ème jour
  - *cf. syn.* ntɛ̀nɛdon
 
 ### ntɛ́rɛwu
@@ -54758,6 +55070,7 @@ pos: v vi
 ### ntúra | túra
 pos: n 
 * taureau
+ - ar: taur = id.
 > *Exemple :* ntúra-kélen-sìnsan-fá\
 > | colosse (un seul taureau qui remplit le parc)
 
@@ -58875,6 +59188,7 @@ pos: intj
 ### ɔ́kutɔburu
 pos: n 
 * octobre
+ - fr : octobre
 
 ### ɔ́n-ɔ̀n | ń-ń
 pos: intj 
@@ -59158,6 +59472,7 @@ pos: v vi
 ### pári
 pos: v vi/vr 
 * se parer
+ - fr : se parer
  - *cf. syn.* lábɛn, màsiri
 
 ### pári
@@ -59229,6 +59544,7 @@ pos: onomat
 ### páyi
 pos: n 
 * gaze
+ - fr: paillette
 
 ### páyi
 pos: intj 
@@ -59559,6 +59875,7 @@ pos: n
 ### pònpóron | pɔ̀npɔ́rɔn
 pos: n 
 * poivron
+ - fr : poivron
 
 ### pópàpo
 pos: n 
@@ -60083,11 +60400,14 @@ pos: adj
 pos: n 
 * heureuse réalisation
  - chance
+ - ar: sabab : cause, raison ?
 > *Exemple :* Ála k'án ní sábaba bɛ̀n !\
 > | Que Dieu nous accorde le bonheur !
 
 ### sábabu | sábu | sáabu
 pos: n 
+ *(Comment: @type:source : ar: sabab = cause, raison)*
+
 1. cause
  - efficiente
 > *Exemple :* ò fána bɛ́ sé kà kɛ́  sábabu yé kà...\
@@ -60128,6 +60448,7 @@ pos: n
 pos: n 
 * douceur
  - patience
+ - ar: sabr = patience
 
 ### sábali
 pos: v vi 
@@ -60208,6 +60529,8 @@ pos: n
 
 ### sàbati
 pos: v 
+ *(Comment: @type:source : ar: tabata = être stable)*
+
 1. prospérer
 > *Exemple :* à sàbatira Ségu\
 > | il s'est fixé à Ségou
@@ -60289,6 +60612,7 @@ pos: n
 ### sàfɛ
 pos: conj 
 * ça fait
+ - fr.
 
 ### sàfɛn
 *[morphèmes: sà:v:mourir; fɛ́n:n:chose]*
@@ -60310,6 +60634,7 @@ pos: n
 ### sàfunɛ | sàfinɛ
 pos: n 
 * savon
+ - ar: sabun = id.
 
 ### sàfura
 *[morphèmes: sà:n:serpent; fúra:n:feuille]*
@@ -60488,6 +60813,7 @@ pos: v
 ### sáheli
 pos: n 
 * Nord
+ - ar: sahil = littoral (du désert)
 
 ### sáhelikungo
 *[morphèmes: sáheli:n:Nord; kúngo:n:brousse]*
@@ -60611,6 +60937,7 @@ pos: intj
 pos: n 
 * barque
  - barque plate
+ - fr : chaland
 
 ### sàlasala
 pos: adj/n 
@@ -60836,6 +61163,7 @@ pos: v vt
 ### sàn
 pos: n 
 * année
+ - ar: sana = id.
 > *Exemple :* sàn wɛ́rɛ\
 > | l'an prochain
 
@@ -61408,6 +61736,7 @@ pos: n
 pos: n 
 * beauté
  - charme
+ - ar: sahara = charmer, fasciner
 
 ### sàra
 pos: n 
@@ -61464,6 +61793,8 @@ pos: adj
 
 ### sáraka
 pos: n 
+ *(Comment: @type:source : ar: sadaqa = aumône non prescrite)*
+
 1. aumône
 > *Exemple :* sáraka déli ( ɲíni )\
 > | demander l'aumône
@@ -61625,6 +61956,8 @@ pos: n
 
 ### sárati
 pos: n 
+ *(Comment: @type:source : ar: ̀art = condition)*
+
 1. contrat
  - promesse
 > *Exemple :* sárati tà ( dòn )\
@@ -61638,6 +61971,7 @@ pos: n
 pos: v vi 
 * se mettre d'accord
  - convenir
+ - ar
 > *Exemple :* án sáratira  mùn kàn ?\
 > | de quoi avions-nous convenu ?
 
@@ -61660,6 +61994,7 @@ pos: n
 *[morphèmes: sàri:n:charrue; bìlen:vq/adj:rouge; nin:mrph:DIM; sàri:n:charrue; blèn:vq/adj:rouge; nin:mrph:DIM]*
 pos: n 
 * multiculteur
+ - fr.charrue ...
 
 ### sàrimisi
 *[morphèmes: sàri:n:charrue; mìsi:n:bovidé]*
@@ -61670,6 +62005,8 @@ pos: n
 
 ### sàriya
 pos: n 
+ *(Comment: @type:source : ar: ̀ari`a = loi musulmane)*
+
 1. coutume
  - loi
 > *Exemple :* sàriya tìgɛ\
@@ -61875,6 +62212,8 @@ pos: n
 
 ### séere | syére | shyéere
 pos: n 
+ *(Comment: @type:source : ar: ̀ahida = témoigner)*
+
 1. témoin
 > *Exemple :* í jɔ̀ ! án kà  séere ɲíni !\
 > | Attends ! Cherchons un témoin !
@@ -62068,6 +62407,8 @@ pos: n
 
 ### séli | sɛ́li
 pos: n 
+ *(Comment: @type:source : ar: salla = prier)*
+
 1. prière
 2. fête
 > *Exemple :* séli bɛ́na sé\
@@ -63504,6 +63845,7 @@ pos: n
 ### sɛ́tanburu | sɛ́tanbru
 pos: n 
 * septembre
+ - fr : septembre
 
 ### sɛ́tɛri
 pos: n 
@@ -63626,10 +63968,12 @@ pos: n
 pos: n 
 * empan
  - mesure du pouce au majeur (l'empan français = du pouce au petit doigt)
+ - ar: ̀ibr = empan
 
 ### síbiri
 pos: n 
 * samedi
+ - ar: sabt = sabbat
  - *cf. syn.* síbiridon
 
 ### síbiriɲa | síbiri ɲɛ
@@ -63684,6 +64028,7 @@ pos: ptcp
 pos: n 
 * race
  - espèce
+ - ar: sifa = espèce, qualité
 
 ### sìfeeredunkɔnɔnin
 *[morphèmes: sì:n:karité; féere:n:fleur; dún:v:manger; kɔ̀nɔ:n:oiseau; nin:mrph:DIM]*
@@ -63718,6 +64063,8 @@ pos: adj/n
 
 ### síga | sígi
 pos: n 
+ *(Comment: @type:source : ar: ̀akka = douter)*
+
 1. soupçon
  - doute
 > *Exemple :* síga b'á lá\
@@ -64140,6 +64487,7 @@ pos: n
 ### sìlamɛ | àlisilamɛ | sìlama
 pos: n 
 * musulman
+ - ar: aslama = devenir musulman
 
 ### sìlamɛden
 *[morphèmes: sìlamɛ:n:musulman; dén:n:enfant]*
@@ -64804,6 +65152,7 @@ pos: n
 ### sìratu
 pos: n 
 * chemin au jugement dernier
+ - ar: sirat = voie (terme musulman)
 
 ### síri
 pos: n 
@@ -64849,6 +65198,7 @@ pos: n
 **Comment:** terme musulman
 
 * descendant du prophète
+ - ar: ̀arif = id.
 
 ### sìrijuru
 *[morphèmes: sìri:v:lier; jùru:n:corde]*
@@ -64861,6 +65211,7 @@ pos: n
 ### sìriki
 pos: n 
 * complot
+ - ar: saraqa = voler, dérober ?
 > *Exemple :* sìriki sìri  màa kɔ́ fɛ̀\
 > | tramer un complot contre quelqu'un  (derrière qn)
 
@@ -64968,6 +65319,8 @@ pos: n
 
 ### sìtanɛ | sùtana
 pos: n 
+ *(Comment: @type:source : ar: ̀aytan = Satan)*
+
 1. démon
  - diable
 2. esprit de querelle
@@ -65044,6 +65397,8 @@ pos: n
 
 ### sìyaki
 pos: n 
+ *(Comment: @type:source : ar: siyaga = bijouterie)*
+
 1. orfèvre
 2. artisan sertisseur
  - capable de sertir (même certains forgerons qui fabriquent des fusils)
@@ -66486,6 +66841,7 @@ pos: n
 **Comment:** péj.
 
 * extraordinaire
+ - ar: subhana(allah) = expression de surprise (souvent en composition)
 > *Exemple :* sùbahanaden\
 > | (par ex : enfant qui passe toute la nuit à pleurer)
 
@@ -66493,6 +66849,7 @@ pos: n
 pos: intj 
 * zut alors
  - excl.d'impatience (événement contrariant, un casse-pied qui s'amène ...)
+ - ar:
 
 ### sùbon
 *[morphèmes: sù:n:cadavre; bón:n:case]*
@@ -66560,6 +66917,7 @@ pos: n
 ### súgu
 pos: n 
 * marché
+ - ar: suq = id.
 > *Exemple :* súgu jɔ̀\
 > | aller au marché, faire son marché
 
@@ -66689,12 +67047,14 @@ pos: n
 **Comment:** strictement musulman
 
 * prosternation
+ - ar: sujud = id
 > *Exemple :* sìlamɛ bɛ́ sùjuru bìn\
 > | les musulmans se prosternent
 
 ### súkaro
 pos: n 
 * sucre
+ - ar: sukkar = id.
 
 ### sùkasi
 *[morphèmes: sù:n:cadavre; kàsi:v:pleurer]*
@@ -66775,6 +67135,8 @@ pos: n
 
 ### súma
 pos: n 
+ *(Comment: @type:source : ar: ̀amm = id.)*
+
 1. odeur
 > *Exemple :* súma bɔ́\
 > | avoir de l'odeur, sentir
@@ -66964,6 +67326,7 @@ pos: n
 pos: v vt 
 * humer
  - flairer
+ - ar: ̀am̀ama = flairer
 
 ### súmusumu
 pos: n 
@@ -66979,6 +67342,7 @@ pos: n
 ### sún
 pos: n 
 * jeûne
+ - ar: saum = id.
 > *Exemple :* à bɛ́  sún ná\
 > | il jeûne
 
@@ -66994,6 +67358,7 @@ pos: n
 ### sún
 pos: v vi/vt/vr 
 * jeûner
+ - ar: saum = id.
 > *Exemple :* à sunna\
 > | il a observé le jeûne
 
@@ -67195,6 +67560,7 @@ pos: v vt
 pos: n 
 * verset du Coran
  - sourate
+ - ar: sura = sourate
 
 ### súre
 pos: adj/n 
@@ -67451,6 +67817,8 @@ pos: n
 
 ### sùtara | sùtura
 pos: n 
+ *(Comment: @type:source : ar: satara = voiler)*
+
 1. dissimulation
 2. lieu caché
 > *Exemple :* sùtara lá\
@@ -67462,6 +67830,8 @@ pos: n
 
 ### sùtara | sùtura
 pos: v vt 
+ *(Comment: @type:source : ar)*
+
 1. garder secret
  - cacher
 2. dépanner qn
@@ -68047,6 +68417,7 @@ pos: n
 ### tàafe
 pos: n 
 * pagne
+ - ar: futa = tablier (métathèse ?)
  - *cf. syn.* fìni
 
 ### táala
@@ -68076,6 +68447,7 @@ pos: n
 **Comment:** d'un marabout
 
 * élève
+ - ar: talib = id.
 
 ### táama | tágama | tɔ́gɔma
 pos: n 
@@ -68250,6 +68622,7 @@ pos: n
 **Comment:** de guerre, vx
 
 * grand tambour
+ - ar: tabl = id.
 
 ### tàbali
 pos: n 
@@ -68260,12 +68633,14 @@ pos: n
 pos: n 
 * étalagiste
  - disposant d'une table pour proposer ses marchandises)
+ - fr : table...
 
 ### tàbarikala | tàbaarikala
 pos: intj 
 **Comment:** satisfaction
 
 * Dieu soit loué
+ - ar: tabaraka = Dieu soit béni !
 
 ### tábɛlɛ
 *[morphèmes: tá:n:feu; bɛ̀lɛ:n:gravier]*
@@ -68518,6 +68893,7 @@ pos: n
 **Comment:** importé
 
 * tamis
+ - fr id.
 
 ### tàmɛ | tɛ̀mɛ | ntɛ̀mɛ
 pos: n 
@@ -68585,6 +68961,7 @@ pos: n
 ### tànga
 pos: n 
 * respect
+ - ar: ta`a = soumission
 > *Exemple :* tànga dá  màa kàn\
 > | honorer quelqu'un, lui être soumis
 
@@ -68594,6 +68971,8 @@ pos: n
 
 ### tànga
 pos: v 
+ *(Comment: @type:source : ar: id. ?)*
+
 1. protéger
  - contre ... mà
 2. éviter
@@ -68745,6 +69124,7 @@ pos: n
 ### tàrata
 pos: n 
 * mardi
+ - ar: at-talata' = 3ème jour
  - *cf. syn.* tàratadon
 
 ### tàri | tɛ́ri
@@ -68766,9 +69146,12 @@ pos: n
 pos: n 
 * plat émaillé
  - cuvette
+ - fr : tasse
 
 ### tàsabiya | tásabila | tàrabiya
 pos: n 
+ *(Comment: @type:source : ar: tasbiha = glorification de Dieu))*
+
 1. chapelet
 2. secte musulmane
 
@@ -68787,6 +69170,7 @@ pos: n
 *[morphèmes: tása:n:cuvette; nin:mrph:DIM]*
 pos: n 
 * assiette
+ - fr : tasse
 
 ### tàsari | tàsali | tɛ̀sɛyin
 pos: v vi 
@@ -69008,6 +69392,7 @@ pos: v vt
 **Comment:** écraser en frottant, réduire en purée
 
 * frotter
+ - ar: faraka = id.
 
 ### térekete
 pos: onomat 
@@ -69840,6 +70225,8 @@ pos: n
 
 ### tíjani
 pos: n 
+ *(Comment: @type:source : ar: tijani = nom propre)*
+
 1. Tijani
  - prénom d'homme
 2. "tijani"
@@ -70461,6 +70848,7 @@ pos: onomat
 ### tìso | tìson
 pos: v vi 
 * éternuer
+ - ar: `tasa = id
 
 ### tìti
 pos: n 
@@ -70581,6 +70969,7 @@ pos: n
 ### tóbi | tɔ́bi
 pos: v vt 
 * cuire
+ - ar: tabaha = id.
 
 ### tóbili
 *[morphèmes: tóbi:v:cuire; li:mrph:NMLZ]*
@@ -71511,6 +71900,8 @@ pos: n
 
 ### tùbabu | tùbaabu
 pos: n 
+ *(Comment: @type:source : ar: tabib = médecin)*
+
 1. Blanc
  - Européen
 2. Français
@@ -71598,6 +71989,7 @@ pos: n
 **Comment:** de terre séchée
 
 * brique
+ - ar: tuba = id.
 > *Exemple :* tùfa gòsi\
 > | faire, mouler des briques
 
@@ -72063,6 +72455,7 @@ pos: n
 ### túmɛ | súmɛ
 pos: n 
 * ail
+ - ar: tum = id.
 
 ### tùn
 pos: prt 
@@ -72129,6 +72522,7 @@ pos: v vt/vi
 ### tùrabu | tàrabu
 pos: n 
 * géomancie
+ - ar: turab = poussière, terre
 > *Exemple :* kà tùrabu dá àni kà bùguri dá, ò yé kélen yé\
 > | les deux expressions "tùràbùda" et "bùgùrìda" ont le même sens  (faire de la géomancie)
 
@@ -72234,6 +72628,8 @@ pos: n
 
 ### túubi
 pos: v 
+ *(Comment: @type:source : ar: tab (yatubu = se repentir))*
+
 1. se convertir
  - convertir
  - (mot employé aussi par les chrétiens)
@@ -72290,6 +72686,7 @@ pos: intj
 ### ùti
 pos: n 
 * août
+ - fr : août
 
 ## W
 
@@ -72336,6 +72733,7 @@ pos: n
 ### wáajibi | wájibi
 pos: n 
 * obligation
+ - ar. wagib =  contraindre
 > *Exemple :* wáajbi lá\
 > | de force
 
@@ -72345,6 +72743,7 @@ pos: n
 ### wáajibi | wájibi
 pos: v vt 
 * contraindre
+ - ar
 
 ### wáajibi | wájibi
 pos: adv 
@@ -72354,6 +72753,7 @@ pos: adv
 *[morphèmes: wáajibi:v:contraindre; ya:mrph:ABSTR; wáajibi:v:contraindre; ya:mrph:ABSTR]*
 pos: v vt 
 * contraindre
+ - ar
 > *Exemple :* cí bɛ́  né kàn k'à fɔ́, cí tɛ́  né kàn  kà mɔ̀gɔ wáajibiya k'à kɛ́\
 > | c'est mon devoir de le dire, non de forcer les gens à le faire.
 
@@ -72361,11 +72761,13 @@ pos: v vt
 pos: n 
 * exhortation morale
  - prêche
+ - ar: wa`z = id.
 
 ### wáaju
 pos: v vt 
 * exhorter
  - (à faire le bien, éviter le mal)
+ - ar
 
 ### wàaju | wàga ju
 *[morphèmes: wàa:n:brousse; jù:n:derrière; wàga:n:brousse; jù:n:derrière]*
@@ -72446,6 +72848,7 @@ pos: n
 ### wáati | wágati
 pos: n 
 * moment
+ - ar: waqt = id.
 > *Exemple :* wáati tɛ̀mɛna\
 > | le moment est passé
 
@@ -72521,6 +72924,7 @@ pos: n
 ### wàkali
 pos: v vr 
 * se fier
+ - ar: wakala = confier à
 
 ### wàkalinci
 *[morphèmes: wàkali:v:se fier; nci:mrph:AG EX]*
@@ -72534,6 +72938,8 @@ pos: n
 
 ### wàki
 pos: adj 
+ *(Comment: @type:source : ar: waqi = protégé contre le mal, par ex : par l'aumône)*
+
 1. généreux
  - envers les pauvres
 2. bienveillant
@@ -72573,6 +72979,7 @@ pos: v vi
 pos: n 
 * 10h matin
  - temps de la matinée (vers 10h) heure de prière musulmane
+ - ar: ad-duha = id.
  - *cf. syn.* wàlahatile
 
 ### wálaki | wálanki | wóloki
@@ -72606,12 +73013,14 @@ pos: n
 **Comment:** de voiture
 
 * volant
+ - fr : volant
 
 ### wàlan | wàlaha
 pos: n 
 **Comment:** planchette utilisée dans les écoles coraniques / toute planchette
 
 * planchette
+ - ar: lawha = id. avec métathèse
 
 ### wàlanba
 *[morphèmes: wàlan:n:planchette; ba:mrph:AUGM]*
@@ -72667,6 +73076,7 @@ pos: adv
 ### wàláyi | wàláhi | wàláahi | wàlláyi
 pos: intj 
 * je le jure
+ - ar: au nom de Dieu
 
 ### wále
 pos: n 
@@ -72756,12 +73166,14 @@ pos: n
 pos: n 
 * pieux
  - saint
+ - ar: waliy = id.
 
 ### wàlijuya
 *[morphèmes: wàliju:n:saint; ya:mrph:ABSTR]*
 pos: n 
 * piété
  - sainteté
+ - ar
 
 ### wálimuso
 *[morphèmes: wáli:n:autrui; mùso:n:femme]*
@@ -73023,6 +73435,7 @@ pos: n
 pos: n 
 * rassasiement
  - satisfaction
+ - ar: wassa`a = mettre à l'aise
 > *Exemple :* òlu bɛ́  né wàsa bɔ́\
 > | ils me suffiront amplement
 
@@ -73031,6 +73444,8 @@ pos: n
 
 ### wàsa
 pos: v vt 
+ *(Comment: @type:source : ar)*
+
 1. rassasier
  - satisfaire
 2. enrichir
@@ -73306,6 +73721,8 @@ pos: n
 
 ### wɛ́ntɛrɛ
 pos: v vt 
+ *(Comment: @type:source : fr : vendre ? inventaire?)*
+
 1. vendre à bas prix
  - solder
 2. distribuer
@@ -73410,6 +73827,7 @@ pos: n
 *[morphèmes: júma:n:vendredi]*
 pos: n 
 * vendredi
+ - ar: gum`a = id.
 
 ### wólo
 pos: n 
@@ -73818,6 +74236,7 @@ pos: n
 ### wòtoro
 pos: n 
 * charrette
+ - fr : voiture ?
 
 ### wówo
 pos: v vi 
@@ -74378,6 +74797,7 @@ pos: v vt
 ### wúrudi
 pos: v vt 
 * égrener chapelet
+ - ar: wird = prière que l'on dit avec le chapelet
 
 ### wùrunti
 pos: v vt ? 
@@ -74592,6 +75012,8 @@ pos: n
 
 ### yàfa
 pos: v 
+ *(Comment: @type:source : ar: `afa = id.)*
+
 1. pardonner une faute
  - pardonner
  - à qn ... mà
@@ -74616,6 +75038,7 @@ pos: n
 ### yàhudiya
 pos: n 
 * Juif
+ - ar: yahudiyya = judaïsme
 
 ### yála | yáa | yáli | yálima | yálama
 pos: prt 
@@ -74655,15 +75078,18 @@ pos: v
 ### yàmari | yàmaru
 pos: n 
 * autorisation
+ - ar:
 
 ### yàmari | yàmaru
 pos: v vt 
 * autoriser
+ - ar: amara (ya'muru) = id.
 
 ### yàmariya | yàmaruya
 *[morphèmes: yàmari:v:autoriser; ya:mrph:ABSTR; yàmaru:v:autoriser; ya:mrph:ABSTR]*
 pos: v vt 
 * autoriser
+ - ar: id
 
 ### yàmariya | yàmaruya
 *[morphèmes: yàmari:n:autorisation; ya:mrph:ABSTR; yàmaru:n:autorissation; ya:mrph:ABSTR]*
@@ -74740,6 +75166,7 @@ pos: n
 **Comment:** sans aucun parent, abandonné
 
 * orphelin
+ - ar: yatim = id.
 
 ### yáwoya
 pos: adj 
@@ -74842,7 +75269,7 @@ pos: pp
 
 > *Exemple :* sú b'í sɛ̀nsɛn  kà táa  dùgujɛ yé\
 > | la nuit s'avance doucement vers l'aube
-7. PP
+7. associé à un deuxième ye marque l'équivalence ; l'identité entre un sujet et un prédicat nominal
  - associé à un deuxième ye marque l'équivalence ; l'identité entre un sujet et un prédicat nominal
 > *Exemple :* ò yé  kɔ̀nɔ yé\
 > | c'est un oiseau
@@ -74852,7 +75279,7 @@ pos: pp
 
 > *Exemple :* mùn yé  nìn yé  í bólo ?\
 > | qu'as-tu en main ?
-8. PP
+8. associé à ko ; introduit une appellation ou une phrase explicative
  - associé à ko ; introduit une appellation ou une phrase explicative
 > *Exemple :* à tɔ́gɔ yé kó  Nsàn\
 > | Il s'appelle Nsan (son nom est : Nsan)
@@ -74862,13 +75289,17 @@ pos: pp
 
 ### yé | y'
 pos: pm 
-* IMP
+1. IMP
  - auxiliaire 2ème pers.du pluriel de l'impératif
 > *Exemple :* á' yé nà !\
 > | Venez !
 
 > *Exemple :* á' yé  wùlu fàtɔ kùn cì\
 > | assommez le chien enragé !
+2. quelquefois auxiliaire du présent
+ - quelquefois auxiliaire du présent
+> *Exemple :* ò yé kɛ́ = ò bɛ́ kɛ́\
+> | ça se fait
 
 ### yé | y'
 pos: cop 
@@ -75597,6 +76028,7 @@ pos: n
 ### yíidi
 pos: v vi 
 * prospérer
+ - ar: gahada = s'efforcer ?
 
 ### yíranyiran | yáranyaran
 pos: v vi 
@@ -75893,12 +76325,14 @@ pos: n
 ### zánwuye
 pos: n 
 * janvier
+ - fr : janvier
 
 ### zènerali
 pos: n 
 **Comment:** grade militaire
 
 * général
+ - fr : général
 
 ### ziɲɔri
 pos: n 
@@ -75909,11 +76343,14 @@ pos: n
 **Comment:** des animaux de trait
 
 * joug
+ - fr : joug
 
 ### zùluye
 pos: n 
 * juillet
+ - fr : juillet
 
 ### zùwɛn
 pos: n 
 * juin
+ - fr : juin

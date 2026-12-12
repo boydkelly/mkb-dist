@@ -4,7 +4,7 @@ title: "ɲun — nyun, ɲún"
 description: "Forme écrite ɲun : nyun, ɲún (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "nyun"
   - "ɲún"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-63", file: "corpus/proverbs/proverbs.md", line: 2106, dyu: "N ɲun, n jigi, kunlakolontagama ka fisa o bɛɛ ye.", fr: "Une charge, une décharge, marcher sans rien sur la tête est mieux que tout cela."}
 ---
 
 ## ɲún
@@ -27,9 +25,4 @@ x-attestations:
 - porter, charger sur la tête
     - *ex.* Awa, taga muso ɲun lɔgɔ la. — Awa, va aider la femme à charger le bois sur sa tête.
 
-## Attestations
-
-### 💡 Proverbes
-
-- N ɲun, n jigi, kunlakolontagama ka fisa o bɛɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

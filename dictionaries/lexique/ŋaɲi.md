@@ -4,7 +4,7 @@ title: "ŋaɲi — nganyi, ŋaɲi"
 description: "Forme écrite ŋaɲi : nganyi, ŋaɲi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
 - solidement
     - *ex.* donsocɛ b’a yɛrɛ labɛn k’a yɛrɛ cɛsiri ŋaɲi. — Le chasseur se prepare en se ceignant solidement.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

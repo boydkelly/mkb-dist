@@ -4,7 +4,7 @@ title: "gan — gwàn, gwán, gàn, gán"
 description: "Forme écrite gan : gwàn, gwán, gàn, gán (bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,21 +17,13 @@ x-surfaces:
   - "gàn"
   - "gán"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-46", file: "corpus/proverbs/proverbs.md", line: 226, dyu: "Bilankɔrɔ tɛ mɔgɔ ɲa gwan.", fr: "Epargner ne fait souffrir personne."}
-  - {source: proverbs, anchor: "p309-10", file: "corpus/proverbs/proverbs.md", line: 911, dyu: "Hali n'i ka i kunbiri gwan ka bagabagabɔbaga fo, o tɛ dɔ bɔ sisɛ sɔngɔ ra.", fr: "Même si tu te mets à genoux pour saluer le chercheur de termites, cela ne va pas diminuer le prix des poulets."}
-  - {source: proverbs, anchor: "p295-17", file: "corpus/proverbs/proverbs.md", line: 1911, dyu: "Mɔgɔ tɛ gwan mɔgɔ kɔ gwansan, mɔgɔ fana tɛ faran mɔgɔ ra gwansan.", fr: "On ne suit pas quelqu'un sans cause, on ne se sépare pas de quelqu'un sans cause."}
-  - {source: proverbs, anchor: "pothers-26", file: "corpus/proverbs/proverbs.md", line: 2116, dyu: "N'a ma gwan, a tɛ suma.", fr: "Si ça ne chauffe pas, ça ne refroidit pas."}
-  - {source: proverbs, anchor: "p302-25", file: "corpus/proverbs/proverbs.md", line: 2196, dyu: "N'i k'a ye ko tasuma bɛ ji gwan, fɛn le bɛ o fila ni ɲɔgɔn cɛ.", fr: "Si le feu chauffe l'eau, c'est parce qu'il y a quelque chose entre les deux."}
-  - {source: proverbs, anchor: "p292-15", file: "corpus/proverbs/proverbs.md", line: 2646, dyu: "Ni ko ka gwan, ka gwan, a bantɔ lo.", fr: "Quand une chose chauffe, chauffe, c'est qu'il arrive à sa fin."}
-  - {source: verses, anchor: "v-fc25e955", file: "corpus/verses/verses-22.md", line: 1285, dyu: "Kana kɔn k’i dusu gwan, bari dusugwan ye nalomanw ta ye.—Waaj. 7:9.", fr: "Ne te vexe pas pour un rien, car la susceptibilité loge chez les stupides (Eccl. 7:9)."}
 ---
 
 ## gàn
 
 *bamadaba (bm)*
 
-- (vq) chaud
+- (vq) **[gw]** — chaud
     - *ex.* jí ká gàn — l'eau est chaude
   - difficile
   - urgent
@@ -48,7 +40,7 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (n) fétiche
+- (n) **[gw]** — fétiche
   - société d'initiation
 
 ## gàn
@@ -90,7 +82,7 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (v) faire sauter
+- (v) **[gw]** — faire sauter
     - *ex.* ń bɛ́ ń gán kɔ̀ kùnna — je saute par dessus le (petit) marigot
     - *ex.* mùso bɛ́  jídunu gán — les femmes jouent le tambour d'eau(elles font "sauter" une calebasse renversée sur l'eau)
   - se démancher
@@ -98,15 +90,4 @@ x-attestations:
   - s'enfuir brusquement
     - *ex.* mùso fɔ́lɔ gánna  kà táa  à fàso lá — la première femme s'est enfuie brusquement chez son père
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bilankɔrɔ tɛ mɔgɔ ɲa gwan.
-
-- Hali n'i ka i kunbiri gwan ka bagabagabɔbaga fo, o tɛ dɔ bɔ sisɛ sɔngɔ ra.
-
-### 📜 Versets
-
-- Kana kɔn k’i dusu gwan, bari dusugwan ye nalomanw ta ye.—Waaj. 7:9.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

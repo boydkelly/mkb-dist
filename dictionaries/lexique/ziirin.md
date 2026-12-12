@@ -4,7 +4,7 @@ title: "ziirin — siirin, ziirin, zìirin"
 description: "Forme écrite ziirin : siirin, ziirin, zìirin (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,11 +16,9 @@ x-surfaces:
   - "ziirin"
   - "zìirin"
 x-dicts: [julakan, youssouf]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-45", file: "corpus/proverbs/proverbs.md", line: 3461, dyu: "Ziirin bɛɛ n'a zaana.", fr: "Chaque histoire contient un proverbe."}
 ---
 
-## ziirin
+## zìirin
 
 *julakan (dyu)*
 
@@ -35,9 +33,4 @@ x-attestations:
 - conte
     - *ex.* Ne mamamuso ka ziirin la — Ma grande mère a dit un conte.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ziirin bɛɛ n'a zaana.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

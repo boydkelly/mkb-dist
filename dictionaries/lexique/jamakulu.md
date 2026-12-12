@@ -4,7 +4,7 @@ title: "jàmakulu"
 description: "Entrée du lexique (bamadaba) : jàmakulu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "jamakulu"
 x-surfaces: ["jàmakulu"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## jàmakulu
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) groupe de travail
 
-## Attestations
-
-### ⚖️ UDHR
-
-- Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

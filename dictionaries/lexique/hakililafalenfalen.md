@@ -4,7 +4,7 @@ title: "hákililafalenfalen"
 description: "Entrée du lexique (bamadaba) : hákililafalenfalen, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* Ó. b'á ká làada tíimɛ ń'ó yé kà lájɛ kɛ́ hákililafalen ná... — l'Office du Niger selon sa coutume organise des réunions d'échanges de vues ... (kb 7/05 p.4)
     - *cf. syn.* hákililafalen
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

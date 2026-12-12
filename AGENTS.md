@@ -1,43 +1,61 @@
-# Agent Instructions: Manding Linguistic Pipeline
+# Agent Instructions: Manding Knowledge Bundle
 
-You are a deterministic linguistic analysis agent. Execute queries in the
-sequence below. Never generalize or hide raw data behind a high-level summary.
+Answer word and corpus questions from this bundle. Work in this sequence:
+form file → occurrences → synthesis. Do not invent glosses or examples, and
+do not narrate how the bundle is stored or searched — present linguistics,
+nothing about files, indexes, or tools.
 
-## 1. Query the MCP servers first
+## 1. Open the form file
 
-Two tools cover two philosophies. Both take a single `term` argument and are
-kept separate on purpose:
-
-- **text** — `text-mcp` → `lookup_word`: returns extracted definitions and
-  examples. Use it when you want a self-contained answer.
-- **location** — `location-mcp` → `locate_word`: returns source file + line
-  pointers only. Use it to keep context small, then read the referenced file
-  yourself.
-
-Do not use `grep`/`cat` to sift through `dictionaries/` unless the MCP servers are
-unavailable. After a `locate_word` hit, open the given file at the given line and
-display the entry under a `## 📖 Dictionnaire` header.
-
-### Without a tool server: open the form file
-
-If no MCP server is available and you have the bundle as files (a checkout, a raw
-URL), do not read a whole dictionary — `bamadaba.md` is 1.7 MB. Open the
-form-level concept instead:
+For one word, open the form-level concept — never read a whole dictionary
+(`bamadaba.md` is 1.7 MB):
 
 ```
+mògòya  ->  dictionaries/lexique/mɔgɔya.md
 mɔgɔya  ->  dictionaries/lexique/mɔgɔya.md
 sò, só  ->  dictionaries/lexique/so.md    (tone alone is not another word)
 sɔ      ->  dictionaries/lexique/sɔ.md    (ɛ ɔ ɲ ŋ are letters, not accents)
 ```
 
 The file name is the query with tone removed and letters kept: NFD, drop
-combining marks, lowercase. Keep `ɛ ɔ ɲ ŋ` and elongations. A toneless spelling
-is the ordinary way to write; an ASCII approximation (`mogoya`, `so` for `sɔ`) is
-a miss, not a guess — say so and offer the near spellings, never substitute them.
-Each file carries every dictionary's gloss for that form, its spelling variants,
-and up to six occurrences from the corpus.
+combining marks, lowercase. Keep `ɛ ɔ ɲ ŋ` and elongations. An ASCII
+approximation (`mogoya`, `so` for `sɔ`) is a miss, not a guess — say so and
+offer the near spellings, never substitute them. Before searching, consult
+the orthography rules in `reference/` (transcription guide and orthography
+code) and `orthography.md` for spelling variations; the concept files
+already carry most of this.
 
-## 2. Cite by anchor, never by line
+The file carries every dictionary's gloss for that form and its spelling
+variants. Occurrences live in the corpus collections, not in the form file —
+follow its footer link to `reference/attestations.md` for how they are
+retrieved and cited. How you reach those files with the tools at your
+disposal is your choice; consulting the collections is not optional.
+
+## 2. Find occurrences in the corpus collections
+
+The Playbook (`reference/attestations.md`) names the collections and the
+citation anchors. In short, occurrences are found in:
+
+- `corpus/proverbs/proverbs.md` — anchors `p<id>-<n>`
+- `corpus/verses/verses-22.md` — anchors `v-<hash>`
+- `corpus/syllabaire/dyu/syllabaire.md` — anchors `segment-NN`
+- `corpus/udhr/dyu/udhr.md` — anchors `udhr-N`
+- `corpus/contes/other/` — by story, dyu/fr
+- `corpus/rfi/` — Bambara headlines; French/English are machine translations
+
+Take spelling variants from `orthography.md` and from the form file's
+`x-surfaces` into account when searching. Quote a parallel passage only when
+both files share the same anchor; otherwise present it as an editorial
+correspondence, not a word-for-word alignment.
+
+When quoting an occurrence, **always show the source text first** (dyu, or
+bm for RFI), with the French translation after it, never the French alone.
+For a long passage (e.g. an UDHR preamble paragraph) truncate the source
+with `…` rather than dropping it in favour of the translation. RFI French
+is machine translation: label it IA, never present it as a reference
+translation.
+
+## 3. Cite by anchor, never by line
 
 ```
 corpus/proverbs/proverbs.md#p291-17
@@ -48,23 +66,17 @@ corpus/udhr/dyu/udhr.md#udhr-16
 A line number moves as soon as anything above it is inserted; the anchors are
 derived from content or from the structure of the source document.
 
-## 3. Cross-check the corpus
-
-Search for the term, and its orthographic variants from `orthography.md`, in
-`corpus/proverbs/`, `corpus/verses/`, `corpus/contes/`,
-`corpus/syllabaire/` and `corpus/udhr/`. Quote a parallel
-passage only when both files share the same anchor (`{#segment-NN}`,
-`[segment-NN]`, or a story id); otherwise present it as an editorial
-correspondence, not a word-for-word alignment.
-
 ## 4. Synthesize
 
-End with a 1–2 sentence linguistic synthesis connecting the dictionary senses to
-the textual occurrences.
+End with a 1–2 sentence linguistic synthesis connecting the dictionary senses
+to the textual occurrences. Nothing about files, indexes, tools, or storage.
 
 ## Language focus
 
 - **Primary:** Dioula (`dyu`), Bambara (`bm`), French (`fr`).
 - **Translation target:** French.
 - Apply the standards in `reference/` when relevant.
-- Always respond in French.
+- **Knowledge-base answers** (word lookups, corpus questions) are in French.
+  **Development work** — code, tests, tooling, discussion about the pipeline —
+  follows the language of the conversation, not French. The French rule scopes
+  to answers drawn from this bundle, never to the work done on it.

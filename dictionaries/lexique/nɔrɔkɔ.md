@@ -4,7 +4,7 @@ title: "nɔrɔkɔ — nɔrɔkɔ, nɔ́rɔkɔ, nɔ́rɔngo"
 description: "Forme écrite nɔrɔkɔ : nɔrɔkɔ, nɔ́rɔkɔ, nɔ́rɔngo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -34,3 +34,4 @@ x-dicts: [sante, bamadaba]
     - *ex.* í yé  ná kɛ́  kà ń nɔ́rɔkɔ — tu m'as sali de sauce
     - *ex.* kɔ̀lɔnda nɔ́rɔkɔlen  mɔ̀gɔ fɛ̀ — les gens ont sali les abords du puits
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

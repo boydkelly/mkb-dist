@@ -4,7 +4,7 @@ title: "gɛlɛya — gwɛ̀lɛ ya, gɛ̀lɛya"
 description: "Forme écrite gɛlɛya : gwɛ̀lɛ ya, gɛ̀lɛya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) résistance
+- (n) **[gw]** — résistance
   - effort
   - difficulté
   - cherté de vie
@@ -31,7 +31,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) durcir
+- (v vt) **[gw]** — durcir
   - insister pour
     - *ex.* à yé  nìn gɛ̀lɛya  ù mà... — il leur a recommandé ceci ...
   - s'efforcer
@@ -40,3 +40,4 @@ x-dicts: [bamadaba]
   - augmenter
     - *ex.* à y'á sɔ̀ngɔ gɛ̀lɛya — il a rendu le prix inabordable
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

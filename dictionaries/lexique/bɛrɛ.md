@@ -4,7 +4,7 @@ title: "bɛrɛ — bɛlɛ, bɛrɛ, bɛ̀rɛ, bɛ́rɛ"
 description: "Forme écrite bɛrɛ : bɛlɛ, bɛrɛ, bɛ̀rɛ, bɛ́rɛ (julakan, youssouf, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,6 @@ x-surfaces:
   - "bɛ̀rɛ"
   - "bɛ́rɛ"
 x-dicts: [julakan, youssouf, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 11, dyu: "K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…", fr: "Considérant que les États Membres se sont engagés à assurer, en coopération avec l’Organisation des Nations Unies, le respect universel et effectif des droits de l’homme et des libertés fondamentales,"}
 ---
 
 ## bɛ̀rɛ
@@ -74,13 +71,4 @@ x-attestations:
     - *ex.* à ká kɛ́nɛ bɛ́rɛ — il est en excellente santé
     - *ex.* bɛ́rɛ t'á jɛ̀ — il s'en faut de peu
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…
-
-### ⚖️ UDHR
-
-- K’a d’a kan ko tɔndenjamana bɛɛ y’a kandi ko a bɛ fara Kabilatɔn kan ka hadamaden josiraw n’a k…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

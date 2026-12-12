@@ -4,7 +4,7 @@ title: "mara — mara, marabana, marabilen, marafin, mará, màra, mára"
 description: "Forme écrite mara : mara, marabana, marabilen, marafin, mará, màra, mára (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,11 +20,6 @@ x-surfaces:
   - "màra"
   - "mára"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-4fed73c3", file: "corpus/verses/verses-22.md", line: 70, dyu: "Timote, koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.", fr: "Timothée, garde ce qui t’a été confié (1\u00a0Tim. 6:20)."}
-  - {source: verses, anchor: "v-467bd795", file: "corpus/verses/verses-22.md", line: 485, dyu: "Koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.", fr: "Garde ce qui t’a été confié (1\u00a0Tim. 6:20)."}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/dyu/udhr.md", line: 20, dyu: "O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…", fr: "De plus, il ne sera fait aucune distinction fondée sur le statut politique, juridique ou international du pays ou du territoire dont une personne est ressortissante, que ce pays ou territoire soit indépendant, sous tutelle, non autonome ou soumis à une limitation quelconque de souveraineté."}
 ---
 
 ## mará
@@ -145,17 +140,4 @@ x-attestations:
 - (v vi/vr) se hâter
     - *cf. syn.* tɛ́liya
 
-## Attestations
-
-### 📜 Versets
-
-- Timote, koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.
-
-- Koo minw kalifara i ma, i ka olu mara kosɔbɛ.—1 Tim. 6:20.
-
-### ⚖️ UDHR
-
-- Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…
-
-- O cógoya kélen mà, bɔyɔrɔ má bɔ bɔyɔrɔ la. I bɔyɔrɔ’ lànbe’ jàmana tɔw cɛ’ mà, í ya jàmana’ kɛr…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

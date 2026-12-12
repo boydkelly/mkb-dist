@@ -4,7 +4,7 @@ title: "tando — tando, tano, tàndo, tàno"
 description: "Forme écrite tando : tando, tano, tàndo, tàno (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "tàndo"
   - "tàno"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: verses, anchor: "v-1ae3cd7b", file: "corpus/verses/verses-22.md", line: 630, dyu: "Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.", fr: "Que tout ce qui respire loue Jah\u00a0! (Ps. 150:6)."}
 ---
 
 ## tàndo
@@ -42,9 +40,4 @@ x-attestations:
 - féliciter, glorifier
     - *ex.* n be Ala tando — Je glorifie Dieu
 
-## Attestations
-
-### 📜 Versets
-
-- Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

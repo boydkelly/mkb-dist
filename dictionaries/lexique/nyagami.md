@@ -4,7 +4,7 @@ title: "nyagami — nyagami, nyagamin, nyágami"
 description: "Forme écrite nyagami : nyagami, nyagamin, nyágami (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -34,3 +34,4 @@ x-dicts: [youssouf, coulibaly]
     - *ex.* ji ni nɔnɔ nyagami nyɔgɔn na — Mélange l'eau et le lait
     - *ex.* n'i be kuma, i be tubabukan ni julakan nyagami nyɔgɔn na — Quand tu parles, tu mélanges le français et le dioula
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

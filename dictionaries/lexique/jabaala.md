@@ -4,7 +4,7 @@ title: "jàbaala"
 description: "Entrée du lexique (bamadaba) : jàbaala, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* màrayɔrɔ ká ɲɛ́najɛkulu jàbaala ká jàn ɲɔ́gɔn ná — les lieux d'hébergement des groupes de théatre des différentes régions sont éloignés les uns des autres (kb 9/05 p.9)
     - *cf. syn.* jàbaaya
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

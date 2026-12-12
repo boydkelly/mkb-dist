@@ -4,7 +4,7 @@ title: "bilen — blèn, blén, bèlen, bìle, bìlen, bílen"
 description: "Forme écrite bilen : blèn, blén, bèlen, bìle, bìlen, bílen (bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -44,7 +44,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (vq/adj) rouge
+- (vq/adj) **[blen]** — rouge
     - *ex.* à ká bìlen — c'est rouge
     - *ex.* à mán bìlen — ce n'est pas rouge
   - difficile
@@ -62,7 +62,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) rougir
+- (v vt) **[bl]** — rougir
   - chauffer au rouge
   - rendre difficile
     - *ex.* à nà bìlen — ça va barder
@@ -91,3 +91,4 @@ x-dicts: [bamadaba]
 
 - (n) ombre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sinɔgɔ — sinɔgɔ, sunɔgɔ, sìnɔgɔ, sùnaa, sùnɔgɔ"
 description: "Forme écrite sinɔgɔ : sinɔgɔ, sunɔgɔ, sìnɔgɔ, sùnaa, sùnɔgɔ (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,11 +19,6 @@ x-surfaces:
   - "sùnaa"
   - "sùnɔgɔ"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 109, dyu: "O kɔ, a lara ka sunɔgɔ.", fr: "Ensuite il s'est couché et s'est endormi."}
-  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 138, dyu: "A ka domuni kɛ ka la ka sunɔgɔ.", fr: "Il a mangé, puis il s'est endormi."}
-  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 363, dyu: "Musa ma sunɔgɔ su fɛ.", fr: "Moussa ne dormit pas de toute la nuit."}
-  - {source: proverbs, anchor: "p298-22", file: "corpus/proverbs/proverbs.md", line: 2871, dyu: "Ɲa jiginta tɛ sunɔgɔ.", fr: "Des yeux sans espoir ne dorment point."}
 ---
 
 ## sinɔgɔ
@@ -50,15 +45,4 @@ x-attestations:
   - dormir un certain temps
     - *ex.* ù bɛ́ táa  ù dá  kà dɔ́ɔnin sùnaa — ils vont se coucher et dorment un petit peu
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O kɔ, a lara ka sunɔgɔ.
-
-- A ka domuni kɛ ka la ka sunɔgɔ.
-
-### 💡 Proverbes
-
-- Ɲa jiginta tɛ sunɔgɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

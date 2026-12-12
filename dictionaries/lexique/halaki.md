@@ -4,7 +4,7 @@ title: "halaki — halaki, hàlaki"
 description: "Forme écrite halaki : halaki, hàlaki (julakan, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "halaki"
   - "hàlaki"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-fb992dcf", file: "corpus/verses/verses-22.md", line: 945, dyu: "[Jehova] t’a fɛ mɔgɔ si ka halaki, a b’a fɛ bɛɛ ka se ka nimisa ka faran a ka kojuguw la.—2 Piy…", fr: "[Dieu] ne veut pas que même un seul soit détruit, mais il veut que tous parviennent au repentir (2\u00a0Pierre 3:9)."}
 ---
 
 ## halaki
@@ -48,9 +46,4 @@ x-attestations:
 
 - (n) dégradée
 
-## Attestations
-
-### 📜 Versets
-
-- [Jehova] t’a fɛ mɔgɔ si ka halaki, a b’a fɛ bɛɛ ka se ka nimisa ka faran a ka kojuguw la.—2 Piy…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

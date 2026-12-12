@@ -4,7 +4,7 @@ title: "ɲɛnama — ɲínama, ɲɛ́ nɛma, ɲɛ́nama"
 description: "Forme écrite ɲɛnama : ɲínama, ɲɛ́ nɛma, ɲɛ́nama (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -29,3 +29,4 @@ x-dicts: [bamadaba]
     - *ex.* bálo ɲɛ́nama t'ú lá — ils n'ont pas leur compte de nourriture
     - *ex.* ɲɛ́namaba — excellent
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

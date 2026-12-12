@@ -4,7 +4,7 @@ title: "lasa — lásà, rɔ́ sà"
 description: "Forme écrite lasa : lásà, rɔ́ sà (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
   - empêcher
     - *ex.* bàna yé  né nàli lása  dɔ́gɔkun fɔ́lɔ lá : — lá prémiere sémaine lá máladie m'á émpeche dé véni
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "lafasa — lafasa, lá pasa, láfasa"
 description: "Forme écrite lafasa : lafasa, lá pasa, láfasa (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "lá pasa"
   - "láfasa"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/dyu/udhr.md", line: 47, dyu: "1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…", fr: "1. Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie au cours d’un procès public où toutes les garanties nécessaires à sa défense lui auront été assurées."}
 ---
 
 ## lafasa
@@ -35,9 +33,4 @@ x-attestations:
   - défendre
     - *ex.* à tùn b'á fɛ̀ kà ń bùgɔ, nká, ń fà yé ń láfasa — il voulait me battre mais mon père a pris ma défense
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 1. Ní mìnaliko lára mɔgɔ ó mɔgɔ kùn, à te se kà mìna ábada, fó ni kíti kà à yìra tìribináli’ la…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

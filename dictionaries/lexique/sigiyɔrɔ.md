@@ -4,7 +4,7 @@ title: "sigiyɔrɔ — sigiyɔrɔ, sìgiyɔrɔ"
 description: "Forme écrite sigiyɔrɔ : sigiyɔrɔ, sìgiyɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sigiyɔrɔ"
   - "sìgiyɔrɔ"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/bm/udhr.md", line: 55, dyu: "1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.", fr: "1. Toute personne a le droit de circuler librement et de choisir sa résidence à l’intérieur d’un État."}
 ---
 
 ## sigiyɔrɔ
@@ -36,9 +34,4 @@ x-attestations:
   - endroit pour s'asseoir
   - emplacement réservé
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 1. Bɛɛ ka kan ni taa-ninka-segin ye i fɛrɛ ma, ani i sigiyɔrɔ sugandili jamana kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

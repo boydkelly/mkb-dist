@@ -4,7 +4,7 @@ title: "kàlangafe"
 description: "Entrée du lexique (bamadaba) : kàlangafe, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) livre de lecture
     - *ex.* kàlangafe bɛ́ fàamuyali téliya — les livres de lecture accélèrent la compréhension (kb 12/05 p.7)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

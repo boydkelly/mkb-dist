@@ -4,7 +4,7 @@ title: "ninifɛn — nìlifɛn, nìnifɛn"
 description: "Forme écrite ninifɛn : nìlifɛn, nìnifɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "nìlifɛn"
   - "nìnifɛn"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-494e2fb7", file: "corpus/verses/verses-22.md", line: 180, dyu: "Ala ka nilifɛn ye nii banbali ye an Matigi Yezu Krista barika la.—Ɔrɔm. 6:23.", fr: "Le don fait par Dieu, c’est la vie éternelle par Christ Jésus notre Seigneur (Rom. 6:23)."}
 ---
 
 ## nìnifɛn
@@ -26,9 +24,4 @@ x-attestations:
 
 - (n) offrande
 
-## Attestations
-
-### 📜 Versets
-
-- Ala ka nilifɛn ye nii banbali ye an Matigi Yezu Krista barika la.—Ɔrɔm. 6:23.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

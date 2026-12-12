@@ -4,7 +4,7 @@ title: "baba — baba, bwà, bàaba, bàba"
 description: "Forme écrite baba : baba, bwà, bàaba, bàba (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "bàaba"
   - "bàba"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p297-12", file: "corpus/proverbs/proverbs.md", line: 2251, dyu: "N'i ka i den tɔgɔ la ko « baba kumandan », i bena lɛnpo sara a ye.", fr: "Si tu nommes ton fils « Monsieur le commandant » tu vas toi-même lui payer l'impôt."}
 ---
 
 ## baba
@@ -34,9 +32,4 @@ x-attestations:
 
 - (n) papa
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i ka i den tɔgɔ la ko « baba kumandan », i bena lɛnpo sara a ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

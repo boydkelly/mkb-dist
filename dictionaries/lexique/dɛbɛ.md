@@ -4,7 +4,7 @@ title: "dɛbɛ — dɛbɛ, dɛ̀bɛ, dɛ́bɛ"
 description: "Forme écrite dɛbɛ : dɛbɛ, dɛ̀bɛ, dɛ́bɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -67,3 +67,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) mer
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

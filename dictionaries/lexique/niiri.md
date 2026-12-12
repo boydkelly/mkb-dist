@@ -4,7 +4,7 @@ title: "niiri — niiri, níiri, níri"
 description: "Forme écrite niiri : niiri, níiri, níri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "níiri"
   - "níri"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 347, dyu: "Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.", fr: "Quand il tisse, il met 100 fils dans la trame, et les attache au tendeur."}
 ---
 
 ## niiri
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) lice
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ni a bɛ fani dan, a bɛ jesekisɛ kɛmɛ don niiri ra, ka taga o siri kooro ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

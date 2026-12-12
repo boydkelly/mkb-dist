@@ -4,7 +4,7 @@ title: "mɔsi — mɔsi, mɔ̀si, mɔ́si"
 description: "Forme écrite mɔsi : mɔsi, mɔ̀si, mɔ́si (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [sante, bamadaba]
 - (v vt) masser
     - *ex.* mùso bɛ́  fìni mɔ́si k'à jí bɔ́ — la femme essore le linge
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

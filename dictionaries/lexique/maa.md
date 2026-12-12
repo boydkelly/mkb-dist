@@ -4,7 +4,7 @@ title: "maa — m', maa, mà, màa"
 description: "Forme écrite maa : m', maa, mà, màa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -33,3 +33,4 @@ x-dicts: [sante, bamadaba]
 - (pm) DES
     - *ex.* Ála máa  à bálola ! — Que Dieu le fasse vivre !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

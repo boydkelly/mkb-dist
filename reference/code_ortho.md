@@ -4,7 +4,7 @@ title: "Le noyau du code orthographique du dioula au Burkina Faso"
 description: "Le noyau du code orthographique du dioula au Burkina Faso"
 generated:
   by: process:scripts/adoc-cli.mjs
-  at: "2026-11-30T09:56:20Z"
+  at: "2026-12-11T20:21:29Z"
 tags: ["dioula", "burkina faso", "jula", "orthographe"]
 x-author: "Mohammadou DIALLO"
 x-orgname: "Université de Ouagadougou"

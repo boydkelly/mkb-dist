@@ -4,7 +4,7 @@ title: "masɔrɔ — masɔrɔ, màsɔrɔ, màsɔ̀rɔ"
 description: "Forme écrite masɔrɔ : masɔrɔ, màsɔrɔ, màsɔ̀rɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "màsɔrɔ"
   - "màsɔ̀rɔ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-8", file: "corpus/proverbs/proverbs.md", line: 1726, dyu: "Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.", fr: "Un médicament qu'on coupe en courant, (s'agissant des feuilles) on n'a pas le temps de le préparer dans un canari."}
 ---
 
 ## màsɔrɔ
@@ -62,9 +60,4 @@ x-attestations:
     - *ex.* ní  mɔ̀gɔ tɛ́  í bólo, í tɛ́  ŋúnani màsɔrɔ — quand tu n'as personne à ta disposition, tu n'as pas le temps de te plaindre (dicton)
     - *ex.* k'à màsɔrɔ — parce que ..., bien que ...(locution conjonctive)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

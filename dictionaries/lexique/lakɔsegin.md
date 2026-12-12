@@ -4,7 +4,7 @@ title: "lákɔsègin"
 description: "Entrée du lexique (bamadaba) : lákɔsègin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) faire revenir
     - *ex.* Ála yé kíra cí ù mà, wálasa kà ù lákɔsegin àle mà — Dieu leur a envoyé des prohètes pour les faire revenir à lui (2 Ch 24, 19)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

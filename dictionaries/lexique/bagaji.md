@@ -4,7 +4,7 @@ title: "bàgaji"
 description: "Entrée du lexique (bamadaba) : bàgaji, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) insecticide liquide
     - *ex.* háli ní dɔ́ bɔ́ra  bàgaji sɔ̀ngɔ lá... — même si le prix de l'insecticide liquide a diminué (2/06 p.7)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

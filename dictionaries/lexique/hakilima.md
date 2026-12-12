@@ -4,7 +4,7 @@ title: "hákilima"
 description: "Entrée du lexique (bamadaba) : hákilima, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "hakilima"
 x-surfaces: ["hákilima"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-1", file: "corpus/udhr/dyu/udhr.md", line: 16, dyu: "Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…", fr: "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité."}
 ---
 
 ## hákilima
@@ -27,9 +25,4 @@ x-attestations:
   - sage
     - *ex.* ntàlen bɛ́  mɔ̀gɔ hákilima bìlasira  màanifinya síra kàn — les proverbes proposent aux sages  le code de  bonne conduite
 
-## Attestations
-
-### ⚖️ UDHR
-
-- Wólo’ lá, hádamaden’ bɛɛ ye hɔrɔn ye, bɛɛ ká kán lànbe ní hákɛyaw lá. Mɔgɔ bɛɛ ye hákilitigi ye…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

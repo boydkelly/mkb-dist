@@ -4,7 +4,7 @@ title: "woronfila — woronfila, wóronfila"
 description: "Forme écrite woronfila : woronfila, wóronfila (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [youssouf]
 - sept
     - *ex.* mɔgɔ waga woronfila bɛ dugu kɔnɔ — Sept mille personnes habitent le village.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jàmanaden"
 description: "Entrée du lexique (bamadaba) : jàmanaden, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "jamanaden"
 x-surfaces: ["jàmanaden"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
 ---
 
 ## jàmanaden
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) indigène
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

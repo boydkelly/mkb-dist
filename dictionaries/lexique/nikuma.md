@@ -4,7 +4,7 @@ title: "nìkuma"
 description: "Entrée du lexique (bamadaba) : nìkuma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) sous-entendu
     - *ex.* màa tɛ́  í nìdumuni dɔ́n, nká, í nìkuma, í b'ó dɔ́n — on ne sait pasquel plat on va nous servir, mais les allusions sur soi, on les connaît
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

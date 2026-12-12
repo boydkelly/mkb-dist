@@ -4,7 +4,7 @@ title: "ɲɛmɔgɔnin — ɲɛmɔgɔnin, ɲɛ́ màa nin, ɲɛ́mɔ̀gɔnin"
 description: "Forme écrite ɲɛmɔgɔnin : ɲɛmɔgɔnin, ɲɛ́ màa nin, ɲɛ́mɔ̀gɔnin (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [sante, bamadaba]
 - (n) pupille
     - *ex.* fìn kɔ́nɔ, fìn wɛ́rɛ bɛ́, ò yé  ɲɛ́maanin yé — dans l'iris sombre, il y a un autre "noir", c'est la pupille
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

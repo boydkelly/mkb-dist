@@ -4,7 +4,7 @@ title: "borifɛn — bolifɛn, borifɛn"
 description: "Forme écrite borifɛn : bolifɛn, borifɛn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
 - (n) moyen de transport
     - *ex.* borifɛnw cayara siraw kan Abijan. — Il y a embouteillage sur les routes d'Abidjan.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

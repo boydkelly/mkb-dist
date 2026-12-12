@@ -4,7 +4,7 @@ title: "i n'a fɔ"
 description: "Entrée du lexique (julakan) : i n'a fɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
     - *ex.* a bɛ i n’a fɔ n bɛ n yɛrɛ sɛgɛla gwansan. — C'est comme je me suis fatigué pour rien.
     - *cf. syn.* yomi, komi
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

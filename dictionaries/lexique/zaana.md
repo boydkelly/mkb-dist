@@ -4,7 +4,7 @@ title: "zaana — sana, zaana, zana"
 description: "Forme écrite zaana : sana, zaana, zana (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "zaana"
   - "zana"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-45", file: "corpus/proverbs/proverbs.md", line: 3461, dyu: "Ziirin bɛɛ n'a zaana.", fr: "Chaque histoire contient un proverbe."}
 ---
 
 ## zaana
@@ -28,9 +26,4 @@ x-attestations:
     - *ex.* ziirin bɛɛ n'a zaana. — Chaque histoire contient un proverbe.
     - *cf. syn.* ntalen
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ziirin bɛɛ n'a zaana.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

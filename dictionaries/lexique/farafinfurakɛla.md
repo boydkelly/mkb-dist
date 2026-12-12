@@ -4,7 +4,7 @@ title: "fàrafinfurakɛla"
 description: "Entrée du lexique (bamadaba) : fàrafinfurakɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* né b'á ɲíni fàrafinfurakɛla fɛ̀... — je demande aux tradipraticiens de ... (kb 2/05 p.6)
     - *cf. syn.* fàrafinfurabɔla
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

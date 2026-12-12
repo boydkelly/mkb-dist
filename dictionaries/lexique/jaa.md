@@ -4,7 +4,7 @@ title: "jaa — jaa, jàa, jàga"
 description: "Forme écrite jaa : jaa, jàa, jàga (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "jàa"
   - "jàga"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-5958e414", file: "corpus/verses/verses-22.md", line: 90, dyu: "I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.", fr: "Courage\u00a0! […] Il faut que tu témoignes à Rome (Actes 23:11)."}
-  - {source: verses, anchor: "v-e9df7671", file: "corpus/verses/verses-22.md", line: 690, dyu: "Ka jogokura ta, ka kɛ Ala jaa ye, ka kɛ mɔgɔtilenninw ni mɔgɔɲumanw ye, minw be sɔrɔ Ala ka tiɲ…", fr: "Revêtez la personnalité nouvelle qui a été créée selon la volonté de Dieu dans une justice et une fidélité vraies (Éph. 4:24)."}
 ---
 
 ## jàa
@@ -57,11 +54,4 @@ x-attestations:
 
 - (conj) vraiment
 
-## Attestations
-
-### 📜 Versets
-
-- I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.
-
-- Ka jogokura ta, ka kɛ Ala jaa ye, ka kɛ mɔgɔtilenninw ni mɔgɔɲumanw ye, minw be sɔrɔ Ala ka tiɲ…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

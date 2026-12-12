@@ -4,7 +4,7 @@ title: "layɔrɔ"
 description: "Entrée du lexique (julakan) : layɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "layɔrɔ"
 x-form-loose: "layoro"
 x-surfaces: ["layɔrɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p309-18", file: "corpus/proverbs/proverbs.md", line: 2296, dyu: "N'i ka mɛn ko : « n ta juru bɛ banbandennin na », i k'a layɔrɔ kelen le lɔn.", fr: "Si tu dis que le petit caïman te doit, c'est que tu sais bien où il se couche."}
 ---
 
 ## layɔrɔ
@@ -27,9 +25,4 @@ x-attestations:
     - *cf. syn.* layɔrɔ
     - *cf.* yɔ́rɔ
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i ka mɛn ko : « n ta juru bɛ banbandennin na », i k'a layɔrɔ kelen le lɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

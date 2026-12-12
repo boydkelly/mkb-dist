@@ -4,7 +4,7 @@ title: "suguri — sùguri, súguri"
 description: "Forme écrite suguri : sùguri, súguri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "sùguri"
   - "súguri"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 189, dyu: "Bi, o tun ma suguri domu sanni tere ye bɔ.", fr: "Aujourd'hui, ils n'avaient pas mangé le repas d'ouverture du jeûne avant le lever du soleil."}
 ---
 
 ## sùguri
@@ -32,9 +30,4 @@ x-attestations:
 - (v vt) pousser à
     - *cf. syn.* súguba
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Bi, o tun ma suguri domu sanni tere ye bɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

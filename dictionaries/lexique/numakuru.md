@@ -4,7 +4,7 @@ title: "númakuru"
 description: "Entrée du lexique (bamadaba) : númakuru, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
     - *ex.* kàrisa yé  númakuru yé — un tel est gaucher
     - *cf. syn.* númama
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

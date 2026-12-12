@@ -4,7 +4,7 @@ title: "tɛmɛbaa — tɛ̀mɛ baga, tɛ̀mɛbaa"
 description: "Forme écrite tɛmɛbaa : tɛ̀mɛ baga, tɛ̀mɛbaa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) passant
     - *ex.* dùgu ká dí, súkelentɛmɛbaa tɛ́  ò ɲɛ́dɔn — "la vie dans ce village est agréable", l'étranger qui n'y passe qu'un soir n'a pas le temps de s'en rendre compte (chant)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

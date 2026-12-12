@@ -4,7 +4,7 @@ title: "lè part emph."
 description: "Entrée du lexique (coulibaly) : lè part emph., 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [coulibaly]
     - *ex.* an ka mobili le san — C'est une voiture que nous avons acheté
     - *ex.* an ka mobili san le — Nous avons effectivement acheté une voiture (le permet d'insister sur l'ensemble de la phrase)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

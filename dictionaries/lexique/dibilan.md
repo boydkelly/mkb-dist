@@ -4,7 +4,7 @@ title: "dibilan — dibilan, dìbilan"
 description: "Forme écrite dibilan : dibilan, dìbilan (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [sante, bamadaba]
 - (n) produit magique qui rend invisible
     - *ex.* dìbilan bɛ́  màa mín bólo, ò ɲɛ́ b'á lá, á ɲɛ́ t'ó lá — le possesseur d'un "dibilan" vous voit, (mais) vous ne le voyez pas
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

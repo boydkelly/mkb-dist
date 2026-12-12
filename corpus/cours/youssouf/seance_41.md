@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 41 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -99,6 +99,7 @@ premier ti celui dont on a parle.  2i tigi proprietaire.
 18. n ka dege la fɔlɔ.  nka a ka gwɛlɛ.
 19. n bɛ lɛsogo domu tuma dama dama. ni fɔrɔnto.
 
+<a id="nyiningali-ninugu-jaabi"></a>
 **[glossary]**
 <!-- okf:glossary -->
 

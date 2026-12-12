@@ -4,7 +4,7 @@ title: "zagamɛdomu"
 description: "Entrée du lexique (julakan) : zagamɛdomu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "zagamɛdomu"
 x-form-loose: "zagamedomu"
 x-surfaces: ["zagamɛdomu"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 374, dyu: "O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.", fr: "Quand ils eurent fini de manger le riz au gras, ils burent du jus de zaban et du thé."}
 ---
 
 ## zagamɛdomu
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) repas de riz au gras
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

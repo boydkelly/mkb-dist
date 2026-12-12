@@ -4,7 +4,7 @@ title: "kɔrɔsiri — kɔrɔsiri, kɔ̀rɔsiri"
 description: "Forme écrite kɔrɔsiri : kɔrɔsiri, kɔ̀rɔsiri (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -32,3 +32,4 @@ x-dicts: [julakan, coulibaly]
 - remarque
     - *ex.* kɔrɔsiri ka kan ka kɛ sisan kow la — On doit faire attention aux choses de maintenant
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dɔ́nta"
 description: "Entrée du lexique (bamadaba) : dɔ́nta, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* kàramɔgɔ bɛ́  à dɔ́nta fɔ́  í yé  fúra lá — le maître (de chasse) te fait part de ce qu'il connaît (ce qu'il faut connaître) en ce qui concerne les pratiques magiques (de protection)
   - chose à connaître
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

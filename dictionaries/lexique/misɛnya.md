@@ -4,7 +4,7 @@ title: "misɛnya — misɛnya, mìsɛnya"
 description: "Forme écrite misɛnya : misɛnya, mìsɛnya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "misɛnya"
   - "mìsɛnya"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-4", file: "corpus/proverbs/proverbs.md", line: 721, dyu: "Fɛn min bɛ to misɛnya ra, o dan ye foni ye.", fr: "Il n'y a que le fonio qui reste petit."}
 ---
 
 ## misɛnya
@@ -45,9 +43,4 @@ x-attestations:
 
 - (v vt) amincir
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fɛn min bɛ to misɛnya ra, o dan ye foni ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

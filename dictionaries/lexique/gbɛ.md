@@ -4,7 +4,7 @@ title: "gbɛ — gbɛ, gbɛ̀, gbɛ́"
 description: "Forme écrite gbɛ : gbɛ, gbɛ̀, gbɛ́ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,9 +17,6 @@ x-surfaces:
   - "gbɛ̀"
   - "gbɛ́"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
-  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/dimi.md", line: 76, dyu: "2. Mun kosɔn Bakɔrɔni k’a yɛrɛ gbɛ ?", fr: "2. Pourquoi le bouc s’est-il enduit le corps d’argile\u00a0?"}
 ---
 
 ## gbɛ́
@@ -50,11 +47,4 @@ x-attestations:
     - *ex.* dugu gbɛla — Il fait jour (la terre a blanchi)
     - *ex.* dugu be gbɛla — Le jour se lève
 
-## Attestations
-
-### 🌿 Contes
-
-- O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.
-
-- 2. Mun kosɔn Bakɔrɔni k’a yɛrɛ gbɛ ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

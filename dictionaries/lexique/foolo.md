@@ -4,7 +4,7 @@ title: "foolo — foolo, fòlo, fòolo, fóolo"
 description: "Forme écrite foolo : foolo, fòlo, fòolo, fóolo (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "fòolo"
   - "fóolo"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-18", file: "corpus/proverbs/proverbs.md", line: 2581, dyu: "Ni folo bɛ i kan na, n'i bɛ ko, i b'a ko, n'i bɛ mun i b'a mun, nka a man di i ye.", fr: "Si tu as le goitre, quand tu te laves, tu le laves, quand tu t'embaumes, tu l'embaumes, mais tu ne l'aimes pas."}
 ---
 
 ## foolo
@@ -46,9 +44,4 @@ x-attestations:
 
 - (n) piège
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni folo bɛ i kan na, n'i bɛ ko, i b'a ko, n'i bɛ mun i b'a mun, nka a man di i ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "banabagatɔ"
 description: "Entrée du lexique (julakan) : banabagatɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,9 +14,6 @@ x-form: "banabagatɔ"
 x-form-loose: "banabagato"
 x-surfaces: ["banabagatɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p308-2", file: "corpus/proverbs/proverbs.md", line: 711, dyu: "Fɛn min bɛ banabagatɔ kɛnɛya, o bɛ fa bla kɛnɛbagatɔ ra.", fr: "Ce qui guérit un malade, rend fou un bien portant."}
-  - {source: proverbs, anchor: "p299-10", file: "corpus/proverbs/proverbs.md", line: 3031, dyu: "Saninfugula min bɛ kɛnɛbagatɔ kun na, banabagatɔ le bɛ o ye.", fr: "Les bien portants ont des couronnes en or, que seuls les malades voient."}
 ---
 
 ## banabagatɔ
@@ -25,11 +22,4 @@ x-attestations:
 
 - (n) malade
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fɛn min bɛ banabagatɔ kɛnɛya, o bɛ fa bla kɛnɛbagatɔ ra.
-
-- Saninfugula min bɛ kɛnɛbagatɔ kun na, banabagatɔ le bɛ o ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,7 +9,7 @@ tags: []
 description: "Explique ses mésaventures à ses amis de Bouaké"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -32,3 +32,36 @@ A ka ale le wele fɔlɔ.
 - O ka can fɔ. N sibon dɔrɔn bɛ sara waga mugan ni looru.
 - Dɔɔni dɔɔni. A bena bɛn ni Ala sɔn na.
 - Amina. N bena san kelen kɛ ka a filɛ, ni kow ma ɲanabɔ, n bena kɔsegi Bouake.
+
+### EXERCICE DE TRADUCTION
+
+<!-- okf:exercise -->
+
+1. L’homme qui m’enseigne le dioula s’appelle Youssouf.
+2. La femme qui est venue hier est Ambassadeur.
+3. Le monsieur qui a la voiture blanche est chez Coulibali ce matin.
+4. Tu dois faire un travail qui te permet de nourrir ta famille.
+5. La boutique qui est derrière la mosquée appartient à Karim.
+6. La maison dans laquelle il vit est petite.
+7. Le bureau dans lequel il travaille n’est pas grand.
+8. La question à laquelle je dois répondre n’est pas facile.
+9. L’homme à qui j’ai parlé lundi soir est anglais.
+10. La voiture dans laquelle il est arrivée est jolie.
+
+1. mɔgɔ min be n kalan julakan. A tɔgɔ ko Youssouf.
+2. muso min nan na kunu, a ye lasigiden ye.
+3. mɔgɔ min be mobili gbɛman bolo be Coulibali fɛ bi sɔgɔma.
+4. i ka kan ka baara kɛ min be i ya denbaya balo.
+5. butiki min be misiri kɔfe be karim bolo.
+6. a be bon min kɔnɔ. a ka dɔgɔ.
+7. a be baara kɛ buro min kɔnɔ. a ma bon.
+8. n ka kan ka ɲininga min jaabi a ma nɔgɔ.
+9. mɔgɔ min n ka kuma kunu su fɛ be anglekan fɔ.
+10. kuma na kɛ ni fɛ tɛnɛlon.
+11. a nan na mobili min kɔnɔ. a cɛ ka ɲi.
+
+<a id="exercice-de-traduction"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **i ka kan ka kuma fɔ, kuma min bɛ kele ban.** :: Les paroles que tu dites doivent arrêter le conflit.

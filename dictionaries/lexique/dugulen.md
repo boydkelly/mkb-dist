@@ -4,7 +4,7 @@ title: "dugulen — dugulen, dùguden, dùgulen"
 description: "Forme écrite dugulen : dugulen, dùguden, dùgulen (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,6 @@ x-surfaces:
   - "dùguden"
   - "dùgulen"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p309-3", file: "corpus/proverbs/proverbs.md", line: 926, dyu: "Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.", fr: "Même si l'œil de l'étranger est gros comme un poing, l'autochtone aveugle voit mieux que lui."}
-  - {source: proverbs, anchor: "p297-20", file: "corpus/proverbs/proverbs.md", line: 2231, dyu: "N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.", fr: "Si tu voles la flûte d'un autochtone, c'est que tu iras la jouer ailleurs."}
 ---
 
 ## dùgulen
@@ -44,11 +41,4 @@ x-attestations:
 - autochtone
     - *ex.* dugulen be se ka ko min kɛ lonan tɛ se k'o kɛ — Ce que l'autochtone peut faire, l'étranger ne peut pas le faire
 
-## Attestations
-
-### 💡 Proverbes
-
-- Hali ni lonancɛ ɲakiri bonya ka borokuru bɔ, dugulen fiyentɔ ka fisa n'a ye.
-
-- N'i ka dugulen ta filen sonya, i bena taga a fiyɛ yɔrɔ wɛrɛ le.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

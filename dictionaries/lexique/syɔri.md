@@ -4,7 +4,7 @@ title: "syɔri — shyɔ́ri, shɔ́ri, shɔ́ɔri, syɔ́ri, sɔ́ɔri"
 description: "Forme écrite syɔri : shyɔ́ri, shɔ́ri, shɔ́ɔri, syɔ́ri, sɔ́ɔri (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) insérer
+- (v vt) **[shyɔri]** — insérer
   - emmancher
     - *ex.* nùmukɛ yé  jélekisɛ syɔ́ri  à kàla lá — le forgeron a emmanché le fer de la hache
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

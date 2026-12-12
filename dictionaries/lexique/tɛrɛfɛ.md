@@ -4,7 +4,7 @@ title: "tɛ̀rɛfɛ"
 description: "Entrée du lexique (bamadaba) : tɛ̀rɛfɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) bât
     - *ex.* háli ní màa bá kɛ́ra  fàli yé, í ká tɛ̀rɛfɛ tɛ́ dá à lá — (dicton) même si ta mère devient ânesse, tu ne la charges pas de ton bât
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

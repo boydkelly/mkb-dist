@@ -4,7 +4,7 @@ title: "fura — fura, fùra, fùran, fúra"
 description: "Forme écrite fura : fura, fùra, fùran, fúra (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "fùran"
   - "fúra"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-8", file: "corpus/proverbs/proverbs.md", line: 1726, dyu: "Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.", fr: "Un médicament qu'on coupe en courant, (s'agissant des feuilles) on n'a pas le temps de le préparer dans un canari."}
 ---
 
 ## fura
@@ -53,11 +51,7 @@ x-attestations:
     - *ex.* fúra tɛ́  bàna ìn ná bìlen — cette maladie est incurable
     - *cf. syn.* bási
   - feuille de papier
+    - *cf.* fúrajɛ
   - solution
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ boritɔ bɛ pan ka fura min tigɛ, dagasigi tɛ masɔrɔ o ra tugun.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

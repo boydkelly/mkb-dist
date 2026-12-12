@@ -4,7 +4,7 @@ title: "girinti — girindi, girinti, gírinti"
 description: "Forme écrite girinti : girindi, girinti, gírinti (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "girinti"
   - "gírinti"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-27", file: "corpus/proverbs/proverbs.md", line: 856, dyu: "Girindi tɛ fa ye, nka kɔngɔtɔ t'a kɛ.", fr: "Roter ne veut pas dire qu'on est rassasié, mais celui qui a faim ne le fait pas."}
 ---
 
 ## girinti
@@ -42,9 +40,4 @@ x-attestations:
 - (v vi) faire roter
     - *ex.* fá kójugu bɛ́  màa gírinti — avoir trop mangé vous fait roter
 
-## Attestations
-
-### 💡 Proverbes
-
-- Girindi tɛ fa ye, nka kɔngɔtɔ t'a kɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

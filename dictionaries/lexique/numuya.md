@@ -4,7 +4,7 @@ title: "numuya — numuya, nùmuya"
 description: "Forme écrite numuya : numuya, nùmuya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "numuya"
   - "nùmuya"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 222, dyu: "Musa bɛ numuya lɔn.", fr: "Moussa connaît le métier de forgeron."}
 ---
 
 ## numuya
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) condition de forgeron
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa bɛ numuya lɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

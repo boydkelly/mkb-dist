@@ -4,7 +4,7 @@ title: "sanjida"
 description: "Entrée du lexique (julakan) : sanjida, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [julakan]
     - *ex.* i sanjida bɛ joli ? — Quel âge as-tu ?
     - *ex.* Siriki ni Amadu sanjida ye kelen ye. — Siriki et Amadou ont le même âge.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "rɔ — lɔ́, nɔ́, rɔ́"
 description: "Forme écrite rɔ : lɔ́, nɔ́, rɔ́ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -28,3 +28,4 @@ x-dicts: [bamadaba]
     - *ex.* à táara  kúngo rɔ́ — il est parti en brousse
     - *ex.* í kà  dɔ́ tɔ̀mɔ  òlu lɔ́ — choisis-en un parmi eux
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

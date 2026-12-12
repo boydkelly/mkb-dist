@@ -4,7 +4,7 @@ title: "sɔ̀nnɛmɛ"
 description: "Entrée du lexique (bamadaba) : sɔ̀nnɛmɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* à tó án sɔ̀nnɛmɛ ná — tiens t'en à ce que nous avons décidé  (ce n'est pas de la rigolade)
     - *cf. syn.* ngàniya
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

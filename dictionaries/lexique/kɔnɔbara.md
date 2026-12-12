@@ -4,7 +4,7 @@ title: "kɔnɔbara — kɔnɔbara, kɔ́nɔbara"
 description: "Forme écrite kɔnɔbara : kɔnɔbara, kɔ́nɔbara (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "kɔnɔbara"
   - "kɔ́nɔbara"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-28", file: "corpus/proverbs/proverbs.md", line: 1896, dyu: "Mɔgɔ tɛ bɔ dundunfɔyɔrɔ ra ka na i kɔnɔbara fɔ so kɔnɔ.", fr: "On ne quitte pas auprès du tam-tam, pour aller taper son ventre à la maison."}
 ---
 
 ## kɔnɔbara
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) bedaine
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ tɛ bɔ dundunfɔyɔrɔ ra ka na i kɔnɔbara fɔ so kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

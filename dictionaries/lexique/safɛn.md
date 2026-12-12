@@ -4,7 +4,7 @@ title: "sàfɛn"
 description: "Entrée du lexique (bamadaba) : sàfɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) être mortel
     - *ex.* Hádamaden mínnu yé  sàfɛn yé... — les hommes qui sont mortels ... (Sg 9, 14)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

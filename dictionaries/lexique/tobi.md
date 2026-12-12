@@ -4,7 +4,7 @@ title: "tobi — tobi, tóbi, tɔ́bi"
 description: "Forme écrite tobi : tobi, tóbi, tɔ́bi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,6 @@ x-surfaces:
   - "tóbi"
   - "tɔ́bi"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
-  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 135, dyu: "O kɔ, a ka sogo kɛ na ra k'a tobi.", fr: "Ensuite elle a mis de la viande dans la sauce pour la faire cuire."}
-  - {source: syllabaire, anchor: "segment-20", file: "corpus/syllabaire/dyu/syllabaire.md", line: 145, dyu: "Fatimata bɛ tasuma mɛnɛ ka sagasogo tobi.", fr: "Fatimata fait du feu et fait cuire la viande."}
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 373, dyu: "Fatimata tun ka zagamɛ le tobi ka zɔzɔn kɛ a ra.", fr: "Fatimata avait fait du riz au gras aux crevettes."}
-  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 400, dyu: "A ko, «I bɛ mun le tobi bi ?»", fr: "Il dit : « Que prépares-tu aujourd'hui ? »"}
 ---
 
 ## tóbi
@@ -61,11 +55,4 @@ x-attestations:
 
 - (v vt) cuire
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.
-
-- O kɔ, a ka sogo kɛ na ra k'a tobi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

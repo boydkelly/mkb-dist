@@ -4,7 +4,7 @@ title: "kómagɛlɛyasɛbɛn"
 description: "Entrée du lexique (bamadaba) : kómagɛlɛyasɛbɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) certificat de recommandation
     - *ex.* í k'à jáabi ní  kómagɛlɛyasɛbɛn yé  mín b'á jìra kó... — réponds-moi avec une recommandation attestant que ...
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

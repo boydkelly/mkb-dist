@@ -4,7 +4,7 @@ title: "sigiɲɔgɔn — sigiɲɔgɔn, sìgiɲɔgɔn"
 description: "Forme écrite sigiɲɔgɔn : sigiɲɔgɔn, sìgiɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [julakan, bamadaba]
 - (n) voisin
     - *ex.* sìgiɲɔgɔn júgu yé  bàna yé, fúra t'ó lá — avoir un voisin méchant, c'est une maladie incurable
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

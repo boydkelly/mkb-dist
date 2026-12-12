@@ -4,7 +4,7 @@ title: "sinsin — sinsin, sìnsin, sínsi, sínsin"
 description: "Forme écrite sinsin : sinsin, sìnsin, sínsi, sínsin (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [sante, bamadaba]
     - *ex.* à b'í sínsin  bére lá kà wúli — il s'appuie sur le bâton pour se lever
   - encourager
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

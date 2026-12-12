@@ -4,7 +4,7 @@ title: "boonsi — bonbonsi, boonsi"
 description: "Forme écrite boonsi : bonbonsi, boonsi (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "bonbonsi"
   - "boonsi"
 x-dicts: [sante]
-x-attestations:
-  - {source: proverbs, anchor: "p297-19", file: "corpus/proverbs/proverbs.md", line: 2176, dyu: "N'i k'a mɛn ko : « n' bonbonsi ka jan tasumafiyɛ ma », a fiyɛbaga le bɛ i boro.", fr: "Quand tu dis que ta barbe est trop longue pour souffler sur le feu, c'est que tu as quelqu'un d'autre pour le souffler."}
 ---
 
 ## boonsi
@@ -25,9 +23,4 @@ x-attestations:
 
 - Barbe
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i k'a mɛn ko : « n' bonbonsi ka jan tasumafiyɛ ma », a fiyɛbaga le bɛ i boro.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

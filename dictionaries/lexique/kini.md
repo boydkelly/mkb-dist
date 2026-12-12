@@ -4,7 +4,7 @@ title: "kini — kini, kinin, kíni, kínin"
 description: "Forme écrite kini : kini, kinin, kíni, kínin (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,6 @@ x-surfaces:
   - "kíni"
   - "kínin"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-3", file: "corpus/proverbs/proverbs.md", line: 141, dyu: "Ba degunin bɛ kinin kɛ.", fr: "Le cabri coincé peut mordre."}
-  - {source: proverbs, anchor: "p307-5", file: "corpus/proverbs/proverbs.md", line: 591, dyu: "Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.", fr: "Piquer, est une vieille habitude de la fourmi."}
 ---
 
 ## kíni
@@ -67,11 +64,4 @@ x-attestations:
 
 - (n) main droite
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ba degunin bɛ kinin kɛ.
-
-- Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

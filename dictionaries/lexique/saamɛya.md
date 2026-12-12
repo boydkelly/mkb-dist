@@ -4,7 +4,7 @@ title: "sáamɛya"
 description: "Entrée du lexique (bamadaba) : sáamɛya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
 - (v vi) être plein de respect
     - *ex.* ń sáamɛyara  à mása mà, ń'ó tɛ́, ń tùn ná  à sɛ̀bɛ-cí — j'ai eu égard à ses parents, sinon, je l'aurais bien rossé
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

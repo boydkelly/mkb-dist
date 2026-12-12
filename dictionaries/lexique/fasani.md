@@ -4,7 +4,7 @@ title: "fàsani"
 description: "Entrée du lexique (bamadaba) : fàsani, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* fátiya fàsani — réciter la "fatiya"
     - *ex.* wára fàsani — réciter une formule pour se protéger contre les fauves
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fàamubali"
 description: "Entrée du lexique (bamadaba) : fàamubali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (ptcp) incompréhensible
     - *ex.* nìn jàma mín bɛ́ kúma fàamubali fɔ́ — ce peuple au parler incompréhensible (Is 33, 19) (à la langue impénétrable)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

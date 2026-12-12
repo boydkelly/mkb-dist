@@ -4,7 +4,7 @@ title: "un-un — ún-ùn, únhùn"
 description: "Forme écrite un-un : ún-ùn, únhùn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (intj) non
     - *ex.* à tɛ́ sé  ún-ùn ná — il ne sait pas dire non
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

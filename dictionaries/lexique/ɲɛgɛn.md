@@ -4,7 +4,7 @@ title: "ɲɛgɛn — nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn"
 description: "Forme écrite ɲɛgɛn : nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "ɲɛ̀gɛn"
   - "ɲɛ́gɛn"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/dimi.md", line: 59, dyu: "Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.", fr: "Le bouc essaya d’entrer par le trou d’un écoulement de douche."}
 ---
 
 ## ɲɛ́gɛn
@@ -49,9 +47,4 @@ x-attestations:
 
 - (n) douchière
 
-## Attestations
-
-### 🌿 Contes
-
-- Bakɔrɔni tagara ko a b ɛ don ɲɛgɛn dɔ wo fɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

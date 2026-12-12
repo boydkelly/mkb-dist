@@ -4,7 +4,7 @@ title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
 description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (julakan, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,6 @@ x-surfaces:
   - "nɛ̀n"
   - "nɛ́n"
 x-dicts: [julakan, youssouf, coulibaly, sante]
-x-attestations:
-  - {source: proverbs, anchor: "p292-20", file: "corpus/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
-  - {source: proverbs, anchor: "p301-36", file: "corpus/proverbs/proverbs.md", line: 2316, dyu: "N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.", fr: "Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel."}
 ---
 
 ## nɛ̀n
@@ -56,11 +53,4 @@ x-attestations:
 
 - langue
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kolo tɛ nɛn na ko a tɛ yɛlɛma.
-
-- N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "cɔnkɔn — cɔ́ngɔ, cɔ́nkɔ, cɔ́nkɔn"
 description: "Forme écrite cɔnkɔn : cɔ́ngɔ, cɔ́nkɔ, cɔ́nkɔn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
 - (v vt) écraser
     - *ex.* ń'í y'í bólo sú  í ɲɛ́ ná, dɔ́ wɛ́rɛ t'á rɔ́  cɔ́nkɔnni kɔ́ — si tu t'es fourré le doigt dans l'oeil, il ne reste plus qu'à le frotter  (prov)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "faranfasi — faranfasi, fáranfasi"
 description: "Forme écrite faranfasi : faranfasi, fáranfasi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -53,3 +53,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
     - *ex.* né t'ú fáranfasi  kà bɔ́  ɲɔ́gɔn ná — je ne les distingue pas bien l'un de l'autre
   - comprendre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

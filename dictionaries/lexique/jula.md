@@ -4,7 +4,7 @@ title: "jula — jula, jura, jùla, jùra"
 description: "Forme écrite jula : jula, jura, jùla, jùra (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,9 @@ x-surfaces:
   - "jùla"
   - "jùra"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 236, dyu: "Ali ye jura le ye.", fr: "Ali est commerçant."}
-  - {source: proverbs, anchor: "p294-11", file: "corpus/proverbs/proverbs.md", line: 961, dyu: "I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.", fr: "L'arbre dans lequel ton père montait, même si tu ne peux pas monter à cet arbre, tu dois pouvoir au moins poser ta main sur son tronc."}
 ---
 
-## jula
+## jùla
 
 *julakan (dyu)*
 
@@ -73,13 +70,4 @@ x-attestations:
     - *ex.* kɛ́ ... jùla — assister à ...
     - *ex.* ù má táa  ò jùla — ils n'y sont pas allés
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ye jura le ye.
-
-### 💡 Proverbes
-
-- I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dànkunnayeelenbɔlan"
 description: "Entrée du lexique (bamadaba) : dànkunnayeelenbɔlan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) feux de croisement
     - *ex.* dànkunnayeelenbɔlan mínnu kárila Máli-Tógo ntòlatan kɔ́ fɛ̀... — (la réparation) des feux de croisement cassés après le match Mali-Togo (a coûté 100 million CFA) (kb 4/05 p.5)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

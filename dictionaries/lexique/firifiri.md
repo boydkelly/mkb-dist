@@ -4,7 +4,7 @@ title: "firifiri — frífri, fírifiri, fŕifri"
 description: "Forme écrite firifiri : frífri, fírifiri, fŕifri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) secouer de droite et de gauche
+- (v vt) **[frifri]** — secouer de droite et de gauche
     - *ex.* kàn'í kùn fírifiri ! — ne secoue pas la tête ! (en signe de dénégation)
   - labourer
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

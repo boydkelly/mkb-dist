@@ -4,7 +4,7 @@ title: "fiyɛnya — fyɛ́n ya, fíyɛnya, fíɲɛ ya"
 description: "Forme écrite fiyɛnya : fyɛ́n ya, fíyɛnya, fíɲɛ ya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,14 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) légèreté
+- (n) **[fy]** — légèreté
   - humiliation
 
 ## fíyɛnya
 
 *bamadaba (bm)*
 
-- (v vt) alléger
+- (v vt) **[fy]** — alléger
   - humilier
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,9 +9,10 @@ tags: []
 description: "SÉANCE 3 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
+x-term: ["verb-be-locative","verb-be-identity","verb-be-qualitative"]
 ---
 
 # SÉANCE 3 COURS DE DIOULA
@@ -27,7 +28,24 @@ Veuillez trouver ci-dessous les différents contextes d’emploi :
 
 ## LOCALISATION
 
+<!-- okf:grammar-point id=verb-be-locative -->
+
 ### Dialogue introductif
+
+<a id="conversation-001"></a>
+**[dialogue]**
+<!-- okf:dialogue -->
+
+- **Youssouf** : I ni sɔgɔma Coulibali
+- **Coulibali** : N’ba, i ni sɔgɔma
+- **Youssouf** : Hɛrɛ bɛ?
+- **Coulibali** : Hɛrɛ, i bɛ mini ?
+- **Youssouf** : N bɛ so kɔnɔ
+- **Coulibali** : I bɛ so kɔnɔ ni jɔn ye?
+- **Youssouf** : N bɛ ni n ya sofɛricɛ ye so kɔnɔ. Ile do?
+- **Coulibali** : Ne bɛ ni n ya wulu ye
+- **Youssouf** : Ayiwa, k’an bɛ
+- **Coulibali** : K’an bɛ Youssouf
 
 « bɛ » dans un contexte de localisation traduit le verbe être en dioula de Côte d’Ivoire.
 Sa forme negative est « tɛ »
@@ -50,9 +68,53 @@ Lire les formes négatives de ces phrases
 Pour les travaux pratiques, on aura besoin de connaitre quelques circonstants de lieu.
 Il s’agit des différentes unités de la langue qui permettent de situer les éléments qui entourent le locuteur.
 
+<a id="exemples"></a>
+**[glossary]**
+<!-- okf:glossary -->
+
+- **san fɛ** :: en haut
+- **dugu man** :: en bas, par terre
+- **kun na** :: au dessus, sur
+- **nya fɛ** :: devant, a l’avant
+- **kεrε fɛ** :: a coté de
+- **Kan** :: sur,
+- **la, na** :: a, en, dans, au
+
+### Exercice de traduction
+
+<!-- okf:exercise -->
+
+1. Je suis chez mon professeur
+2. Où est le jouet de mon fils ?
+3. Qu’est qui est dans le sac ?
+4. Il n’y a rien dans ma poche
+5. Où se situe le marché du Plateau ?
+6. Nous sommes chez ma mère Aminata
+7. Ils sont tous chez le voisin de mon amie
+8. Yousouf et son ami Moussa sont en face de la boutique
+9. Je ne suis pas chez moi, je suis à l’hôpital
+10. Il est ici avec mon fils.
+11. Le chauffeur de mon père est dans la voiture
+12. Le repas est sur la table.
+
 ## LA PRESENTATION
 
+<!-- okf:grammar-point id=verb-be-identity -->
+
 ### Dialogue introductif
+
+<a id="conversation-002"></a>
+**[dialogue]**
+<!-- okf:dialogue -->
+
+- **Coulibali** : I ni sɔgɔma, n balimancɛ
+- **Youssouf** : N’ba i ni sɔgɔma. Hɛrɛ bɛ ?
+- **Coulibali** : Hɛrɛ, hakɛto I tɔgɔ ye di?
+- **Youssouf** : N tɔgɔ ye Youssouf, ile do?
+- **Coulibali** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
+- **Youssouf** : Ne ye Moussa tericɛ ye. N bɛ bɔ Faransi, ile do?
+- **Coulibali** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
+- **Youssouf** : O bɛɛ bɛ Kɔdiwari yan
 
 Dans le contexte de la présentation, le verbe être est matérialisé par la forme discontinue « ye….ye ». La forme négative est « tɛ….ye »
 
@@ -71,9 +133,51 @@ Dans le contexte de la présentation, le verbe être est matérialisé par la fo
 
 Lire les formes négatives de ces phrases
 
+### Exercice de traduction
+
+<!-- okf:exercise -->
+
+Phrases à traduire
+
+1. Qui est ce monsieur?
+2. Qui est ton père?
+3. Nous sommes les amis de ton fils Noam
+4. Je suis le professeur de Madou
+5. Ali n’est pas cultivateur, il est médecin
+6. Qui est derrière la voiture de Mariam ?
+7. Aujourd’hui est mardi
+8. Le fils de l’ami de Moussa s’appelle Ibrahim
+9. La fille de la tante de mon chauffeur est élève
+10. Le professeur de ma fille est français.
+
+1. Cɛ nin ye jɔn ye?
+2. I facɛ ye jɔn ye?
+3. An ye i dencɛ Noam teri cɛw ye.
+4. N ye Madu ya lakɔlifa ye.
+5. Ali tɛ sɛnɛkɛla ye, a ye dɔgɔtoɔrɔ ye
+6. Jɔn bɛ Mariam ya mobili kɔfe ?
+7. Bi ye taratalon ye.
+8. Musa tericɛ dencɛ tɔgɔ ye Ibrahim.
+9. N ya sofericɛ tɛnɛmuso denmuso ye kalenden ye.
+10. N denmuso ya lakɔlifa ye tubabumuso ye.
+
 ## QUALIFICATIF
 
+<!-- okf:grammar-point id=verb-be-qualitative -->
+
 ### Dialogue introductif
+
+<a id="conversation-003"></a>
+**[dialogue]**
+<!-- okf:dialogue -->
+
+- **Coulibali** : I ni sɔgɔma, n balenmancɛ
+- **Youssouf** : N’ba i ni sɔgɔma. Hɛrɛ bɛ ?
+- **Coulibali** : Hɛrɛ, hakɛto I tɔgɔ ye di?
+- **Youssouf** : N tɔgɔ ye Youssouf, ile do?
+- **Coulibali** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
+- **Youssouf** : Ne ye Moussa tericɛ ye. N bɛ bɔ Faransi, ile do?
+- **Coulibali** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
 
 Dans le cadre de la description d’un objet, d’une personne ou de valeurs abstraites, le verbe être est marqué par « ka ».
 Sa forme négative est « ma »

@@ -4,7 +4,7 @@ title: "jarabi — jarabi, jàrabi"
 description: "Forme écrite jarabi : jarabi, jàrabi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -61,3 +61,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
     - *ex.* kàrisa jàrabira  né lá — une telle s'est éprise de moi
     - *cf. syn.* búrun
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

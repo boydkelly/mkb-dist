@@ -4,7 +4,7 @@ title: "sinamuso — sinamuso, sìnamuso"
 description: "Forme écrite sinamuso : sinamuso, sìnamuso (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "sinamuso"
   - "sìnamuso"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p296-14", file: "corpus/proverbs/proverbs.md", line: 2126, dyu: "N'i bamuso n'a sinamuso bɛ kɛrɛ ra, i sago ye ko i bamuso y'a ben.", fr: "Si ta mère et sa rivale se battent, ton souhait est que ta mère la fasse tomber."}
 ---
 
 ## sìnamuso
@@ -43,9 +41,4 @@ x-attestations:
 
 - (n) rivale
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i bamuso n'a sinamuso bɛ kɛrɛ ra, i sago ye ko i bamuso y'a ben.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

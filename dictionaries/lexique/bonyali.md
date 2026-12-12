@@ -4,7 +4,7 @@ title: "bònyali"
 description: "Entrée du lexique (bamadaba) : bònyali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* mùso tɛ́  cɛ̀ wéle  à tɔ́gɔ lá, ò tɛ́  bònyali yé — une femme n'appelle pas son mari par son prénom, ce serait un manque de respect
   - grossissement
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

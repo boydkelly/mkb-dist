@@ -4,7 +4,7 @@ title: "kɛnɛbaatɔ — kɛ́nɛ baga tɔ, kɛ́nɛbaatɔ"
 description: "Forme écrite kɛnɛbaatɔ : kɛ́nɛ baga tɔ, kɛ́nɛbaatɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 
 - (adj/n) personne bien portante
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

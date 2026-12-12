@@ -4,7 +4,7 @@ title: "ɲɛ́sɔ̀rɔ"
 description: "Entrée du lexique (bamadaba) : ɲɛ́sɔ̀rɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) trouver le moyen
     - *ex.* í má ɲɛ́sɔrɔ  í ká fòro kó lá — tu n'as pas réussi à avoir un champ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

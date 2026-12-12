@@ -4,7 +4,7 @@ title: "sɔ̀rɔfɛn"
 description: "Entrée du lexique (bamadaba) : sɔ̀rɔfɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,6 @@ x-form: "sɔrɔfɛn"
 x-form-loose: "sorofen"
 x-surfaces: ["sɔ̀rɔfɛn"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p301-19", file: "corpus/proverbs/proverbs.md", line: 3356, dyu: "Tɔgɔ ye sɔrɔfɛn ye, tɔgɔ tɛ karabara.", fr: "Un grand nom, on vous l'attribue, un grand nom, on ne le force pas."}
 ---
 
 ## sɔ̀rɔfɛn
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) richesses
 
-## Attestations
-
-### 💡 Proverbes
-
-- Tɔgɔ ye sɔrɔfɛn ye, tɔgɔ tɛ karabara.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

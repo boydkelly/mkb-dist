@@ -4,7 +4,7 @@ title: "gbansan — gbansan, gbànsan, gbánsan"
 description: "Forme écrite gbansan : gbansan, gbànsan, gbánsan (youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,10 +16,6 @@ x-surfaces:
   - "gbànsan"
   - "gbánsan"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 34, dyu: "2. Sula ka Sonsani dɛmɛ gbansan wa ?", fr: "2. Est-ce gratuitement que le singe a aidé le lièvre\u00a0?"}
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/sula.md", line: 35, dyu: "3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?", fr: "3. Accepteriez-vous d’aider gratuitement votre ami\u00a0? Pourquoi\u00a0?"}
-  - {source: udhr, anchor: "udhr-30", file: "corpus/udhr/dyu/udhr.md", line: 123, dyu: "Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…", fr: "Aucune disposition de la présente Déclaration ne peut être interprétée comme impliquant pour un État, un groupement ou un individu un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits et libertés qui y sont énoncés."}
 ---
 
 ## gbánsan
@@ -66,15 +62,4 @@ x-attestations:
   - pur, sans mélange
     - *ex.* n ka malo gbansan le sɔrɔ — J'ai trouvé du riz pur (non mêlé à aucune autre substance)
 
-## Attestations
-
-### 🌿 Contes
-
-- 2. Sula ka Sonsani dɛmɛ gbansan wa ?
-
-- 3. Ele yɛrɛ bɛ sɔn ka i teri dɛmɛ ten gbansan wa ? Mun na ?
-
-### ⚖️ UDHR
-
-- Yɔrɔ sí te dàntigɛlikan‘ nìn kɔnɔ, ní fànga, wálima jàmakúlu, wálima mɔgɔ gbansan be sé kà míir…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

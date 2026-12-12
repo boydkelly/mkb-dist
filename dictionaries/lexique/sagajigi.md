@@ -4,7 +4,7 @@ title: "sàgajigi"
 description: "Entrée du lexique (bamadaba) : sàgajigi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "sagajigi"
 x-surfaces: ["sàgajigi"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p299-3", file: "corpus/proverbs/proverbs.md", line: 2991, dyu: "Sagajigi ta kunbiri bɛɛ tɛ siralɔnbariya ye.", fr: "Toutes les fois que le bélier baisse la tête ne veut pas dire qu'il ne sait pas la route."}
 ---
 
 ## sàgajigi
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) bélier
 
-## Attestations
-
-### 💡 Proverbes
-
-- Sagajigi ta kunbiri bɛɛ tɛ siralɔnbariya ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

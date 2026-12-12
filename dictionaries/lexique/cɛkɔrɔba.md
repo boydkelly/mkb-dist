@@ -4,7 +4,7 @@ title: "cɛkɔrɔba — cɛkɔrɔba, cɛ̀kɔrɔba"
 description: "Forme écrite cɛkɔrɔba : cɛkɔrɔba, cɛ̀kɔrɔba (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,14 +16,9 @@ x-surfaces:
   - "cɛkɔrɔba"
   - "cɛ̀kɔrɔba"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 339, dyu: "Cɛkɔrɔba tagara heji ra.", fr: "Le vieux partit en pèlerinage."}
-  - {source: proverbs, anchor: "p306-1", file: "corpus/proverbs/proverbs.md", line: 326, dyu: "Cɛkɔrɔba jamu ye ko « kogwɛlɛnkɛ. »", fr: "Le nom du vieux est « celui-qui-brave-difficulté. »"}
-  - {source: proverbs, anchor: "p306-2", file: "corpus/proverbs/proverbs.md", line: 331, dyu: "Cɛkɔrɔba siginin le bɛ siyɛnta ɲalɔn, n'a wurira ka lɔ a bɛ bɔ a kɔnɔ.", fr: "Le vieux sait bien lutter quand il reste assis, dès qu'il se lève, il ne sait plus rien."}
-  - {source: proverbs, anchor: "p306-3", file: "corpus/proverbs/proverbs.md", line: 436, dyu: "Denmisɛn lɔnnin bɛ min ye, cɛkɔrɔba siginin bɛ o ye.", fr: "Ce que l'enfant voit étant débout, le vieux le voit étant assis."}
 ---
 
-## cɛkɔrɔba
+## cɛ̀kɔrɔba
 
 *julakan (dyu)*
 
@@ -58,15 +53,4 @@ x-attestations:
 
 - (n) vieillard
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Cɛkɔrɔba tagara heji ra.
-
-### 💡 Proverbes
-
-- Cɛkɔrɔba jamu ye ko « kogwɛlɛnkɛ. »
-
-- Cɛkɔrɔba siginin le bɛ siyɛnta ɲalɔn, n'a wurira ka lɔ a bɛ bɔ a kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

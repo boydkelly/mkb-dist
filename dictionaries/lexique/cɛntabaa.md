@@ -4,7 +4,7 @@ title: "cɛntabaa — cíyɛn ta baa, cíyɛn ta baga, cɛ́ntabaa"
 description: "Forme écrite cɛntabaa : cíyɛn ta baa, cíyɛn ta baga, cɛ́ntabaa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -27,3 +27,4 @@ x-dicts: [bamadaba]
     - *ex.* é sàlen kɔ́, é cíyɛntabaa bɛ́ ò bɛ́ɛ tà / né ká jɔ̀nkɛ dɔ́ dè bɛ́na kɛ́ né ciyɛntabaga ye — (gn 15, 3)
     - *ex.* Áskia Móhame cɛ́ntabaa lá... — parmi les héritiers d'Askia Mohamed  .... (Kb 8/06 p.4)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "wula — wula, wúla, wúlɛ"
 description: "Forme écrite wula : wula, wúla, wúlɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,10 +16,6 @@ x-surfaces:
   - "wúla"
   - "wúlɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p296-21", file: "corpus/proverbs/proverbs.md", line: 2341, dyu: "N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.", fr: "Si tu mets la vieille femme au dos pendant toute la journée, et que dans la soirée tu la traînes à terre, c'est le fait de l'avoir traînée qu'elle va retenir."}
-  - {source: proverbs, anchor: "pothers-67", file: "corpus/proverbs/proverbs.md", line: 3301, dyu: "Tinakɔn bɛ na wula fɛ.", fr: "Le regret vient à la fin de la journée."}
-  - {source: verses, anchor: "v-4a9a12fc", file: "corpus/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
 ---
 
 ## wúla
@@ -77,15 +73,4 @@ x-attestations:
 - (n) brousse
     - *cf. syn.* kúngo
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i ka tere kuru bɛɛ kɛ ka musokɔrɔnin banba, wula fɛ n'i ka fofo, o fofori le bɛ to a kɔnɔ.
-
-- Tinakɔn bɛ na wula fɛ.
-
-### 📜 Versets
-
-- Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

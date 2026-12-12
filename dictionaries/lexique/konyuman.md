@@ -4,7 +4,7 @@ title: "konyuman — konyuman, kónyuman"
 description: "Forme écrite konyuman : konyuman, kónyuman (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -31,3 +31,4 @@ x-dicts: [youssouf, coulibaly]
 - bien
     - *ex.* farmasitigi ka sɛbɛ lagjɛ konyuman — Le pharmacien a examiné l'ordonnance avec attention
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

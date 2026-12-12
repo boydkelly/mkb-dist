@@ -4,7 +4,7 @@ title: "fewu — fewu, fyéwu, féwu"
 description: "Forme écrite fewu : fewu, fyéwu, féwu (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "fyéwu"
   - "féwu"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-4f16e84d", file: "corpus/verses/verses-22.md", line: 810, dyu: "I jija ka kɛ mɔgɔsɔbɛ ye Ala ɲakɔrɔ, baarakɛlasɔbɛ min te maloya fewu, min be tilen ka tiɲɛ fɔ.…", fr: "Fais tout ton possible pour te présenter à Dieu comme un homme approuvé, un ouvrier qui n’a aucune raison d’avoir honte, qui expose correctement la parole de la vérité (2\u00a0Tim. 2:15)."}
 ---
 
 ## féwu
@@ -54,9 +52,4 @@ x-attestations:
 - (adv) nullement
     - *ex.* ń m'á yé féwu ! — je ne l'ai pas vu du tout, je ne l'ai jamais vu !
 
-## Attestations
-
-### 📜 Versets
-
-- I jija ka kɛ mɔgɔsɔbɛ ye Ala ɲakɔrɔ, baarakɛlasɔbɛ min te maloya fewu, min be tilen ka tiɲɛ fɔ.…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,7 +9,7 @@ tags: []
 description: "Quelques expressions idiomatiques en dioula"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---
@@ -18,8 +18,8 @@ x-category: "Julakan"
 
 Unresolved directive in expressions_idiomatiques.adoc - include::../../../data/anki-link.adoc[]
 
-**[glossary]**
-<!-- okf:glossary -->
+**[examples]**
+<!-- okf:examples -->
 
 - **Ne kan bɛ Musa le ma** :: C’est de Moussa que je parle
 - **Ne ɲa bɛ Bakary la** :: J’aperçois Bakary
@@ -55,3 +55,7 @@ Unresolved directive in expressions_idiomatiques.adoc - include::../../../data/a
 - **I bɛna jigi i teriw bɛɛ la** :: Tu seras déçu de tous tes amis
 - **À taga la, mᴐgᴐ ma bᴐ à kala ma** :: Il est parti sans que personne ne s’en aperçoive
 - **Nan yan, n bɛna fɛn dᴐ yira i la** :: Viens ici, je vais te montrer quelque chose
+
+## EXERCICE : PROPOSEZ 03 PHRASES POUR CHAQUE EXPRESSIONS IDIOMATIQUES ÉTUDIÉES !!!
+
+<!-- okf:exercise -->

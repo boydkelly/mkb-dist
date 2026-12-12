@@ -4,7 +4,7 @@ title: "ɲɔgɔmɛ — nyɔgɔmɛ, ɲɔgɔmɛ, ɲɔ̀gɔmɛ"
 description: "Forme écrite ɲɔgɔmɛ : nyɔgɔmɛ, ɲɔgɔmɛ, ɲɔ̀gɔmɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "ɲɔgɔmɛ"
   - "ɲɔ̀gɔmɛ"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p310-9", file: "corpus/proverbs/proverbs.md", line: 1526, dyu: "Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.", fr: "Le chameau voudrait bien se coucher sur le dos, mais sa bosse refuse."}
 ---
 
 ## ɲɔ̀gɔmɛ
@@ -28,9 +26,4 @@ x-attestations:
 - chameau
     - *ex.* lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn. — Le chameau voudrait bien se coucher sur le dos, mais sa bosse refuse.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Lakajan ka di ɲɔgɔmɛ ye, nka a kɔkuru tɛ sɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

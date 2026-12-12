@@ -4,7 +4,7 @@ title: "wúlibali"
 description: "Entrée du lexique (bamadaba) : wúlibali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (ptcp) immuable
     - *ex.* Ó séli ná kɛ́ láada wúlibali yé (é 12,14) — ce sera pour vous une loi immuable
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

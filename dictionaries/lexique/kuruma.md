@@ -4,7 +4,7 @@ title: "kùruma"
 description: "Entrée du lexique (bamadaba) : kùruma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
   - anxieux
     - *ex.* fà kɔ́nɔ kùruma sìgilen, à kɔ́nɔgannenba dòn — le père est assis angoissé, il est très anxieux
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

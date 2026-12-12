@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 28 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -42,6 +42,68 @@ DAOUDA muso bɛ nanfew feere Adjamé Lɔgɔfɛ la.
 A tɔgɔ ye ALIMAN.
 A tɛ kan gbɛrɛ fɔ ni Bamanankan tɛ.
 A cɛ bɛ to ka a degi tubabukan na dɔɔni dɔɔni.
+
+<a id="baro-tan-ni-seeginan-tabalitigi"></a>
+**[glossary]**
+<!-- okf:glossary -->
+
+- **Dawuda** :: Daouda
+- **a** :: il, lui
+- **ani** :: et
+- **baro** :: causerie, dialogue_+kɛ:: faire+bagaw
+- **barokɛbagaw** :: causeurs
+- **bon** :: grande, grosse
+- **bɔrɔsi** :: brosse
+- **bɛ** :: aux. présent
+- **bɛɛ** :: tous
+- **bɛ…fɛ** :: avoir
+- **caman** :: beaucoup
+- **caman** :: beaucoup
+- **cɛgbana** :: celibataire
+- **dako safuna** :: pâte dentifrice
+- **damina** :: commencer
+- **feere** :: vente, vendre
+- **fɔ** :: jusque
+- **fɛ** :: avoir
+- **fɛ** :: chez
+- **fɛ** :: postposition
+- **fɛn** :: chose
+- **gbɛlɛ** :: dur, cher
+- **hali** :: même
+- **i** :: tu
+- **ka** :: être
+- **kabini** :: depuis
+- **kalansen** :: leçon
+- **ko** :: dire, demander
+- **kosɔbɛ** :: très bien
+- **kɔgɔman** :: salée
+- **kɔrɔ** :: auprès de
+- **k’a masɔrɔ** :: parce que
+- **lafɔnyɔ** :: reposer
+- **loorunan** :: cinquième
+- **lɛtɛrɛforoko** :: enveloppe
+- **ma** :: nég
+- **minanw** :: marchandises
+- **misɛnnin** :: petite
+- **mɔgɔ** :: gens
+- **ni** :: si, et
+- **o** :: ça emphase
+- **sanni** :: achat
+- **seegi** :: huit
+- **su** :: nuit
+- **sukaro** :: sucre
+- **sɔgɔma** :: matin
+- **sɔngɔ** :: prix
+- **sɔrɔ** :: trouver
+- **sɛgɛ** :: fatiguer
+- **tabali** :: table
+- **tabalitigi** :: tablier, vendeur à l’étalage
+- **tiga** :: arachide
+- **tulu/turu** :: huile
+- **tɛ** :: nég. Présent
+- **wɛrɛ** :: autre
+- **ye** :: postposition
+- **yɛrɛ** :: même
 
 ## Nyiningali ninugu jabi
 

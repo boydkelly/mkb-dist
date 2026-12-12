@@ -4,7 +4,7 @@ title: "kɔrɔni — kɔrɔni, kɔ́rɔni"
 description: "Forme écrite kɔrɔni : kɔrɔni, kɔ́rɔni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,13 +16,9 @@ x-surfaces:
   - "kɔrɔni"
   - "kɔ́rɔni"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 69, dyu: "Musa ka kɔrɔni sɛnɛ.", fr: "Moussa a planté du coton."}
-  - {source: syllabaire, anchor: "segment-23", file: "corpus/syllabaire/dyu/syllabaire.md", line: 166, dyu: "«N b'a fɛ ka kɔrɔni fana sɛnɛ.»", fr: "« Je veux cultiver du coton aussi. »"}
-  - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
 ---
 
-## kɔrɔni
+## kɔ́rɔni
 
 *julakan (dyu)*
 
@@ -41,11 +37,4 @@ x-attestations:
 
 - coton
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa ka kɔrɔni sɛnɛ.
-
-- «N b'a fɛ ka kɔrɔni fana sɛnɛ.»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

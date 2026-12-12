@@ -4,7 +4,7 @@ title: "nakan — dakan, nakan, nàkan"
 description: "Forme écrite nakan : dakan, nakan, nàkan (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "nakan"
   - "nàkan"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p300-12", file: "corpus/proverbs/proverbs.md", line: 1006, dyu: "I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.", fr: "« Tu occupes ma chaise, lève-toi !» Cela est vrai. Mais « tu occupes mon destin, lève-toi !», c'est faux."}
-  - {source: proverbs, anchor: "p295-25", file: "corpus/proverbs/proverbs.md", line: 2061, dyu: "Mɔgɔtigi nakan tɛ firi.", fr: "Quand le célébrité arrive on le sait."}
 ---
 
 ## nàkan
@@ -55,11 +52,4 @@ x-attestations:
 - (n) destinée
     - *ex.* Ála k'á nàkan díya ! — Que Dieu lui accorde un heureux destin !
 
-## Attestations
-
-### 💡 Proverbes
-
-- I wuri ka bɔ n ta siginan kan, o ye tiɲɛ ye, nka wuri ka bɔ n nakan kan, o ye faninya ye.
-
-- Mɔgɔtigi nakan tɛ firi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

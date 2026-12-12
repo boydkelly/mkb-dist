@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 17 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -22,6 +22,14 @@ x-category: "cours"
 
 Coulibali bɛ kafe min lon bɛɛ sɔgɔma Birahima ya kafefeereyɔɔrɔ (cɔsi) la.
 A bɛ to ka baro kɛ ni cɔsi mɔgɔ tɔw ye ninsɔndiya la.
+
+<a id="baaro-naaninan-theme-4-au-kiosque-a-cafe-du-quartier"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **Traduction** :: prend son café tous les matins au kiosque à café de Birahima.
+Il a pour habitude de causer (discuter) avec toutes les autres personnes du
+kiosque dans la bonne humeur (ambiance).
 
 - A ni sɔgɔma
 - N’ba, i ni sɔgɔma  ?
@@ -44,6 +52,13 @@ A bɛ to ka baro kɛ ni cɔsi mɔgɔ tɔw ye ninsɔndiya la.
 
 Coulibali ma taga baarakɛyɔrɔ la bi sabu bi ye Sibiri ye.
 A tericɛ YOUSSOUF nan na bɔ a ye. O ka baro kɛ ka tere ban.
+
+<a id="baaro-loorunan-theme-5-a-la-maison-un-week-end"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **Traduction** :: Coulibali n’est pas allé au travail aujourd’hui parce qu’aujourd’hui est samedi.
+Son ami Youssouf est venu lui rendre visite. Ils ont bavardé (causé) toute la journée.
 
 - I ni sɔgɔma
 - N’ba YOUSSOUF, i ni sɔgɔma. Somɔgɔw do?

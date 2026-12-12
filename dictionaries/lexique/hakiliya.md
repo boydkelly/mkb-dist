@@ -4,7 +4,7 @@ title: "hákiliya"
 description: "Entrée du lexique (bamadaba) : hákiliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) donner les idées
     - *ex.* à bànnen tùn bɛ́, Jàrakɛ y'á hákiliya — il refusait, Jarakɛ l'a raisonné
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

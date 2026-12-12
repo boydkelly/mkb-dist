@@ -4,7 +4,7 @@ title: "duuru — dùrugu, dùruntu, dùuru, dúuru"
 description: "Forme écrite duuru : dùrugu, dùruntu, dùuru, dúuru (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "dùuru"
   - "dúuru"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-1316cb4a", file: "corpus/verses/verses-22.md", line: 700, dyu: "Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…", fr: "[Christ] est apparu à plus de 500\u00a0frères à la fois (1\u00a0Cor. 15:6)."}
 ---
 
 ## dùuru
@@ -46,9 +44,4 @@ x-attestations:
     - *ex.* tan ni duuru — quinze  (10 et  5 = 15)
   - 25 francs
 
-## Attestations
-
-### 📜 Versets
-
-- Yɔrɔnin kelen [Krista] y’a yɛrɛ yira an balimaw na minw tun be tɛmɛ mɔgɔ kɛmɛ duuru kan.—1 Kor.…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

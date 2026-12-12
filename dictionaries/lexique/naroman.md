@@ -4,7 +4,7 @@ title: "naroman — naloman, naroman, náloman, nároman"
 description: "Forme écrite naroman : naloman, naroman, náloman, nároman (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,13 +17,6 @@ x-surfaces:
   - "náloman"
   - "nároman"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p297-7", file: "corpus/proverbs/proverbs.md", line: 2191, dyu: "N'i k'a ye ko dugu diyara, dɔ le ye naloman ye.", fr: "Si tu vois que le village est intéressant, c'est que quelqu'un est sot."}
-  - {source: proverbs, anchor: "p297-16", file: "corpus/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
-  - {source: proverbs, anchor: "pothers-47", file: "corpus/proverbs/proverbs.md", line: 2441, dyu: "Naloman ceguyafɛn ye sɛgɛn ye.", fr: "C'est la souffrance qui rend le stupide intelligent."}
-  - {source: proverbs, anchor: "p296-3", file: "corpus/proverbs/proverbs.md", line: 2446, dyu: "Naloman ye dugu fagama dɔ le ye.", fr: "Le sot est lui aussi un personnage important du village."}
-  - {source: proverbs, anchor: "p300-20", file: "corpus/proverbs/proverbs.md", line: 3311, dyu: "Tiɲɛ ye naloman boda flɛ ye, nka « n bɛ taga n' somɔgɔw wele ka na », i bena a sɔrɔ ko naloman …", fr: "Regarder l'anus du sot, c'est vrai, mais dire : « Je vais chercher mes parents pour venir le regarder !» vous viendrez trouver que le sot est parti !"}
-  - {source: verses, anchor: "v-3edde7f2", file: "corpus/verses/verses-22.md", line: 1290, dyu: "Mɔgɔ min be kuma jaabi k’a sɔrɔ a m’a mɛn ka ɲa, o tigi ye naloman ye. A ta ye maloya ye.—Talen…", fr: "Quand quelqu’un se prononce sur une affaire avant d’entendre les faits, c’est stupide et humiliant (Prov. 18:13)."}
 ---
 
 ## nároman
@@ -51,15 +44,4 @@ x-attestations:
     - *ex.* naroman lo — il est stupide
     - *ex.* a naronna — il est devenu stupide
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i k'a ye ko dugu diyara, dɔ le ye naloman ye.
-
-- N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.
-
-### 📜 Versets
-
-- Mɔgɔ min be kuma jaabi k’a sɔrɔ a m’a mɛn ka ɲa, o tigi ye naloman ye. A ta ye maloya ye.—Talen…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

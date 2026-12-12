@@ -4,7 +4,7 @@ title: "bala — bala, balan, bàla, bála"
 description: "Forme écrite bala : bala, balan, bàla, bála (julakan, youssouf, coulibaly, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,6 @@ x-surfaces:
   - "bàla"
   - "bála"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p302-18", file: "corpus/proverbs/proverbs.md", line: 166, dyu: "Bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !", fr: "Un porc-épic est mort, un autre porc-épic est mort, si le hérisson n'est pas un bâtard, c'est lui qui doit être le chef de village maintenant."}
-  - {source: proverbs, anchor: "p300-19", file: "corpus/proverbs/proverbs.md", line: 3306, dyu: "Tinba b'a yɛrɛ sɛgɛ bala ye.", fr: "L'oryctérope se fatigue (à creuser les trous) pour le porc-épic."}
 ---
 
 ## bála
@@ -109,11 +106,4 @@ x-attestations:
 - (n) parcelle
     - *ex.* bála bɔ́ / cì — délimiter une parcelle à cultiver
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !
-
-- Tinba b'a yɛrɛ sɛgɛ bala ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

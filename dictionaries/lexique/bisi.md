@@ -4,7 +4,7 @@ title: "bisi — bisi, bísi"
 description: "Forme écrite bisi : bisi, bísi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -58,3 +58,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - (v vt) étreindre
     - *ex.* ù bɛ́  lèmuru bísi  k'à jí bɔ́ — ils expriment le jus des citrons
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

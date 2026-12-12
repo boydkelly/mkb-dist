@@ -4,7 +4,7 @@ title: "fasa — fasa, fasa juru, fàsa, fàsan, pàsa, pàsan"
 description: "Forme écrite fasa : fasa, fasa juru, fàsa, fàsan, pàsa, pàsan (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "pàsa"
   - "pàsan"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-3", file: "corpus/proverbs/proverbs.md", line: 1681, dyu: "Mɔgɔ bɛ fasa k'a sɔrɔ bana tɛ i ra.", fr: "L'homme peut maigrir sans être malade."}
 ---
 
 ## fàsa
@@ -103,9 +101,4 @@ x-attestations:
   - s'obstiner à nier
     - *ex.* ń'í y'í fàsa  ò lá... — si tu t'obstines à ... (nier, mal agir ...)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ bɛ fasa k'a sɔrɔ bana tɛ i ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

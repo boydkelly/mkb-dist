@@ -4,7 +4,7 @@ title: "filefyɛla — flè fyɛ la, fìlefyɛla"
 description: "Forme écrite filefyɛla : flè fyɛ la, fìlefyɛla (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 
 - (n) flûtiste
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

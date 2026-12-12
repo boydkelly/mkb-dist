@@ -4,7 +4,7 @@ title: "dafiri — dá fri, dáfiri"
 description: "Forme écrite dafiri : dá fri, dáfiri (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (v vt) renverser
     - *ex.* à yé  tɔ̀ dáfiri — elle a renversé le "to"
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

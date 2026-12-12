@@ -2,12 +2,13 @@
 
 # ⚙️ Référentiel Linguistique & Spécifications
 
-_Index des deux documents normatifs décrivant la grammaire et l'orthographe du dioula (avec comparaisons bambara)._
+_Index des documents normatifs : orthographe et grammaire du dioula (avec comparaisons bambara)._
 
-Ce répertoire contient **deux documents de référence** sur les règles d'écriture
-et de transcription du dioula. Ce ne sont **ni des textes parallèles, ni des
-traductions** : ce sont des spécifications normatives à appliquer à l'ensemble
-du corpus (dictionnaires, contes, cours, proverbes, UDHR, etc.).
+Ce répertoire contient **trois documents de référence** sur les règles d'écriture
+et de transcription du dioula, et une **taxonomie grammaticale**. Ce ne sont **ni
+des textes parallèles, ni des traductions** : ce sont des spécifications
+normatives à appliquer à l'ensemble du corpus (dictionnaires, contes, cours,
+proverbes, UDHR, etc.).
 
 ---
 
@@ -18,8 +19,10 @@ du corpus (dictionnaires, contes, cours, proverbes, UDHR, etc.).
 > pour résoudre une ambiguïté de graphie, de variante dialectale, de notation
 > des tons ou de découpage des mots.
 
+- [Guide des attestations](attestations.md) — Procédure (Playbook) : les concepts du lexique ne contiennent aucune occurrence ; retrouver les usages d’un mot dans les collections du corpus via `lexique`, et les citer par ancre.
 - [Guide de Transcription Orthographique du Dioula](guide_ortho.md) — Normes universitaires et conventions de transcription du dioula : alphabet officiel, voyelles, tons, syllabes.
 - [Le Noyau du Code Orthographique du Dioula au Burkina Faso](code_ortho.md) — Décrets historiques de codification (1974), matrice de l'alphabet standardisé et règles de compacité tonale.
+- [Taxonomie grammaticale (x-term)](grammar-taxonomy.md) — Spécification : le vocabulaire contrôlé des faits grammaticaux (un id canonique par notion) et les noms que chaque source lui donne ; la surface de correction unique pour `x-term`. **Brouillon.**
 
 ### Contenu du Guide de Transcription (`guide_ortho.md`)
 

@@ -4,7 +4,7 @@ title: "nɛgɛ — nɛgɛ, nɛ̀gɛ"
 description: "Forme écrite nɛgɛ : nɛgɛ, nɛ̀gɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,10 +16,6 @@ x-surfaces:
   - "nɛgɛ"
   - "nɛ̀gɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p304-9", file: "corpus/proverbs/proverbs.md", line: 1826, dyu: "Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.", fr: "Celui qui va se noyer saisira même un fer rougi au feu pour se sauver."}
-  - {source: proverbs, anchor: "p296-9", file: "corpus/proverbs/proverbs.md", line: 2471, dyu: "Nɛgɛ tigɛyɔrɔ ye numuntogo ye.", fr: "C'est dans la forge qu'on coupe le fer."}
-  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 74, dyu: "Ayiwa, ka o to o sɔsɔri ra, Suruku ka nɛgɛ ka bɔ, ka tɛmɛ n’a yɛrɛ ye.", fr: "Elle le trouva très bon."}
 ---
 
 ## nɛ̀gɛ
@@ -57,15 +53,4 @@ x-attestations:
   - objet en métal
     - *ex.* à sìgira nɛ̀gɛ kɔ́rɔ — il est circoncis, elle est excisée  (il s'est assis sous le fer)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ min bena to ji ra, hali ni o tigi ka nɛgɛ wulen le sɔrɔ a b'a mina.
-
-- Nɛgɛ tigɛyɔrɔ ye numuntogo ye.
-
-### 🌿 Contes
-
-- Ayiwa, ka o to o sɔsɔri ra, Suruku ka nɛgɛ ka bɔ, ka tɛmɛ n’a yɛrɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

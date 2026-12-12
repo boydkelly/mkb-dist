@@ -4,7 +4,7 @@ title: "furuɲɔgɔnya — fúruɲwanya, fúruɲɔgɔnya"
 description: "Forme écrite furuɲɔgɔnya : fúruɲwanya, fúruɲɔgɔnya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) alliance matrimoniale traditionnelle
     - *ex.* fúruɲɔgɔnya tɛ́ lájɛ túgunni — on ne tient plus compte des alliances matrimoniales traditionnelles (kb 6/06 p.6)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

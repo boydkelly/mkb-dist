@@ -4,7 +4,7 @@ title: "ntalen — ntalen, ntàlen, ntàlon, talen"
 description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,11 +17,6 @@ x-surfaces:
   - "ntàlon"
   - "talen"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/dimi.md", line: 3, dyu: "Ntalen kelen ye ! N k’a tigɛ k’a bla."}
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/jaradenw.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/subagaya.md", line: 3, dyu: "Ntalen ! Ntalen !", fr: "Une histoire\u00a0! Une histoire\u00a0!"}
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sula.md", line: 3, dyu: "Ntalen ! Ntalen ! N k’a sɔrɔ Sula ni Sonsani le ra.", fr: "Il était une fois un singe et un lièvre."}
 ---
 
 ## ntàlen
@@ -60,11 +55,4 @@ x-attestations:
 - (n) conte
     - *ex.* ntàlen dá — dire des proverbes
 
-## Attestations
-
-### 🌿 Contes
-
-- Ntalen kelen ye ! N k’a tigɛ k’a bla.
-
-- Ntalen ! Ntalen !
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

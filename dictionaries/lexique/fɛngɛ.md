@@ -4,7 +4,7 @@ title: "fɛngɛ — fɛngɛ, fɛ́gɛn, fɛ́ngɛ"
 description: "Forme écrite fɛngɛ : fɛngɛ, fɛ́gɛn, fɛ́ngɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -47,3 +47,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (v vt) éviter
     - *ex.* kɔ̀ji fɛ́ngɛ, à bɛ́  bàna láse  màa mà — évite l'eau des marigots, elle apporte des maladies
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "misiden — misiden, mìsiden"
 description: "Forme écrite misiden : misiden, mìsiden (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "misiden"
   - "mìsiden"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p393-32", file: "corpus/proverbs/proverbs.md", line: 1631, dyu: "Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.", fr: "Le veau ne connait pas le lion, mais son père le connait."}
 ---
 
 ## misiden
@@ -33,9 +31,4 @@ x-attestations:
 - (n) génisse
     - *ex.* jùru bɛ́  mìsiden ń'à bá fára — la corde sépare le veau de sa mère (prov) (la dette va séparer le débiteur du créancier, finie l'amitié !)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Misiden tɛ jara lɔn, nka a facɛ k'a lɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

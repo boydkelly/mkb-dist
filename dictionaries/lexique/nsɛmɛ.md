@@ -4,7 +4,7 @@ title: "nsɛmɛ — nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma"
 description: "Forme écrite nsɛmɛ : nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "sɛ́mɛn"
   - "sɛ́ɛma"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## nsɛ́mɛ
@@ -29,9 +27,4 @@ x-attestations:
 
 - (n) mentor
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

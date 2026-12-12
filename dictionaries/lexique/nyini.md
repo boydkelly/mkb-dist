@@ -4,7 +4,7 @@ title: "nyini — nyini, nyíni"
 description: "Forme écrite nyini : nyini, nyíni (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "nyini"
   - "nyíni"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
 ---
 
 ## nyíni
@@ -47,9 +45,4 @@ x-attestations:
   - être sur le point de
     - *ex.* minnɔgɔ b'ale la, a ko a be nyini ka sa — Il a soif, il dit qu'il est sur le point de mourir
 
-## Attestations
-
-### 🌿 Contes
-
-- kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

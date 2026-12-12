@@ -4,7 +4,7 @@ title: "ɲininga — nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga"
 description: "Forme écrite ɲininga : nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -19,14 +19,6 @@ x-surfaces:
   - "ɲininka"
   - "ɲìninga"
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 216, dyu: "Musa k'a ɲininka \"Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?\"", fr: "Moussa lui demanda : « Est-ce pour toi le mil ? Es tu malade ? »"}
-  - {source: proverbs, anchor: "p302-35", file: "corpus/proverbs/proverbs.md", line: 2856, dyu: "Nin muso cɛ ka ɲi ! A jogo ka ɲi, a cɛ ɲininka fɔlɔ dɛ !", fr: "Ah ! Cette femme est belle ! Elle a un bon caractère ! Pose la question à son mari d'abord."}
-  - {source: verses, anchor: "v-c2aa6bc8", file: "corpus/verses/verses-22.md", line: 635, dyu: "Dawuda ye Masaba ɲininga.—1 Sam. 30:8.", fr: "David demanda à Dieu\u00a0: «\u00a0Dois-\u200bje poursuivre cette bande de pillards\u00a0?\u00a0» (1\u00a0Sam. 30:8)."}
-  - {source: verses, anchor: "v-b36404a3", file: "corpus/verses/verses-22.md", line: 1190, dyu: "Masaba y’a ɲininga ko: “E ben’a kɛ cogo di?”—1 Mas. 22:21.", fr: "Dieu lui a demandé\u00a0: «\u00a0Comment vas-\u200btu t’y prendre\u00a0?\u00a0» (1\u00a0Rois 22:21)."}
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/dimi.md", line: 35, dyu: "Suruku ka Bakɔrɔni ɲininka ko : « I ma Wuru ye yan wa ?»", fr: "La hyène lui demanda\u00a0: «\u00a0Est-ce que tu as vu le chien par ici\u00a0?»"}
-  - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/dimi.md", line: 47, dyu: "Suruku k’a ɲininka tuguni ko : « I ma Wuru ye yan wa ?»", fr: "La hyène lui demanda\u00a0: «\u00a0Est-ce que tu as vu le chien par ici\u00a0?»"}
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/jaradenw.md", line: 7, dyu: "Lon dɔ, Sonsani le ka Suruku ɲininka ko :", fr: "Un jour, le lièvre posa la question suivante à la hyène\u00a0:"}
 ---
 
 ## ɲìninga
@@ -41,25 +33,4 @@ x-attestations:
     - *ex.* a ka n ɲininka ni Musa bɛ yan. — Il m'a demandé si Moussa est la.
     - *cf. syn.* dáari, seri
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa k'a ɲininka "Ee, cɛ ! Ile ta le bɛ ɲɔ nin ye wa ? I kunkolo ɲamaginin lo wa ?"
-
-### 💡 Proverbes
-
-- Nin muso cɛ ka ɲi ! A jogo ka ɲi, a cɛ ɲininka fɔlɔ dɛ !
-
-### 📜 Versets
-
-- Dawuda ye Masaba ɲininga.—1 Sam. 30:8.
-
-- Masaba y’a ɲininga ko: “E ben’a kɛ cogo di?”—1 Mas. 22:21.
-
-### 🌿 Contes
-
-- Suruku ka Bakɔrɔni ɲininka ko : « I ma Wuru ye yan wa ?»
-
-- Suruku k’a ɲininka tuguni ko : « I ma Wuru ye yan wa ?»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

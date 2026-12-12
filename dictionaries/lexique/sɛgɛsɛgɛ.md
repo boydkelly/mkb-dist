@@ -4,7 +4,7 @@ title: "sɛgɛsɛgɛ — sɛgɛsɛgɛ, sɛ́gɛsɛgɛ"
 description: "Forme écrite sɛgɛsɛgɛ : sɛgɛsɛgɛ, sɛ́gɛsɛgɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sɛgɛsɛgɛ"
   - "sɛ́gɛsɛgɛ"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-eaa07693", file: "corpus/verses/verses-22.md", line: 310, dyu: "Mɔgɔ kelen kelen bɛɛ k’a yɛrɛ sɛgɛsɛgɛ, . . . mɔgɔ si kan’a ta kɛɲɛ n’a tɔɲɔgɔn ta ye.—Gal. 6:4.", fr: "Que chacun examine ses propres actions, [mais] non en se comparant à quelqu’un d’autre (Gal. 6:4)."}
 ---
 
 ## sɛgɛsɛgɛ
@@ -44,9 +42,4 @@ x-attestations:
   - interroger dans le détail
   - bien nettoyer
 
-## Attestations
-
-### 📜 Versets
-
-- Mɔgɔ kelen kelen bɛɛ k’a yɛrɛ sɛgɛsɛgɛ, . . . mɔgɔ si kan’a ta kɛɲɛ n’a tɔɲɔgɔn ta ye.—Gal. 6:4.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

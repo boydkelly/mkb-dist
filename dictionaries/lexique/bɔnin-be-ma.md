@@ -4,7 +4,7 @@ title: "bɔnin be… ma"
 description: "Entrée du lexique (julakan) : bɔnin be… ma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -26,3 +26,4 @@ x-dicts: [julakan]
     - *ex.* sonzannin bɔnin bɛ fali ma nga a den tɛ. — Le lièvre ressemble a l’âne mais ce n’est pas son petit.
     - *cf. syn.* bɔra… fɛ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

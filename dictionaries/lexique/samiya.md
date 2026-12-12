@@ -4,7 +4,7 @@ title: "samiya — samiya, sàmiya, sàmiyɛ"
 description: "Forme écrite samiya : samiya, sàmiya, sàmiyɛ (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sàmiya"
   - "sàmiyɛ"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
 ---
 
 ## samiya
@@ -40,9 +38,4 @@ x-attestations:
 
 - (v vi) passer l'hivernage
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

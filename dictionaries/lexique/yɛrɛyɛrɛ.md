@@ -4,7 +4,7 @@ title: "yɛrɛyɛrɛ — yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ"
 description: "Forme écrite yɛrɛyɛrɛ : yɛrɛyɛrɛ, yɛ̀rɛyɛ̀rɛ, yɛ́rɛyɛrɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "yɛ̀rɛyɛ̀rɛ"
   - "yɛ́rɛyɛrɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 180, dyu: "Ali dimina fo a bɛ yɛrɛyɛrɛ.", fr: "Ali s'est fâché au point qu'il tremblait."}
 ---
 
 ## yɛ́rɛyɛrɛ
@@ -70,9 +68,4 @@ x-attestations:
 
 - (v vi) trembler
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali dimina fo a bɛ yɛrɛyɛrɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

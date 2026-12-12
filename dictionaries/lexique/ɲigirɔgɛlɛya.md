@@ -4,7 +4,7 @@ title: "ɲígirɔgɛlɛya"
 description: "Entrée du lexique (bamadaba) : ɲígirɔgɛlɛya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* nsòn sómɔgɔ ní téri mínnu jɛ̀ra kà ɲígirɔgɛlɛya kɛ́ à ká fànga kɔ́nɔna ná — les gens du voleur et ses amis qui s'étaient unis pour jouer les brigands au temps de leur puissance (kb 8/04 p.8)
     - *ex.* Díinɛ màtarafali bɛ́ fàrafin bàli kà ɲígirɔgɛlɛya k'ù yɛ̀rɛ lá — l'observance de la religion empêche les noirs d'être cruels envers eux-mêmes (suicide) (kb 10 10/04 p.2
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tinkon — tìnko, tìnkon"
 description: "Forme écrite tinkon : tìnko, tìnkon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 
 - (v vt) remplir à plein bord
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

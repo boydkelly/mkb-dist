@@ -4,7 +4,7 @@ title: "felefele — fyéfye, félefele, félenfelen"
 description: "Forme écrite felefele : fyéfye, félefele, félenfelen (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
     - *ex.* wólofa sàya yé  ù félefele — la mort du père leur a fait quitter le pays
     - *ex.* fíyɛn yé  fúrajalan félefele — le vent a emporté les feuilles mortes
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

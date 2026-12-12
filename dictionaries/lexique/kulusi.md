@@ -4,7 +4,7 @@ title: "kulusi — kulusi, kùlsi, kùlusi"
 description: "Forme écrite kulusi : kulusi, kùlsi, kùlusi (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [youssouf, coulibaly, bamadaba]
     - *ex.* kùlusi kélen tɛ́ sé  kà dòn  tìgi fìla lá — on ne peut mettre la même culotte à deux personnes (prov)
     - *ex.* ní  jù wúlila, kùlusi bɛ́  mùn ná ? — quand le derrière se lève, que fait la culotte ? (prov)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

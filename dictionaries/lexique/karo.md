@@ -4,7 +4,7 @@ title: "kàro"
 description: "Entrée du lexique (bamadaba) : kàro, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,9 +13,6 @@ x-langs: [bm]
 x-form: "karo"
 x-surfaces: ["kàro"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 202, dyu: "Fatimata nana kɔnɔ ta tuma min na, a ka karo kɔnɔntɔn kɛ.", fr: "Quand enfin Fatimata fut enceinte, elle fit les neuf mois."}
-  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 307, dyu: "A ka karo wɔɔrɔ kɛ a ma baara sɔrɔ.", fr: "Il fit six mois sans trouver du travail."}
 ---
 
 ## kàro
@@ -38,11 +35,4 @@ x-attestations:
 
 - (n) tricherie
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Fatimata nana kɔnɔ ta tuma min na, a ka karo kɔnɔntɔn kɛ.
-
-- A ka karo wɔɔrɔ kɛ a ma baara sɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

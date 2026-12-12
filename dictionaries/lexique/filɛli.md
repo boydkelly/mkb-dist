@@ -4,7 +4,7 @@ title: "filɛli — flɛ́ li, fílɛli"
 description: "Forme écrite filɛli : flɛ́ li, fílɛli (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) divination
+- (n) **[fl]** — divination
   - observation
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sɔ̀nnasiran"
 description: "Entrée du lexique (bamadaba) : sɔ̀nnasiran, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) effrayer
     - *ex.* ù b'ú sɔ̀nnasiran ní ò kúma cáman yé sá — ils lui flanquent la frousse avec beaucoup de paroles de ce genre !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

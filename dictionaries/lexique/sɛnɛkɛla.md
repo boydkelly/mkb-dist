@@ -4,7 +4,7 @@ title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla"
 description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,6 @@ x-surfaces:
   - "sɛnɛkɛla"
   - "sɛ̀nɛkɛla"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-11", file: "corpus/syllabaire/dyu/syllabaire.md", line: 60, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
-  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 88, dyu: "Musa ye sɛnɛkɛla ye.", fr: "Moussa est cultivateur."}
 ---
 
 ## sɛnɛkɛla
@@ -36,11 +33,4 @@ x-attestations:
 
 - (n) paysan
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa ye sɛnɛkɛla ye.
-
-- Musa ye sɛnɛkɛla ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "laadi — laadi, ladi, lá(a)di, láadi, ládi"
 description: "Forme écrite laadi : laadi, ladi, lá(a)di, láadi, ládi (julakan, coulibaly, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "láadi"
   - "ládi"
 x-dicts: [julakan, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-7e987a6f", file: "corpus/verses/verses-22.md", line: 1100, dyu: "Muso minw kɔrɔla, i ka olu ladi i n’a fɔ i bamusow, muso minw ma kɔrɔ, ka olu ladi i n’a fɔ i k…", fr: "Supplie […] les femmes d’âge mûr comme des mères, les jeunes femmes comme des sœurs, en toute pureté (1\u00a0Tim. 5:1,\u00a02)."}
 ---
 
 ## láadi
@@ -50,9 +48,4 @@ x-attestations:
 
 - (v vt) conseiller
 
-## Attestations
-
-### 📜 Versets
-
-- Muso minw kɔrɔla, i ka olu ladi i n’a fɔ i bamusow, muso minw ma kɔrɔ, ka olu ladi i n’a fɔ i k…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

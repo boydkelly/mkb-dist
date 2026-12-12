@@ -4,7 +4,7 @@ title: "kɔrɔfɔ — kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔf�
 description: "Forme écrite kɔrɔfɔ : kòrɔfɔ, kɔrɔfɔ, kɔ̀rɔfɔ, kɔ́rɔfɔ, kɔ́rɔfɔ́ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,9 +19,6 @@ x-surfaces:
   - "kɔ́rɔfɔ"
   - "kɔ́rɔfɔ́"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p296-22", file: "corpus/proverbs/proverbs.md", line: 2041, dyu: "Mɔgɔ, n'i worora, i bɛ nɛni, i bɛ kɔrɔfɔ.", fr: "Homme, si tu nais, tu seras insulté, tu seras frappé."}
-  - {source: proverbs, anchor: "p297-22", file: "corpus/proverbs/proverbs.md", line: 2611, dyu: "Ni jende ka yiri tigɛ, a kala b'a kɔrɔfɔ.", fr: "Quand la hache coupe l'arbre, la manche de la hache s'en plaint."}
 ---
 
 ## kɔ̀rɔfɔ
@@ -69,11 +66,4 @@ x-attestations:
 - (v vt) réprimander
     - *ex.* ù y'án kɔ́rɔfɔ — ils nous ont réprimandés
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ, n'i worora, i bɛ nɛni, i bɛ kɔrɔfɔ.
-
-- Ni jende ka yiri tigɛ, a kala b'a kɔrɔfɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

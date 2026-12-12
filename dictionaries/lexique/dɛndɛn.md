@@ -4,7 +4,7 @@ title: "dɛndɛn — dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn"
 description: "Forme écrite dɛndɛn : dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,6 @@ x-surfaces:
   - "dɛndɛn"
   - "dɛ̀ndɛn"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
-  - {source: proverbs, anchor: "p306-19", file: "corpus/proverbs/proverbs.md", line: 486, dyu: "Digiri dan ye dɛndɛn ye.", fr: "Quand on pousse jusqu'au mur, c'est la fin."}
 ---
 
 ## dɛndɛn
@@ -37,13 +34,4 @@ x-attestations:
 
 - (v) accompagner
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.
-
-### 💡 Proverbes
-
-- Digiri dan ye dɛndɛn ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

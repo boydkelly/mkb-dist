@@ -4,7 +4,7 @@ title: "kababilen — kababilen, kàba blen, kàbabilen"
 description: "Forme écrite kababilen : kababilen, kàba blen, kàbabilen (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [sante, bamadaba]
 
 - (n) taches lépreuses
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

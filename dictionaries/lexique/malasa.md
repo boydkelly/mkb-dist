@@ -4,7 +4,7 @@ title: "malasa — malasa, málasa"
 description: "Forme écrite malasa : malasa, málasa (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -60,3 +60,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (v vt) mystifier
     - *ex.* cɛ̀ndala b'á fɔ́ : "Wá ! né tɛ́na  í málasa... — le devin lui dit :" Bon ! je ne vais pas te bercer d'illusions ..."
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

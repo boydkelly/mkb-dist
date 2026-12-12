@@ -4,7 +4,7 @@ title: "gɛdɛgɛdɛ — gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ"
 description: "Forme écrite gɛdɛgɛdɛ : gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [bamadaba]
 - (v vt) durcir
     - *ex.* sánji bɛ́  dùgukolo fàri dákɛnyɛ, tìle b'á gɛ̀dɛgɛdɛ — la pluie tasse et aplanit le terrain, le soleil le durcit
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

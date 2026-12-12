@@ -4,7 +4,7 @@ title: "ɲugu — ɲoron, ɲugu, ɲùgu"
 description: "Forme écrite ɲugu : ɲoron, ɲugu, ɲùgu (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -44,3 +44,4 @@ x-dicts: [sante, bamadaba]
 - (n) réunion
     - *ex.* díkisɛ bɛ́ dúlon  jíri lá  kà kɛ́  ɲùguba yé — les abeilles se suspendent à un arbre en gros essaim
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

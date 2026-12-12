@@ -4,7 +4,7 @@ title: "kami — kami, kàmi, kèmu, kìmi"
 description: "Forme écrite kami : kami, kàmi, kèmu, kìmi (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "kèmu"
   - "kìmi"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-3", file: "corpus/proverbs/proverbs.md", line: 1231, dyu: "Kami ta ɲɛgɛnw b'a kɔ kan, adamaden ta b'a kɔnɔ.", fr: "Les points de beauté de la pintade sont sur son dos, les points de beauté de l'homme intelligent sont dans son cœur."}
 ---
 
 ## kàmi
@@ -60,9 +58,4 @@ x-attestations:
     - *ex.* tásuma kàmina — il n'y a plus que de la braise
   - réduire à l'état de braise
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kami ta ɲɛgɛnw b'a kɔ kan, adamaden ta b'a kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

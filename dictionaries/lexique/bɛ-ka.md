@@ -4,7 +4,7 @@ title: "bɛ-ka — bɛ́ 'ń kà, bɛ́ k', bɛ́ kà, bɛ́ kàn kà, bɛ́k', 
 description: "Forme écrite bɛ-ka : bɛ́ 'ń kà, bɛ́ k', bɛ́ kà, bɛ́ kàn kà, bɛ́k', bɛ́kà (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
     - *ex.* ù bɛ́  kà dlɔ́ mìn — ils sont en train de boire de la bière de mil
     - *ex.* ù bɛ́ kàn  kà dɔ̀lɔ mìn — ils sont en train de boire de la bière de mil
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

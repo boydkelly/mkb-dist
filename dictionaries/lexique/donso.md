@@ -4,7 +4,7 @@ title: "donso — donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ"
 description: "Forme écrite donso : donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,11 +19,6 @@ x-surfaces:
   - "dònsɔcɛ"
   - "dɔnsɔcɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 250, dyu: "Cɛkɔrɔbaw ka dɔnsɔcɛ ci.", fr: "Les vieux envoyèrent un chasseur."}
-  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 251, dyu: "Dɔnsɔcɛ tagara wara nɔ fɛ.", fr: "Le chasseur alla à la poursuite du lion."}
-  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 253, dyu: "Dɔnsɔcɛ ka wara faga.", fr: "Le chasseur tua le lion."}
-  - {source: proverbs, anchor: "p309-4", file: "corpus/proverbs/proverbs.md", line: 1851, dyu: "Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.", fr: "Il ya trois hommes dans le monde qui ne seront jamais riches : le griot muet, le chasseur qui tousse, le religieux qui ne prie pas."}
 ---
 
 ## dònso
@@ -59,15 +54,4 @@ x-attestations:
 
 - (n) chasseur
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Cɛkɔrɔbaw ka dɔnsɔcɛ ci.
-
-- Dɔnsɔcɛ tagara wara nɔ fɛ.
-
-### 💡 Proverbes
-
-- Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

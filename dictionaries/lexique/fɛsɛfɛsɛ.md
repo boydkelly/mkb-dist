@@ -4,7 +4,7 @@ title: "fɛsɛfɛsɛ — fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛs�
 description: "Forme écrite fɛsɛfɛsɛ : fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛsɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "fɛ̀sɛfɛsɛ"
   - "fɛ́sɛfɛsɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 367, dyu: "Tere saba Musa ta jori banna fɛsɛfɛsɛ.", fr: "Trois jours après, Moussa n'avait plus de plaie."}
 ---
 
 ## fɛ̀sɛfɛsɛ
@@ -51,9 +49,4 @@ x-attestations:
 - (v vt) détailler
     - *ex.* à bɛ́  kàlan kɛ́  k'à fɛ̀sɛfɛsɛ — il donne minutieusement son cours
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Tere saba Musa ta jori banna fɛsɛfɛsɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

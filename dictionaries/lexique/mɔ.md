@@ -4,7 +4,7 @@ title: "mɔ — mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔ : mɔ, mɔn, mɔ̀, mɔ̀n, mɔ́, mɔ́n (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,6 @@ x-surfaces:
   - "mɔ́"
   - "mɔ́n"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p297-18", file: "corpus/proverbs/proverbs.md", line: 2286, dyu: "N'i ka ko kɛ sabaga ra, a bɛ sa n'a ye a kɔnɔ, n'i ka ko kɛ mɔbaga ra, a bɛ mɔ n'a ye a kɔnɔ.", fr: "Si tu fais quelque chose au mourant, il mourra avec ça dans son cœur, si tu fais quelque chose à l'enfant, il grandira avec ça dans son cœur."}
-  - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
 ---
 
 ## mɔ̀
@@ -110,11 +107,4 @@ x-attestations:
     - *ex.* mɔ́ (nìn ná) ! — prends ceci !
     - *cf. syn.* hɔ́n
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i ka ko kɛ sabaga ra, a bɛ sa n'a ye a kɔnɔ, n'i ka ko kɛ mɔbaga ra, a bɛ mɔ n'a ye a kɔnɔ.
-
-- Namara tɛ basi mɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

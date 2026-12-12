@@ -4,7 +4,7 @@ title: "cɛ̀ba"
 description: "Entrée du lexique (bamadaba) : cɛ̀ba, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
   - circoncis
     - *ex.* ù dén kɛ́ra cɛ̀ba yé, ù nà kɛ́  kámalen yé — leurs enfants sont circoncis, ils vont devenir des jeunes gens
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

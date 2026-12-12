@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 39 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -86,5 +86,76 @@ A bɛ fɔ ko : « n’i b’a fɛ ka kɔn ɲanamini ma, i b’i sonsori ».
 8. Sabu ala be si ni kɛnɛya di. Ni Ala ka si ni kɛnɛya d’i ma, i ka kan k’a koɲuman.
 9. Ni coronavirus bɛ ne minɛ, n
 10. ??   N be se ka banan daman daman
+
+<a id="nyiningali-ninugu-jaabi-n-teric"></a>
+**[glossary]**
+<!-- okf:glossary -->
+
+- **Ala** :: Dieu
+- **bana** :: maladie
+- **bana** :: tomber malade
+- **banabagatɔw** :: malades
+- **baraka** :: force, puissance
+- **baro** :: dialogue
+- **bɛ** :: aux
+- **bɛ** :: est
+- **bɛ…fɛ** :: valoir
+- **caman** :: beaucoup
+- **dɔgɔtɔrɔ** :: Docteur
+- **dɔgɔtɔrɔso** :: hôpital
+- **dɔrɔn** :: seulement
+- **fla** :: médicament
+- **flakɛyɔrɔ** :: endroit où l’on se soigne
+- **flɛ** :: regarder, consulter
+- **fɛ** :: postposition
+- **fɛn** :: chose
+- **i** :: tu
+- **juguya** :: méchant, grave
+- **ka** :: aux
+- **ka** :: pour
+- **ka kan ka** :: devoir, falloir
+- **kalansen** :: leçon
+- **kan** :: égal, devoir, falloir
+- **kelen** :: un
+- **kelenna** :: un +ordinal
+- **ko** :: dire
+- **kosɔbɛ** :: très bien
+- **kɔn** :: dévancer, être le premier à éviter…
+- **kɛnɛ** :: frais, bien portant
+- **la** :: à
+- **la** :: faire
+- **la** :: poser, chanter
+- **lanin** :: coucher+marque du participe passé
+- **lankari** :: remède
+- **lɔn** :: savoir
+- **ma** :: postposition
+- **man** :: nég. adjectif
+- **min** :: qui
+- **mɔgɔ** :: personne, quelqu’un, on
+- **na** :: dans, à
+- **ni** :: et, si
+- **nka** :: mais
+- **o** :: cette
+- **se** :: pouvoir
+- **sonsoro** :: s’accroupir
+- **suguya** :: sorte
+- **sɔrɔ** :: trouver
+- **sɛgɛ** :: faire souffrir
+- **taa** :: aller
+- **taara** :: partir+acc
+- **tan** :: dix
+- **tigi** :: personne
+- **to** :: laisser, permettre
+- **tɛ** :: négation
+- **u** :: ils
+- **walasa** :: enfin que
+- **ya** :: possessif
+- **ye** :: aux.
+- **ye** :: être
+- **ye** :: posposition
+- **ye** :: pour
+- **ye** :: voir
+- **yɛrɛ** :: même
+- **ɲanamini** :: vertige
 
 K’AN BƐN SINI NI ALA SƆN NA !!!

@@ -4,7 +4,7 @@ title: "seerebana — seere, seerebana"
 description: "Forme écrite seerebana : seere, seerebana (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "seere"
   - "seerebana"
 x-dicts: [sante]
-x-attestations:
-  - {source: proverbs, anchor: "p298-15", file: "corpus/proverbs/proverbs.md", line: 671, dyu: "Faninyatigɛbaga le b'a fɔ ko a seere bɛ ba kɔ.", fr: "C'est le menteur qui dit que son témoin est de l'autre côté du fleuve."}
 ---
 
 ## seerebana
@@ -25,9 +23,4 @@ x-attestations:
 
 - malnutrition due à un sevrage précoce par suite de deux grossesses rapprochées
 
-## Attestations
-
-### 💡 Proverbes
-
-- Faninyatigɛbaga le b'a fɔ ko a seere bɛ ba kɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fálatɔ"
 description: "Entrée du lexique (bamadaba) : fálatɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,6 @@ x-form: "falatɔ"
 x-form-loose: "falato"
 x-surfaces: ["fálatɔ"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-25", file: "corpus/proverbs/proverbs.md", line: 661, dyu: "Falatɔ ɲiningali kojugu b'a lakasi.", fr: "Poser trop de questions à l'orphelin finit par le faire pleurer."}
 ---
 
 ## fálatɔ
@@ -25,9 +23,4 @@ x-attestations:
 - (adj/n) orpheline
     - *cf. syn.* fála
 
-## Attestations
-
-### 💡 Proverbes
-
-- Falatɔ ɲiningali kojugu b'a lakasi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

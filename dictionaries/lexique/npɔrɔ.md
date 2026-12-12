@@ -4,7 +4,7 @@ title: "npɔ́rɔ"
 description: "Entrée du lexique (bamadaba) : npɔ́rɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* háli npɔ́rɔ t'á lá — il n'a absolument rien, il n'est pas malade du tout
     - *cf. syn.* npáyi
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

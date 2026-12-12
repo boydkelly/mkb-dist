@@ -4,7 +4,7 @@ title: "kɔnɔnako — kɔnɔnako, kɔ́nɔnako"
 description: "Forme écrite kɔnɔnako : kɔnɔnako, kɔ́nɔnako (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "kɔnɔnako"
   - "kɔ́nɔnako"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: verses, anchor: "v-f6994487", file: "corpus/verses/verses-22.md", line: 95, dyu: "N’an kɔnɔnako b’an jalaki.—1 Zan 3:20.", fr: "Dieu est plus grand que notre cœur (1\u00a0Jean 3:20)."}
 ---
 
 ## kɔ́nɔnako
@@ -39,9 +37,4 @@ x-attestations:
 
 - intention
 
-## Attestations
-
-### 📜 Versets
-
-- N’an kɔnɔnako b’an jalaki.—1 Zan 3:20.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

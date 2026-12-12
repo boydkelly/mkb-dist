@@ -4,7 +4,7 @@ title: "tin — tin, tìn"
 description: "Forme écrite tin : tin, tìn (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [sante, bamadaba]
     - *ex.* fà yàfara  dén má, kàtugu  à jòli dòn, à tìn b'á lá — le père a pardonné à son enfant parce que c'est son propre fils, il en a compassion
     - *ex.* tìn tó  ɲɔ́gɔn ná — garder les liens d'affection
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

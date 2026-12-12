@@ -4,7 +4,7 @@ title: "bibi — bibi, bìbi, bíbi"
 description: "Forme écrite bibi : bibi, bìbi, bíbi (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "bìbi"
   - "bíbi"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-09", file: "corpus/syllabaire/dyu/syllabaire.md", line: 49, dyu: "Fatimata bɛ bibi ni kaba san.", fr: "Fatimata achète des termites ailés et du maïs."}
 ---
 
 ## bibi
@@ -41,9 +39,4 @@ x-attestations:
 
 - (n) buse
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Fatimata bɛ bibi ni kaba san.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

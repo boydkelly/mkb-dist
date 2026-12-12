@@ -4,7 +4,7 @@ title: "kàta-kàta"
 description: "Entrée du lexique (bamadaba) : kàta-kàta, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vi) devenir gris
     - *ex.* à kàta-kàtara  fɔ́ kà kása bɔ́ — il est devenu blanc de crasse jusqu'à puer
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

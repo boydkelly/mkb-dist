@@ -4,7 +4,7 @@ title: "dugalen — dubalen, dugalen, dùgalen"
 description: "Forme écrite dugalen : dubalen, dugalen, dùgalen (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,10 +16,6 @@ x-surfaces:
   - "dugalen"
   - "dùgalen"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p301-29", file: "corpus/proverbs/proverbs.md", line: 3396, dyu: "Woroden ye dugalen le ye, a tɛ flɛ ka ban.", fr: "L'enfant est un miroir pour les parents, on n'en a jamais assez de le regarder."}
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sunguru.md", line: 8, dyu: "Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla", fr: "Le premier des jeunes gens avait un miroir. Le deuxième avait une"}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sunguru.md", line: 12, dyu: "Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen", fr: "Quelques jours après leur départ, celui qui avait le miroir dit\u00a0: «\u00a0Je"}
 ---
 
 ## dùgalen
@@ -43,15 +39,4 @@ x-attestations:
 - miroir
     - *ex.* n nya be n yɛrɛ la dugalen na — Je ve vois à travers le mirroir
 
-## Attestations
-
-### 💡 Proverbes
-
-- Woroden ye dugalen le ye, a tɛ flɛ ka ban.
-
-### 🌿 Contes
-
-- Dubalen tun bɛ kanbelen fɔlɔ fɛ. Sanbara tun bɛ kanbelen flanan fɛ. Fla
-
-- Tere dama tɛmɛnin kɔ, dubalen tigi ko : « Ne bɛna flɛri kɛ ne ta dubalen
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

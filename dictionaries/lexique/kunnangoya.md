@@ -4,7 +4,7 @@ title: "kùnnangoya"
 description: "Entrée du lexique (bamadaba) : kùnnangoya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) malchance
     - *ex.* díɲɛ kùnnangoya fɔ́lɔ yé  mùsojugu fúru yé — la première déveine de cette vie est le mariage d'une femme méchante
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

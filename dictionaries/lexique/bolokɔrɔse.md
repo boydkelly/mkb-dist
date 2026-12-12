@@ -4,7 +4,7 @@ title: "bólokɔrɔse"
 description: "Entrée du lexique (bamadaba) : bólokɔrɔse, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) compliquer
     - *ex.* Gáo sɔ̀rɔ ká gó  tèlefoni ná, à yé  án bólokɔrɔse — il est difficile d'avoir Gao au téléphone, ça nous a donné du fil à retordre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

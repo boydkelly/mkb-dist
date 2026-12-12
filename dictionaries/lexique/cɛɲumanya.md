@@ -4,7 +4,7 @@ title: "cɛ̀ɲumanya"
 description: "Entrée du lexique (bamadaba) : cɛ̀ɲumanya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* Súzani tá tùn yé cɛ̀ɲumanya dàn yé — Suzanne était très belle (Dn 13, 2)
     - *cf. syn.* cɛ̀ɲa
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

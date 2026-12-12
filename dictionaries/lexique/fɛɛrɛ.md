@@ -4,7 +4,7 @@ title: "fɛɛrɛ — fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ
 description: "Forme écrite fɛɛrɛ : fyɛ̀rɛ, fyɛ́rɛ, fɛɛrɛ, fɛ̀ɛrɛ, fɛ́ɛrɔ, fɛ́ɛrɛ (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,6 @@ x-surfaces:
   - "fɛ́ɛrɔ"
   - "fɛ́ɛrɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 351, dyu: "A bɛ fani ɲuman caman dan, a bɛ se fɛɛrɛ ra kosɛbɛ.", fr: "Il fait beaucoup de beaux pagnes. C'est un homme d'une grande adresse."}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 14, dyu: "Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…", fr: "Proclame la présente Déclaration universelle des droits de l’homme comme l’idéal commun à atteindre par tous les peuples et toutes les nations afin que tous les individus et tous les organes de la société, ayant cette Déclaration constamment à l’esprit, s’efforcent, par l’enseignement et l’éducation, de développer le respect de ces droits et libertés et d’en assurer, par des mesures progressives d’ordre national et international, la reconnaissance et l’application universelles et effectives, tant parmi les populations des États Membres eux‐mêmes que parmi celles des territoires placés sous leur juridiction."}
 ---
 
 ## fɛ́ɛrɛ
@@ -86,13 +83,4 @@ x-attestations:
 - (n) manque d'habits
     - *ex.* màa fɛ́ɛrɛ bɔ́ — habiller qn, lui enlever ses haillons, le vêtir
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A bɛ fani ɲuman caman dan, a bɛ se fɛɛrɛ ra kosɛbɛ.
-
-### ⚖️ UDHR
-
-- Hadamaden josiraw dantigɛkan in ka kɛ diɲɛ fasojama n’a kabila bɛɛ kuntilenna ye, yaasa a ka ba…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

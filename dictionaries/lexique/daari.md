@@ -4,7 +4,7 @@ title: "daari — daari, dari, deeli, dáari"
 description: "Forme écrite daari : daari, dari, deeli, dáari (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "deeli"
   - "dáari"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 308, dyu: "A ka Ala daari ka dɛsɛ, a ma baara sɔrɔ.", fr: "Il pria en vain le bon Dieu, il n'eut pas de travail."}
 ---
 
 ## dáari
@@ -57,9 +55,4 @@ x-attestations:
     - *ex.* an be sira daari i fɛ — Nous te demandons la route
     - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ — Je ne demande personne pour m'aider
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ka Ala daari ka dɛsɛ, a ma baara sɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

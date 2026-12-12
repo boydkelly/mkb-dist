@@ -4,7 +4,7 @@ title: "kɔrɔtɔ — kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ"
 description: "Forme écrite kɔrɔtɔ : kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "kɔ̀rɔtɔ"
   - "kɔ́rɔtɔ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-30", file: "corpus/proverbs/proverbs.md", line: 1181, dyu: "Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.", fr: "C'est l'impatience à l'égard de Dieu qui fait qu'on construit un hangar, sinon la nuit il y a de l'ombre partout."}
 ---
 
 ## kɔ̀rɔtɔ
@@ -63,9 +61,4 @@ x-attestations:
     - *ex.* sù kɔ́rɔtɔra cógo ó cógo, à nà  à tàbaa kɔ̀nɔ : (dícton) — si pressé que soit le mort, il attendra les brancardiers
   - s'impatienter
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ka kɔrɔtɔ Ala ma, o le bɛ na ni gwata lɔri ye, n'o tɛ ni su kora yɔrɔ bɛɛ bɛ kɛ suma ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

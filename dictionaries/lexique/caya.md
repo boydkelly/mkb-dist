@@ -4,7 +4,7 @@ title: "caya — caya, cáya"
 description: "Forme écrite caya : caya, cáya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "caya"
   - "cáya"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-5", file: "corpus/proverbs/proverbs.md", line: 736, dyu: "Fɛn min ka di mɔgɔ ye i ka kan ka o bla i ɲa fɛ, n'o tɛ a kɔflɛ bɛ caya.", fr: "Ce que tu aimes, mets le devant toi, sinon les coups d'œil par derrière seront nombreux."}
-  - {source: proverbs, anchor: "p299-15", file: "corpus/proverbs/proverbs.md", line: 1201, dyu: "Ka segi i cɛkɔrɔ ma o tɛ kojugu ye, nka a bɛ mɔgɔ lɔnbaga caya.", fr: "Retourner chez ton ancien mari, n'est pas grave, mais ça fait que tu seras connue de beaucoup trop de gens."}
 ---
 
 ## caya
@@ -47,11 +44,4 @@ x-attestations:
     - *ex.* í tá cáyara  à tá yé — ta part est  plus grande que la sienne
     - *ex.* kó cáya — exagérer une affaire, se tracasser outre mesure
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fɛn min ka di mɔgɔ ye i ka kan ka o bla i ɲa fɛ, n'o tɛ a kɔflɛ bɛ caya.
-
-- Ka segi i cɛkɔrɔ ma o tɛ kojugu ye, nka a bɛ mɔgɔ lɔnbaga caya.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

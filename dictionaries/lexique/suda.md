@@ -4,7 +4,7 @@ title: "súda"
 description: "Entrée du lexique (bamadaba) : súda, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) annoncer d'avance
     - *cf. syn.* sàrakɔmɔsuruku bɛ́  nìn bɛ́ɛ súda  mɔ̀gɔ lá
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

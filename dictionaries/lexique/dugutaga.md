@@ -4,7 +4,7 @@ title: "dugutaga — dugutaga, ortho"
 description: "Forme écrite dugutaga : dugutaga, ortho (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "dugutaga"
   - "ortho"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p302-8", file: "corpus/proverbs/proverbs.md", line: 3111, dyu: "Sisɛ tɛ se ka ban dugutaga ma.", fr: "Le poulet ne peut pas refuser d'aller en voyage."}
 ---
 
 ## dugutaga
@@ -26,9 +24,4 @@ x-attestations:
 - (v) voyager
     - *ex.* Sisɛ tɛ se ka ban dugutaga ma. — Le poulet ne peut pas refuser d’aller en voyage.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Sisɛ tɛ se ka ban dugutaga ma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

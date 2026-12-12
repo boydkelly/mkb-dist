@@ -4,7 +4,7 @@ title: "tɛlɛ — ntɛ́lɛ, tɛ́lɛ"
 description: "Forme écrite tɛlɛ : ntɛ́lɛ, tɛ́lɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
 - (n) croc-en-jambes
     - *ex.* à yé tɛ́lɛ dá à ɲɛ́ — il lui a fait un croc-en-jambes
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

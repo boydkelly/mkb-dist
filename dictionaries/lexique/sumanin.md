@@ -4,7 +4,7 @@ title: "sumanin"
 description: "Entrée du lexique (julakan) : sumanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
     - *ex.* ji sumanin lo. — L'eau est froide.
     - *ex.* ji sumanin ta ka na. — Apporte de l'eau fraîche
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

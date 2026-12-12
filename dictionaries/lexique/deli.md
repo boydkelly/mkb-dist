@@ -4,7 +4,7 @@ title: "deli — dèli, déli, dɛ̀li, dɛ́li"
 description: "Forme écrite deli : dèli, déli, dɛ̀li, dɛ́li (coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "dɛ̀li"
   - "dɛ́li"
 x-dicts: [coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
 ---
 
 ## dèli
@@ -62,9 +60,4 @@ x-attestations:
     - *ex.* à yé  wári déli  né lá — je t'en prie, je t'en supplie, s'il te plaît
     - *ex.* ń b'í déli
 
-## Attestations
-
-### 💡 Proverbes
-
-- I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

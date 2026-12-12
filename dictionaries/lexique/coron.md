@@ -4,7 +4,7 @@ title: "córon"
 description: "Entrée du lexique (bamadaba) : córon, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -29,3 +29,4 @@ x-dicts: [bamadaba]
     - *ex.* màa córon — couler qn (justice, politique, commerce ...)
     - *ex.* móbili córonna  bɔ̀gɔ rɔ́ — créer des problèmes, des ennuis à ...
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

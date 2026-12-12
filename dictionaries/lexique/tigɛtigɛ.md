@@ -4,7 +4,7 @@ title: "tigɛtigɛ"
 description: "Entrée du lexique (julakan) : tigɛtigɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "tigɛtigɛ"
 x-form-loose: "tigetige"
 x-surfaces: ["tigɛtigɛ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 20, dyu: "Muso wurira ka taga a sɔrɔ kongosogoba dɔ fagara ka tigɛtigɛ k’a don tasa dɔ kɔnɔ.", fr: "La femme trouva l’animal déjà découpé dans une cuvette."}
 ---
 
 ## tigɛtigɛ
@@ -26,9 +24,4 @@ x-attestations:
     - *ex.* a ka sogo tigɛtigɛ. — Elle a coupé la viande en morceaux.
     - *cf.* tìgɛ
 
-## Attestations
-
-### 🌿 Contes
-
-- Muso wurira ka taga a sɔrɔ kongosogoba dɔ fagara ka tigɛtigɛ k’a don tasa dɔ kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

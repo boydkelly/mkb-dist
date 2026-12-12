@@ -4,7 +4,7 @@ title: "kolokari — kolokari, kólokari, kólonkari"
 description: "Forme écrite kolokari : kolokari, kólokari, kólonkari (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -38,3 +38,4 @@ x-dicts: [sante, bamadaba]
   - chat des sables
     - *cf. syn.* jàkumawara, syɛ̀minawara, ɲàriwara
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

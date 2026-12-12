@@ -4,7 +4,7 @@ title: "jufa — dúfa, jufa, jùfa, júfa, júga, posi"
 description: "Forme écrite jufa : dúfa, jufa, jùfa, júfa, júga, posi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "júga"
   - "posi"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-8", file: "corpus/proverbs/proverbs.md", line: 461, dyu: "Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?", fr: "Qu'est ce que ta main cherche dans la poche du boubou de quelqu'un d'autre ?"}
 ---
 
 ## júfa
@@ -54,9 +52,4 @@ x-attestations:
 
 - (n) poche
 
-## Attestations
-
-### 💡 Proverbes
-
-- Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

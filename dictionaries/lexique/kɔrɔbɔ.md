@@ -4,7 +4,7 @@ title: "kɔrɔbɔ — kɔrɔbɔ, kɔ̀rɔbɔ, kɔ́rɔbɔ́"
 description: "Forme écrite kɔrɔbɔ : kɔrɔbɔ, kɔ̀rɔbɔ, kɔ́rɔbɔ́ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,6 @@ x-surfaces:
   - "kɔ̀rɔbɔ"
   - "kɔ́rɔbɔ́"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-10", file: "corpus/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/subagaya.md", line: 13, dyu: "Lon dɔ, o tun b’a fɛ ka ɲɔgɔn kɔrɔbɔ.", fr: "Un jour, ils voulurent se mettre à l’épreuve."}
 ---
 
 ## kɔ̀rɔbɔ
@@ -51,13 +48,4 @@ x-attestations:
   - mettre à l'épreuve
   - travailler autour de
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.
-
-### 🌿 Contes
-
-- Lon dɔ, o tun b’a fɛ ka ɲɔgɔn kɔrɔbɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

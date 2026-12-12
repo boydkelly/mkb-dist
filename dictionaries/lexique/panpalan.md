@@ -4,7 +4,7 @@ title: "panpalan — pánpalan, pánparan"
 description: "Forme écrite panpalan : pánpalan, pánparan (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -37,3 +37,4 @@ x-dicts: [bamadaba]
 - (adv) d'une grande surface
     - *ex.* ɲɔ̀foro gàlalen pánpalan ! / ò kɛ́su ká bòn pánpalan
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

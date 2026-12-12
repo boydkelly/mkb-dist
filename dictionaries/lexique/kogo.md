@@ -4,7 +4,7 @@ title: "kogo — kogo, kógo, kóko"
 description: "Forme écrite kogo : kogo, kógo, kóko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "kógo"
   - "kóko"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-18", file: "corpus/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
 ---
 
 ## kógo
@@ -46,10 +44,6 @@ x-attestations:
 
 - (n) petit mur
     - *ex.* à yé  kógo tà  kà dòn à ká só — il est entré chez lui en faisant le mur
+    - *cf.* dɛ̀nɛ
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

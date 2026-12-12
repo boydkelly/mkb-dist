@@ -4,7 +4,7 @@ title: "jaga — jaga, jaka, jàga, jága, jáka"
 description: "Forme écrite jaga : jaga, jaka, jàga, jága, jáka (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -57,3 +57,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (n) expérience
     - *ex.* í yé  dɔ́ kɛ́  jàga lá — tu as beaucoup d'expérience
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

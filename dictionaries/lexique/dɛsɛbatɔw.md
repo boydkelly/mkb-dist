@@ -4,7 +4,7 @@ title: "dɛsɛbatɔw — dɛsɛbagatɔw, dɛsɛbatɔw"
 description: "Forme écrite dɛsɛbatɔw : dɛsɛbagatɔw, dɛsɛbatɔw (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "dɛsɛbagatɔw"
   - "dɛsɛbatɔw"
 x-dicts: [sante]
-x-attestations:
-  - {source: verses, anchor: "v-562c1fb2", file: "corpus/verses/verses-22.md", line: 1320, dyu: "Dɛsɛbagatɔw dɛmɛ.—Kɛw. 20:35.", fr: "Venez en aide aux faibles (Actes 20:35)."}
 ---
 
 ## dɛsɛbatɔw
@@ -26,9 +24,4 @@ x-attestations:
 
 - indigent
 
-## Attestations
-
-### 📜 Versets
-
-- Dɛsɛbagatɔw dɛmɛ.—Kɛw. 20:35.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲimi — nyimi, ɲimi, ɲími"
 description: "Forme écrite ɲimi : nyimi, ɲimi, ɲími (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,6 @@ x-surfaces:
   - "ɲimi"
   - "ɲími"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 28, dyu: "Ayiwa, Suruku ma Wuru sɔrɔ minkɛ, a sekɔra ko a bɛna Bakɔrɔni nɔ fɛ, ko ni a nana a sɔrɔ yi, a …", fr: "Elle revint sur ses pas dans l’intention de dévorer le bouc à la place du poisson que le chien avait emporté."}
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
 ---
 
 ## ɲimi
@@ -49,15 +45,4 @@ x-attestations:
 
 - (v vt) grignoter
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.
-
-### 🌿 Contes
-
-- Ayiwa, Suruku ma Wuru sɔrɔ minkɛ, a sekɔra ko a bɛna Bakɔrɔni nɔ fɛ, ko ni a nana a sɔrɔ yi, a …
-
-- O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

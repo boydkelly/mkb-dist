@@ -4,7 +4,7 @@ title: "nɔ́gɔlansa"
 description: "Entrée du lexique (bamadaba) : nɔ́gɔlansa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
   - serpent vert
     - *cf. syn.* nwánanjuru, námugulasa, ɲùgujisa
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

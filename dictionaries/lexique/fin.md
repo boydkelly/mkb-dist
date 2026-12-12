@@ -4,7 +4,7 @@ title: "fin — fin, fìn"
 description: "Forme écrite fin : fin, fìn (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,11 +15,6 @@ x-surfaces:
   - "fin"
   - "fìn"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-30", file: "corpus/proverbs/proverbs.md", line: 306, dyu: "Cɛ fin bɛɛ tɛ numu ye, a gwɛman bɛɛ tɛ fla ye fana.", fr: "Tous les hommes noirs ne sont pas forgerons, tous les hommes clairs ne sont pas peulh."}
-  - {source: proverbs, anchor: "pothers-27", file: "corpus/proverbs/proverbs.md", line: 781, dyu: "Fin ye kelen ye nga, a manamanacogo tɛ kelen ye.", fr: "Le noir est le même mais pas ça manière de briller."}
-  - {source: proverbs, anchor: "p294-9", file: "corpus/proverbs/proverbs.md", line: 2046, dyu: "Mɔgɔdarabɔsanji tɛ fin terebɔ fɛ.", fr: "Pluie de provocation ne commence pas à l'est."}
-  - {source: proverbs, anchor: "p302-7", file: "corpus/proverbs/proverbs.md", line: 2571, dyu: "Ni fiyentɔ ko san fin na, i b'a sɔrɔ a bɛ dɔɔni yera.", fr: "Si l'aveugle dit que le ciel est sombre, c'est qu'il voit un peu."}
 ---
 
 ## fìn
@@ -84,11 +79,4 @@ x-attestations:
     - *ex.* fìn dònna — la nuit est tombée
     - *ex.* ń'í kó : í bɛ́  fìn bɛ́ɛ bɔ́  dàtu lá, í nà  dàtu bɛ́ɛ bɔ̀n — si tu dis que tu vas enlever tous les noirs du "sunbala",tu vas les enlever tous (prov)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Cɛ fin bɛɛ tɛ numu ye, a gwɛman bɛɛ tɛ fla ye fana.
-
-- Fin ye kelen ye nga, a manamanacogo tɛ kelen ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

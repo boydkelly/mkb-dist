@@ -4,7 +4,7 @@ title: "zɛmɛ — sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn"
 description: "Forme écrite zɛmɛ : sɛmɛ, zɛmɛ, zɛmɛn, zɛ́mɛ, zɛ́mɛn (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -19,11 +19,9 @@ x-surfaces:
   - "zɛ́mɛ"
   - "zɛ́mɛn"
 x-dicts: [julakan, youssouf]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
-## zɛmɛ
+## zɛ́mɛ
 
 *julakan (dyu)*
 
@@ -36,9 +34,4 @@ x-attestations:
 
 - cerveau
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "mìnnifɛn"
 description: "Entrée du lexique (bamadaba) : mìnnifɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* mínnu tɛ́ dɔ̀lɔ mìn, í nà káfe cáman tà kà súkaro cáman tà, ò yé òlu ká mìnnifɛn yé
     - *cf. syn.* mìnfɛn
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

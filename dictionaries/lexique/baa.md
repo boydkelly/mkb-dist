@@ -4,7 +4,7 @@ title: "baa — baa, bà, bàa"
 description: "Forme écrite baa : baa, bà, bàa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "bà"
   - "bàa"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-65", file: "corpus/proverbs/proverbs.md", line: 231, dyu: "Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.", fr: "Attacher l'herbe avec une chèvre, attacher une chèvre dans l'herbe, tout cela est la nourriture de la chèvre."}
 ---
 
 ## baa
@@ -32,15 +30,10 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (n) "papa"
+- (n) ajouté à un qualificatif, il sert à désigner ou interpeller un des "pères" de la grande famille
     - *ex.* bàakɔrɔ — "papa âgé" (l'aîné des "pères")
     - *ex.* bàancinin — "petit" papa (le cadet des oncles paternels)
-  - "papa"
+  - ajouté à un prénom d'homme, il sert à désigner ou interpeller un homme de la génération de votre père
     - *ex.* bàa Ngòlo — "père" Ngolo
 
-## Attestations
-
-### 💡 Proverbes
-
-- Biŋ siri baa ye, baa siri biŋ na, o bɛ ɛ baa ka domuni.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

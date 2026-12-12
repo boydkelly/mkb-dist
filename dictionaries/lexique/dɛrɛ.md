@@ -4,7 +4,7 @@ title: "dɛrɛ — dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ"
 description: "Forme écrite dɛrɛ : dɛ̀rɛ, dɛ̀rɛn, dɛ́rɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -33,3 +33,4 @@ x-dicts: [bamadaba]
     - *ex.* à táara dɛ́rɛ ! — il est bel et bien parti !
     - *ex.* nɔ́nɔ tɛ́ dɛ́rɛ — il n'y a pas du tout de lait
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

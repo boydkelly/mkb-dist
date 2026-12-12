@@ -4,7 +4,7 @@ title: "ɲɛma — ɲɛ́ma, ɲɛ́mà"
 description: "Forme écrite ɲɛma : ɲɛ́ma, ɲɛ́mà (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [bamadaba]
 - (pp) devant
     - *ex.* bɔ́ ń ɲɛ́ mà ! — ne me bouche pas la vue !(sans impatience)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

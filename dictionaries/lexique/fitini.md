@@ -4,7 +4,7 @@ title: "fitini — fitini, fítini"
 description: "Forme écrite fitini : fitini, fítini (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,9 +15,6 @@ x-surfaces:
   - "fitini"
   - "fítini"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 383, dyu: "Bi, dugu fitini lo.", fr: "Aujourd'hui, c'est une bourgade."}
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 13, dyu: "Ale ka jɛgɛw mina ka belebeleba bla a yɛrɛ kɔrɔ, ka fitini fla di Suruku ni Wuru ma."}
 ---
 
 ## fítini
@@ -54,13 +51,4 @@ x-attestations:
   - petit
     - *ex.* cɛ fitini lo — C'est un petit homme
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Bi, dugu fitini lo.
-
-### 🌿 Contes
-
-- Ale ka jɛgɛw mina ka belebeleba bla a yɛrɛ kɔrɔ, ka fitini fla di Suruku ni Wuru ma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

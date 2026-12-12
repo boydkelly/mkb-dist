@@ -4,7 +4,7 @@ title: "jesedanbaga"
 description: "Entrée du lexique (julakan) : jesedanbaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -13,10 +13,6 @@ x-langs: [dyu]
 x-form: "jesedanbaga"
 x-surfaces: ["jesedanbaga"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 345, dyu: "Ali tericɛ dɔ ye jesedanbaga ye.", fr: "Ali a un ami tisserand."}
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 388, dyu: "Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.", fr: "Il y avait un tisserand assis à son métier près de la mosquée."}
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 392, dyu: "Ali ni Fatimata ka jesedanbaga flɛ ka yɛrɛkɔ.", fr: "Ali et Fatimata regardèrent le tisserand et se mirent à rire."}
 ---
 
 ## jesedanbaga
@@ -25,11 +21,4 @@ x-attestations:
 
 - (n) tisserand
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali tericɛ dɔ ye jesedanbaga ye.
-
-- Jesedanbaga dɔ siginin bɛ a ta kpɛlɛ ra misiri nin kɛrɛ fɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

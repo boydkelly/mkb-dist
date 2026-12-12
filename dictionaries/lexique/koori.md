@@ -4,7 +4,7 @@ title: "koori — koori, kòoli, kòori"
 description: "Forme écrite koori : koori, kòoli, kòori (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -53,3 +53,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 - (v vt) arrondir
     - *ex.* kálo kòolilen bɛ́ — c'est la pleine lune
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

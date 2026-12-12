@@ -4,7 +4,7 @@ title: "bɔsi — bɔsi, bɔ̀si"
 description: "Forme écrite bɔsi : bɔsi, bɔ̀si (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "bɔsi"
   - "bɔ̀si"
 x-dicts: [julakan, youssouf, coulibaly, sante]
-x-attestations:
-  - {source: udhr, anchor: "udhr-15", file: "corpus/udhr/dyu/udhr.md", line: 63, dyu: "2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…", fr: "2. Nul ne peut être arbitrairement privé de sa nationalité, ni du droit de changer de nationalité."}
-  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 72, dyu: "2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.", fr: "2. Nul ne peut être arbitrairement privé de sa propriété."}
 ---
 
 ## bɔ̀si
@@ -51,11 +48,4 @@ x-attestations:
 
 - égratignure, écorchure
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 2. Mɔgɔ si ya jàmanadénya’ te se kà bɔsi i la kà à sɔrɔ kùn jɔnjɔn te à la, wà mɔgɔ si te se kà…
-
-- 2. Mɔgɔ dɔ mán kán kà bèn dɔ kán kà à tá bɔsi à la fàniya’ kán.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

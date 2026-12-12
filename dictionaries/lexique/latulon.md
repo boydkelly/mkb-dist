@@ -4,7 +4,7 @@ title: "latulon — lá tlon, látulon"
 description: "Forme écrite latulon : lá tlon, látulon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (v vt) amuser
     - *ex.* kɔ̀nɔnin kélen tɛ́ sé  kà dénmisɛnnin fìla látulon — un seul petit oiseau ne peut amuser deux enfants (prov)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "yɛlɛma — yɛlɛma, yɛ̀lɛma, yɛ̀lɛmɛ"
 description: "Forme écrite yɛlɛma : yɛlɛma, yɛ̀lɛma, yɛ̀lɛmɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,6 @@ x-surfaces:
   - "yɛ̀lɛma"
   - "yɛ̀lɛmɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p300-4", file: "corpus/proverbs/proverbs.md", line: 986, dyu: "I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.", fr: "Laisser ton mauvais caractère, vaut mieux que changer de tuteur."}
-  - {source: proverbs, anchor: "p292-20", file: "corpus/proverbs/proverbs.md", line: 1341, dyu: "Kolo tɛ nɛn na ko a tɛ yɛlɛma.", fr: "La langue n'a pas d'os, pour qu'elle ne tourne pas."}
-  - {source: proverbs, anchor: "p296-8", file: "corpus/proverbs/proverbs.md", line: 2391, dyu: "N'i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ.", fr: "Si tu ne veux plus voir des hommes, déménages en brousse."}
 ---
 
 ## yɛ̀lɛma
@@ -83,11 +79,4 @@ x-attestations:
 
 - (n) changement
 
-## Attestations
-
-### 💡 Proverbes
-
-- I sɔnkɔrɔ bla, o ka fisa ni jatigiya yɛlɛma ye.
-
-- Kolo tɛ nɛn na ko a tɛ yɛlɛma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

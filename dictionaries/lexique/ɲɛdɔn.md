@@ -4,7 +4,7 @@ title: "ɲɛ́dɔn"
 description: "Entrée du lexique (bamadaba) : ɲɛ́dɔn, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
   - savoir se servir de
     - *ex.* à tɛ́ sé  kà ntòmo mànkan bɔ́, à t'á ɲɛ́dɔn — il ne peut faire crier le "ntomo", il ne sait comment s'y prendre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

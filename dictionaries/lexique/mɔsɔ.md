@@ -4,7 +4,7 @@ title: "mɔsɔ — mɔ́sɔ, mɔ́sɔn"
 description: "Forme écrite mɔsɔ : mɔ́sɔ, mɔ́sɔn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
 - (v vt) soigner
     - *ex.* jɔ́n bɛ́ sé kà  né sèn mɔ́sɔ ? — qui peut soigner ma (coupure) au pied ?(entendu dans un contexte d'hémorragie)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

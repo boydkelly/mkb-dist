@@ -4,7 +4,7 @@ title: "flakɛ — flakɛ, flákɛ"
 description: "Forme écrite flakɛ : flakɛ, flákɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "flakɛ"
   - "flákɛ"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 273, dyu: "Ali nana ko, «An ye taga n'a ye dɔkɔtɔrɔso ra ka taga a flakɛ.»", fr: "Ali est venu et a dit : « Allons avec elle au dispensaire pour la soigner. »"}
 ---
 
 ## flákɛ
@@ -41,9 +39,4 @@ x-attestations:
 - soigner
     - *ex.* dɔkɔtɔrɔcɛ be banabaatɔ flakɛ — Le docteur soigne le malade
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali nana ko, «An ye taga n'a ye dɔkɔtɔrɔso ra ka taga a flakɛ.»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

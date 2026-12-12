@@ -4,7 +4,7 @@ title: "sɔ̀njuguya"
 description: "Entrée du lexique (bamadaba) : sɔ̀njuguya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
     - *ex.* à yé  nìn dúmuni sɔ̀njuguya  à bá kɔ́ — il a raflé cette nourriture en l'absence de sa mère
     - *ex.* í yé  nìn wári sɔ̀njuguya  k'à sɔ̀rɔ  à má d'í mà — tu as utilisé cet argent sans qu'on te l'ait donné
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

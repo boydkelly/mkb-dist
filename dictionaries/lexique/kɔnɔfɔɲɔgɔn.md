@@ -4,7 +4,7 @@ title: "kɔ́nɔfɔɲɔgɔn"
 description: "Entrée du lexique (bamadaba) : kɔ́nɔfɔɲɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* á kàna á jìgi dá kɔ́nɔfɔɲɔgɔn kàn — ne vous fiez pas à un ami (Mi 7, 5)
     - *cf. syn.* kùnfɔɲɔgɔn, kùnkofɔɲɔgɔn, gùndofɔɲɔgɔn
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "belebele — belebele, bèlebele, bélebele"
 description: "Forme écrite belebele : belebele, bèlebele, bélebele (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "bèlebele"
   - "bélebele"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 126, dyu: "Mobiri belebele k'a tan k'a bɛn sira la.", fr: "Une grosse automobile l'a cogné et l'a renversé sur la chaussée."}
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/sula.md", line: 27, dyu: "O ka muso belebele nin ta k’a di Sonsani ma ten fu.", fr: "Ainsi, l’éléphant donna cette énorme femme au lièvre."}
 ---
 
 ## bèlebele
@@ -66,13 +63,4 @@ x-attestations:
 - (n) plante Maerua angolensis
     - *cf. syn.* kɔ́kari
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Mobiri belebele k'a tan k'a bɛn sira la.
-
-### 🌿 Contes
-
-- O ka muso belebele nin ta k’a di Sonsani ma ten fu.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

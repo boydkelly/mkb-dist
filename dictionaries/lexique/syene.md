@@ -4,7 +4,7 @@ title: "syene — shyéne, shéne, syéne, sɛ́ɛnɛ"
 description: "Forme écrite syene : shyéne, shéne, syéne, sɛ́ɛnɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,9 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v) préparer l'eau
+- (v) **[shyene]** — préparer l'eau
     - *ex.* mùso bɛ́  jí syéne  dúnan kùn — la femme prépare l'eau pour l'étranger
   - vider
   - s'étendre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

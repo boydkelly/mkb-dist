@@ -4,7 +4,7 @@ title: "lakan — lákà, lákàn"
 description: "Forme écrite lakan : lákà, lákàn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* kàna fɔ́lɔ k'à lákan  fɔ́ k'à sɛ́gɛsɛgɛ — ne lui fais pas confiance d'emblée, mets-le à l'épreuve
   - témoigner en faveur de
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

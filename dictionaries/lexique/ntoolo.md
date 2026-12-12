@@ -4,7 +4,7 @@ title: "ntòolo"
 description: "Entrée du lexique (bamadaba) : ntòolo, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
   - déborder
     - *ex.* ba fara fɔ kà ntòolo — la crue du fleuve l'a fait déborder
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

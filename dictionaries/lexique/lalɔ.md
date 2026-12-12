@@ -4,7 +4,7 @@ title: "lalɔ — lalɔ, lálɔ"
 description: "Forme écrite lalɔ : lalɔ, lálɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "lalɔ"
   - "lálɔ"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p393-5", file: "corpus/proverbs/proverbs.md", line: 1481, dyu: "Kuma tɛ ban, a bɛ lalɔ le.", fr: "La parole ne finit pas, on l'arrête."}
 ---
 
 ## lálɔ
@@ -41,9 +39,4 @@ x-attestations:
 - faire arrêter
     - *ex.* polisicɛ dɔ k'an lalɔ — Un agent de police nous a arrêtés
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kuma tɛ ban, a bɛ lalɔ le.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

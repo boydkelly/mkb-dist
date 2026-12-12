@@ -4,7 +4,7 @@ title: "dɔkɔtɔrɔmuso — dɔkɔtɔrɔmuso, dɔ̀gɔtɔrɔ muso, dɔ̀kɔtɔr
 description: "Forme écrite dɔkɔtɔrɔmuso : dɔkɔtɔrɔmuso, dɔ̀gɔtɔrɔ muso, dɔ̀kɔtɔrɔmuso (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "dɔ̀gɔtɔrɔ muso"
   - "dɔ̀kɔtɔrɔmuso"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 275, dyu: "O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»", fr: "Arrivés là-bas, l'infirmière examina l'enfant et dit : «C'est du paludisme. »"}
 ---
 
 ## dɔkɔtɔrɔmuso
@@ -33,9 +31,4 @@ x-attestations:
 
 - (n) doctoresse
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O tagara se yen, dɔkɔtɔrɔmuso k'a flɛ ko, «Sumaya lo.»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

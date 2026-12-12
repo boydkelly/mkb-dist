@@ -4,7 +4,7 @@ title: "bozo — bozo, bòzo"
 description: "Forme écrite bozo : bozo, bòzo (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "bozo"
   - "bòzo"
 x-dicts: [youssouf]
-x-attestations:
-  - {source: proverbs, anchor: "p299-17", file: "corpus/proverbs/proverbs.md", line: 1176, dyu: "Ka i sen don ji ra, ni o bɛ mɔgɔ kɛ bozo ye, ni ne ka n ta fila sama k'a bɔ, n' tɛ kɛ i yɛrɛ ta…", fr: "Si mettre mon pied dans l'eau fera de moi un pêcheur, j'enlève donc mes deux pieds pour être libre."}
 ---
 
 ## bòzo
@@ -25,9 +23,4 @@ x-attestations:
 
 - pêcheur
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ka i sen don ji ra, ni o bɛ mɔgɔ kɛ bozo ye, ni ne ka n ta fila sama k'a bɔ, n' tɛ kɛ i yɛrɛ ta…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

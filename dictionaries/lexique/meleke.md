@@ -4,7 +4,7 @@ title: "meleke — meleke, méleke"
 description: "Forme écrite meleke : meleke, méleke (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -45,3 +45,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
   - faire un détour
     - *ex.* í tílen  síra mà, kàna táa méleke  síra wɛ́rɛ fɛ̀ — prends directement cette route, ne fais pas de détour par un autre chemin
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

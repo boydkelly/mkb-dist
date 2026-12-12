@@ -4,7 +4,7 @@ title: "ɲásaka"
 description: "Entrée du lexique (bamadaba) : ɲásaka, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* nákɔ bɛ́ sìnsan ní ɲásaka yé — on clôture les jardins avec des branchages
   - ordures
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

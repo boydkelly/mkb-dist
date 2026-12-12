@@ -4,7 +4,7 @@ title: "bólomagɛn"
 description: "Entrée du lexique (bamadaba) : bólomagɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) aide en vivres
     - *ex.* sɔ́nnikɛla tùn bɛ́ bálo Fárawɔn ká bólomagɛn dè lá (47, 22) — les prêtres se nourrissaient des rations que leur donnait Pharaon
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

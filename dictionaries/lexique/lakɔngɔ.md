@@ -4,7 +4,7 @@ title: "lákɔngɔ"
 description: "Entrée du lexique (bamadaba) : lákɔngɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) affamer
     - *ex.* jà kà  jàmana lákɔngɔ tún, Ála m'án kísira  ò mà ! — qu'une nouvelle sécheresse affame notre pays, que Dieu nous en préserve !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

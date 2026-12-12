@@ -4,7 +4,7 @@ title: "wɔ̀(ɔ)si"
 description: "Entrée du lexique (coulibaly) : wɔ̀(ɔ)si, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -27,3 +27,4 @@ x-dicts: [coulibaly]
     - *ex.* a ka baara kɛ fɔ ka wɔsi — il a travailler jusqu'à transpirer
     - *ex.* baarayiniw be wɔsila doniba kɔrɔ — Les porteurs transpirent sous les gros bagages
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

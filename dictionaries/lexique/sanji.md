@@ -4,7 +4,7 @@ title: "sanji — sanji, sánji"
 description: "Forme écrite sanji : sanji, sánji (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,14 +15,6 @@ x-surfaces:
   - "sanji"
   - "sánji"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
-  - {source: proverbs, anchor: "p298-10", file: "corpus/proverbs/proverbs.md", line: 2776, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
-  - {source: proverbs, anchor: "p298-11", file: "corpus/proverbs/proverbs.md", line: 2781, dyu: "Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.", fr: "Si la pluie te trouve sous une cabane délabrée, elle ne s'arrête plus de tomber."}
-  - {source: proverbs, anchor: "p301-21", file: "corpus/proverbs/proverbs.md", line: 3336, dyu: "Torogwɛrɛn tɛ sankurukan mɛn, nka ni sanji bɛ ben a bɛ o lɔn.", fr: "Le sourd n'entend pas le ciel gronder, mais quand il pleut il le sait."}
-  - {source: proverbs, anchor: "p302-14", file: "corpus/proverbs/proverbs.md", line: 3411, dyu: "Wɔsi tɛ lɔn sanji jukɔrɔ.", fr: "Si tu transpires sous la pluie, on ne le saura pas."}
-  - {source: verses, anchor: "v-baffcfd1", file: "corpus/verses/verses-22.md", line: 480, dyu: "Min be siga sanji la, o tena suman tigɛ.—Waaj. 11:4.", fr: "Celui qui regarde les nuages ne moissonnera pas (Eccl. 11:4)."}
-  - {source: verses, anchor: "v-adeeb80a", file: "corpus/verses/verses-22.md", line: 1435, dyu: "Ne ka ladiliw ka yɛrɛkɛ i ko sanji.—Deter. 32:2.", fr: "Mon enseignement tombera comme la pluie (Deut. 32:2)."}
 ---
 
 ## sánji
@@ -64,17 +56,4 @@ x-attestations:
   - saison des pluies
   - année
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.
-
-- Ni sanji ka i sɔrɔ togo kolon kɔnɔ, a tɛ lɔ tugun.
-
-### 📜 Versets
-
-- Min be siga sanji la, o tena suman tigɛ.—Waaj. 11:4.
-
-- Ne ka ladiliw ka yɛrɛkɛ i ko sanji.—Deter. 32:2.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kɔ́rɔfuran"
 description: "Entrée du lexique (bamadaba) : kɔ́rɔfuran, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
   - rafler
     - *ex.* jèli nàna ń kɔ́rɔfuran  ń ká wári lá — les griots sont venus me rafler mon argent
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

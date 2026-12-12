@@ -4,7 +4,7 @@ title: "jɛ̀-ka-fɔ"
 description: "Entrée du lexique (bamadaba) : jɛ̀-ka-fɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) mise en commun
     - *ex.* jɛ̀-kà-fɔ́ yé  dàamu yé — (dicton) c'est un plaisir durable de donner son avis en commun
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

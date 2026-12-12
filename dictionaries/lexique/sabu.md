@@ -4,7 +4,7 @@ title: "sabu — sabu, sabula, sáabu, sábi, sábu, sábula"
 description: "Forme écrite sabu : sabu, sabula, sáabu, sábi, sábu, sábula (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,9 +19,6 @@ x-surfaces:
   - "sábu"
   - "sábula"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-10", file: "corpus/proverbs/proverbs.md", line: 1736, dyu: "Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.", fr: "Quelqu'un te ment, simplement parce qu'il a honte de toi, ou qu'il a peur."}
-  - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 57, dyu: "Sonsani k’o fɔ sabu a tun b’a fɛ ka Suruku lakisi.", fr: "«\u00a0Laissez-moi voir d’abord.\u00a0»"}
 ---
 
 ## sábu
@@ -74,13 +71,4 @@ x-attestations:
 - (v vt) peigner
   - frôler
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ dɔ bɛ faninya tigɛ i ye, sabu a bɛ malo i ma, walama a bɛ siran.
-
-### 🌿 Contes
-
-- Sonsani k’o fɔ sabu a tun b’a fɛ ka Suruku lakisi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

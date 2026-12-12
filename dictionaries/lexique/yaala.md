@@ -4,7 +4,7 @@ title: "yaala — yaala, yáala"
 description: "Forme écrite yaala : yaala, yáala (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,15 +15,6 @@ x-surfaces:
   - "yaala"
   - "yáala"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-28", file: "corpus/proverbs/proverbs.md", line: 681, dyu: "Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.", fr: "Lorsque le fou promène son fils pour le vendre c'est à ce moment qu'il faut l'acheter."}
-  - {source: proverbs, anchor: "p393-23", file: "corpus/proverbs/proverbs.md", line: 1516, dyu: "Kunkolo min bɛ yaala o bɛ bɛn n'a cibaga ye lon dɔ.", fr: "Tête qui se promène trop, rencontrera un jour son casseur."}
-  - {source: proverbs, anchor: "p297-10", file: "corpus/proverbs/proverbs.md", line: 2241, dyu: "N'i ka dunuɲa yaala, n'i ma fɛn sɔrɔ, i n'a fɛn lɔn.", fr: "Si tu promènes le monde, même si tu ne trouves rien, tu sauras bien des choses."}
-  - {source: proverbs, anchor: "pothers-94", file: "corpus/proverbs/proverbs.md", line: 2386, dyu: "N'i ma yaala i tɛ ko lɔn (ye)", fr: "L'aventure est pleine d'enseignement"}
-  - {source: verses, anchor: "v-82bda279", file: "corpus/verses/verses-22.md", line: 1080, dyu: "Mɔgɔ Dencɛ nana ka mɔgɔ tununinw lo yaala k’u kisi.—Luka 19:10.", fr: "Le Fils de l’homme est venu chercher et sauver ce qui était perdu (Luc 19:10)."}
-  - {source: verses, anchor: "v-42da149e", file: "corpus/verses/verses-22.md", line: 1425, dyu: "Ne yɛrɛ bena na ne ka saga tununinw yaala, ka janto u la.—Ezek. 34:11.", fr: "J’irai moi-\u200bmême à la recherche de mes brebis et j’en prendrai soin (Ézéch. 34:11)."}
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 4, dyu: "kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna", fr: "d’eux dit\u00a0: «\u00a0Partons à l’aventure pour chercher de l’argent. Lorsque nous"}
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 5, dyu: "fani san ka don sunguru ra. » O tagara yaala yaala.", fr: "en gagnerons, nous achèterons des pagnes pour notre jeune femme.\u00a0» Les"}
 ---
 
 ## yáala
@@ -92,23 +83,4 @@ x-attestations:
 - (v vi) bailler
     - *cf. syn.* wáwa, háalo
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fatɔ bɛ yaala n'a den fiyereta ye tuma min na, o le y'a santuma ye.
-
-- Kunkolo min bɛ yaala o bɛ bɛn n'a cibaga ye lon dɔ.
-
-### 📜 Versets
-
-- Mɔgɔ Dencɛ nana ka mɔgɔ tununinw lo yaala k’u kisi.—Luka 19:10.
-
-- Ne yɛrɛ bena na ne ka saga tununinw yaala, ka janto u la.—Ezek. 34:11.
-
-### 🌿 Contes
-
-- kelen ko : « An ye taga yaala ka wari nyini, ni an ka dɔ sɔrɔ, an bɛna
-
-- fani san ka don sunguru ra. » O tagara yaala yaala.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

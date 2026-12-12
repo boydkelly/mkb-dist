@@ -4,7 +4,7 @@ title: "tɛgɛ — tɛgɛ, tɛ́gɛ"
 description: "Forme écrite tɛgɛ : tɛgɛ, tɛ́gɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "tɛgɛ"
   - "tɛ́gɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## tɛ́gɛ
@@ -61,9 +59,4 @@ x-attestations:
     - *ex.* à tɛ́gɛ ká dí — il est adroit (au tir ...)
     - *ex.* à y'á tɛ́gɛ cì  à túlo kɔ́rɔ — il l'a giflé
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

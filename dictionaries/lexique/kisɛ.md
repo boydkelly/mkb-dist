@@ -4,7 +4,7 @@ title: "kisɛ — kisɛ, kìsɛ, kísɛ"
 description: "Forme écrite kisɛ : kisɛ, kìsɛ, kísɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "kìsɛ"
   - "kísɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-28", file: "corpus/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
 ---
 
 ## kìsɛ
@@ -142,9 +140,4 @@ x-attestations:
 - (vq) ardent au travail
     - *ex.* à ká kìsɛ  í yé — il est plus actif que toi
 
-## Attestations
-
-### 💡 Proverbes
-
-- Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

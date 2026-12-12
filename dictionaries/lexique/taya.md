@@ -4,7 +4,7 @@ title: "taya — tàya, táya"
 description: "Forme écrite taya : tàya, táya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "tàya"
   - "táya"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-17", file: "corpus/udhr/dyu/udhr.md", line: 71, dyu: "1. Mɔgɔ kélen, wálima jɛkúlu’, bɛɛ ká kán ni táya’ ye, bɛɛ tá ye i tá ye.", fr: "1. Toute personne, aussi bien seule qu’en collectivité, a droit à la propriété."}
 ---
 
 ## tàya
@@ -32,9 +30,4 @@ x-attestations:
 - (n) propriété personnelle
     - *ex.* sísan, án b'án yɛ̀rɛ táya lá — maintenant nous disposons de nous-mêmes
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 1. Mɔgɔ kélen, wálima jɛkúlu’, bɛɛ ká kán ni táya’ ye, bɛɛ tá ye i tá ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

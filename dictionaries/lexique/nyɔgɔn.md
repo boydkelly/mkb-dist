@@ -4,7 +4,7 @@ title: "nyɔgɔn — nyɔgɔn, nyɔ̀gɔn, nyɔ́gɔn"
 description: "Forme écrite nyɔgɔn : nyɔgɔn, nyɔ̀gɔn, nyɔ́gɔn (youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "nyɔ̀gɔn"
   - "nyɔ́gɔn"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: contes, anchor: "segment-01", file: "corpus/contes/other/dyu/sunguru.md", line: 3, dyu: "Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen", fr: "Trois jeunes gens vivaient ensemble. On leur donna une jeune femme. L’un"}
 ---
 
 ## nyɔgɔn
@@ -65,9 +63,4 @@ x-attestations:
     - *ex.* a mɛɛnna san fla nyɔgɔn — Ça a duré environ deux ans
     - *ex.* a denmuso be san tan nyɔgɔn bɔ — Sa fille a environ dix ans
 
-## Attestations
-
-### 🌿 Contes
-
-- Kanbelen saba tun bɛ nyɔgɔn fɛ. O nana sunguru dɔ sɔrɔ. O ra kanbelen
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

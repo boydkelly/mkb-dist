@@ -4,7 +4,7 @@ title: "dungo"
 description: "Entrée du lexique (sante) : dungo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [sante]
     - *ex.* a ladila i dungo la — arrange-le à ton gré
     - *ex.* a y’a yɛrɛ dungo ta — il a choisi à sa fantaisie
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

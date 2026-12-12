@@ -4,7 +4,7 @@ title: "sènnataamayɔrɔ"
 description: "Entrée du lexique (bamadaba) : sènnataamayɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) piste 'piétonne'
     - *ex.* k'òlu lában ní sènnataamayɔrɔ mɛ́tɛrɛ fìla-fìla yé — et les terminer par des pistes piétonnes de 2m (kb 5/05 p.2)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

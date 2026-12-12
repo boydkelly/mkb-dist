@@ -4,7 +4,7 @@ title: "jíbolisira"
 description: "Entrée du lexique (bamadaba) : jíbolisira, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* Jíbolisira mín bɛ́ kà dílan Kála kɔ́rɔnyanfan fɛ̀ — le canal qu'on est en train de creuser à l'est de Kala (kb  7/05 p.4)
     - *cf. syn.* kánari
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

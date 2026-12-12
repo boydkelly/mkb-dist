@@ -4,7 +4,7 @@ title: "go — gò, gó, kó"
 description: "Forme écrite go : gò, gó, kó (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "gó"
   - "kó"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-79", file: "corpus/proverbs/proverbs.md", line: 956, dyu: "I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.", fr: "Apprendre à pêcher est mieux que prier pour des poissons."}
-  - {source: verses, anchor: "v-32f62678", file: "corpus/verses/verses-22.md", line: 155, dyu: "Mɔgɔjugu koo ka go Masaba ye. Nga a be mɔgɔɲumanw kɛ a teriw ye.—Talenw 3:32.", fr: "Dieu déteste la personne pleine de détours, mais il se fait l’ami intime des hommes droits (Prov. 3:32)."}
 ---
 
 ## gò
@@ -49,13 +46,4 @@ x-attestations:
     - *ex.* à fɔ́ ká gó — c'est difficile à dire
     - *ex.* à sɔ̀rɔ mán gó — ce n'est pas difficile à trouver
 
-## Attestations
-
-### 💡 Proverbes
-
-- I dege mɔnni na, o ka fisa ni don go don jɛgɛ deli ye.
-
-### 📜 Versets
-
-- Mɔgɔjugu koo ka go Masaba ye. Nga a be mɔgɔɲumanw kɛ a teriw ye.—Talenw 3:32.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

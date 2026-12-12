@@ -4,7 +4,7 @@ title: "màsakɛya"
 description: "Entrée du lexique (bamadaba) : màsakɛya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) rendre roi
     - *ex.* à dén y'á màsakɛya — ses fils l'ont établi roi
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kàsoladonni"
 description: "Entrée du lexique (bamadaba) : kàsoladonni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) incarcération
     - *ex.* né má (kó) fóyi kɛ́ mín ká kán ní kàsoladonni yé (gn 40, 15) — je n'ai rien fait qui mérite la prison
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

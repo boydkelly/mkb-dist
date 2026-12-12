@@ -4,7 +4,7 @@ title: "foori — fòori, fòosi, fòri"
 description: "Forme écrite foori : fòori, fòosi, fòri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -33,3 +33,4 @@ x-dicts: [bamadaba]
     - *ex.* ní  jí má fòori... — si les dernières pluies font défaut ...
     - *cf. syn.* lában
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tɛrɛmɛn"
 description: "Entrée du lexique (julakan) : tɛrɛmɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -23,3 +23,4 @@ x-dicts: [julakan]
 - négocier, marchander
     - *ex.* sannikɛlaw ni feerelikɛlaw bɛ fɛɛnw sɔngɔ tɛrɛmɛ lɔgɔfiyɛ la. — les clients et marchands négocient les prix des articles au marché.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

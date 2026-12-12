@@ -4,7 +4,7 @@ title: "bilakoroya — blàkoro ya, bìlakoroya"
 description: "Forme écrite bilakoroya : blàkoro ya, bìlakoroya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vi) devenir garçonnet
+- (v vi) **[bla]** — devenir garçonnet
   - devenir "réfléchi"
     - *ex.* kàrisa ká cɛ̀nin bìlakoroyara — l'enfant d'un tel devient un garçonnet
 
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
 
 - (n) enfance
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

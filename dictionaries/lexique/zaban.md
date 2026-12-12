@@ -4,7 +4,7 @@ title: "zaban — zaban, zában"
 description: "Forme écrite zaban : zaban, zában (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "zaban"
   - "zában"
 x-dicts: [julakan, youssouf]
-x-attestations:
-  - {source: proverbs, anchor: "p302-22", file: "corpus/proverbs/proverbs.md", line: 2801, dyu: "Ni sula boro dɛsɛra zaban min ma, a b'a fɔ ko o kumunin lo.", fr: "Quand le singe ne peut pas atteindre la côcôta il dit que ce fruit-là est acide."}
 ---
 
 ## zaban
@@ -32,9 +30,4 @@ x-attestations:
 
 - fruit de passion (type de fruit à noyau…)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni sula boro dɛsɛra zaban min ma, a b'a fɔ ko o kumunin lo.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

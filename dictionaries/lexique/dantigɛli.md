@@ -4,7 +4,7 @@ title: "dàntigɛli"
 description: "Entrée du lexique (bamadaba) : dàntigɛli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
   - introduction
     - *ex.* dàntigɛli kɔ́nɔ, í bɛ́na kó mín lákali, í b'ó péreperelatigɛ — dans une introduction, tu précises ce que tu vas raconter ... (kb 2/06 p.8)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

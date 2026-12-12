@@ -4,7 +4,7 @@ title: "serikɛyɔrɔ"
 description: "Entrée du lexique (julakan) : serikɛyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,9 +14,6 @@ x-form: "serikɛyɔrɔ"
 x-form-loose: "serikeyoro"
 x-surfaces: ["serikɛyɔrɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 195, dyu: "O ka sunnakari domu fɔ o ma se ka taga serikɛyɔrɔ ra.", fr: "Ils ont tellement mangé qu'ils n'ont pas pu aller à la prière."}
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 372, dyu: "A bɔra serikɛyɔrɔ ra. A n'a tericɛw nana domuni kɛ.", fr: "Quand il eut quitté le lieu de la prière, il vint manger avec ses amis."}
 ---
 
 ## serikɛyɔrɔ
@@ -25,11 +22,4 @@ x-attestations:
 
 - (n) lieu de prière
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O ka sunnakari domu fɔ o ma se ka taga serikɛyɔrɔ ra.
-
-- A bɔra serikɛyɔrɔ ra. A n'a tericɛw nana domuni kɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

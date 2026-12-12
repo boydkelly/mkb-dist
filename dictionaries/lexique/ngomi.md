@@ -4,7 +4,7 @@ title: "ngómi"
 description: "Entrée du lexique (bamadaba) : ngómi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* ngómi dára sàgoma ìn ná — il y avait de la rosée ce matin
     - *ex.* sán bɛ́ nà  k'á kɔ́ tó  ngómi yé — la pluie vient et laisse le reste à la rosée
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

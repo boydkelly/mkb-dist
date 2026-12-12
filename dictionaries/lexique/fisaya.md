@@ -4,7 +4,7 @@ title: "fisaya — fisaya, fìsaya"
 description: "Forme écrite fisaya : fisaya, fìsaya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "fisaya"
   - "fìsaya"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 72, dyu: "« Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…", fr: "Un gros grain de sel sauta dans sa gueule."}
 ---
 
 ## fisaya
@@ -50,9 +48,4 @@ x-attestations:
   - préférer
     - *ex.* à y'á fìsaya  kà tó  dùgu kɔ́nɔ — il a préféré rester au village
 
-## Attestations
-
-### 🌿 Contes
-
-- « Ee Sura, ele ɲa fiyɛtɔ le ye nin ye o, ni i nana kasi ka bara fa, ni ne ka o ji min, o tɛna f…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

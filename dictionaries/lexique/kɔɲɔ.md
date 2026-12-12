@@ -4,7 +4,7 @@ title: "kɔɲɔ — kɔnyɔ, kɔ́ɲɔ, kɔ́ɲɛ"
 description: "Forme écrite kɔɲɔ : kɔnyɔ, kɔ́ɲɔ, kɔ́ɲɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -35,3 +35,4 @@ x-dicts: [julakan, bamadaba]
     - *ex.* ní kɔ́ɲɔ bɛ́ bɔ́, jí bɛ́ sìgi  kɔ́ɲɔmuso kùn, mìnni káma — lors de la noce, la mariée porte l'eau à boire (sur la route du domicile conjugal)
     - *cf. syn.* fùrasi, bóloko
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

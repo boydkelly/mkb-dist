@@ -4,7 +4,7 @@ title: "mugan — mugan, mùgan, múgan"
 description: "Forme écrite mugan : mugan, mùgan, múgan (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "mùgan"
   - "múgan"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-11", file: "corpus/contes/other/dyu/jaradenw.md", line: 71, dyu: "Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …", fr: "La lionne écarta les paupières du singe et elle y souffla."}
 ---
 
 ## múgan
@@ -79,9 +77,4 @@ x-attestations:
 
 - (v vt) sucer
 
-## Attestations
-
-### 🌿 Contes
-
-- Jara ka Sura ɲa waga k’a fiyɛ, kɔgɔ loloba dɔ panna ka ben Jara da ra, a k’o mugan, o diyara a …
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

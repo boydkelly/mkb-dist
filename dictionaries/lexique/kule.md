@@ -4,7 +4,7 @@ title: "kule — klé, kule, kóli, kùle, kúle, kúlen"
 description: "Forme écrite kule : klé, kule, kóli, kùle, kúle, kúlen (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "kúle"
   - "kúlen"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 271, dyu: "A ta den barara ka kule ci.", fr: "Brusquement, son enfant poussa un cri."}
 ---
 
 ## kúle
@@ -63,9 +61,4 @@ x-attestations:
 - (v vt) mélanger
     - *ex.* à bòonsi kúlelen bìlen ní  jɛ́ — sa barbe est rousse et blanche
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ta den barara ka kule ci.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

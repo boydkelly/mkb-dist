@@ -4,7 +4,7 @@ title: "faamu — faamu, famu, fàamu"
 description: "Forme écrite faamu : faamu, famu, fàamu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -62,3 +62,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - (v vt) comprendre
     - *ex.* á tɛ́  nìn ntàlen fàamu wá ? — vous ne comprenez pas ce proverbe ?
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

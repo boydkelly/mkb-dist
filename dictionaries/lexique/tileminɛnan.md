@@ -4,7 +4,7 @@ title: "tìleminɛnan"
 description: "Entrée du lexique (bamadaba) : tìleminɛnan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* mɔ̀gɔ tùn bɛ́ tìleminɛnan jɔ̀ màsakɛ kùnna — qn dressait un parasol au-dessus de la tête du roi (kb 6/06 p.4)
     - *cf. syn.* tìleminɛ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

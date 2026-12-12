@@ -4,7 +4,7 @@ title: "lɛ̀lɛ"
 description: "Entrée du lexique (bamadaba) : lɛ̀lɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* ù má lɛ̀lɛ  Ntègedo lá — ils ne se sont pas approchés de Ntegedo
     - *ex.* - mángorɔ má mɔ̀ bán ? - háli ù má lɛ̀lɛ fɔ́lɔ ! — les mangues ne sont pas encore mûres ? - elles en sont encore loin !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

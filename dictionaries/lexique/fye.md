@@ -4,7 +4,7 @@ title: "fye — fye, fyé"
 description: "Forme écrite fye : fye, fyé (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [sante, bamadaba]
   - fiel
     - *ex.* bámana kó : í tɛ́ sɛ̀gɛn ń'í fyé má dùuru — les bambara disent : tu ne peux te fatiguer sans remuer ta bile
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

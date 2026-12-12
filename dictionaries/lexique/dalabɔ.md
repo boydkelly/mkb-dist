@@ -4,7 +4,7 @@ title: "dalabɔ — dalabɔ, darabɔ, dálabɔ"
 description: "Forme écrite dalabɔ : dalabɔ, darabɔ, dálabɔ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "darabɔ"
   - "dálabɔ"
 x-dicts: [youssouf, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-53de1d89", file: "corpus/verses/verses-22.md", line: 1070, dyu: "An kana kɛ tɔgɔɲinilaw ye gwansan, ka to k’an tɔɲɔgɔnw darabɔ. An ɲaa kana bɔ an tɔɲɔgɔnw ka fɛ…", fr: "Ne cherchons pas à nous mettre en avant, nous provoquant les uns les autres, nous enviant les uns les autres (Gal. 5:26)."}
 ---
 
 ## dálabɔ
@@ -35,9 +33,4 @@ x-attestations:
 
 - (v vt) taquiner
 
-## Attestations
-
-### 📜 Versets
-
-- An kana kɛ tɔgɔɲinilaw ye gwansan, ka to k’an tɔɲɔgɔnw darabɔ. An ɲaa kana bɔ an tɔɲɔgɔnw ka fɛ…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

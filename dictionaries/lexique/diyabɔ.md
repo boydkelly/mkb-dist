@@ -4,7 +4,7 @@ title: "diyabɔ — diyabɔ, díyabɔ"
 description: "Forme écrite diyabɔ : diyabɔ, díyabɔ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "diyabɔ"
   - "díyabɔ"
 x-dicts: [youssouf, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-16", file: "corpus/proverbs/proverbs.md", line: 1746, dyu: "Mɔgɔ ka kan ka i pan ko dɔw kunna, janko i ye dunuɲa diyabɔ.", fr: "On doit sauter par-dessus certaines choses afin de pouvoir jouir de la vie."}
 ---
 
 ## díyabɔ
@@ -34,9 +32,4 @@ x-attestations:
 
 - (v) profiter de
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ ka kan ka i pan ko dɔw kunna, janko i ye dunuɲa diyabɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

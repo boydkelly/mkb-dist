@@ -4,7 +4,7 @@ title: "sɔŋa"
 description: "Entrée du lexique (julakan) : sɔŋa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "sɔŋa"
 x-form-loose: "songa"
 x-surfaces: ["sɔŋa"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
 ---
 
 ## sɔŋa
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) voleur
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

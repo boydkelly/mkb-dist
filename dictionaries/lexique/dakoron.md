@@ -4,7 +4,7 @@ title: "dákoron"
 description: "Entrée du lexique (bamadaba) : dákoron, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* òlu yé ù dákoron tìle bí sàba ní náani kɔ́nɔ — ils les assiégèrent pendant 34 jours(Ju 7, 20)
     - *cf. syn.* kóron
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

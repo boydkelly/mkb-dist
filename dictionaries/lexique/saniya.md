@@ -4,7 +4,7 @@ title: "saniya — saniya, sàniya, sániya"
 description: "Forme écrite saniya : saniya, sàniya, sániya (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sàniya"
   - "sániya"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-ba76e4c1", file: "corpus/verses/verses-22.md", line: 1375, dyu: "I tɔgɔ ka saniya.—Mat. 6:9, Bible senuma.", fr: "Que ton nom soit sanctifié (Mat. 6:9)."}
 ---
 
 ## sàniya
@@ -60,9 +58,4 @@ x-attestations:
 
 - (v vt) nettoyer
 
-## Attestations
-
-### 📜 Versets
-
-- I tɔgɔ ka saniya.—Mat. 6:9, Bible senuma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

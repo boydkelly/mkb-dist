@@ -4,7 +4,7 @@ title: "fálenya"
 description: "Entrée du lexique (bamadaba) : fálenya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* né ní  ń ká fálenya bɛ́ɛ, ń bɛ́  díɲɛ kàla mà — si plein que je sois, je suis encore bien conscient !
   - mâturité physique
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

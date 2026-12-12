@@ -4,7 +4,7 @@ title: "bolofa — bolofa, bólofa"
 description: "Forme écrite bolofa : bolofa, bólofa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [sante, bamadaba]
   - satisfaction
     - *ex.* bólofa bɛ́  à kàn — on a en elle une confiance parfaite
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

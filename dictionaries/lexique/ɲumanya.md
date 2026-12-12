@@ -4,7 +4,7 @@ title: "ɲumanya — ɲumanya, ɲùmanya"
 description: "Forme écrite ɲumanya : ɲumanya, ɲùmanya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [julakan, bamadaba]
   - bonne action
     - *ex.* ń'í tùn yé  í fà ká ɲùmanya síra táama, nìn tùn tɛ́  í sɔ̀rɔ — si tu avais suivi le bon chemin de ton père, ça ne te serait pas arrivé
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "misɛn — misɛn, mìsɛn"
 description: "Forme écrite misɛn : misɛn, mìsɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "misɛn"
   - "mìsɛn"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p298-36", file: "corpus/proverbs/proverbs.md", line: 2961, dyu: "Sa ɲa ka misɛn, nka boro tɛ su a ra.", fr: "Le serpent a des petits yeux, mais on ne peut y mettre le doigt (en signe de mépris)."}
 ---
 
 ## misɛn
@@ -38,9 +36,4 @@ x-attestations:
     - *ex.* à bólo ká mìsɛn — c'est un touche-à-tout
     - *ex.* à dála ká mìsɛn — il ne tient pas sa langue
 
-## Attestations
-
-### 💡 Proverbes
-
-- Sa ɲa ka misɛn, nka boro tɛ su a ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

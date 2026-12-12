@@ -4,7 +4,7 @@ title: "sibon — sibon, sìbon"
 description: "Forme écrite sibon : sibon, sìbon (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "sibon"
   - "sìbon"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-2", file: "corpus/proverbs/proverbs.md", line: 161, dyu: "Bakɔrɔnin ka sibon sɔrɔ, a ko « lukɛnɛ !»", fr: "Le bouc a trouvé une chambre, il demande la cour."}
 ---
 
 ## sibon
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) chambre à coucher
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bakɔrɔnin ka sibon sɔrɔ, a ko « lukɛnɛ !»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

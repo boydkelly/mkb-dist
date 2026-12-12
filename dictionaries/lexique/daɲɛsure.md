@@ -4,7 +4,7 @@ title: "dáɲɛsure"
 description: "Entrée du lexique (bamadaba) : dáɲɛsure, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) mot d'emprunt
     - *ex.* wálikan cáman dáɲɛ dònna bámanankan ná, à bɛ́ fɔ́ ù mà : dáɲɛsure — des mots de beaucoup de langues étrangères se sont introduits dans la langue bambara, on les appelle mots d'emprunt (kb 6/06 p.6)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

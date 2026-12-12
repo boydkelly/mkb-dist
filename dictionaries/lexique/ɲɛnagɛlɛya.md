@@ -4,7 +4,7 @@ title: "ɲɛnagɛlɛya — ɲɛ́ na gwɛlɛ ya, ɲɛ́nagɛlɛya, ɲɛ́nagɛ̀
 description: "Forme écrite ɲɛnagɛlɛya : ɲɛ́ na gwɛlɛ ya, ɲɛ́nagɛlɛya, ɲɛ́nagɛ̀lɛya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -32,3 +32,4 @@ x-dicts: [bamadaba]
 - (v vt) rendre obstiné
     - *ex.* à fílɛ, né yé í ɲɛ́nagɛlɛya ù ká ɲɛ́nagɛlɛya káma — je vais te rendre aussi obstiné qu'eux (Ez 3, 8) [rendre ton visage aussi dur que le leur]
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

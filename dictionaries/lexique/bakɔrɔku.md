@@ -4,7 +4,7 @@ title: "bàkɔrɔku"
 description: "Entrée du lexique (bamadaba) : bàkɔrɔku, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* kàrisa yé  bàkɔrɔku yé, à tɛ́  bòdingɛfifa ɲà, à t'á dátugu ɲà — un tel est une queue de bouc : elle ne peut éventer l'anus, elle ne peut l'obturer
     - *cf. syn.* fùgari
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

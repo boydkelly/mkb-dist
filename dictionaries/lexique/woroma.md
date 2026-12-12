@@ -4,7 +4,7 @@ title: "woroma — woloma, woroma, woroman, wóroma"
 description: "Forme écrite woroma : woloma, woroma, woroman, wóroma (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "woroman"
   - "wóroma"
 x-dicts: [julakan]
-x-attestations:
-  - {source: verses, anchor: "v-8ab704cc", file: "corpus/verses/verses-22.md", line: 735, dyu: "Ala ye ne dencɛ Solomani le woloma.—1 Til. Kib. 29:1.", fr: "Mon fils Salomon [est] celui que Dieu a choisi (1\u00a0Chron. 29:1)."}
 ---
 
 ## wóroma
@@ -29,9 +27,4 @@ x-attestations:
     - *ex.* a tɛ mɔgɔ woloma. — Il ne fait pas de différence entre les gens.
     - *ex.* an bɛ tiga woloma. — Nous trions les arachides.
 
-## Attestations
-
-### 📜 Versets
-
-- Ala ye ne dencɛ Solomani le woloma.—1 Til. Kib. 29:1.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "danna — dànna, dánna"
 description: "Forme écrite danna : dànna, dánna (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "dànna"
   - "dánna"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 389, dyu: "A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.", fr: "En tissant, ses pieds montaient et descendaient."}
 ---
 
 ## dànna
@@ -33,9 +31,4 @@ x-attestations:
     - *ex.* dánna tɛ́  wùlu lá — on se méfie d'un chien
   - maladie malveillante
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

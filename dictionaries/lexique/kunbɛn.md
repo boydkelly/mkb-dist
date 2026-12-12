@@ -4,7 +4,7 @@ title: "kunbɛn — kùnbɛn, kùnbɛ̀n"
 description: "Forme écrite kunbɛn : kùnbɛn, kùnbɛ̀n (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "kùnbɛn"
   - "kùnbɛ̀n"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 42, dyu: "Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.", fr: "Le bouc prit un autre chemin."}
 ---
 
 ## kùnbɛn
@@ -45,9 +43,4 @@ x-attestations:
   - réconcilier
     - *ex.* à yé  fà ní  à dén kùnbɛn — il a réconcilié le père et ses enfants
 
-## Attestations
-
-### 🌿 Contes
-
-- Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

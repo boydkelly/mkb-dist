@@ -4,7 +4,7 @@ title: "jeni — jeni, jèni"
 description: "Forme écrite jeni : jeni, jèni (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "jeni"
   - "jèni"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/jaradenw.md", line: 20, dyu: "O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…", fr: "Arrivé sous un baobab le lièvre dit\u00a0: «\u00a0Hyène, si chacun de nous écrasait la tête de son lionceau\u00a0!"}
 ---
 
 ## jèni
@@ -60,9 +58,4 @@ x-attestations:
   - émouvoir fortement
     - *ex.* ò kúma yé  né sɔ̀n jèni — cette parole m'a remué jusqu'au tréfonds de l'âme
 
-## Attestations
-
-### 🌿 Contes
-
-- O tagara se sirayiri dɔ ma, Sonsani ko : « Suruku, an bɛɛ ye an ta jaradenw kun ci ka taga o je…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

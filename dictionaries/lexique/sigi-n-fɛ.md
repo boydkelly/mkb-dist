@@ -4,7 +4,7 @@ title: "sìgi-ń-fɛ̀"
 description: "Entrée du lexique (bamadaba) : sìgi-ń-fɛ̀, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) émigré
     - *ex.* ní  mín tɛ́  Tàrawele yé, ò yé sìgi-ń-fɛ̀ yé  Fàlajɛ — celui qui n'est pas Tarawele est un étranger à Falajɛ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

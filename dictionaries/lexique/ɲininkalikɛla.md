@@ -4,7 +4,7 @@ title: "ɲìninkalikɛla"
 description: "Entrée du lexique (bamadaba) : ɲìninkalikɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) qui pose des questions
     - *ex.* ɲìninkalikɛla tɛ́ fìli — celui qui pose des questions ne se trompe pas
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

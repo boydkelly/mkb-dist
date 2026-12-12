@@ -4,7 +4,7 @@ title: "kari — kari, kàari, kàri, kári"
 description: "Forme écrite kari : kari, kàari, kàri, kári (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,12 +17,6 @@ x-surfaces:
   - "kàri"
   - "kári"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-28", file: "corpus/syllabaire/dyu/syllabaire.md", line: 226, dyu: "Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…", fr: "La nuit, un voleur est venu casser la porte, et est entré dans la maison : Il a volé le mortier de Fatimata l'a vendu, à une femme."}
-  - {source: proverbs, anchor: "p302-10", file: "corpus/proverbs/proverbs.md", line: 2131, dyu: "N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.", fr: "Si tu cours pour arriver avant la nuit, si tu tombes et te casse la jambe, tu arriveras après la nuit."}
-  - {source: proverbs, anchor: "p309-22", file: "corpus/proverbs/proverbs.md", line: 2256, dyu: "N'i ka i den wele ko sama, a bɛ yiri fɔlɔ min kari, o bɛ ben ele yɛrɛ le kan.", fr: "Si tu appelles ton fils « Eléphant », le premier arbre qu'il va faire tomber, tombera sur toi-même."}
-  - {source: proverbs, anchor: "p291-9", file: "corpus/proverbs/proverbs.md", line: 2486, dyu: "Ni Ala ka sen kari a b'a tagamacogo yira.", fr: "Si Dieu casse le pied, il montre comment marcher avec."}
-  - {source: proverbs, anchor: "p291-20", file: "corpus/proverbs/proverbs.md", line: 2561, dyu: "Ni fɛn ka dɔgɔya yɔrɔ min a bɛ kari o yɔrɔ le ra.", fr: "Là où c'est mince, c'est là que ça se casse."}
 ---
 
 ## kari
@@ -105,15 +99,4 @@ x-attestations:
     - *ex.* nɛ́nɛ kárila  à lá — le froid l'a pris brusquement
     - *ex.* à y'í kári  só kɔ́nɔ — il s'est précipité dans la maison
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Su fɛ, sɔn dɔ nana bonda kari ka dɔn bɔn kɔnɔ ka Fatimata ta kɔlɔn sɔŋa ka taga a feere muso dɔ…
-
-### 💡 Proverbes
-
-- N'i bɛ borira ko su bena ko i ra, n'i benna ka i woto kari, dugu bena gwɛ i ra.
-
-- N'i ka i den wele ko sama, a bɛ yiri fɔlɔ min kari, o bɛ ben ele yɛrɛ le kan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "pike"
 description: "Entrée du lexique (julakan) : pike, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -13,8 +13,6 @@ x-langs: [dyu]
 x-form: "pike"
 x-surfaces: ["pike"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-39", file: "corpus/syllabaire/dyu/syllabaire.md", line: 366, dyu: "O ka Musa pike ka fla caman kɛ a sen na.", fr: "On lui fit une injection et on le soigna bien."}
 ---
 
 ## pike
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) piqûre, injection
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O ka Musa pike ka fla caman kɛ a sen na.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

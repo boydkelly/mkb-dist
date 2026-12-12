@@ -4,7 +4,7 @@ title: "ga — gwà, gwá, gà, gá"
 description: "Forme écrite ga : gwà, gwá, gà, gá (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) cuisine
+- (n) **[gw]** — cuisine
     - *ex.* í ní gà ! — merci ! (adressé à la cuisinière)
   - famille
 
@@ -31,7 +31,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) véranda
+- (n) **[gw]** — véranda
     - *ex.* ù bɛ́ dòn  gá kɔ́rɔ síni — demain, ils seront circoncis
   - échafaudage
 
@@ -41,3 +41,4 @@ x-dicts: [bamadaba]
 
 - (onomat) chute énergique
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

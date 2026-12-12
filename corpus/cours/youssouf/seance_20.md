@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 20 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -19,6 +19,12 @@ x-category: "cours"
 ## LÉÇON 20 : KALANSEN MUGANNAN
 
 ### BARO TANNAN/THEME 10 : Premier jour de  à Abidjan
+
+<a id="baro-tannan-theme-10-premier-jour-de-a-abidjan"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **Contexte de communication** :: se la Abidjan.
 
 A ma mɔgɔ lɔn nka a kan ka a a yɛrɛ….
 A jigi la lotɛlibon na yanni a bɛ bon sɔrɔ ka sigi.

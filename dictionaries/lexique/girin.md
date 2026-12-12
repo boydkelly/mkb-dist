@@ -4,7 +4,7 @@ title: "girin — grín, gíni, gínin, gírin"
 description: "Forme écrite girin : grín, gíni, gínin, gírin (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "gínin"
   - "gírin"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p300-7", file: "corpus/proverbs/proverbs.md", line: 51, dyu: "« Lɔgɔ girin na », o ye tiɲɛ ye, nka « ne tɛ lɔ ni n' ma se so », walifɛn le b'i kun.", fr: "Le marché s'est terminé dans le désordre, mais celui qui dit qu'il ne s'arrêtera plus jusqu'à la maison, a certainement pris des choses d'autrui."}
 ---
 
 ## gírin
@@ -45,7 +43,7 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (vq/adj) lourd
+- (vq/adj) **[grin]** — lourd
     - *ex.* dòni mán gírin  à má — la charge n'est pas trop lourde pour lui
   - solide
     - *ex.* nìn bági kólo ká gírin — ce tissu est solide
@@ -58,9 +56,4 @@ x-attestations:
   - cher
     - *ex.* à dá ká gírin — son prix est élevé
 
-## Attestations
-
-### 💡 Proverbes
-
-- « Lɔgɔ girin na », o ye tiɲɛ ye, nka « ne tɛ lɔ ni n' ma se so », walifɛn le b'i kun.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

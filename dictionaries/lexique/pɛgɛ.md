@@ -4,7 +4,7 @@ title: "pɛ̀gɛ"
 description: "Entrée du lexique (bamadaba) : pɛ̀gɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) ruse
     - *ex.* à yé pɛ̀gɛ dá ń ná — il m'a posé un piège
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

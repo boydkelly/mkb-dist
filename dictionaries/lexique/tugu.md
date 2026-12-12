@@ -4,7 +4,7 @@ title: "tugu — tugu, tuguni, tùgu, túgu, túguni"
 description: "Forme écrite tugu : tugu, tuguni, tùgu, túgu, túguni (youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,16 +18,6 @@ x-surfaces:
   - "túgu"
   - "túguni"
 x-dicts: [youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-5", file: "corpus/proverbs/proverbs.md", line: 1721, dyu: "Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.", fr: "On peut gémir par exprès, mais on ne peut pas transpirer par exprès."}
-  - {source: verses, anchor: "v-4b814127", file: "corpus/verses/verses-22.md", line: 175, dyu: "Sutana dimininba jigira aw fɛ. A b’a lɔn ko a halakilon tɔɔ man jan tugu.—Yir. 12:12.", fr: "Le Diable est descendu vers vous en grande fureur, sachant qu’il lui reste peu de temps (Rév. 12:12)."}
-  - {source: verses, anchor: "v-be8b104b", file: "corpus/verses/verses-22.md", line: 355, dyu: "Kɔngɔ . . . tena u minɛ tugu.—Yir. 7:16.", fr: "Ils n’auront plus faim (Rév. 7:16)."}
-  - {source: verses, anchor: "v-7aaef149", file: "corpus/verses/verses-22.md", line: 1325, dyu: "Aw kalanbaga ten’a yɛrɛ dogo aw la tugu, aw ɲaa ben’a ye.—Ezayi 30:20.", fr: "Tu verras ton Grand Instructeur (Is. 30:20)."}
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 16, dyu: "O tora o ra, a nana se Wuru ma tuguni."}
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 42, dyu: "Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.", fr: "Le bouc prit un autre chemin."}
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 43, dyu: "Suruku ka a fo tuguni ko : « Bɔgɔgbɛni, i ni ce. »", fr: "Il courut vite et croisa la hyène plus loin."}
-  - {source: contes, anchor: "segment-06", file: "corpus/contes/other/dyu/dimi.md", line: 47, dyu: "Suruku k’a ɲininka tuguni ko : « I ma Wuru ye yan wa ?»", fr: "La hyène lui demanda\u00a0: «\u00a0Est-ce que tu as vu le chien par ici\u00a0?»"}
-  - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 58, dyu: "A donna dinga kɔnɔ, ka Suruku ye a yɔrɔ ma jan tuguni.", fr: "Le lièvre entra dans le trou."}
 ---
 
 ## túgu
@@ -102,21 +92,4 @@ x-attestations:
     - *ex.* màa b'í túgu kà ŋúna, à t'í túgu kà wɔ̀si — (dicton)on peut faire semblant de gémir, on ne fait pas semblant de transpirer
     - *cf. syn.* dábɔ à káma
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.
-
-### 📜 Versets
-
-- Sutana dimininba jigira aw fɛ. A b’a lɔn ko a halakilon tɔɔ man jan tugu.—Yir. 12:12.
-
-- Kɔngɔ . . . tena u minɛ tugu.—Yir. 7:16.
-
-### 🌿 Contes
-
-- O tora o ra, a nana se Wuru ma tuguni.
-
-- Bakɔrɔni munumununa ka taga Suruku kunbɛn tuguni.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

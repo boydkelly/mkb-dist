@@ -4,7 +4,7 @@ title: "kafo — kafo, kàfo"
 description: "Forme écrite kafo : kafo, kàfo (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -38,3 +38,4 @@ x-dicts: [sante, bamadaba]
   - s'unir
     - *ex.* à mùso ní  cɛ̀ wɛ́rɛ tùn kàfora  ɲɔ́gɔn fɛ̀ — sa femme s'était unie à un autre homme
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

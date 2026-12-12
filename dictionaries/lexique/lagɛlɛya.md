@@ -4,7 +4,7 @@ title: "lagɛlɛya — lá gwɛ̀lɛ ya, lágɛ̀lɛya, rɔ́ gwɛ̀lɛ ya, rɔ�
 description: "Forme écrite lagɛlɛya : lá gwɛ̀lɛ ya, lágɛ̀lɛya, rɔ́ gwɛ̀lɛ ya, rɔ́ gɛ̀lɛ ya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -27,3 +27,4 @@ x-dicts: [bamadaba]
 - (v vt) rendre solide
     - *ex.* í jà lágɛlɛya ! — prends courage ! ose ! vas-y !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kunnasiri — kùnnasiri, kùnnasìri"
 description: "Forme écrite kunnasiri : kùnnasiri, kùnnasìri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
 - (v vt) faire honte
     - *ex.* à y'á kùnnasiri  à ká ɲùmandɔnbaliya kó lá — il lui a fait honte pour son ingratitude
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

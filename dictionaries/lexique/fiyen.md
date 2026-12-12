@@ -4,7 +4,7 @@ title: "fiyen — fiyen, fyén, fíyen"
 description: "Forme écrite fiyen : fiyen, fyén, fíyen (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "fyén"
   - "fíyen"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-19", file: "corpus/proverbs/proverbs.md", line: 1761, dyu: "Mɔgɔ kelen ɲa wɔɔrɔ, o tuma fiyen tɛ dugu ra wa ?", fr: "Toi seul tu as six yeux ! Est ce qu'il n'y a pas d'aveugle dans le village ?"}
 ---
 
 ## fiyen
@@ -32,7 +30,7 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (n) aveugle
+- (n) **[fy]** — aveugle
     - *ex.* ù yé  fíyen ɲìninka — ils ont interrogé l'aveugle
   - cécité
 
@@ -43,9 +41,4 @@ x-attestations:
 - (v vt) rendre aveugle
     - *ex.* màra bɛ́  màa fíyen — l'onchocercose rend les gens aveugles
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ kelen ɲa wɔɔrɔ, o tuma fiyen tɛ dugu ra wa ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "geren — gwèren, gwéren, gèren, géren"
 description: "Forme écrite geren : gwèren, gwéren, gèren, géren (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (adj) fruit vert
+- (adj) **[gw]** — fruit vert
     - *ex.* sì géren — fruit vert de karité
   - jeune animal
     - *ex.* bà géren — une chevrette
@@ -48,8 +48,9 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) boucher
+- (v vt) **[gw]** — boucher
   - damer
     - *ex.* tàbadaa wò gérenna — le tuyau de la pipe est bouché
     - *ex.* sóbili géren — damer une terrasse
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

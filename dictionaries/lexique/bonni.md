@@ -4,7 +4,7 @@ title: "bónni"
 description: "Entrée du lexique (bamadaba) : bónni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* ń'í yé  fíyentɔ kán mɛ́n kó : "án kà  bónni kɛ́", à bɛ́  kábakuru cɛ́mancɛ lá
     - *ex.* sí tú énten ún áveugle díre "lánçon!", c'é qú'í é áu mílieu dé píerre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "gwɛsɛ — gbɛsɛ, gwɛ́sɛ"
 description: "Forme écrite gwɛsɛ : gbɛsɛ, gwɛ́sɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "gbɛsɛ"
   - "gwɛ́sɛ"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p393-6", file: "corpus/proverbs/proverbs.md", line: 1476, dyu: "Kuma man kan ka kɛ gwɛsɛ ye k'a bɛn mɔgɔ kelen da ma.", fr: "La prole ne doit pas être un cure-dent pour la laisser dans la bouche d'une seule personne."}
 ---
 
 ## gwɛ́sɛ
@@ -26,9 +24,4 @@ x-attestations:
 
 - cure-dent
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kuma man kan ka kɛ gwɛsɛ ye k'a bɛn mɔgɔ kelen da ma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "mɔn — mɔn, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔn : mɔn, mɔ̀n, mɔ́, mɔ́n (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "mɔ́"
   - "mɔ́n"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-30", file: "corpus/proverbs/proverbs.md", line: 2451, dyu: "Namara tɛ basi mɔn.", fr: "La malhonnêteté ne fait pas cuire le couscous."}
 ---
 
 ## mɔ́n
@@ -90,9 +88,4 @@ x-attestations:
 
 - (v vt) pêcher
 
-## Attestations
-
-### 💡 Proverbes
-
-- Namara tɛ basi mɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

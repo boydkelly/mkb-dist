@@ -4,7 +4,7 @@ title: "ɲɔni — ɲɔ̀ni, ɲɔ̀nin"
 description: "Forme écrite ɲɔni : ɲɔ̀ni, ɲɔ̀nin (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "ɲɔ̀ni"
   - "ɲɔ̀nin"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
 ---
 
 ## ɲɔ̀ni
@@ -33,9 +31,4 @@ x-attestations:
 - (n) rougeole
     - *cf. syn.* ɲɔ̀nisan, mìsɛnmannin
 
-## Attestations
-
-### 🌿 Contes
-
-- Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

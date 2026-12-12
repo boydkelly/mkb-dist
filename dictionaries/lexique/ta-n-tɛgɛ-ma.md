@@ -4,7 +4,7 @@ title: "tà-ń-tɛ́gɛ-má"
 description: "Entrée du lexique (bamadaba) : tà-ń-tɛ́gɛ-má, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) flagrant délit
     - *ex.* tàntɛgɛma ká gó sòn yé — le flagrant délit ne plaît pas au voleur
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

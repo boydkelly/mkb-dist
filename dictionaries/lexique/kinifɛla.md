@@ -4,7 +4,7 @@ title: "kínifɛla"
 description: "Entrée du lexique (bamadaba) : kínifɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* yɔ́rɔ cáman bón dá dè bɛ́ yɛ̀lɛ  í kínifɛla fɛ̀ — en beaucoup d'endroits, la porte de la case s'ouvre du côté droit
     - *cf. syn.* kíniyanfan
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

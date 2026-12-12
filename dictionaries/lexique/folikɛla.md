@@ -4,7 +4,7 @@ title: "fòlikɛla"
 description: "Entrée du lexique (bamadaba) : fòlikɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) parleur
-  - parleur
-  - parleur
+- (n) personne qui fait les condoléances
+  - qui fait les salutations
+  - qui fait les remerciements
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

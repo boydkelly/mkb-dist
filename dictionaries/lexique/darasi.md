@@ -4,7 +4,7 @@ title: "darasi — darasi, dárasi"
 description: "Forme écrite darasi : darasi, dárasi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "darasi"
   - "dárasi"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-36", file: "corpus/syllabaire/dyu/syllabaire.md", line: 321, dyu: "Musa ko, «I b'a feere darasi looru looru.»", fr: "Moussa dit : « Tu vends à 25 F le tas. »"}
 ---
 
 ## dárasi
@@ -40,9 +38,4 @@ x-attestations:
 
 - cinq francs
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa ko, «I b'a feere darasi looru looru.»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

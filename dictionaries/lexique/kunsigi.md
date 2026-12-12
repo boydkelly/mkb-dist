@@ -4,7 +4,7 @@ title: "kunsigi — kunsigi, kùnsi, kùnsigi"
 description: "Forme écrite kunsigi : kunsigi, kùnsi, kùnsigi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
-## kunsigi
+## kùnsigi
 
 *julakan (dyu)*
 
@@ -52,3 +52,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) chevelure
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

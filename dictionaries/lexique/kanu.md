@@ -4,7 +4,7 @@ title: "kanu — kani, kanu, kàni, kànu, kànun"
 description: "Forme écrite kanu : kani, kanu, kàni, kànu, kànun (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,14 +18,6 @@ x-surfaces:
   - "kànu"
   - "kànun"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-87992848", file: "corpus/verses/verses-22.md", line: 450, dyu: "[Krista] ye ne kanu fɔɔ k’a yɛrɛ di ne kɔsɔn.—Gal. 2:20.", fr: "[Christ] m’a aimé et s’est livré lui-\u200bmême pour moi (Gal. 2:20)."}
-  - {source: verses, anchor: "v-891796f2", file: "corpus/verses/verses-22.md", line: 470, dyu: "Aw ye ɲɔgɔn kanu bari n’i ko Ala, i ko ɲɔgɔn kanuya. Mɔgɔ o mɔgɔ b’a mɔgɔɲɔgɔn kanu, o tigi ye …", fr: "Continuons à nous aimer les uns les autres, parce que l’amour vient de Dieu, et toute personne qui aime est née de Dieu et connaît Dieu (1\u00a0Jean 4:7)."}
-  - {source: verses, anchor: "v-9dbe26b0", file: "corpus/verses/verses-22.md", line: 620, dyu: "[Jehova b’an] kanu.—Ezayi 63:9.", fr: "Dieu est plein de tendre affection (Jacq. 5:11)."}
-  - {source: verses, anchor: "v-2858c2dd", file: "corpus/verses/verses-22.md", line: 740, dyu: "Aw ye ɲɔgɔn kanu.—1 Zan 4:7.", fr: "Continuons à nous aimer les uns les autres (1\u00a0Jean 4:7)."}
-  - {source: verses, anchor: "v-91b3e09c", file: "corpus/verses/verses-22.md", line: 995, dyu: "Aw ye ɲɔgɔn kanu bari n’i ko Ala, i ko ɲɔgɔn kanuya.—1 Zan 4:7.", fr: "Continuons à nous aimer les uns les autres, parce que l’amour vient de Dieu (1\u00a0Jean 4:7)."}
-  - {source: verses, anchor: "v-5defbcc4", file: "corpus/verses/verses-22.md", line: 1015, dyu: "Aw ka ɲɔgɔn kanu kosɔbɛ n’aw dusu bɛɛ ye.—1 Piyɛri 1:22.", fr: "Aimez-\u200bvous les uns les autres intensément, avec le cœur (1\u00a0Pierre 1:22)."}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 9, dyu: "K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,", fr: "Considérant qu’il est essentiel d’encourager le développement de relations amicales entre nations,"}
 ---
 
 ## kànu
@@ -79,15 +71,4 @@ x-attestations:
   - désirer
     - *ex.* ù y'á kànu... — il leur a plu de ...
 
-## Attestations
-
-### 📜 Versets
-
-- [Krista] ye ne kanu fɔɔ k’a yɛrɛ di ne kɔsɔn.—Gal. 2:20.
-
-- Aw ye ɲɔgɔn kanu bari n’i ko Ala, i ko ɲɔgɔn kanuya. Mɔgɔ o mɔgɔ b’a mɔgɔɲɔgɔn kanu, o tigi ye …
-
-### ⚖️ UDHR
-
-- K’a d’a kan ko kanu jiidili ka kan ka kɔkɔrɔdon kabilaw ni ɲɔgɔn cɛ,
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "yɛ̀lɛmabolo"
 description: "Entrée du lexique (bamadaba) : yɛ̀lɛmabolo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) type d’activité
     - *ex.* Í bɛ́ né yɛ̀lɛmabolo bɛ́ɛ dɔ́n — tu es au courant de toutes mes activités (Ps 139, 3) (de tout ce que je fais, de mes manières d'agir : sb)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

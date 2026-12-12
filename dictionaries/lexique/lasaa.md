@@ -4,7 +4,7 @@ title: "lásàa"
 description: "Entrée du lexique (bamadaba) : lásàa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) bien voir
     - *ex.* à m'á yé  k'à lásaa — il ne l'a pas bien distingué, il n'a fait que l'entrevoir
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

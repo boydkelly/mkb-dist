@@ -4,7 +4,7 @@ title: "lògolagaya"
 description: "Entrée du lexique (bamadaba) : lògolagaya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -28,3 +28,4 @@ x-dicts: [bamadaba]
 - (v vr) ne pas réagir
     - *ex.* í kàn'í lògolagaya  bàna bólo ! — lutte contre la maladie !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

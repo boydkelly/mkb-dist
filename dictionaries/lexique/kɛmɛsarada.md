@@ -4,7 +4,7 @@ title: "kɛ̀mɛsarada"
 description: "Entrée du lexique (bamadaba) : kɛ̀mɛsarada, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) pourcentage
     - *ex.* kɛ̀mɛsarada lá, fòro 40 yé ɲɔ̀foro yé... — en pourcentage, 40% des champs (détruits par les sauterelles) sont des champs de mil (kb 10/04 p.1)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kara — kàra, kára"
 description: "Forme écrite kara : kàra, kára (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "kàra"
   - "kára"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-26", file: "corpus/proverbs/proverbs.md", line: 1371, dyu: "Kɔlɔnkɔnɔ banba, n'i benna a kan, kara, n'a benna i kan, kara.", fr: "Crocodile dans un puits : tu tombes sur lui, c'est grave ! Il tombe sur toi c'est grave !"}
 ---
 
 ## kàra
@@ -46,9 +44,4 @@ x-attestations:
 - (v vr) s'efforcer
     - *cf. syn.* jíjaa y'á kára  kà báara bán
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kɔlɔnkɔnɔ banba, n'i benna a kan, kara, n'a benna i kan, kara.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

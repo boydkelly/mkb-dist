@@ -4,7 +4,7 @@ title: "kɔrɔmuso — kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso"
 description: "Forme écrite kɔrɔmuso : kɔrɔmuso, kɔ̀rɔmuso, kɔ̀so, kɔ̀ɔ muso (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -57,3 +57,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) cousine aînée
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

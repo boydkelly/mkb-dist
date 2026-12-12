@@ -4,7 +4,7 @@ title: "kununama — kúnun nama, kúnunama"
 description: "Forme écrite kununama : kúnun nama, kúnunama (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (adj) tel qu'il était hier
     - *ex.* Túmutu kúnunama tùn bɛ́ sánga mín ná... — le renom qu'avait Tombouctou autrefois ... (kb 10/05 p.9)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

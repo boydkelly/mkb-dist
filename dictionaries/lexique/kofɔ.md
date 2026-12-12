@@ -4,7 +4,7 @@ title: "kofɔ — kofɔ, kófɔ"
 description: "Forme écrite kofɔ : kofɔ, kófɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -48,3 +48,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
     - *ex.* ń yé  fɛ́n mín kó'í yé, í m'ó dí ń má — tu ne m'as pas donné ce dont je t'ai parlé
   - annoncer
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

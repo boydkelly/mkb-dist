@@ -4,7 +4,7 @@ title: "nàfantanya"
 description: "Entrée du lexique (bamadaba) : nàfantanya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) rendre sans profit
     - *ex.* ní bálokodɛsɛ bɛ́ bágan fàga kà dùgukolo nàfantanya, án kɛ́wale júgu sèn b'o la — si le manque de nourriture tue le bétail et rend la terre sans profit, nos mauvaises actions y ont leur part (kb 2/06 p.7)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

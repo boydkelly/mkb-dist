@@ -4,7 +4,7 @@ title: "yɛlɛ — yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ"
 description: "Forme écrite yɛlɛ : yɛlɛ, yɛlɛn, yɛɛlɛ, yɛ̀lɛ, yɛ̀lɛn, yɛ́lɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,11 +20,6 @@ x-surfaces:
   - "yɛ̀lɛn"
   - "yɛ́lɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 108, dyu: "A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.", fr: "Il s'est assis dans la cour et a bu la bouillie avec une cuillère en bois."}
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 389, dyu: "A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.", fr: "En tissant, ses pieds montaient et descendaient."}
-  - {source: proverbs, anchor: "p294-11", file: "corpus/proverbs/proverbs.md", line: 961, dyu: "I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.", fr: "L'arbre dans lequel ton père montait, même si tu ne peux pas monter à cet arbre, tu dois pouvoir au moins poser ta main sur son tronc."}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 13, dyu: "Sula tagara yɛlɛn yiri kan ka sigi yi.", fr: "Personne ne le voyait."}
 ---
 
 ## yɛ́lɛ
@@ -130,19 +125,4 @@ x-attestations:
     - *ex.* yɛ́lɛ...mà — se moquer de ...
     - *ex.* à yɛ́lɛla  à mà — il s'est moqué de lui
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A sigira lu kɔnɔ ka baga min ni yɛlɛn ye.
-
-- A bɛ jese danna. A sen bɛ yɛlɛn ka jigi.
-
-### 💡 Proverbes
-
-- I fa yɛlɛnna yiri min na, hali n'i ma se ka yɛlɛ o yiri ra, i ka kan ka se ka i boro la a jura.
-
-### 🌿 Contes
-
-- Sula tagara yɛlɛn yiri kan ka sigi yi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

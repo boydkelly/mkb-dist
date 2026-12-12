@@ -4,7 +4,7 @@ title: "túlokɔrɔdiya"
 description: "Entrée du lexique (bamadaba) : túlokɔrɔdiya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) amadouer
     - *ex.* gófɛrɛnama yé sɛ̀nɛkɛla túlokɔrɔdiya, kà à má nà ní ángere yé — Le gouvernement a dit de belles paroles aux paysans mais il n'a pas apporté l'engrais (kb 10/05 p.7)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

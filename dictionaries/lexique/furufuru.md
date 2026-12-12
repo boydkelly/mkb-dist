@@ -4,7 +4,7 @@ title: "furufuru — furufuru, fòroforo, fùrufuru, fúrufuru"
 description: "Forme écrite furufuru : furufuru, fòroforo, fùrufuru, fúrufuru (sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -58,3 +58,4 @@ x-dicts: [sante, bamadaba]
 
 - (v vt) asperger avec la bouche
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kobi — kobi, kòbi, kɔ́bi"
 description: "Forme écrite kobi : kobi, kòbi, kɔ́bi (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -39,3 +39,4 @@ x-dicts: [youssouf, bamadaba]
 - (v vt) baiser
     - *ex.* mùso kòbi — s'unir à une femme
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

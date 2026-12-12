@@ -4,7 +4,7 @@ title: "dánɛ̀ri"
 description: "Entrée du lexique (bamadaba) : dánɛ̀ri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vr) faire serment
     - *ex.* à y'í dánɛri  bási lá kó : à tɛ́ táa Bàmakɔ bìlen — il a juré sur les fétiches qu'il n'irait plus à Bamakɔ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

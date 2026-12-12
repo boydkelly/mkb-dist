@@ -4,7 +4,7 @@ title: "kó-tó-ɲɔ́gɔn-tá-lá"
 description: "Entrée du lexique (bamadaba) : kó-tó-ɲɔ́gɔn-tá-lá, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) service mutuel
     - *ex.* kó-tó-ɲɔ́gɔn-tá-lá bɛ́  kàratabugu sì cáya : — renoncer à ses occupations pour celles d'autrui allonge la durée de vie d'une paillote (dicton)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

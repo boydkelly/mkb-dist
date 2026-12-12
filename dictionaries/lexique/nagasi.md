@@ -4,7 +4,7 @@ title: "nagasi — nagasi, nàgasi"
 description: "Forme écrite nagasi : nagasi, nàgasi (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "nagasi"
   - "nàgasi"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-74ca7e42", file: "corpus/verses/verses-22.md", line: 280, dyu: "A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.", fr: "Ce royaume […] pulvérisera tous ces royaumes et y mettra fin (Dan. 2:44)."}
 ---
 
 ## nagasi
@@ -40,9 +38,4 @@ x-attestations:
     - *ex.* à y'á ká nàfolo nàgasi — il a dilapidé ses biens
     - *cf. syn.* hàlaki
 
-## Attestations
-
-### 📜 Versets
-
-- A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

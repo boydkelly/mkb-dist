@@ -4,7 +4,7 @@ title: "nyafa — nyafa, nyáfa"
 description: "Forme écrite nyafa : nyafa, nyáfa (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [youssouf]
 - satisfaire
     - *ex.* i ka baara min kɛ a ka n nyafa — Je suis satisfait de ton travail (litt - le travail que tu as fait m’a satisfait)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

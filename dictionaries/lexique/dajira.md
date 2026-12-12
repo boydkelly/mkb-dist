@@ -4,7 +4,7 @@ title: "dajira — dá yìra, dájìra"
 description: "Forme écrite dajira : dá yìra, dájìra (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* dáyira...lá — j'ai une difficulté, je suis venu te l'exposer
     - *ex.* ń kɔ́nɔgannen  kó dɔ́ lá, ń nàlen  à dájira  é lá
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

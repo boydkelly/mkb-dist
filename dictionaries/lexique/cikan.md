@@ -4,7 +4,7 @@ title: "cikan — cikan, cíkan"
 description: "Forme écrite cikan : cikan, cíkan (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "cikan"
   - "cíkan"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
 ---
 
 ## cíkan
@@ -44,13 +41,4 @@ x-attestations:
 
 - (n) commission
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.
-
-### 🌿 Contes
-
-- Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bɛɛnninkɛ — bɛ́n nin kɛ, bɛ́ɛnninkɛ"
 description: "Forme écrite bɛɛnninkɛ : bɛ́n nin kɛ, bɛ́ɛnninkɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 
 - (n) neveu
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

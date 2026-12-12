@@ -4,7 +4,7 @@ title: "sumu — sumu, sumuni, sùmu, sùmun, súmu, súmuni"
 description: "Forme écrite sumu : sumu, sumuni, sùmu, sùmun, súmu, súmuni (youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -53,3 +53,4 @@ x-dicts: [youssouf, sante, bamadaba]
 
 - (n) veillée
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

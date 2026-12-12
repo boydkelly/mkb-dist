@@ -4,7 +4,7 @@ title: "lákɛnɛ"
 description: "Entrée du lexique (bamadaba) : lákɛnɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
   - veiller à la bonne santé
     - *ex.* nìn fúra yé  né lákɛnɛ — ce remède m'a guéri
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

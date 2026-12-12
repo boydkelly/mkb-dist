@@ -4,7 +4,7 @@ title: "bágankulu"
 description: "Entrée du lexique (bamadaba) : bágankulu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) troupeau
     - *ex.* "Né ní  bágankulu mín bɛ̀nna, í bɛ́  à fɛ̀  kà mùn kɛ́ ní  ò yé?" — que comptais-tu faire avec tout ce troupeau que j'ai rencontré ? (gn 33, 8)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

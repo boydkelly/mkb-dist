@@ -4,7 +4,7 @@ title: "nansɔngɔ"
 description: "Entrée du lexique (julakan) : nansɔngɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [julakan]
     - *ex.* Muso bɛ se ka a cɛ dɛmɛ ka bon sara, walima ka nansɔngɔ dafa. — Une femme peut aider son mari a payer la maison ou bien combler les dépenses de la cuisine.
     - *cf.* sɔ̀ngɔ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

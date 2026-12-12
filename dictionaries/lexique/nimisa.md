@@ -4,7 +4,7 @@ title: "nimisa — nimisa, nimisi, nìmisa, nímisa, nímisi"
 description: "Forme écrite nimisa : nimisa, nimisi, nìmisa, nímisa, nímisi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "nímisa"
   - "nímisi"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-20", file: "corpus/proverbs/proverbs.md", line: 726, dyu: "Fɛn min firibaga tɛ nimisa, o tɔmɔbaga tɛ ɲagari.", fr: "Ce que quelqu'un a jeté sans regret, celui qui le ramasse n'aura pas de joie."}
-  - {source: proverbs, anchor: "pothers-13", file: "corpus/proverbs/proverbs.md", line: 1966, dyu: "Mɔgɔ tɛ ko kɛ ka nimisa.", fr: "On ne faire rien pour avoir des remords."}
-  - {source: verses, anchor: "v-fb992dcf", file: "corpus/verses/verses-22.md", line: 945, dyu: "[Jehova] t’a fɛ mɔgɔ si ka halaki, a b’a fɛ bɛɛ ka se ka nimisa ka faran a ka kojuguw la.—2 Piy…", fr: "[Dieu] ne veut pas que même un seul soit détruit, mais il veut que tous parviennent au repentir (2\u00a0Pierre 3:9)."}
 ---
 
 ## nìmisa
@@ -66,15 +62,4 @@ x-attestations:
 
 - (v vi) regretter
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fɛn min firibaga tɛ nimisa, o tɔmɔbaga tɛ ɲagari.
-
-- Mɔgɔ tɛ ko kɛ ka nimisa.
-
-### 📜 Versets
-
-- [Jehova] t’a fɛ mɔgɔ si ka halaki, a b’a fɛ bɛɛ ka se ka nimisa ka faran a ka kojuguw la.—2 Piy…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

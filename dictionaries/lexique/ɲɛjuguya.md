@@ -4,7 +4,7 @@ title: "ɲɛ́juguya"
 description: "Entrée du lexique (bamadaba) : ɲɛ́juguya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
 - (v vt) demander
     - *ex.* ní  né b'á ɲɛ́juguya  fɛ́n ná, ò ká gó  à yé : ní  né bɛ́  fɛ́n ɲɛ́juguya  à lá — quand je lui demande quelque chose, cela ne lui plaît pas
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

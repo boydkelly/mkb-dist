@@ -4,7 +4,7 @@ title: "flancɛ — flancɛ, flàncɛ"
 description: "Forme écrite flancɛ : flancɛ, flàncɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -40,3 +40,4 @@ x-dicts: [julakan, youssouf, coulibaly]
 - distance, différence frontière
     - *ex.* a flancɛ man jan ka bɔ yan ka taa Abkjan — La distance entre ici et Abidjan n'est pas longue
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "biɲɛ — biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bí�
 description: "Forme écrite biɲɛ : biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bíɲɛ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,6 @@ x-surfaces:
   - "bíyɛn"
   - "bíɲɛ"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p304-10", file: "corpus/proverbs/proverbs.md", line: 2526, dyu: "Ni biɲɛ ɲinibaga yɛrɛ sen lanin bɛ biɲɛnkala kan, o biɲɛ tɛ se ka ye.", fr: "Si celui qui cherche l'aiguille a lui-même son pied dessus, on ne verra jamais cetta aiguille."}
 ---
 
 ## bìɲɛ
@@ -52,9 +50,4 @@ x-attestations:
 - (n) corne
   - remède
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni biɲɛ ɲinibaga yɛrɛ sen lanin bɛ biɲɛnkala kan, o biɲɛ tɛ se ka ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

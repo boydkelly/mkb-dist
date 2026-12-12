@@ -4,7 +4,7 @@ title: "lábatobaliya"
 description: "Entrée du lexique (bamadaba) : lábatobaliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) inobservance
     - *ex.* ò yé síraba sàriya lábatobaliya ɲàngili mùsaka dànnatigɛ — (tel article de la loi) a précisé les amendes de l'inobservance du code de la route (kb 12/05 p.5)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jankata"
 description: "Entrée du lexique (julakan) : jankata, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -23,3 +23,4 @@ x-dicts: [julakan]
     - *ex.* tere y'an kisi nɛnɛ jankata ma. — Le soleil nos protège de la souffrance de froid.
     - *cf. syn.* tɔɔrɔ, ɲágwan, gwɛlɛya
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

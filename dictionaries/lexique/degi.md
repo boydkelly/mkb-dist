@@ -4,7 +4,7 @@ title: "degi — degi, dègi"
 description: "Forme écrite degi : degi, dègi (julakan, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,9 +15,6 @@ x-surfaces:
   - "degi"
   - "dègi"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p295-1", file: "corpus/proverbs/proverbs.md", line: 1916, dyu: "Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.", fr: "On n'apprend pas au vieux singe à décortiquer les arachides."}
-  - {source: proverbs, anchor: "p301-7", file: "corpus/proverbs/proverbs.md", line: 3241, dyu: "Surugu ko, ko mɔgɔ ka kan k'i yɛrɛ degi sensabatagama ra, lon dɔ kosɔn.", fr: "L'hyène dit qu'il est bon d'apprendre à marcher à trois pattes, en prévision de certains jours."}
 ---
 
 ## dègi
@@ -53,11 +50,4 @@ x-attestations:
     - *ex.* a be degila sɛbɛli la / a be sebɛli degila — Il apprend à écrire
     - *ex.* a be Musa degila dundunfɔ la — Il apprend à jouer du tambour à Moussa
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ tɛ gwɔncɛkɔrɔba degi tigawɔrɔ ra.
-
-- Surugu ko, ko mɔgɔ ka kan k'i yɛrɛ degi sensabatagama ra, lon dɔ kosɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

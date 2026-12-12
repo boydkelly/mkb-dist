@@ -4,7 +4,7 @@ title: "timi — timi, tími"
 description: "Forme écrite timi : timi, tími (julakan, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -53,3 +53,4 @@ x-dicts: [julakan, sante, bamadaba]
     - *ex.* fɔ́ nɛ́nɛ ká tími í lá, í bɛ́ sɛ̀gɛn — avant que tu ne t'habitues au froid, c'est pénible (avant que le froid ne te devienne supportable ...)
     - *cf. syn.* jó (avec la même construction)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

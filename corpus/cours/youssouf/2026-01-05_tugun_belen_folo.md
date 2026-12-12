@@ -1,6 +1,6 @@
 ---
 type: Cours
-title: "Quelques précisions sur l&#8217;usage de tugun belen et fɔlɔ"
+title: "Quelques précisions sur l’usage de tugun belen et fɔlɔ"
 x-id: ""
 x-author: "Youssouf DIARRASSOUBA"
 x-date: "2026-01-05"
@@ -9,12 +9,12 @@ tags: []
 description: "Quelques précisions sur l'usage de tugun, belen et fɔlɔ"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---
 
-# Quelques précisions sur l&#8217;usage de tugun belen et fɔlɔ
+# Quelques précisions sur l’usage de tugun belen et fɔlɔ
 
 ## Quelques précisions sur l’usage des termes suivants : « tugun », « belen » et « fᴐlᴐ »
 
@@ -22,8 +22,9 @@ x-category: "Julakan"
 
 « encore » avec l’idée de répétition : à nouveau, de nouveau, une fois de plus…
 
-**[glossary]**
-<!-- okf:glossary -->
+<a id="tugun"></a>
+**[examples]**
+<!-- okf:examples -->
 
 - **À ka domuni kɛ tugun** :: Il a mangé de nouveau
 - **N furumuso bɛna n wele tugun** :: Mon épouse m’appellera de nouveau
@@ -35,8 +36,9 @@ x-category: "Julakan"
 
 « encore » marquant la persistance d'une action ou d'un état au moment considéré.
 
-**[glossary]**
-<!-- okf:glossary -->
+<a id="belen"></a>
+**[examples]**
+<!-- okf:examples -->
 
 - **À bɛ baarakeyɔrɔ la belen** :: Il est encore au travail (il est toujours au travail)
 - **Aminata bɛ sunɔgɔ la belen** :: Aminata dort encore (toujours)
@@ -48,8 +50,9 @@ x-category: "Julakan"
 
 En fin de phrase négative exprime une action envisagée mais non encore réalisée. À la forme affirmative, il indique une situation temporaire, une action ou un état qui est vrai jusqu'à un certain point dans le temps, mais qui pourrait changer.
 
-**[glossary]**
-<!-- okf:glossary -->
+<a id="f-l"></a>
+**[examples]**
+<!-- okf:examples -->
 
 - **À ma baara daminɛn fᴐlᴐ** :: Il n’a pas encore commencé le travail
 - **Aminata ma taga fᴐlᴐ** :: Aminata n’est pas encore partie

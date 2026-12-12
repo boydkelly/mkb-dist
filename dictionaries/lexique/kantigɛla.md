@@ -4,7 +4,7 @@ title: "kántigɛla"
 description: "Entrée du lexique (bamadaba) : kántigɛla, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
 - (n) partie de l'animal qui revient au sacrificateur
     - *ex.* mín máa kɛ́ k'á kántigɛ, á' yé  kántigɛla d'ó mà — celui qui l'a égorgée, donnez-lui la part qui lui revient
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

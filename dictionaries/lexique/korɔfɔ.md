@@ -4,7 +4,7 @@ title: "kò̀rɔfɔ"
 description: "Entrée du lexique (coulibaly) : kò̀rɔfɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -23,3 +23,4 @@ x-dicts: [coulibaly]
 - critiquer, tancer
     - *ex.* nyɔgɔn kɔrɔfɔ man nyi — Ce n'est pas bon de se critiquer les uns et les autres
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

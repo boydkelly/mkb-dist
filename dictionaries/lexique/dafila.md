@@ -4,7 +4,7 @@ title: "dafila — dá fla, dáfila"
 description: "Forme écrite dafila : dá fla, dáfila (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [bamadaba]
     - *ex.* dáfila ìn ná — ces jours-ci, récemment
     - *ex.* í ní  dáfila — toi et quelques jours ! (réponse à une salutation)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

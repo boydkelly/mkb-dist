@@ -9,7 +9,7 @@ tags: []
 description: "Étude de texte de proverbes dioula"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -53,3 +53,25 @@ I BƐ SE KA ƝININGALI NINU JABI WA ?
 10. Jᴐn bɛ Aliman kalan tubabukan na ?
 
 ## Zananw
+
+<a id="zananw"></a>
+**[table]**
+<!-- okf:table -->
+
+|   |   |
+| --- | --- |
+| Digi dan ye danan ye | Tout à une limite (se dit dans un contexte d’exaspération) |
+| Bori ni bobara siyɛn tɛ se ka bɛn | On ne peut suivre 02 lièvres à la fois |
+| Bila n kᴐrᴐ tɛ sɛgɛ | Quiconque épargne ne souffrira pas |
+| Ɲin torinin ka fisa ni dalakolon ye | Il faut savoir apprécier ce que l’on a |
+| Dᴐᴐni dᴐᴐni le bɛ bᴐrᴐ fa | Petit à petit, l’oiseau fait son nid |
+| Dadiyaya tɛ kunadiya ye | Être éloquent ne garantit pas toujours le succès |
+| Dɛsɛ le bɛ woronin bila foronto domun na | Quand on n’a pas le choix, on fait avec les moyens du bord |
+| Ni mᴐgᴐ ma sa à kunko tɛ ban | Les soucis font partie de la vie |
+| Ni mᴐgᴐ ma sa ko bɛɛ juru b’i la | On n’est jamais à l’abri de rien |
+| Bɛɛ wilituman ye i ya sᴐgᴐmada ye | La perception (notion) du temps varie d’un individu à un autre |
+| Ko bɛɛ n’a wagati | Chaque chose en son temps |
+| N’i ma yaala i tɛ ko lᴐn (ye) | L’aventure est pleine d’enseignement |
+| Mᴐgᴐ ma kan ka à borokᴐrᴐjɛgɛ to à senkᴐrᴐjɛgɛ ye | Il faut éviter les risques inutiles |
+| Jenbe tɛ à yɛrɛ fᴐ | On ne vante pas ses propres mérites (On laisse le soin aux autres) |
+| Ni ko ma k’i la, i tɛ ko lᴐn | Les expériences de la vie forgent la personnalité et nous forment |

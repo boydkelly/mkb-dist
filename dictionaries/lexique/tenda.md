@@ -4,7 +4,7 @@ title: "ténda"
 description: "Entrée du lexique (bamadaba) : ténda, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "tenda"
 x-surfaces: ["ténda"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
 ---
 
 ## ténda
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) front
 
-## Attestations
-
-### 💡 Proverbes
-
-- Jeli tɛ malo, nka a tenda bɛ wɔsi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

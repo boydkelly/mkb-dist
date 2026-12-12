@@ -4,7 +4,7 @@ title: "logologo — logologo, lògologo"
 description: "Forme écrite logologo : logologo, lògologo (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -38,3 +38,4 @@ x-dicts: [sante, bamadaba]
 - (v vt) produire des ampoules
     - *ex.* táama yé  né sèn lògologo — la marche m'a donné des ampoules au pied
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

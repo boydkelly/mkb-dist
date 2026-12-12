@@ -4,7 +4,7 @@ title: "vɔnɔgɔ"
 description: "Entrée du lexique (julakan) : vɔnɔgɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "vɔnɔgɔ"
 x-form-loose: "vonogo"
 x-surfaces: ["vɔnɔgɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 401, dyu: "Muso ko, «N bɛna vɔnɔgɔ le kɛ na ye.»", fr: "La femme dit : « Je vais faire de la sauce aux feuilles vonogo. »"}
 ---
 
 ## vɔnɔgɔ
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) sauce de feuilles de vonogo
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Muso ko, «N bɛna vɔnɔgɔ le kɛ na ye.»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,9 +9,10 @@ tags: []
 description: "SÉANCE 30 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
+x-term: ["noun-agent-suffixes"]
 ---
 
 # SÉANCE 30 COURS DE DIOULA
@@ -32,6 +33,19 @@ EXPLICATIONS DE QUELQUES NOTIONS GRAMMATICALES
 6. Il a acheté des oranges pourries
 
 1. Emploi de « nin » comme suffixe
+
+<a id="traduire-les-phrases-suivantes"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **basinin** :: le petit margouillat;
+- **ɲinanin** :: La petite souris ;
+- **daganin** :: (la petite marmite);
+- **wulunin** :: (le chiot, le petit chien)
+- **wotoronin** :: (charrette, petite brouette)
+- **denin** :: (petit enfant)
+- **mobilinin** :: (petite voiture)
+- **bonin** :: (petite maison, maisonnet)
 
 - ɲinanin dɔ bɛ Coulibali ya bon na
 - a bɛ to ka a ya malo tobi daganin nin kɔnɔ lon bɛɛ
@@ -54,6 +68,17 @@ Exemples
 ✓ Epithète
 
 Exemples
+
+<a id="traduire-les-phrases-suivantes-2"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **nɔgɔnin** :: (sale)
+- **sanuyanin** :: (propre)
+- **sumanin** :: ( froid)
+- **ɲiginin** :: (mouillé)
+- **janin** :: (seché)
+- **sirinin** :: (attaché, noué);
 
 EXERCICE
 
@@ -81,6 +106,8 @@ construction, on obtient des formes adjectivales en dioula.
 - Muso nin jamanin bɛ
 
 ### Quelques explications concernant les suffixes « baga » et « la »
+
+<!-- okf:grammar-point id=noun-agent-suffixes -->
 
 a) Baga (Celui qui…. : agent temporaire, agent de circonstance)
 

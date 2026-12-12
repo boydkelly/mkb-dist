@@ -4,7 +4,7 @@ title: "tagayɔrɔ"
 description: "Entrée du lexique (julakan) : tagayɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "tagayɔrɔ"
 x-form-loose: "tagayoro"
 x-surfaces: ["tagayɔrɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 313, dyu: "Bɛɛ k'a lɔn ko Abijan tɛ mɔgɔ tagayɔrɔ ye.", fr: "Tout le monde sait qu'aller à Abidjan n'est pas une solution."}
 ---
 
 ## tagayɔrɔ
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) destination, solution
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Bɛɛ k'a lɔn ko Abijan tɛ mɔgɔ tagayɔrɔ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

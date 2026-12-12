@@ -4,7 +4,7 @@ title: "sɛmɛ — nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ"
 description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,6 @@ x-surfaces:
   - "sɛ̀mɛ"
   - "sɛ́mɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-81", file: "corpus/proverbs/proverbs.md", line: 1881, dyu: "Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.", fr: "Quelqu'un ne peut pas s'adosser à une tige de mil."}
 ---
 
 ## sɛ̀mɛ
@@ -81,9 +79,4 @@ x-attestations:
   - force physique
     - *ex.* dénmisɛnnin sɔ́mi má sé  báara mín kɛ́li yé, ń'í kó : à k'ò kɛ́, í b'á bàna — un travail qui dépasse les forces d'un enfant, si tu lui dis de le faire,tu vas le rendre malade
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

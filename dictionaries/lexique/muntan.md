@@ -4,7 +4,7 @@ title: "muntan — múnta, múntan"
 description: "Forme écrite muntan : múnta, múntan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (n) brume
     - *ex.* tìle dònna  múntan nɔ́ — le soleil est entré dans les nuages
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

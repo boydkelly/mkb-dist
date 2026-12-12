@@ -4,7 +4,7 @@ title: "hakɛya — hakɛya, hákɛya"
 description: "Forme écrite hakɛya : hakɛya, hákɛya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "hakɛya"
   - "hákɛya"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
-  - {source: udhr, anchor: "udhr-22", file: "corpus/udhr/dyu/udhr.md", line: 90, dyu: "Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…", fr: "Toute personne, en tant que membre de la société, a droit à la sécurité sociale ; elle est fondée à obtenir la satisfaction des droits économiques, sociaux et culturels indispensables à sa dignité et au libre développement de sa personnalité, grâce à l’effort national et à la coopération internationale, compte tenu de l’organisation et des ressources de chaque pays."}
 ---
 
 ## hakɛya
@@ -43,11 +40,4 @@ x-attestations:
 - (n) nombre
     - *ex.* móri bɛ́ sé  kà mùso fúru  kà dàn  hákɛya mín mà, ò yé  náani yé — le nombre de femmes que les musulmans peuvent épouser est de quatre
 
-## Attestations
-
-### ⚖️ UDHR
-
-- Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…
-
-- Sìgidénya’ húkumu’ kɔnɔ, bɛɛ ká kán ni i fàso’ màrabólo’ ni dúnya’ tɔ ya dɛmɛ’ ye, i ya dúnyala…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

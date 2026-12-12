@@ -4,7 +4,7 @@ title: "wùrubata"
 description: "Entrée du lexique (bamadaba) : wùrubata, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) ébouler
     - *ex.* jí wùrubata  dàga kɔ́nɔ — verser d'un seul coup toute l'eau dans le canari
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

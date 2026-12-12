@@ -4,7 +4,7 @@ title: "kɛrɛnkɛrɛn — kɛ̀rɛnkɛrɛn, kɛ́rɛnkɛrɛn"
 description: "Forme écrite kɛrɛnkɛrɛn : kɛ̀rɛnkɛrɛn, kɛ́rɛnkɛrɛn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -33,3 +33,4 @@ x-dicts: [bamadaba]
     - *ex.* ń bɛ́ ń bólo kɛ́rɛnkɛrɛn  nìn wári kàn — je vais m'efforcer de garder soigneusement cet argent
   - se garder
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kòji"
 description: "Entrée du lexique (bamadaba) : kòji, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "koji"
 x-surfaces: ["kòji"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p304-14", file: "corpus/proverbs/proverbs.md", line: 1771, dyu: "Mɔgɔ koji bɛɛ tɛ bɔn i kan.", fr: "Quand on se lave, toutes les goûtes d'eau ne touche pas le corps."}
 ---
 
 ## kòji
@@ -27,9 +25,4 @@ x-attestations:
   - eau de toilette
   - boisson faite de farine de mil, de piment et de miel
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ koji bɛɛ tɛ bɔn i kan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

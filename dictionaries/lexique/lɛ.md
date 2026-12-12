@@ -4,7 +4,7 @@ title: "lɛ — jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́"
 description: "Forme écrite lɛ : jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́ (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -64,3 +64,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 
 - (n) terre innondée
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "mùnaki"
 description: "Entrée du lexique (bamadaba) : mùnaki, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* á'yé  à mùnaki dɛ́ ! — rendez-la bien lisse !
     - *ex.* mànɔgɔ y'í mùnaki  kà bɔ́ ń bólo — le silure m'a glissé entre les mains
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

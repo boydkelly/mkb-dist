@@ -4,7 +4,7 @@ title: "fan — fan, fàn, fán"
 description: "Forme écrite fan : fan, fàn, fán (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,12 +16,6 @@ x-surfaces:
   - "fàn"
   - "fán"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
-  - {source: proverbs, anchor: "p310-2", file: "corpus/proverbs/proverbs.md", line: 626, dyu: "Ele ka kɔnɔnin min fan cɛ, dɔ ka o bamuso domu.", fr: "L'oiseau dont (tu te vantes d'avoir) ramassé les œufs, quelqu'un d'autre a mangé sa mère."}
-  - {source: proverbs, anchor: "p310-5", file: "corpus/proverbs/proverbs.md", line: 631, dyu: "Ele ka wɔlɔni min faga, dɔ ka o fan cɛ.", fr: "La perdrix que tu as tuée, quelqu'un d'autre en a ramassé les œufs."}
-  - {source: proverbs, anchor: "p292-28", file: "corpus/proverbs/proverbs.md", line: 1406, dyu: "Kɔnɔnin min k'a ta fan la lɔgɔfɛ ra, mankan tɛ se ka o lawuri tugun.", fr: "Un oiseau qui a fait son nid dans un marché, quel bruit peut le faire fuir ?"}
-  - {source: udhr, anchor: "udhr-2", file: "corpus/udhr/bm/udhr.md", line: 20, dyu: "Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…", fr: "Chacun peut se prévaloir de tous les droits et de toutes les libertés proclamés dans la présente Déclaration, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion, d’origine nationale ou sociale, de fortune, de naissance ou de toute autre situation."}
 ---
 
 ## fán
@@ -116,19 +110,4 @@ x-attestations:
 
 - (v vt) forger
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.
-
-### 💡 Proverbes
-
-- Ele ka kɔnɔnin min fan cɛ, dɔ ka o bamuso domu.
-
-- Ele ka wɔlɔni min faga, dɔ ka o fan cɛ.
-
-### ⚖️ UDHR
-
-- Bɛɛ ka kan josira ni hɔrɔnɲasira dantigɛlen ninnu bɛɛ la, wolomali fan si t’a la, janko siyawol…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

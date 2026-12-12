@@ -4,7 +4,7 @@ title: "tilan — tila, tilan, tilán, tla, tlan"
 description: "Forme écrite tilan : tila, tilan, tilán, tla, tlan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -18,9 +18,6 @@ x-surfaces:
   - "tla"
   - "tlan"
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 276, dyu: "A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …", fr: "Elle divisa des comprimés et les donna à Fatimata en lui recommandant de donner immédiatement à l'enfant une portion, une portion à midi, et le reste le soir."}
-  - {source: udhr, anchor: "udhr-13", file: "corpus/udhr/bm/udhr.md", line: 56, dyu: "2. Mɔgɔ tɛ bali ka bɔ i ka jamana wali jamana wɛrɛ kono, ka tila ka segin i ka jamana kɔnɔ.", fr: "2. Toute personne a le droit de quitter tout pays, y compris le sien, et de revenir dans son pays."}
 ---
 
 ## tilán
@@ -45,13 +42,4 @@ x-attestations:
     - *ex.* Soncɛ tila la polisiw la — Le voleur a échappé aux policiers
     - *cf. syn.* dafa, ban
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ka fla tlan tlan k'a di Fatimata ma ko, «a' ye dɔ di den ma sisan, tere fɛ a'. ye tlancɛ di, …
-
-### ⚖️ UDHR
-
-- 2. Mɔgɔ tɛ bali ka bɔ i ka jamana wali jamana wɛrɛ kono, ka tila ka segin i ka jamana kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

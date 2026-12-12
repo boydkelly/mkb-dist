@@ -4,7 +4,7 @@ title: "mínnin"
 description: "Entrée du lexique (bamadaba) : mínnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (prn) le petit peu
     - *ex.* mínnin mín bɛ́ ń fɛ̀ — le petit peu que je possède ...
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fobɔnda — fó bɔ, fóbɔnda"
 description: "Forme écrite fobɔnda : fó bɔ, fóbɔnda (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) début de la saison fraîche
     - *ex.* ní fóbɔnda séra — quand arrive la saison froide ...
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

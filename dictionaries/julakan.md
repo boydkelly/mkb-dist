@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]
@@ -67,7 +67,7 @@ pos: int
 > *Exemple :* adamaden kɔni tɛ foyi ye.\
 > | L'homme n'est rien.
 
-### Ala
+### ála
 pos: n 
 * Dieu
 > *Exemple :* Ala ye kelen pe ye.\
@@ -136,7 +136,7 @@ pos: pr. 1è pl. emph.
 ### áraba | araba
 * mercredi
 
-### arajo
+### àrajo
 * radio
 > *Exemple :* a bɛ arajo lamɛn na.\
 > | Il écoute la radio.
@@ -227,7 +227,7 @@ pos: v
 > *Exemple :* o bɛ nɛgɛ baara\
 > | Ils travaillent le fer.
 
-### baarakɛla | baarakɛla
+### báarakɛla | baarakɛla
 * travailleur
 > *Exemple :* a ka baarakɛlaw bɛɛ sara janko o bɛ o ya kunkoyaw ɲanabɔ.\
 > | Il a payé tous les travailleurs, pourqu'ils réglent leurs problèmes.
@@ -550,7 +550,7 @@ pos: n
 > *Exemple :* baramuso, i ta ye i ka kow ye.\
 > | Femme préférée tes affaires t'appartiennent.
 
-### baranda
+### bàranda
 * banane
 > *Exemple :* baranda fɔ cogo di bambanakan na ? Nimisa.\
 > | Commment dire banane en Bambara ? Nimisa.
@@ -664,7 +664,7 @@ pos: adj
 > *Exemple :* Isa ka Musa ben.\
 > | Issa a fait tomber Moussa.
 
-### bena | bɛna
+### béna | bɛna
 * mq. future
 > *Exemple :* n'Ala sɔnna, an bena taga.\
 > | Si Dieu le veut, nous partirons.
@@ -832,7 +832,7 @@ pos: v
 > | Fatimata vend des termites et des chenilles.
  - *cf. syn.* dugumɛnɛnin
 
-### bin | bin
+### bín | bin
 * herbe
 > *Exemple :* Foro bɛ sɛnɛko fla le kɛ bin ka jugu yɔrɔ minw na.\
 > | Where there are weeds the field is worked twice.
@@ -859,7 +859,7 @@ pos: v
 > *Exemple :* sukaro bana bɛ minw na, olu b’u yɛrɛ sɔgɔ ni biɲɛ.\
 > | Those with diabetes, se piquent avec une pointe.
 
-### birifani | birifani
+### bírifani | birifani
 * couverture
 > *Exemple :* A ka birifaniw, faniw, ani dumunifɛnw siri a ya nɛgɛso kan.\
 > | Il a attaché les couvertures, vêtements et nourriture sur le velo.
@@ -990,7 +990,7 @@ pos: n
 ### bólolabaara | bololabaara
 * travaille manuel
 
-### bololabaarakɛla
+### bólolabaarakɛla
 * travailleur manuel
 > *Exemple :* bololabaarakɛlaw bɛɛ bɛ o ya layiriw dafa wa?\
 > | Est-ce que tous les travailleurs gardent leurs promesses?
@@ -1258,7 +1258,7 @@ pos: adj.
 > *Exemple :* so bɔgɔlaman ni faralaman ani yiriliman tɛ kelen ye.\
 > | Les maisons en terre, en rocher et en bois sont différentes.
 
-### bɔmɔn
+### bɔ̀mɔn
 * bonbon
 > *Exemple :* A ka bᴐmᴐn ni denminsɛnw la.\
 > | Il a distribué des bonbons aux enfants.
@@ -1364,7 +1364,7 @@ pos: n.
 ### bùru | buru
 * pain
 
-### buteli
+### búteli
 * bouteille
 > *Exemple :* buteli dunden fa la dewu.\
 > | La bouteille est completement rempli.
@@ -1449,7 +1449,7 @@ pos: n
 > | Il est devenu un homme maintenant.
 2. mari
 
-### cɛbalen
+### cɛ̀balen
 * homme distingué
 
 ### cɛgwana
@@ -1465,7 +1465,7 @@ pos: n
 > *Exemple :* mun le be, garba ni musocɛkɛ bɔ ɲɔgɔn na?\
 > | Quelle est la différance entre le garba et l'attiéké de femmes?
 
-### cɛkɔrɔba
+### cɛ̀kɔrɔba
 * vieillard
 > *Exemple :* a denw tɛ malo cɛkɔrɔbaw ma.\
 > | Ses enfants ne sont pas polis envers les vieux.
@@ -2104,7 +2104,7 @@ pos: n
 > | La bouteille est complètement remplie.
  - *cf. syn.* pewu, sewu, fewu, tɛ tɛ tɛ
 
-### dɛ | dɛ | dɛ
+### dɛ́ | dɛ | dɛ
 pos: part. phr. 
 * part. phr. dɛ
 > *Exemple :* kana a kɛ dɛ !\
@@ -2275,6 +2275,8 @@ pos: vs
 
 ### digi
 * pousser, appuyer
+> *Exemple :* n be bouton digi\
+> | j'appyuies sur le bouton
  - *cf. syn.* 
 
 ### dígi | digi
@@ -2665,7 +2667,7 @@ pos: n
 > *Exemple :* n bɛ taga dugu kɔnɔ.\
 > | Je vais en ville.
 
-### dugukolo | dugukolo | dugukoro
+### dùgukolo | dugukolo | dugukoro
 * terre
 > *Exemple :* n ma dugukolo sɔrɔ ka senɛ kɛ.\
 > | Je n'ai pas eu de terre pour cultiver.
@@ -2824,7 +2826,7 @@ pos: v
 * demi-frère
  - *cf. syn.* baden
 
-### faga | faga
+### fàga | faga
 1. tuer
 > *Exemple :* a ka saga faga.\
 > | Il a tué un mouton.
@@ -2906,7 +2908,7 @@ pos: part
 > | On n'est pas obligé de le saluer.
  - *cf. syn.* barika
 
-### fangaman
+### fàngaman
 * fort
 
 ### fàni | fani
@@ -2987,7 +2989,7 @@ pos: v
 ### farafara | faranfaran
 * déchirer
 
-### farafin
+### fàrafin
 * peuple noir, africain
 > *Exemple :* a bɛ farafin fura ta.\
 > | Il prends un remède africain.
@@ -2999,7 +3001,7 @@ pos: v
 * peuple blanc, européen
  - *cf. syn.* tubabu
 
-### faran
+### fáran
 * séparer
 > *Exemple :* kabini n nan na, ne ni lagafiya faran na.\
 > | Depuis mon arrivé, je n'ai pas de repos.
@@ -3199,7 +3201,7 @@ pos: postp.
 ### fɛ́ɛrɛbɔ | fɛɛrɛbɔ
 * habiller
 
-### fɛfɛ | fɛfɛ
+### fɛ́fɛ | fɛfɛ
 * poivre
 
 ### fɛgɛ
@@ -3246,7 +3248,7 @@ pos: n
 > *Exemple :* a ka tasuma fifa.\
 > | Il a éventé le feu.
 
-### fifanan
+### fìfanan
 * évantail
 > *Exemple :* a ka fifanan sɔrɔ ka tasuma fifa.\
 > | Il a trouvé un éventail pour éventer le feu.
@@ -3385,7 +3387,7 @@ pos: v.
 > *Exemple :* muso cɛ salen ye firiyamuso ye\
 > | une femme le mari étant mort est veuve.
 
-### fisa | fisa
+### fìsa | fisa
 pos: vs. 
 * mieux
 > *Exemple :* juman ka fisa a ma ?\
@@ -3493,7 +3495,7 @@ pos: v.
 ### flànin | flanin
 * jumeau
 
-### flɔ | flɔ
+### flɔ̀ | flɔ
 * fenêtre
 
 ### fó | fɔ
@@ -3706,7 +3708,7 @@ pos: prep
 > | Si tu n'arrêtes pas homme, on te coupe le pénis.
  - *cf. syn.* sɔgɔni
 
-### fɔrɔgɔ
+### fɔ̀rɔgɔ
 1. couverture
 > *Exemple :* lɛtɛrɛ fɔrɔgɔ feerela butiki la.\
 > | Les enveloppes se vendent dans la boutique.
@@ -4632,7 +4634,7 @@ pos: v.
 ### jaraden
 * lionceau
 
-### jaraki | jaraki | jalaki
+### jàraki | jaraki | jalaki
 * accuser
 > *Exemple :* a ka Musa jaraki.\
 > | Il a accusé Moussa.
@@ -4869,7 +4871,7 @@ pos: n
 > *Exemple :* jigijigisen / yɛlɛyɛlɛsen\
 > | escalier, échelle
 
-### jiginɛ | jiginɛ
+### jìginɛ | jiginɛ
 * grenier
 
 ### jìgininso | jigininso
@@ -5091,7 +5093,7 @@ pos: n
 > | ?
  - *cf. syn.* duguman
 
-### jula | jura
+### jùla | jura
 1. dioula
 > *Exemple :* Jula le b'i ye wa ? / i bɛ Jula ye wa ?\
 > | Est-ce que tu es dioula ?
@@ -6353,7 +6355,7 @@ pos: v.
 > *Exemple :* a bɛ kɔnɔma, a kɔnɔman lo.\
 > | elle est enceinte.
 
-### kɔnɔnafin | kɔnɔnafin
+### kɔ́nɔnafin | kɔnɔnafin
 * ȩtre dans l'embarras
 > *Exemple :* a kɔnɔnafinna a muso saya la.\
 > | La mort de sa femme l'a embarrassé.
@@ -6434,7 +6436,7 @@ pos: n
 > *Exemple :* a ma se k'a tericɛ kɔrɔbɔ.\
 > | Il n'a pas pu tester son ami.
 
-### kɔrɔcɛ | kɔrɔcɛ
+### kɔ̀rɔcɛ | kɔrɔcɛ
 * frère aîné
  - *cf. syn.* den fɔlɔ
 
@@ -6469,7 +6471,7 @@ pos: n
 * est
  - *cf. syn.* terebɔ
 
-### kɔrɔni
+### kɔ́rɔni
 * coton
 > *Exemple :* Musa b'a fɛ ka kɔrɔni sɛnɛ.\
 > | Moussa veut cultiver le coton.
@@ -6744,7 +6746,7 @@ pos: n
 ### kùnɲɔgɔn | kunnyɔgɔn
 * semaine
 
-### kunsigi | kunsigi
+### kùnsigi | kunsigi
 * cheveu
 > *Exemple :* a taga ra a ya kunsigi tigɛ.\
 > | Il est allé se faire couper les cheveux.
@@ -7319,7 +7321,7 @@ pos: v.
 > *Exemple :* dendunli\
 > | baptême
 
-### liden
+### líden
 * abeille
 > *Exemple :* lidenw ka ca foro nin kɔnɔ.\
 > | Il y a beaucoup d'abeilles dans ce champ.
@@ -7903,7 +7905,7 @@ pos: conj
 * mai
  - *cf. syn.* samiɲadonkalo
 
-### mɛlɛkɛ
+### mɛ̀lɛkɛ
 * ange
 
 ### mɛ́n | mɛn
@@ -10683,7 +10685,7 @@ pos: n.
 > *Exemple :* sirakɔgɔmaw le bɛ ɲɔgɔn kinyɔrɔ lɔn.\
 > | C'est les tortues qui savent où se mordre.
 
-### sirakun
+### sírakun
 * fin de voie
 
 ### sirakunbɛn
@@ -10737,7 +10739,7 @@ pos: v.
 > *Exemple :* a balimaw le ka furu siri.\
 > | Ce sont ses parents qui ont arrangé le mariage.
 
-### sisan | sisan
+### sísan | sisan
 pos: adv 
 * maintenant, à l'instant
 > *Exemple :* sisan an ka kan ka baara kɛ !\
@@ -10788,7 +10790,7 @@ pos: adv
 > *Exemple :* sitigiya\
 > | longévité
 
-### siya | si | sii
+### síya | si | sii
 * semence, decendence, éthnie
 > *Exemple :* tigasi\
 > | semence d'arachide
@@ -11144,7 +11146,7 @@ pos: n.
 * choisir
  - *cf. syn.* ta
 
-### sugu | suguya
+### súgu | suguya
 * sorte, genre
 > *Exemple :* balanfɔla ye sugu fila ye. balanbafɔla ani balandenninfɔla.\
 > | Il y a deux sortes de joueurs de balafon, celui qui joue le grand balafon, et celui qui joue le plus petit.
@@ -11851,7 +11853,7 @@ pos: mq f. neg.
 > *Exemple :* a ka sigilanw tɛrɛndɛ.\
 > | Il a aligné les chaises.
 
-### tɛrɛti | tɛrɛti
+### tɛ̀rɛti | tɛrɛti
 * vente du café ou du cacao
 
 ### tìga | tiga
@@ -12258,7 +12260,7 @@ pos: n
 > *Exemple :* an ka tɔn kɛ.\
 > | Nous avons organisé une association.
 
-### tɔnkɔnɔ | tɔnkɔnɔ
+### tɔ́nkɔnɔ | tɔnkɔnɔ
 * canard
  - *cf. syn.* dɔku
 
@@ -13249,7 +13251,7 @@ pos: v
 ### yirisuma
 * l'ombre de l'arbre
 
-### yirisun
+### yírisun
 * tronc de l'arbre
  - *cf. syn.* sun
 
@@ -13344,7 +13346,7 @@ pos: n
 * janvier
  - *cf. syn.* sanyɛlɛmakalo
 
-### zɛmɛ | sɛmɛ
+### zɛ́mɛ | sɛmɛ
 * cerveau
  - *cf. syn.* kunkolozɛmɛ
 
@@ -13356,7 +13358,7 @@ pos: n
 
 * boubou
 
-### ziirin | siirin
+### zìirin | siirin
 pos: n. 
 * conte
 > *Exemple :* a ka ziirin ziirin fɔ.\

@@ -4,7 +4,7 @@ title: "sutura — sutura, sùtura"
 description: "Forme écrite sutura : sutura, sùtura (julakan, youssouf, coulibaly, sante ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "sutura"
   - "sùtura"
 x-dicts: [julakan, youssouf, coulibaly, sante]
-x-attestations:
-  - {source: udhr, anchor: "udhr-23", file: "corpus/udhr/bm/udhr.md", line: 96, dyu: "3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…", fr: "3. Quiconque travaille a droit à une rémunération équitable et satisfaisante lui assurant ainsi qu’à sa famille une existence conforme à la dignité humaine et complétée, s’il y a lieu, par tous autres moyens de protection sociale."}
 ---
 
 ## sùtura
@@ -56,9 +54,4 @@ x-attestations:
 
 - cabinets, WC, toilette
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 3. Mɔgɔ o mɔgɔ n’i bɛ baara la, i ka kan ni sara sɛbɛ ye min bɛ i n’i ka denbaya sutura hadamad…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

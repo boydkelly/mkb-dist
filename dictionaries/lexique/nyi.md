@@ -4,7 +4,7 @@ title: "nyi — nyi, nyì"
 description: "Forme écrite nyi : nyi, nyì (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -33,3 +33,4 @@ x-dicts: [youssouf, coulibaly]
     - *ex.* a flɛ, a ka nyi wa ? — Regarde, est-ce que c'est bien ?
     - *ex.* i ta baara ka nyi i ma — est-ce que ton travail te convient ?
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

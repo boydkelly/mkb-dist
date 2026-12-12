@@ -4,7 +4,7 @@ title: "binnkanni — bìnkanni, bìnńkànni"
 description: "Forme écrite binnkanni : bìnkanni, bìnńkànni (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "bìnkanni"
   - "bìnńkànni"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-12", file: "corpus/udhr/bm/udhr.md", line: 52, dyu: "Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …", fr: "Nul ne sera l’objet d’immixtions arbitraires dans sa vie privée, sa famille, son domicile ou sa correspondance, ni d’atteintes à son honneur et à sa réputation. Toute personne a droit à la protection de la loi contre de telles immixtions ou de telles atteintes."}
 ---
 
 ## bìnńkànni
@@ -26,9 +24,4 @@ x-attestations:
 - (n) brigandage
   - viol
 
-## Attestations
-
-### ⚖️ UDHR
-
-- Bin tɛ se ka kɛ mɔgɔ kan ka don i gundo la, i ka dukɔnɔkow la, i siso kɔnɔ an’i ka gundosɛbɛnw …
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

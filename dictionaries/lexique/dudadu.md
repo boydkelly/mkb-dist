@@ -4,7 +4,7 @@ title: "dúdàdú"
 description: "Entrée du lexique (bamadaba) : dúdàdú, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) "dudàdu"
     - *ex.* í bɛ́  dú dɔ́n, í tɛ́  dúdadu dɔ́n — tu connais le "du" mais tu ne connais pas le "dudàdu" (prov) = tu ne connais pas tout
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "datugu — datugu, dátugu"
 description: "Forme écrite datugu : datugu, dátugu (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "datugu"
   - "dátugu"
 x-dicts: [youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-16", file: "corpus/proverbs/proverbs.md", line: 1301, dyu: "Ko sonzannin ta ye lo ye, ni lo ka bɔ ko sonzannin y'a ɲa datugu !", fr: "On dit que le masque appartient au lièvre, mais quand le masque sort, on dit au lièvre de se fermer les yeux !"}
-  - {source: udhr, anchor: "udhr-9", file: "corpus/udhr/bm/udhr.md", line: 42, dyu: "Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.", fr: "Nul ne peut être arbitrairement arrêté, détenu ni exilé."}
 ---
 
 ## dátugu
@@ -42,13 +39,4 @@ x-attestations:
   - couvrir
   - réparer
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ko sonzannin ta ye lo ye, ni lo ka bɔ ko sonzannin y'a ɲa datugu !
-
-### ⚖️ UDHR
-
-- Bin man kan ka kɛ mɔgɔ si kan k’i minɛ, k’i datugu, wali k’i gɛn dugu la.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

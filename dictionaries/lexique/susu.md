@@ -4,7 +4,7 @@ title: "susu — susu, sùsu, súsu"
 description: "Forme écrite susu : susu, sùsu, súsu (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,11 +16,6 @@ x-surfaces:
   - "sùsu"
   - "súsu"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-15", file: "corpus/syllabaire/dyu/syllabaire.md", line: 97, dyu: "Minata ka ku susu, ka kuto kɛ.", fr: "Minata a pilé l'igname pour faire du foutou d'igname."}
-  - {source: syllabaire, anchor: "segment-16", file: "corpus/syllabaire/dyu/syllabaire.md", line: 105, dyu: "A nana n'a ye so kɔnɔ k'a susu.", fr: "Elle l'a apporté à la maison et l'a pilé."}
-  - {source: syllabaire, anchor: "segment-19", file: "corpus/syllabaire/dyu/syllabaire.md", line: 134, dyu: "A ka tasuma mɛnɛ ka ku tigɛ tigɛ k'a tobi k'a susu k'a kɛ kuto ye.", fr: "Elle a fait du feu, a découpé de l'igname en petits morceaux, l'a fait cuire et l'a pilée pour en faire, du foutou d'igname."}
-  - {source: proverbs, anchor: "p297-16", file: "corpus/proverbs/proverbs.md", line: 2281, dyu: "N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.", fr: "Si tu mets de l'eau dans un mortier pour le sot, il va piler."}
 ---
 
 ## sùsu
@@ -89,15 +84,4 @@ x-attestations:
 
 - (v vi) bégayer
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Minata ka ku susu, ka kuto kɛ.
-
-- A nana n'a ye so kɔnɔ k'a susu.
-
-### 💡 Proverbes
-
-- N'i ka ji kɛ naloman kun kolon kɔnɔ, a b'a susu.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

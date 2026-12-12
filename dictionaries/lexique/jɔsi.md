@@ -4,7 +4,7 @@ title: "jɔsi — jɔsi, jɔ̀si"
 description: "Forme écrite jɔsi : jɔsi, jɔ̀si (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "jɔsi"
   - "jɔ̀si"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-14", file: "corpus/proverbs/proverbs.md", line: 2826, dyu: "Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.", fr: "Lorsque la main est la, l'épaule n'essuie pas la bouche."}
 ---
 
 ## jɔ̀si
@@ -42,9 +40,4 @@ x-attestations:
 - frotter
     - *ex.* a ka bon jɔsi — Il a frotté (les carreaux) de la maison
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni tɛgɛ ma tigɛ kama tɛ da jɔsi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

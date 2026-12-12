@@ -4,7 +4,7 @@ title: "ɲɔnin — ɲazani, ɲoninsan, ɲɔni, ɲɔnin"
 description: "Forme écrite ɲɔnin : ɲazani, ɲoninsan, ɲɔni, ɲɔnin (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,8 +18,6 @@ x-surfaces:
   - "ɲɔni"
   - "ɲɔnin"
 x-dicts: [sante]
-x-attestations:
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/sula.md", line: 20, dyu: "Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ."}
 ---
 
 ## ɲɔnin
@@ -29,9 +27,4 @@ x-attestations:
 - Rougeole
     - *cf. syn.* fenmisenni, misenmani, denbaɲuma
 
-## Attestations
-
-### 🌿 Contes
-
-- Sula ka ale mina, k’a ɲɔni ka ben Sonsani fɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

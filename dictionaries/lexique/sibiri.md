@@ -4,7 +4,7 @@ title: "sibiri — sibiri, sibiridon, síbiri"
 description: "Forme écrite sibiri : sibiri, sibiridon, síbiri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -50,6 +50,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) empan
+    - *cf.* síbiriɲa
 
 ## síbiri
 
@@ -58,3 +59,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - (n) samedi
     - *cf. syn.* síbiridon
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

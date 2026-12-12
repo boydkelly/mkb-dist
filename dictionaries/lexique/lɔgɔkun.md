@@ -4,7 +4,7 @@ title: "lɔgɔkun — lɔgɔkun, lɔ́gɔkun"
 description: "Forme écrite lɔgɔkun : lɔgɔkun, lɔ́gɔkun (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "lɔgɔkun"
   - "lɔ́gɔkun"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: verses, anchor: "v-4c9c831e", file: "corpus/verses/verses-22.md", line: 210, dyu: "[An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.", fr: "Nous avons trouvé des frères qui ont insisté pour que nous restions avec eux (Actes 28:14)."}
 ---
 
 ## lɔ́gɔkun
@@ -41,9 +39,4 @@ x-attestations:
 
 - semaine
 
-## Attestations
-
-### 📜 Versets
-
-- [An ye] balima dɔw sɔrɔ yen. Olu y’a ɲini an fɛ ko an ka lɔgɔkun kelen kɛ n’u ye.—Kɛw. 28:14.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

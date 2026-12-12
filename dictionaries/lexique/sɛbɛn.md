@@ -4,7 +4,7 @@ title: "sɛbɛn — sɛbɛn, sɛ́bɛn"
 description: "Forme écrite sɛbɛn : sɛbɛn, sɛ́bɛn (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sɛbɛn"
   - "sɛ́bɛn"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-2fba9eab", file: "corpus/verses/verses-22.md", line: 1020, dyu: "Ne y’a sɛbɛn k’a ci aw kanbelenw ma, ko fanga b’aw la, Ala ka kuma jiidinin be aw dusu la. Ani …", fr: "Je vous écris, jeunes gens, parce que vous êtes forts et que la parole de Dieu reste en vous et que vous avez vaincu le méchant (1\u00a0Jean 2:14)."}
 ---
 
 ## sɛbɛn
@@ -45,9 +43,4 @@ x-attestations:
 
 - (v vt) écrire
 
-## Attestations
-
-### 📜 Versets
-
-- Ne y’a sɛbɛn k’a ci aw kanbelenw ma, ko fanga b’aw la, Ala ka kuma jiidinin be aw dusu la. Ani …
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

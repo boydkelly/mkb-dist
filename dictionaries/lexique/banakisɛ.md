@@ -4,7 +4,7 @@ title: "banakisɛ — banakisɛ, bànakisɛ"
 description: "Forme écrite banakisɛ : banakisɛ, bànakisɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "banakisɛ"
   - "bànakisɛ"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-42", file: "corpus/syllabaire/dyu/syllabaire.md", line: 406, dyu: "Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»", fr: "Ali dit : « Eh Vali ! Que tu es gourmand ! Ne sais-tu pas que la mouche est pleine de microbes ? Ce n'est pas bien ! »"}
 ---
 
 ## banakisɛ
@@ -32,9 +30,4 @@ x-attestations:
 
 - (n) germe de maladie
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ko, «Ee Vali, ile nɔgɔ ka bon dɛ! I m'a lɔn ko vivan fanin lo banakisɛ ra wa ? A man ɲi !»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

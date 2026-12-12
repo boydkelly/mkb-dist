@@ -4,7 +4,7 @@ title: "kɔsa — kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà"
 description: "Forme écrite kɔsa : kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà (sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -66,3 +66,4 @@ x-dicts: [sante, bamadaba]
 
 - (v) être déçu
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

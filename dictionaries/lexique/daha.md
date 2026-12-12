@@ -4,7 +4,7 @@ title: "daha — da, daha"
 description: "Forme écrite daha : da, daha (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "da"
   - "daha"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p306-7", file: "corpus/proverbs/proverbs.md", line: 376, dyu: "Daha kumunin lo kabini a fitinin.", fr: "L'oseille est acide depuis qu'il n'est qu'une petite plante."}
 ---
 
 ## daha
@@ -27,9 +25,4 @@ x-attestations:
     - *ex.* daha kumunin le kabini a fitini. — L'oseille est acide depuis qu'il est une petite plante.
     - *ex.* da buru — feuilles de da
 
-## Attestations
-
-### 💡 Proverbes
-
-- Daha kumunin lo kabini a fitinin.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

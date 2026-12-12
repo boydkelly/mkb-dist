@@ -4,7 +4,7 @@ title: "sɔgɔbɛ — sɔ́gɔbɛ, sɔ́gɔmɛ, sɔ́gɔnbɛ"
 description: "Forme écrite sɔgɔbɛ : sɔ́gɔbɛ, sɔ́gɔmɛ, sɔ́gɔnbɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -28,3 +28,4 @@ x-dicts: [bamadaba]
     - *ex.* í á éxtrai l'épine dé són píe
   - déboucher
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

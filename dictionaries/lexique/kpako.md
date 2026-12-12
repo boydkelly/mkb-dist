@@ -4,7 +4,7 @@ title: "kpako"
 description: "Entrée du lexique (julakan) : kpako, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -13,8 +13,6 @@ x-langs: [dyu]
 x-form: "kpako"
 x-surfaces: ["kpako"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 385, dyu: "O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.", fr: "Ils ont acheté des noix de coco qu'ils ont mangées, mais ils n'ont pas vu de cocotier."}
 ---
 
 ## kpako
@@ -24,9 +22,4 @@ x-attestations:
 - noix de coco
     - *ex.* Musa ka kpako san k'a ɲimi kpakosun dɔ le kɔrɔ. — Musa a acheté une noix de coco et l'a mangé sous le cocotier.
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O ka Kpako san k'ɔ ɲimi, nka ɔ ma kpakosun ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

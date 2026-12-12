@@ -4,7 +4,7 @@ title: "dùgutɛ̀nɛ"
 description: "Entrée du lexique (bamadaba) : dùgutɛ̀nɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 
 - (n) cambrure du pied
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

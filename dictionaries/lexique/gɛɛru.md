@@ -4,7 +4,7 @@ title: "gɛɛru — gwɛ́ɛru, gɛ́ɛru"
 description: "Forme écrite gɛɛru : gwɛ́ɛru, gɛ́ɛru (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (onomat) tout près
     - *ex.* kàna tɛ̀mɛ  à kɔ́rɔ  gɛ́ɛru ! — ne passe pas si près !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

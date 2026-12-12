@@ -4,7 +4,7 @@ title: "dutɛ — dùte, dùtɛ, jùte, jùtɛ́, te"
 description: "Forme écrite dutɛ : dùte, dùtɛ, jùte, jùtɛ́, te (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "jùtɛ́"
   - "te"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 374, dyu: "O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.", fr: "Quand ils eurent fini de manger le riz au gras, ils burent du jus de zaban et du thé."}
 ---
 
 ## dùtɛ
@@ -29,9 +27,4 @@ x-attestations:
 
 - (n) thé vert
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O tlara zagamɛdomu na, o ka zabanji min ka dute fara o kan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

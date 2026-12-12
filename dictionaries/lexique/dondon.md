@@ -4,7 +4,7 @@ title: "dondon — dondo, dondon, dòndon"
 description: "Forme écrite dondon : dondo, dondon, dòndon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,6 @@ x-surfaces:
   - "dondon"
   - "dòndon"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p307-7", file: "corpus/proverbs/proverbs.md", line: 596, dyu: "Dugutaraman kasi bɛnna dondo kɔrɔnin ma.", fr: "Chanter tard la nuit convient bien au vieux coq."}
-  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
 ---
 
 ## dòndon
@@ -43,11 +40,4 @@ x-attestations:
 - coq
     - *ex.* dondon ko ken ken kileri ke — Le coq chante "cocorico"
 
-## Attestations
-
-### 💡 Proverbes
-
-- Dugutaraman kasi bɛnna dondo kɔrɔnin ma.
-
-- Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

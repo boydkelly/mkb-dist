@@ -4,7 +4,7 @@ title: "wɔlɔ — wɔlɔ, wɔ̀lɔ, wɔ́lɔ"
 description: "Forme écrite wɔlɔ : wɔlɔ, wɔ̀lɔ, wɔ́lɔ (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "wɔ̀lɔ"
   - "wɔ́lɔ"
 x-dicts: [youssouf, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 204, dyu: "Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.", fr: "Quand l'enfant eut atteint sept jours, Ali et Fatimata appelèrent tous leurs amis pour le baptême."}
 ---
 
 ## wɔ̀lɔ
@@ -40,9 +38,4 @@ x-attestations:
 - (n) badamiers
   - jaune sale
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Den ka tere wɔlɔ sɔrɔ tuma min na, Ali ni Fatimata ka o teriw bɛɛ wele ko o bɛna denkunli kɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

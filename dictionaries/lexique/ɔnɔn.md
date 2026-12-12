@@ -4,7 +4,7 @@ title: "ɔ́nɔ́n"
 description: "Entrée du lexique (coulibaly) : ɔ́nɔ́n, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [coulibaly]
     - *ex.* a nana wa ? ɔnɔn, a ma na — Il est venu ? Non, il n'est pas venu
     - *ex.* a man na wa ? ɔnɔn, a nana — Il n'est pas venu ? Si, il est venu ( mot à mot: non il est venu )
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

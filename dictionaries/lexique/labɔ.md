@@ -4,7 +4,7 @@ title: "labɔ — labɔ, lábɔ, ná bɔ, rɔ́ bɔ"
 description: "Forme écrite labɔ : labɔ, lábɔ, ná bɔ, rɔ́ bɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "ná bɔ"
   - "rɔ́ bɔ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-14", file: "corpus/syllabaire/dyu/syllabaire.md", line: 91, dyu: "Musa ka misi mina k'a sama k'a labɔ malo ra.", fr: "Moussa a attrapé la vache et l'a tirée du champ."}
-  - {source: proverbs, anchor: "p305-11", file: "corpus/proverbs/proverbs.md", line: 2521, dyu: "Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…", fr: "Quand le couscous prend l'enfant à la gorge, on dit c'est parce qu'il est gourmand ; mais quand il prend un adulte à la gorge, on dit c'est parce qu'il n'y a pas assez d'eau dans le couscous."}
-  - {source: contes, anchor: "segment-08", file: "corpus/contes/other/dyu/jaradenw.md", line: 47, dyu: "Jara ko Tinba ye na dinga wɔgɔbi ka Suruku labɔ.", fr: "Elle y était encore lorsque le oryctérope passait."}
 ---
 
 ## lábɔ
@@ -62,17 +58,4 @@ x-attestations:
   - être fatigué
     - *ex.* né lábɔlen — je suis fatigué
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Musa ka misi mina k'a sama k'a labɔ malo ra.
-
-### 💡 Proverbes
-
-- Ni basi ka denmisɛn saran, o b'a fɔ ko a domukojuguya lo, nka n'a ka mɔgɔkɔrɔba saran, o b'a fɔ…
-
-### 🌿 Contes
-
-- Jara ko Tinba ye na dinga wɔgɔbi ka Suruku labɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

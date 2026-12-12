@@ -4,7 +4,7 @@ title: "baro — baro, bàro"
 description: "Forme écrite baro : baro, bàro (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "baro"
   - "bàro"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-12", file: "corpus/syllabaire/dyu/syllabaire.md", line: 76, dyu: "U ka domuni kɛ, ka baro kɛ kosɛbɛ.", fr: "Ils ont mangé et bien causé."}
-  - {source: proverbs, anchor: "p291-13", file: "corpus/proverbs/proverbs.md", line: 3076, dyu: "Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.", fr: "L'oiseau n'a pas de mamelles, mais Dieu nourrit son petit."}
 ---
 
 ## bàro
@@ -88,13 +85,4 @@ x-attestations:
   - adorer
     - *cf. syn.* bàto
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- U ka domuni kɛ, ka baro kɛ kosɛbɛ.
-
-### 💡 Proverbes
-
-- Sin tɛ kɔnɔ fɛ, nka Ala b'a den baro.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

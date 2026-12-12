@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 42 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -39,11 +39,120 @@ O tun bɛ taga ɲɔgɔn fɛ ka taga a ta ka nan n’a ye so kɔnɔ.
 
 Bɛɛ ko Bamori ye donsocɛ ba ye. A tun bɛ se ko caman na.
 
+<a id="baro-donsoya"></a>
+**[glossary]**
+<!-- okf:glossary -->
+
+- **a** :: il, lui
+- **ani** :: et
+- **bamori** :: Bamory
+- **binw** :: herbes
+- **bɔ** :: quitter, sortir
+- **bɛ** :: aux. présent
+- **bɛɛ** :: tous
+- **caman** :: beaucoup
+- **cɛsiri** :: attacher la taille/ la ceinture, se
+- **dagbɛ** :: hypotrague
+- **di** :: donner
+- **domun** :: manger, dévorer
+- **donso** :: chasseur
+- **donsoya** :: chasse
+- **dulon** :: pendre
+- **dɔ** :: un
+- **faga** :: tuer
+- **fana** :: aussi
+- **farin** :: célèbre
+- **filenin** :: petit sifflet
+- **fɛ** :: postposition
+- **gbɛlɛ** :: difficile
+- **i** :: tu
+- **jaraw** :: lions
+- **jende** :: hache
+- **jinajuguw** :: mauvais génies
+- **ka** :: aux., pour, être
+- **kaman** :: épaule
+- **kin** :: mordre
+- **koo** :: affaire, chose
+- **ko** :: dire
+- **kongo sira** :: route pour la brousse
+- **kongo sogow** :: animaux sauvages
+- **kongo** :: brousse, forêt
+- **kosɔbɛ** :: très bien
+- **kosɔn** :: à cause de
+- **kɔgɔ** :: mûr
+- **kɔnɔ** :: dans
+- **kɛ** :: faire
+- **la** :: dans
+- **labɛn** :: apprêter
+- **le** :: c’est
+- **lon** :: jour
+- **ma** :: nég. passé
+- **mangalanin** :: biche
+- **marfa** :: fusil
+- **min** :: où
+- **mɔgɔ** :: personne
+- **na** :: dans
+- **na** :: postposition
+- **nan** :: venir
+- **ni** :: avec, si
+- **ni…ye** :: avec
+- **ŋanyi** :: très bien, solidement
+- **ɲɔgɔn** :: ensemble
+- **o** :: cela
+- **o** :: connectif
+- **olugu** :: eux
+- **sajuguw** :: méchants serpents
+- **se** :: pouvoir
+- **siran** :: avoir peur
+- **sogo** :: viande, animal
+- **sɔ** :: cob de buffon : espèce de biche
+- **sɛmɛn** :: pioche
+- **ta** :: prendre
+- **taga** :: partir, aller
+- **tele fla o tele fla** :: chaque deux jours
+- **tele fla** :: deux jours
+- **tuman** :: temps, moment
+- **tun** :: marque imparfait
+- **tɔɲɔgɔnw** :: camarades
+- **tɛ** :: nég. Présent
+- **tɛgɛ** :: main
+- **waraninkalanw** :: panthères
+- **waraw** :: fauve
+- **wele** :: appeler
+- **wulaba** :: grande forêt
+- **wulu** :: chien
+- **ye** :: être
+- **ye** :: postposition
+- **yiriw** :: arbres
+- **yɛrɛ** :: même
+
 ### REVISION POINT DE GRAMMAIRE : L’emploi du « Ka »
 
 1. Pour relier ou connecter des propositions.
 2. Pour auxilliaire devant l’adjectif ka / man
 3. Pour accompli du verbe ka / ma
+
+#### EXERCICE : Produire 5 exemples pour chaque emploi de « ka »
+
+<!-- okf:exercise -->
+
+1. N bɛ taga maki la ka domnuni kɛ.
+2. N bɛ taga San Pédro ka boli poussieri ɲa.
+3. A bɛ taga ka nan sisan sisan.
+4. N bɛ taga kɔgɔjida la ka tulon kɛ
+5. Mɔgɔ be taga Abidjan ka wari sɔrɔ.
+
+1. Wari ka ca ferekelaw bolo.
+2. Mobili bori man nɔgɔ Abidjan.
+3. Ali ka jan.
+4. Nɛgɛso fiman cɛ ka ɲi.
+5. I ya baara ka fisa wa ?
+
+1. N ma faamu.
+2. I ka dɔ fɔ wa ?
+3. An ka julakan kalan kunu.
+4. N ka sisefan domu bi sɔgɔma.
+5. Muso nin ka wari domu.
 
 #### NYININGALI NINUGU JAABI
 

@@ -4,7 +4,7 @@ title: "dùbabuma"
 description: "Entrée du lexique (bamadaba) : dùbabuma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (adj) béni
     - *ex.* fúru yé  fɛ́n dùbabuma yé — le mariage est un état de vie "béni"
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

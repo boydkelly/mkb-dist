@@ -4,7 +4,7 @@ title: "funteni — funteni, fùnteni"
 description: "Forme écrite funteni : funteni, fùnteni (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -60,3 +60,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (v vi) se fâcher
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

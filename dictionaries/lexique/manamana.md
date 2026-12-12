@@ -4,7 +4,7 @@ title: "manamana — manamana, mànamana, mánamana, mɛ́nɛmɛnɛ"
 description: "Forme écrite manamana : manamana, mànamana, mánamana, mɛ́nɛmɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -65,3 +65,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 
 - (v vi) scintiller
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

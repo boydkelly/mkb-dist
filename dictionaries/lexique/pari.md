@@ -4,7 +4,7 @@ title: "pari — pàri, pári"
 description: "Forme écrite pari : pàri, pári (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "pàri"
   - "pári"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 293, dyu: "A tagara pantalon san k'a pari n'o ye.", fr: "Il est allé acheter un pantalon pour s'habiller coquet- tement."}
 ---
 
 ## pàri
@@ -38,9 +36,4 @@ x-attestations:
 
 - (adv) d'un coup
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A tagara pantalon san k'a pari n'o ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "mugu — mugu, mùgu, mùugu, múgu, nbùgu"
 description: "Forme écrite mugu : mugu, mùgu, mùugu, múgu, nbùgu (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "múgu"
   - "nbùgu"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-28", file: "corpus/proverbs/proverbs.md", line: 311, dyu: "Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !", fr: "Le guerrier peureux court en disant : « Il n'y a plus de poudre, plus de plomb !»"}
-  - {source: proverbs, anchor: "p309-16", file: "corpus/proverbs/proverbs.md", line: 976, dyu: "I kɛra dɛgɛsusukolonkalan ye, i kun gwɛra, i ma mugu domu.", fr: "Tu es devenu comme le pilon qui a pilé le dégué, ta tête est blanche, mais tu n'as mangé de farine."}
-  - {source: proverbs, anchor: "p307-22", file: "corpus/proverbs/proverbs.md", line: 2071, dyu: "Mugu min bɛ fagama faga, jamanaden bɛɛ bɛ o cikan mɛn.", fr: "Le coup de fusil qui tue le chef, tout le peuple va l'entendre tirer."}
 ---
 
 ## múgu
@@ -71,6 +67,7 @@ x-attestations:
 *bamadaba (bm)*
 
 - (n) poisson Synodontis filamentosus
+    - *cf.* mùgufin, mùgukɔnkɔn, mùgu kála-kálalen
 
 ## mùgu
 
@@ -107,11 +104,4 @@ x-attestations:
 - (v vt) réduire en poudre
   - baiser
 
-## Attestations
-
-### 💡 Proverbes
-
-- Cɛ siranbagatɔ borikan ye ko : « Mugu banna, kisɛ bɛɛ banna !
-
-- I kɛra dɛgɛsusukolonkalan ye, i kun gwɛra, i ma mugu domu.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kurusi — kulusi, kurusi, kùrusi"
 description: "Forme écrite kurusi : kulusi, kurusi, kùrusi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,10 +16,6 @@ x-surfaces:
   - "kurusi"
   - "kùrusi"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p296-15", file: "corpus/proverbs/proverbs.md", line: 2136, dyu: "N'i bɛ kurusi karan sula ye, i b'a kukala bɔyɔrɔ kɛ a ra.", fr: "Si tu veux coudre une culotte pour un singe, il faut prévoir une place pour sa queue."}
-  - {source: proverbs, anchor: "p310-31", file: "corpus/proverbs/proverbs.md", line: 2731, dyu: "Ni mɔgɔ saba ka jɛn kurusi kelen na, dɔ ta lebu le b'a ra.", fr: "Si trois personnes partagent une culotte, l'un court le danger de rester tout nu un jour."}
-  - {source: proverbs, anchor: "p295-37", file: "corpus/proverbs/proverbs.md", line: 2746, dyu: "Ni nafigi ka don mɔgɔ n'i ta kurusi cɛ, i b'a bɔ k'a firi.", fr: "Si le calomniateur se met entre toi et ton pantalon, tu vas enlever ton pantalon et le jeter."}
 ---
 
 ## kùrusi
@@ -28,11 +24,4 @@ x-attestations:
 
 - pantalon
 
-## Attestations
-
-### 💡 Proverbes
-
-- N'i bɛ kurusi karan sula ye, i b'a kukala bɔyɔrɔ kɛ a ra.
-
-- Ni mɔgɔ saba ka jɛn kurusi kelen na, dɔ ta lebu le b'a ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

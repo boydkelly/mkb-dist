@@ -4,7 +4,7 @@ title: "jɔrɔ — jɔrɔ, jɔ̀rɔ, jɔ̀rɛ"
 description: "Forme écrite jɔrɔ : jɔrɔ, jɔ̀rɔ, jɔ̀rɛ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -49,3 +49,4 @@ x-dicts: [julakan, sante, bamadaba]
     - *ex.* ɲìnan, mɔ̀gɔ bɛ́ jɔ̀rɔ  bàloko lá — cette année, les gens craignent la disette
     - *ex.* kàrisa ká bàna bɛ́ ń jɔ̀rɔ — la maladie d'un tel m'inquiète
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

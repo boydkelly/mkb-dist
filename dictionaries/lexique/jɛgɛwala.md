@@ -4,7 +4,7 @@ title: "jɛ́gɛwala"
 description: "Entrée du lexique (bamadaba) : jɛ́gɛwala, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* jɛ́gɛwala, sáni k'à kɛ́  kà bànabaatɔ fìfa, í k'à tóbi  k'à d'á mà, à k'á jí mín — au lieu d'éventer le malade avec du "jɛgɛwala", fais le cuire et donne-le lui pour qu'il en boive le bouillon (prov)
     - *cf. syn.* jɛ́gɛjalan
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

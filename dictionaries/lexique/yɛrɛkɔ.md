@@ -4,7 +4,7 @@ title: "yɛrɛkɔ"
 description: "Entrée du lexique (julakan) : yɛrɛkɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "yɛrɛkɔ"
 x-form-loose: "yereko"
 x-surfaces: ["yɛrɛkɔ"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-41", file: "corpus/syllabaire/dyu/syllabaire.md", line: 392, dyu: "Ali ni Fatimata ka jesedanbaga flɛ ka yɛrɛkɔ.", fr: "Ali et Fatimata regardèrent le tisserand et se mirent à rire."}
 ---
 
 ## yɛrɛkɔ
@@ -24,9 +22,4 @@ x-attestations:
 
 - (v) rire
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ni Fatimata ka jesedanbaga flɛ ka yɛrɛkɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

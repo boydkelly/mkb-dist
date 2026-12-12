@@ -4,7 +4,7 @@ title: "káarilenya"
 description: "Entrée du lexique (bamadaba) : káarilenya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) générosité
     - *ex.* kà táama ní káarilenya yé Díyɛnbɛɛtigi Ála ɲɛ́ kɔ́rɔ, ò bɛ́ mùn ɲɛ̀? — vous dites : à quoi bon marcher avec générosité devant le Dieu de l'univers ?
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

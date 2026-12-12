@@ -4,7 +4,7 @@ title: "ja — ja, jà"
 description: "Forme écrite ja : ja, jà (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,10 +15,6 @@ x-surfaces:
   - "ja"
   - "jà"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
-  - {source: proverbs, anchor: "p302-17", file: "corpus/proverbs/proverbs.md", line: 1731, dyu: "Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.", fr: "Le morceau de bois que tu as cherché pendant dans ta jeunesse, c'est avec ça que tu te chauffes dans ta vieillesse."}
-  - {source: verses, anchor: "v-4697b45c", file: "corpus/verses/verses-22.md", line: 1025, dyu: "Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…", fr: "Si tu te décourages quand tu traverses des moments difficiles, tu n’auras pas beaucoup de force (Prov. 24:10, note)."}
 ---
 
 ## jà
@@ -140,15 +136,4 @@ x-attestations:
 - (n) sécheresse
     - *ex.* jà dònna  jàmana kɔ́nɔ — la sécheresse est entrée dans le pays
 
-## Attestations
-
-### 💡 Proverbes
-
-- Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.
-
-- Mɔgɔ denmisɛnman bɛ lɔgɔkurun min ɲini, i cɛkɔrɔbaraman bɛ ja o le ra.
-
-### 📜 Versets
-
-- Ni i ja tigɛra [wala i fari fagara] degun don na, i barika bɛ dɔgɔya.—Talenw 24:10, Bible senum…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

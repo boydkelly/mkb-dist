@@ -4,7 +4,7 @@ title: "nɛɛma — nɛ́ɛma, nɛ́ɛmɛ"
 description: "Forme écrite nɛɛma : nɛ́ɛma, nɛ́ɛmɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "nɛ́ɛma"
   - "nɛ́ɛmɛ"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-11ed5c1f", file: "corpus/verses/verses-22.md", line: 585, dyu: "[Ala] be nɛɛma kɛ mɔgɔmajigininw ye, ka fariya yɛrɛboɲalaw ma.—Zaki 4:6.", fr: "Dieu s’oppose aux orgueilleux, mais il donne la faveur imméritée aux humbles (Jacq. 4:6)."}
 ---
 
 ## nɛ́ɛma
@@ -36,9 +34,4 @@ x-attestations:
 - (v vt) rendre heureux
     - *ex.* Ála máa  à nɛ́ɛmana ! — Que Dieu l'accueille parmi les bienheureux !
 
-## Attestations
-
-### 📜 Versets
-
-- [Ala] be nɛɛma kɛ mɔgɔmajigininw ye, ka fariya yɛrɛboɲalaw ma.—Zaki 4:6.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kura — kura, kuta, kúra"
 description: "Forme écrite kura : kura, kuta, kúra (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,10 +16,6 @@ x-surfaces:
   - "kuta"
   - "kúra"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-31", file: "corpus/proverbs/proverbs.md", line: 696, dyu: "Fɛn bɛɛ kura cɛ ka ɲi, fɔ kaburu kura.", fr: "Tout nouveau tout beau, sauf la tombe."}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/bm/udhr.md", line: 7, dyu: "K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 7, dyu: "K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…", fr: "Considérant que la méconnaissance et le mépris des droits de l’homme ont conduit à des actes de barbarie qui révoltent la conscience de l’humanité et que l’avènement d’un monde où les êtres humains seront libres de parler et de croire, libérés de la terreur et de la misère, a été proclamé comme la plus haute aspiration de l’homme,"}
 ---
 
 ## kúra
@@ -79,15 +75,4 @@ x-attestations:
     - *ex.* ù bɔ́len kúra dòn — ils viennent de paraître
     - *ex.* kó kɔ́rɔ tɛ́  kó tíɲɛ, kó kúra dè bɛ́  kó tíɲɛ — (dicton)les vieilles coutumes ne gâtent rien, ce sont les nouveautés qui gâtent (tout)
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fɛn bɛɛ kura cɛ ka ɲi, fɔ kaburu kura.
-
-### ⚖️ UDHR
-
-- K’a d’a kan ko hadamaden josiraw n’u kɔnni kɛra dannajuguya caman sababu ye minnu bɛ maaya ɲugu…
-
-- K’à mìna à mà kó mɔgɔya hákɛ lɔnbaliya’ ni à jàtebáliya’ nàna ni níjuguya’ syáman ye dúnya kɔnɔ…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

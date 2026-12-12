@@ -4,7 +4,7 @@ title: "lákanabaliya"
 description: "Entrée du lexique (bamadaba) : lákanabaliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* bàna cáman sábabu yé jí ní dúnta lákanbaliya yé — la cause de nombreuses maladies est la non-protection de l'eau et des aliments (donniya 5/6 p.30)
     - *ex.* lákanabaliya kɛ́ra dàntɛmɛ yé Kɔ́diwari (kb 5/05 .) — l'insécurité est à son comble en Côte d'Ivoire (kb 5/05 p.2)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

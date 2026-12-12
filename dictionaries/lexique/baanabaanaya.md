@@ -4,7 +4,7 @@ title: "bàanabaanaya"
 description: "Entrée du lexique (bamadaba) : bàanabaanaya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) petit commerce
     - *ex.* à cúnna Bàmakɔ k'à sì tó sàn 12 lá kà bàanabaanaya kɛ́. — il est parachuté à Bamako à l'âge de 12 ans et y fait du petit commerce (kb 5/06p.3)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

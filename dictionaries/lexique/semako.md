@@ -4,7 +4,7 @@ title: "sémako"
 description: "Entrée du lexique (bamadaba) : sémako, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* ò yé  Ála sémako yé, né sémako tɛ́ — Dieu peut le faire, moi, je n'en suis pas capable
     - *ex.* sɛ̀nɛkɛla cáman yé gɛ̀lɛya sɔ̀rɔ, kàsɔrɔ ù sémako tɛ́ — beaucoup de paysans sont en difficulté, sans qu'ils y puissent quelque chose (kb 2/06 p.6)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

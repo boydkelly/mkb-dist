@@ -4,7 +4,7 @@ title: "alugu — alugu, álugu"
 description: "Forme écrite alugu : alugu, álugu (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "alugu"
   - "álugu"
 x-dicts: [julakan]
-x-attestations:
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/dimi.md", line: 14, dyu: "Suruku ko : « Alugu fla si tɛ se jɛgɛ taran cogo ra !»"}
 ---
 
 ## álugu
@@ -26,9 +24,4 @@ x-attestations:
 - (pr. 2è pl. emph.) vous, vous…
     - *cf. syn.* á
 
-## Attestations
-
-### 🌿 Contes
-
-- Suruku ko : « Alugu fla si tɛ se jɛgɛ taran cogo ra !»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

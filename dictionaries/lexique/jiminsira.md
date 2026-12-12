@@ -4,7 +4,7 @@ title: "jíminsira"
 description: "Entrée du lexique (bamadaba) : jíminsira, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
   - désir
     - *ex.* à má táa  ń jíminsira fɛ̀ — ça ne m'a pas plu
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

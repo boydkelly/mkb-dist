@@ -4,7 +4,7 @@ title: "diyalaki"
 description: "Entrée du lexique (sante) : diyalaki, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [sante]
     - *ex.* i diyalaki do — tu as tort ;
     - *ex.* a diyalaki la ma fali la — il a été déclaré coupable de meurtre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

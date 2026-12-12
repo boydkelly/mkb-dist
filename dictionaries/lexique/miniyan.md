@@ -4,7 +4,7 @@ title: "miniyan"
 description: "Entrée du lexique (julakan) : miniyan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -22,3 +22,4 @@ x-dicts: [julakan]
 - python
     - *ex.* miniyan suruni ani miniyan ba, o fila bɛɛ ka jugu. — le petit python et le grand python sont tous deux mauvais.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "farin — farin, fárin"
 description: "Forme écrite farin : farin, fárin (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "farin"
   - "fárin"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-14", file: "corpus/proverbs/proverbs.md", line: 181, dyu: "Bɛɛ ka farin i facɛ ta so da ra.", fr: "Chacun est brave devant la porte de son père."}
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/subagaya.md", line: 29, dyu: "O fla ra, juman le ka farin ?"}
 ---
 
 ## farin
@@ -41,13 +38,4 @@ x-attestations:
   - brutal
     - *ex.* wáajuli tùn ká fárin — le sermon était sévère
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bɛɛ ka farin i facɛ ta so da ra.
-
-### 🌿 Contes
-
-- O fla ra, juman le ka farin ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

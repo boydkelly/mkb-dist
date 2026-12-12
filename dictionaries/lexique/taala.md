@@ -4,7 +4,7 @@ title: "taala — tàala, tàana, táala"
 description: "Forme écrite taala : tàala, tàana, táala (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) Très-haut
+    - *cf.* Ála tàana
 
 ## táala
 
@@ -38,3 +39,4 @@ x-dicts: [bamadaba]
 - (n) ce qui fait progresser
     - *ex.* án táala yé ɲɔ́gɔn yé — ce qui nous fait progresser, c'est la solidarité
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

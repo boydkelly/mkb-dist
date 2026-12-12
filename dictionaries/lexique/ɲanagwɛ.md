@@ -4,7 +4,7 @@ title: "ɲanagwɛ — nyanagbɛ, ɲanagbɛ, ɲánagwɛ"
 description: "Forme écrite ɲanagwɛ : nyanagbɛ, ɲanagbɛ, ɲánagwɛ (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "ɲanagbɛ"
   - "ɲánagwɛ"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p393-9", file: "corpus/proverbs/proverbs.md", line: 1396, dyu: "Kɔnɔnin kelen tɛ denminsɛnnin fila ɲanagwɛ.", fr: "Un seul oiseau ne peut pas amuser deux enfants."}
 ---
 
 ## ɲánagwɛ
@@ -31,9 +29,4 @@ x-attestations:
     - *ex.* ɲanagbɛ fɔn na (kɛ la) n kɔ — Le divertissement s’est déroulé à mon absence
     - *ex.* bi ye lonba ye, bi ye ɲanagwɛlon ye. — Aujourd'hui est un grand jour, un jour de divertissements.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kɔnɔnin kelen tɛ denminsɛnnin fila ɲanagwɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "gɛɲɛ — gwɛ́ɲɛ, gɛ́ɲɛ"
 description: "Forme écrite gɛɲɛ : gwɛ́ɲɛ, gɛ́ɲɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "gwɛ́ɲɛ"
   - "gɛ́ɲɛ"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-7", file: "corpus/proverbs/proverbs.md", line: 556, dyu: "Dɔw tɛ gwɛɲɛ bɔrɔraman lɔn, n'a ma bɔ k'a yira o ra.", fr: "Certains ne reconnaissent pas un fouet dans un sac, il faut l'enlever pour le leur montrer."}
 ---
 
 ## gɛ́ɲɛ
@@ -26,9 +24,4 @@ x-attestations:
 
 - (n) fouet
 
-## Attestations
-
-### 💡 Proverbes
-
-- Dɔw tɛ gwɛɲɛ bɔrɔraman lɔn, n'a ma bɔ k'a yira o ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

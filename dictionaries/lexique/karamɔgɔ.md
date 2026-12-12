@@ -4,7 +4,7 @@ title: "karamɔgɔ — karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ"
 description: "Forme écrite karamɔgɔ : karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "kàramaa"
   - "kàramɔgɔ"
 x-dicts: [julakan, youssouf, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-16", file: "corpus/proverbs/proverbs.md", line: 191, dyu: "Bɛɛ n'i karanmɔgɔ.", fr: "A chacun son maître."}
-  - {source: proverbs, anchor: "p304-20", file: "corpus/proverbs/proverbs.md", line: 1331, dyu: "Kojugu le ye mɔgɔ karanmɔgɔ ye.", fr: "C'est le malheur qui enseigne l'homme."}
-  - {source: proverbs, anchor: "p309-4", file: "corpus/proverbs/proverbs.md", line: 1851, dyu: "Mɔgɔ saba bɛ dunuɲa ra minw tɛ fɛn sɔrɔ : jeli bobo, donso sɔgɔsɔgɔtɔ, karanmɔgɔ aladaribari.", fr: "Il ya trois hommes dans le monde qui ne seront jamais riches : le griot muet, le chasseur qui tousse, le religieux qui ne prie pas."}
 ---
 
 ## kàramɔgɔ
@@ -44,11 +40,4 @@ x-attestations:
 - (n) instituteur
   - maître-chasseur
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bɛɛ n'i karanmɔgɔ.
-
-- Kojugu le ye mɔgɔ karanmɔgɔ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

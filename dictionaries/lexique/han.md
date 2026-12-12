@@ -4,7 +4,7 @@ title: "han — han, hàn, hán, hɔn"
 description: "Forme écrite han : han, hàn, hán, hɔn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,6 @@ x-surfaces:
   - "hán"
   - "hɔn"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-31", file: "corpus/syllabaire/dyu/syllabaire.md", line: 266, dyu: "Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»", fr: "Fatimata dit : «Non, je ne ferai plus une chose pareille. »"}
-  - {source: proverbs, anchor: "p308-24", file: "corpus/proverbs/proverbs.md", line: 26, dyu: "« Flamuso, i kɔnɔman lo wa ?» « Ɔn hɔn. » « Den ye cɛ le ye wa ?» « N' ma o lɔn !»", fr: "« Femme peulh, tu es enceinte ?» « Oui !» « Ton enfant est-il un garçon ?» « Ça, je ne sais pas !»"}
-  - {source: contes, anchor: "segment-09", file: "corpus/contes/other/dyu/jaradenw.md", line: 60, dyu: "« Suruku, Sura bɛ nana yi, han !", fr: "Il lui donna du sel en disant\u00a0:"}
 ---
 
 ## hàn
@@ -51,17 +47,4 @@ x-attestations:
 - (intj) reproche
     - *ex.* í kàna bɔ́ yàn bìlen hán ! — ne mets plus les pieds ici hein !
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Fatimata ko, «Ɔn-hɔn, n tɛna o nɔgɔn kɛ tugun.»
-
-### 💡 Proverbes
-
-- « Flamuso, i kɔnɔman lo wa ?» « Ɔn hɔn. » « Den ye cɛ le ye wa ?» « N' ma o lɔn !»
-
-### 🌿 Contes
-
-- « Suruku, Sura bɛ nana yi, han !
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

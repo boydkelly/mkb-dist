@@ -4,7 +4,7 @@ title: "bólolankolonya"
 description: "Entrée du lexique (bamadaba) : bólolankolonya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) rendre pauvre
     - *ex.* Màtigi Ála bɛ́  mɔ̀gɔ bólolankolonya (Sá 2, 7) — Le Seigneur appauvrit  (et enrichit)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

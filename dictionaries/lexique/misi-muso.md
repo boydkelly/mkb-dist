@@ -4,7 +4,7 @@ title: "misi muso"
 description: "Entrée du lexique (julakan) : misi muso, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -23,3 +23,4 @@ x-dicts: [julakan]
     - *ex.* a ya misi muso saba ni a ya tura kelen fagara ɲinan. — Ses trois vaches et son taureau sont morts cette année.
     - *cf.* mìsi, muso
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

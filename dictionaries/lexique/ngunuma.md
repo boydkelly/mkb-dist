@@ -4,7 +4,7 @@ title: "ngunuma — ngunuma, ngùnuma"
 description: "Forme écrite ngunuma : ngunuma, ngùnuma (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -31,3 +31,4 @@ x-dicts: [youssouf, coulibaly]
 - marcher à quatre pâtes
     - *ex.* den ma ngunuma fɔlɔ — L'enfant n'a pas encore marché à quatre pâtes
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fili — fili, flì, fìli, fíli"
 description: "Forme écrite fili : fili, flì, fìli, fíli (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "fìli"
   - "fíli"
 x-dicts: [youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-11", file: "corpus/udhr/bm/udhr.md", line: 49, dyu: "2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…", fr: "2. Nul ne sera condamné pour des actions ou omissions qui, au moment où elles ont été commises, ne constituaient pas un acte délictueux d’après le droit national ou international. De même, il ne sera infligé aucune peine plus forte que celle qui était applicable au moment où l’acte délictueux a été commis."}
 ---
 
 ## fìli
@@ -71,7 +69,7 @@ x-attestations:
 
 *bamadaba (bm)*
 
-- (v) jeter
+- (v) **[fl]** — jeter
     - *ex.* kàla fìli — voter
   - se tromper
     - *ex.* ń dá fìlila — j'ai fait un lapsus, je n'ai pas employé le bon mot
@@ -84,9 +82,4 @@ x-attestations:
 
 - (n) fil électrique
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 2. Mɔgɔ te ɲangi k’a da kɛwale wali fili kan kɛwaati y’a sɔrɔ si tɛ jamana kɔnɔ wali jamanaw ni…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

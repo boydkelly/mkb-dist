@@ -4,7 +4,7 @@ title: "naani — naani, nàani, náani"
 description: "Forme écrite naani : naani, nàani, náani (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "nàani"
   - "náani"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 309, dyu: "Lon kelen nana se, a ka tere naani baara sɔrɔ.", fr: "Un beau jour, il eut du travail pour quatre jours."}
 ---
 
 ## náani
@@ -58,9 +56,4 @@ x-attestations:
     - *ex.* tán ní  náani — quatorze (dix et quatre = 14)
     - *ex.* bí náani — quarante(dix x quatre = 40)
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Lon kelen nana se, a ka tere naani baara sɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

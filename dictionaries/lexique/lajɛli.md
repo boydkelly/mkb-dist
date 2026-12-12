@@ -4,7 +4,7 @@ title: "lájɛli"
 description: "Entrée du lexique (bamadaba) : lájɛli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
     - *ex.* dùgutigi bɛ́  lájɛli kɛ́ — le chef de village réunit (son conseil)
     - *cf. syn.* lájɛ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

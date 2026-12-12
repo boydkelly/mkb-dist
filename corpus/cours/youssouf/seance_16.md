@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 16 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -54,3 +54,11 @@ Quelques minutes plus tard (wagati/miniti dɔɔni timinin kɔfɛ)
 - An bɛ (k’an bɛ) AÏCHA.
 
 ### BAARO NAANINAN/THEME 4 :  au kiosque à café du quartier
+
+<a id="baaro-naaninan-theme-4-au-kiosque-a-cafe-du-quartier"></a>
+**[dlist]**
+<!-- okf:dlist -->
+
+- **Traduction** :: prend son café tous les matins au kiosque à café de Birahima.
+Il a pour habitude de causer (discuter) avec toutes les autres personnes du kiosque dans la bonne humeur (ambiance).
+===

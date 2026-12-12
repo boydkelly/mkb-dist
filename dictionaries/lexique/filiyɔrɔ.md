@@ -4,7 +4,7 @@ title: "filiyɔrɔ — flì yɔrɔ, fìliyɔrɔ"
 description: "Forme écrite filiyɔrɔ : flì yɔrɔ, fìliyɔrɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) endroit où l'on jette
+- (n) **[fl]** — endroit où l'on jette
   - erreur
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

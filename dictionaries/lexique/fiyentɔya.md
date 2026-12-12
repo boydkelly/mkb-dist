@@ -4,7 +4,7 @@ title: "fiyentɔya — fiyentɔya, fyén tɔ ya, fíyentɔya"
 description: "Forme écrite fiyentɔya : fiyentɔya, fyén tɔ ya, fíyentɔya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,10 +17,6 @@ x-surfaces:
   - "fyén tɔ ya"
   - "fíyentɔya"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-16", file: "corpus/proverbs/proverbs.md", line: 801, dyu: "Fiyentɔya ladegi man gwo.", fr: "Faire l'aveugle n'est pas difficile."}
-  - {source: proverbs, anchor: "p308-17", file: "corpus/proverbs/proverbs.md", line: 806, dyu: "Fiyentɔya o, nanbaraya o, wurudennin ka nin bɛɛ kɛ ka tɛmɛn.", fr: "Vivre sans voir, sans marcher, le petit chiot a passé par toutes ces étapes."}
-  - {source: proverbs, anchor: "p291-23", file: "corpus/proverbs/proverbs.md", line: 1306, dyu: "Ko tɛ ko sa, nka fiyentɔya bɛ donsoya sa.", fr: "On dit que rien ne peut rien empêcher, mais la cécité empêche d'être chasseur."}
 ---
 
 ## fiyentɔya
@@ -48,11 +44,4 @@ x-attestations:
 
 - (v vt) rendre aveugle
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fiyentɔya ladegi man gwo.
-
-- Fiyentɔya o, nanbaraya o, wurudennin ka nin bɛɛ kɛ ka tɛmɛn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

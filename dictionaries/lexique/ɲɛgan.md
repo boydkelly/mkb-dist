@@ -4,7 +4,7 @@ title: "ɲɛgan — ɲɛ́ gwàn, ɲɛ́gan, ɲɛ́gàn"
 description: "Forme écrite ɲɛgan : ɲɛ́ gwàn, ɲɛ́gan, ɲɛ́gàn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,8 +30,9 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (v vt) faire souffrir
+- (v vt) **[gw]** — faire souffrir
   - punir
     - *ex.* à nà ɲɛ́gan — il sera puni
     - *ex.* à ɲɛ́ nà gàn
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

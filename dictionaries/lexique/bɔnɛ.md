@@ -4,7 +4,7 @@ title: "bɔnɛ — bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ"
 description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (julakan, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -74,3 +74,4 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
   - faire perdre
     - *ex.* á yé  né bɔ̀nɛ  né dén ná — vous m'avez fait perdre mes enfants
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

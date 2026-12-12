@@ -4,7 +4,7 @@ title: "lajɛ — lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, láj�
 description: "Forme écrite lajɛ : lagbɛ, lajɛ, lajɛn, làjɛ, lágbɛ, lájɛ, lájɛn, lájɛ̀, rɔ́ jɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,6 @@ x-surfaces:
   - "lájɛ̀"
   - "rɔ́ jɛ"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-20", file: "corpus/udhr/dyu/udhr.md", line: 81, dyu: "1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.", fr: "1. Toute personne a droit à la liberté de réunion et d’association pacifiques."}
 ---
 
 ## lájɛ
@@ -101,9 +99,4 @@ x-attestations:
     - *ex.* à bɛ́ɛ lájɛlen — le tout réuni, tout ensemble
     - *ex.* ù bɛ́  ù bólo lájɛ — ils se cotisent
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 1. Kà ɲɔgɔn lájɛn ɲɔgɔnye bolo mà, wálima kà tɔn’ sìgi, ò dàgara mɔgɔ’ bɛɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "gbo — gbo, gbó"
 description: "Forme écrite gbo : gbo, gbó (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -39,3 +39,4 @@ x-dicts: [youssouf, coulibaly]
     - *ex.* baara nin kɛ ka gbo — Faire ce travail est difficile
     - *ex.* a dimi man gbo — Il se met vite en colère
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

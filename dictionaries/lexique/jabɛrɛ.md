@@ -4,7 +4,7 @@ title: "jabɛrɛ"
 description: "Entrée du lexique (sante) : jabɛrɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [sante]
 - utérus, ventre de la femme
     - *ex.* jabɛrɛ ye muso bangeso de ye — le “jabɛrɛ” c’est utérus de la femme
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "cɛbaɲɛbilen — cɛbaɲɛbilen, cɛ̀ ba ɲɛ blen, cɛ̀baɲɛbilen"
 description: "Forme écrite cɛbaɲɛbilen : cɛbaɲɛbilen, cɛ̀ ba ɲɛ blen, cɛ̀baɲɛbilen (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,6 +30,7 @@ x-dicts: [sante, bamadaba]
 
 *bamadaba (bm)*
 
-- (n) jaunisse
+- (n) **[bl]** — jaunisse
   - criquet
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "surun — surun, sùrun"
 description: "Forme écrite surun : surun, sùrun (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "surun"
   - "sùrun"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-29", file: "corpus/proverbs/proverbs.md", line: 301, dyu: "Cɛ dɔ ka surun, nka a ta dereke kan tɛ mina dɛ !", fr: "Certains hommes sont courts, mais on ne peut pas attraper les colles de leur chemise."}
-  - {source: proverbs, anchor: "p304-22", file: "corpus/proverbs/proverbs.md", line: 356, dyu: "Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.", fr: "La bouche est courte, mais le vent qui en sort va loin."}
 ---
 
 ## sùrun
@@ -58,11 +55,4 @@ x-attestations:
   - proche
     - *ex.* à ká sùrun Ségu lá — c'est près de Ségou
 
-## Attestations
-
-### 💡 Proverbes
-
-- Cɛ dɔ ka surun, nka a ta dereke kan tɛ mina dɛ !
-
-- Da ka surun, nka a fɔɲɔ bɛ taga yɔrɔ jan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

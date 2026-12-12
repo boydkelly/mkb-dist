@@ -4,7 +4,7 @@ title: "ɲamaɲama — nyamaɲama, ɲamaɲama, ɲàmanɲáman, ɲàmaɲama, ɲà
 description: "Forme écrite ɲamaɲama : nyamaɲama, ɲamaɲama, ɲàmanɲáman, ɲàmaɲama, ɲàmaɲáma (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,8 +19,6 @@ x-surfaces:
   - "ɲàmaɲama"
   - "ɲàmaɲáma"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-10", file: "corpus/contes/other/dyu/jaradenw.md", line: 67, dyu: "Sura ko : « Oooo, ɲamaɲama donna n ɲa ra. »", fr: "La hyène lui jeta le sel dans les yeux."}
 ---
 
 ## ɲàmaɲama
@@ -36,9 +34,4 @@ x-attestations:
 
 - (n) objets hétéroclites
 
-## Attestations
-
-### 🌿 Contes
-
-- Sura ko : « Oooo, ɲamaɲama donna n ɲa ra. »
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

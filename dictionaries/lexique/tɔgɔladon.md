@@ -4,7 +4,7 @@ title: "tɔgɔladon — twáladon, tɔ́gɔladon"
 description: "Forme écrite tɔgɔladon : twáladon, tɔ́gɔladon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) jour consacré à
     - *ex.* bálikukalan tɔ́gɔladon kɛ́rɛnkɛrɛnnen — jour de l'alphabétisation des adultes
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

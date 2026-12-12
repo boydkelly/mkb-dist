@@ -4,7 +4,7 @@ title: "wɔsi — wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi"
 description: "Forme écrite wɔsi : wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi (julakan, youssouf, sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "wɔ̀si"
   - "wɔ̀ɔsi"
 x-dicts: [julakan, youssouf, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p310-14", file: "corpus/proverbs/proverbs.md", line: 1036, dyu: "Jeli tɛ malo, nka a tenda bɛ wɔsi.", fr: "Le griot n'a pas honte, mais son front transpire."}
-  - {source: proverbs, anchor: "p294-5", file: "corpus/proverbs/proverbs.md", line: 1721, dyu: "Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.", fr: "On peut gémir par exprès, mais on ne peut pas transpirer par exprès."}
-  - {source: proverbs, anchor: "p302-14", file: "corpus/proverbs/proverbs.md", line: 3411, dyu: "Wɔsi tɛ lɔn sanji jukɔrɔ.", fr: "Si tu transpires sous la pluie, on ne le saura pas."}
 ---
 
 ## wɔ̀si
@@ -69,11 +65,4 @@ x-attestations:
 
 - (v vi) transpirer
 
-## Attestations
-
-### 💡 Proverbes
-
-- Jeli tɛ malo, nka a tenda bɛ wɔsi.
-
-- Mɔgɔ bɛ tugu ka ŋuna, nka i tɛ se tugu ka wɔsi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

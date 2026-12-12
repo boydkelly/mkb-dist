@@ -4,7 +4,7 @@ title: "Approche lexicale du corps souffrant en langue bambara"
 description: "Approche lexicale du corps souffrant en langue bambara"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 x-author: "Yannick Jaffré, Francis Segond"
 x-lang: bm
 x-langs: [bm, fr]

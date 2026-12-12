@@ -4,7 +4,7 @@ title: "jingo — jingo, jíngo"
 description: "Forme écrite jingo : jingo, jíngo (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [youssouf]
     - *ex.* Moussa bɛ jingo la — Moussa es en train de somnoler
     - *ex.* Tuman caman a bɛ jingo baara wagati — Il somnole tres souvent à l’heure de travail
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

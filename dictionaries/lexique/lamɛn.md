@@ -4,7 +4,7 @@ title: "lamɛn — lamɛn, lá mɛ, lámɛn, ná mɛ"
 description: "Forme écrite lamɛn : lamɛn, lá mɛ, lámɛn, ná mɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,11 +18,6 @@ x-surfaces:
   - "lámɛn"
   - "ná mɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-40", file: "corpus/syllabaire/dyu/syllabaire.md", line: 375, dyu: "O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.", fr: "Toute la journée, ils écoutèrent les chansons du griot Zoumana."}
-  - {source: proverbs, anchor: "p296-26", file: "corpus/proverbs/proverbs.md", line: 2311, dyu: "N'i ka mɛn ko n' tɛ faninyatigɛbaga lamɛn, a ɲajitɔ le m'a se i ma.", fr: "Si tu dis que tu n'écoutes jamais un menteur, c'est qu'il n'est pas venu chez toi en larmes."}
-  - {source: verses, anchor: "v-7d98849b", file: "corpus/verses/verses-22.md", line: 835, dyu: "Aw ka [Ala ka Kuma] lamɛn, k’a bato.—Zaki 1:22.", fr: "Ne soyez pas seulement des auditeurs, […] mais devenez des pratiquants de la parole (Jacq. 1:22)."}
-  - {source: verses, anchor: "v-0fa334c1", file: "corpus/verses/verses-22.md", line: 975, dyu: "Hakilitigiw ben’a lamɛn ka yɛrɛminɛcogokura sɔrɔ.—Talenw 1:5.", fr: "Quelqu’un qui a de l’intelligence acquiert l’art de diriger (Prov. 1:5)."}
 ---
 
 ## lámɛn
@@ -57,19 +52,4 @@ x-attestations:
 - (v vt) écouter
   - exaucer
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O sigira tere bɛɛ ka jeli Zumana ta dɔnkiriw lamɛn.
-
-### 💡 Proverbes
-
-- N'i ka mɛn ko n' tɛ faninyatigɛbaga lamɛn, a ɲajitɔ le m'a se i ma.
-
-### 📜 Versets
-
-- Aw ka [Ala ka Kuma] lamɛn, k’a bato.—Zaki 1:22.
-
-- Hakilitigiw ben’a lamɛn ka yɛrɛminɛcogokura sɔrɔ.—Talenw 1:5.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

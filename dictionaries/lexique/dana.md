@@ -4,7 +4,7 @@ title: "dana — dana, danan, dána"
 description: "Forme écrite dana : dana, danan, dána (youssouf, sante, bamadaba ; 3 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "danan"
   - "dána"
 x-dicts: [youssouf, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-83", file: "corpus/proverbs/proverbs.md", line: 481, dyu: "Digi dan ye danan ye", fr: "Tout à une limite (se dit dans un contexte d'exaspération)"}
 ---
 
 ## dána
@@ -43,9 +41,4 @@ x-attestations:
 
 - (n) syphilis
 
-## Attestations
-
-### 💡 Proverbes
-
-- Digi dan ye danan ye
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

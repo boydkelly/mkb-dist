@@ -4,7 +4,7 @@ title: "tíntin"
 description: "Entrée du lexique (bamadaba) : tíntin, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
   - forcer
     - *ex.* à yé ń tíntin — il m'a forcé
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

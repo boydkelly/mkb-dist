@@ -4,7 +4,7 @@ title: "kunasini — kunasini, kúnasini"
 description: "Forme écrite kunasini : kunasini, kúnasini (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "kunasini"
   - "kúnasini"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-24", file: "corpus/syllabaire/dyu/syllabaire.md", line: 174, dyu: "Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.", fr: "Avant-hier, Ali et Moussa sont allés couper du bois vers le champ de Yaya."}
-  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 238, dyu: "Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»", fr: "Avant-hier, une femme de mauvais caractère est venue voir Ali au marché. Elle a dit : « Ali, combien coûte le sac d'oignons ?»"}
 ---
 
 ## kúnasini
@@ -45,11 +42,4 @@ x-attestations:
 
 - (n/adv) avant-hier
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Kunasini, Ali ni Musa tagara yiritigɛyɔrɔ ra Yaya ta foro fan fɛ.
-
-- Kunasini, muso jogojugu dɔ nana Ali fɛ lɔgɔ ra ko, «Ali, i ta jababɔrɔw bɛ jori jori ?»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

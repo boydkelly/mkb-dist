@@ -4,7 +4,7 @@ title: "hami — hami, hámi"
 description: "Forme écrite hami : hami, hámi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "hami"
   - "hámi"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-37", file: "corpus/syllabaire/dyu/syllabaire.md", line: 340, dyu: "Ali ta hami ko banna.", fr: "Les soucis d'Ali prirent fin."}
 ---
 
 ## hámi
@@ -60,9 +58,4 @@ x-attestations:
   - porter envie
     - *ex.* à bɛ́ hámi  sìnamuso nɔ̀ fɛ̀ — elle a envie d'une coépouse
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ta hami ko banna.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

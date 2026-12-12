@@ -4,7 +4,7 @@ title: "bólodɛsɛ"
 description: "Entrée du lexique (bamadaba) : bólodɛsɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) pauvreté
     - *ex.* wálasa bólodɛsɛ kàna á sɔ̀rɔ (gn 45, 11) — afin que vous ne manquiez de rien
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

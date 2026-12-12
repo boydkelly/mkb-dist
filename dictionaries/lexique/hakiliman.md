@@ -4,7 +4,7 @@ title: "hakiliman"
 description: "Entrée du lexique (julakan) : hakiliman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [julakan]
     - *ex.* den nin ye mɔgɔ hakiliman ye, a bɛ a kumancogo kɔrɔsi. — Cet enfant est sage, il pèse ses paroles.
     - *cf.* hákiri
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

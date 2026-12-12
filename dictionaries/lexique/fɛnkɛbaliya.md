@@ -4,7 +4,7 @@ title: "fɛ́nkɛbaliya"
 description: "Entrée du lexique (bamadaba) : fɛ́nkɛbaliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) inaction
     - *ex.* Sálaya bɛ́ fɛ́nkɛbaliya dúsu dón mɔ́gɔ lá — la paresse plonge l'être humain dans l'inaction (Pr 19, 15)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

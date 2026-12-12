@@ -4,7 +4,7 @@ title: "jifa — jifa, jífa, júfa"
 description: "Forme écrite jifa : jifa, jífa, júfa (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "jífa"
   - "júfa"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p307-8", file: "corpus/proverbs/proverbs.md", line: 461, dyu: "Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?", fr: "Qu'est ce que ta main cherche dans la poche du boubou de quelqu'un d'autre ?"}
 ---
 
 ## jifa
@@ -38,9 +36,4 @@ x-attestations:
 
 - (v vi) crever
 
-## Attestations
-
-### 💡 Proverbes
-
-- Derege min tɛ i kanna, i boro bɛ mun ɲini o jufa ra ?
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

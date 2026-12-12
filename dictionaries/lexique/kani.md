@@ -4,7 +4,7 @@ title: "káni"
 description: "Entrée du lexique (bamadaba) : káni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) réclamer dette
     - *ex.* ń'í yé  í dén wéle kó : "fàama", à bɛ́  nísɔngɔ káni  mɔ̀gɔ fɔ́lɔ mín ná,ò yé  í yé — si tu appelles ton fils "gouverneur" la première personne à qui il réclamera l'impôt, c'est toi.(prov)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

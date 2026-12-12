@@ -4,7 +4,7 @@ title: "blasira — bilasira, blasira, blàsira"
 description: "Forme écrite blasira : bilasira, blasira, blàsira (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -45,3 +45,4 @@ x-dicts: [julakan, youssouf, coulibaly]
     - *ex.* n b'i blasira i ta so ni n ta mobili ye — Je vous raccompagne chez vous en voiture
     - *ex.* u blasirala — ils ont été accompagnés
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

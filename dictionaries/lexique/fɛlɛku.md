@@ -4,7 +4,7 @@ title: "fɛlɛku — fyéku, fyɛ́ku, fɛ́lɛku"
 description: "Forme écrite fɛlɛku : fyéku, fyɛ́ku, fɛ́lɛku (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -26,3 +26,4 @@ x-dicts: [bamadaba]
 - (v vt) faire balancer
     - *ex.* dònso bɛ́  màrifa fɛ́lɛku — les chasseurs agitent leur fusil (en dansant)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "syɛ̀nma"
 description: "Entrée du lexique (bamadaba) : syɛ̀nma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (adj) rempli de miel
     - *ex.* í bɛ́ syɛ̀nma tìgɛ kà syɛ̀nbali tó yèn
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

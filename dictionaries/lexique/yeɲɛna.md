@@ -4,7 +4,7 @@ title: "yéɲɛna"
 description: "Entrée du lexique (bamadaba) : yéɲɛna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) apparence
     - *ex.* ní mùso ìn yéɲɛna yé fúruɲinicɛ ìn dùngɔ yé... — si l'aspect de cette épouse (éventuelle) a plu au prétendant (kb 3/05 p.8)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

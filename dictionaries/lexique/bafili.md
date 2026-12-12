@@ -4,7 +4,7 @@ title: "báfili"
 description: "Entrée du lexique (bamadaba) : báfili, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vt) changer
     - *ex.* cɛ̀ndala nìn mána  ɲùman yé  í kùn kàn, à b'ó báfili  í mà — quand ce devin voit qc de bon à ton sujet,il le change en mauvais
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

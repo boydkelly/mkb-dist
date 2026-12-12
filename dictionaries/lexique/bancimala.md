@@ -4,7 +4,7 @@ title: "bàncimala"
 description: "Entrée du lexique (bamadaba) : bàncimala, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) désobéissant
     - *ex.* dénmisɛn bàncimala ! í nà tɛ̀mɛ  dàanin cáman dátugulen ná — petit désobéissant ! tu passeras à côté de beaucoup de casseroles fermées (on ne lui offrira pas de gâteries)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

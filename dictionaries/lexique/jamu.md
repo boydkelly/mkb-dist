@@ -4,7 +4,7 @@ title: "jamu — jamu, jamun, jàmu"
 description: "Forme écrite jamu : jamu, jamun, jàmu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "jamun"
   - "jàmu"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p306-1", file: "corpus/proverbs/proverbs.md", line: 326, dyu: "Cɛkɔrɔba jamu ye ko « kogwɛlɛnkɛ. »", fr: "Le nom du vieux est « celui-qui-brave-difficulté. »"}
 ---
 
 ## jàmu
@@ -60,9 +58,4 @@ x-attestations:
 - (v vt) louer
     - *ex.* jèli yé  à jàmu  fɔ́  à sìgilen wɔ̀sira — les griots ont chanté ses louanges au point qu'il en transpirait assis
 
-## Attestations
-
-### 💡 Proverbes
-
-- Cɛkɔrɔba jamu ye ko « kogwɛlɛnkɛ. »
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

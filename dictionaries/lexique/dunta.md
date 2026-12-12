@@ -4,7 +4,7 @@ title: "dúnta"
 description: "Entrée du lexique (bamadaba) : dúnta, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) comestible
     - *ex.* kɔ́ngɔ nàna bìn, dúnta tɛ́, fóyi ! : — la famine est venue, il n'y a plus rien à manger, rien !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

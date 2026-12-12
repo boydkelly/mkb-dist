@@ -4,7 +4,7 @@ title: "danga — dagan, danga, dàgan, dànga, dágan, dánga"
 description: "Forme écrite danga : dagan, danga, dàgan, dànga, dágan, dánga (sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -19,9 +19,6 @@ x-surfaces:
   - "dágan"
   - "dánga"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p310-7", file: "corpus/proverbs/proverbs.md", line: 1021, dyu: "Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.", fr: "La malédiction d'une seule personne ne va rien lui faire à l'homme que toute la foule a béni ensemble."}
-  - {source: proverbs, anchor: "pothers-82", file: "corpus/proverbs/proverbs.md", line: 2546, dyu: "Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.", fr: "Quand la malédiction guette un poulet, il devient vendeur de couteau."}
 ---
 
 ## danga
@@ -56,11 +53,4 @@ x-attestations:
 
 - (v vt) maudire
 
-## Attestations
-
-### 💡 Proverbes
-
-- Jama jɛnna ka dugawu kɛ mɔgɔ min ye, mɔgɔ kelen ta danga tɛ se ka foyi kɛ o ra.
-
-- Ni danga wirila sisɛ kɔ, a bɛ don muru jago la.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

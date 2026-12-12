@@ -4,7 +4,7 @@ title: "sun — sun, sún"
 description: "Forme écrite sun : sun, sún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "sun"
   - "sún"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 188, dyu: "Ali ni Musa ka sun don, katuguni o ye silamaw ye.", fr: "Ali et Moussa ont jeûné car ils sont musulmans."}
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 194, dyu: "O ka o ta sun tigɛ.", fr: "Ils ont coupé le jeûne."}
 ---
 
 ## sún
@@ -96,11 +93,4 @@ x-attestations:
     - *ex.* à ye  tìlè tan sun — il a fait dix jours de jeûne
     - *ex.* à y'í sún — il a jeûné
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ni Musa ka sun don, katuguni o ye silamaw ye.
-
-- O ka o ta sun tigɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

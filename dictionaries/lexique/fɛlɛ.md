@@ -4,7 +4,7 @@ title: "fɛ́lɛ"
 description: "Entrée du lexique (bamadaba) : fɛ́lɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) battue
     - *ex.* fɛ́lɛ bɔ́ — faire la chasse collective
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

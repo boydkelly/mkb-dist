@@ -4,7 +4,7 @@ title: "móriyabaara"
 description: "Entrée du lexique (bamadaba) : móriyabaara, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) maraboutage
     - *ex.* Jɛ̀nɛ móri yé móriyabaara kɛ́ à yé — les marabouts de Jènè ont mis en oeuvre leur savoir en sa faveur ... (kb 3/05 p.2)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

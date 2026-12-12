@@ -4,7 +4,7 @@ title: "dɔ́kɛla"
 description: "Entrée du lexique (bamadaba) : dɔ́kɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) travailleur
     - *ex.* dùgu jɛ́ ó jɛ́, dɔ́kɛla dè bɛ́ bɔ́ dú kɔ́nɔ kà táa dú dáhirimɛ ɲíni — chaque matin les gens actifs sortent de leurs maisons pour chercher la nourriture de la famille (kb 3/05 p.6)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

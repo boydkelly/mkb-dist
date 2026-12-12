@@ -4,7 +4,7 @@ title: "tèrejugu"
 description: "Entrée du lexique (bamadaba) : tèrejugu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* mùso tèrejugu bɛ́  í káburu dɛ̀ɛnkun — une femme porte-malheur dame ta tombe !
     - *ex.* tèrejugu tùn bɛ́ tàli kɛ́ mùso fàrikolo fàndɔ bɔ́cogo lá — on devinait cette tare à des signes corporels extérieurs (kb 1/06 p.8)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

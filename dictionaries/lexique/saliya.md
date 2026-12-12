@@ -4,7 +4,7 @@ title: "saliya — saliya, sàliya"
 description: "Forme écrite saliya : saliya, sàliya (julakan, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "saliya"
   - "sàliya"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: verses, anchor: "v-4a9a12fc", file: "corpus/verses/verses-22.md", line: 1495, dyu: "Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…", fr: "Sème tes graines le matin et ne laisse pas reposer ta main jusqu’au soir (Eccl. 11:6)."}
 ---
 
 ## sàliya
@@ -54,9 +52,4 @@ x-attestations:
 - paresse
     - *ex.* saliya b'a la — Il a la paresse
 
-## Attestations
-
-### 📜 Versets
-
-- Sɔgɔmada fɛ, i ta siman seri; fɔ ka taga wula se, i kana saliya don i yɛrɛ ra.—Waaj.11:6, Biblu…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

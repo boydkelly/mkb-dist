@@ -4,7 +4,7 @@ title: "súnnakari"
 description: "Entrée du lexique (bamadaba) : súnnakari, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "sunnakari"
 x-surfaces: ["súnnakari"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-25", file: "corpus/syllabaire/dyu/syllabaire.md", line: 195, dyu: "O ka sunnakari domu fɔ o ma se ka taga serikɛyɔrɔ ra.", fr: "Ils ont tellement mangé qu'ils n'ont pas pu aller à la prière."}
 ---
 
 ## súnnakari
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) repas de fin de jeûne
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- O ka sunnakari domu fɔ o ma se ka taga serikɛyɔrɔ ra.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kɔlɛ — kwɔ́lɛ, kɔ̀lɛ, kɔ́lɛ"
 description: "Forme écrite kɔlɛ : kwɔ́lɛ, kɔ̀lɛ, kɔ́lɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,8 @@ x-dicts: [bamadaba]
 
 *bamadaba (bm)*
 
-- (n) race
+- (n) **[kw]** — race
     - *cf. syn.* búruju, kàbila
   - descendance
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

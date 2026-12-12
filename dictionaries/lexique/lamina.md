@@ -4,7 +4,7 @@ title: "lamina — lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mì
 description: "Forme écrite lamina : lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mìnɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -55,3 +55,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
   - se maîtriser
     - *ex.* í láminɛ dɔ́rɔn ! — sois un peu maître de toi !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

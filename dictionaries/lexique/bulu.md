@@ -4,7 +4,7 @@ title: "bulu — búlu, búru"
 description: "Forme écrite bulu : búlu, búru (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "búlu"
   - "búru"
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 122, dyu: "Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.", fr: "Ce matin, Moussa a pris le vélo d'Ali pour aller acheter du pain."}
-  - {source: syllabaire, anchor: "segment-18", file: "corpus/syllabaire/dyu/syllabaire.md", line: 123, dyu: "A ka buru san k'a bila bɔrɔ kɔnɔ.", fr: "Il a acheté le pain et l'a mis dans un sac."}
 ---
 
 ## búlu
@@ -35,11 +32,4 @@ x-attestations:
 - (n) foliole
     - *cf. syn.* fúra
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Bi sɔgɔma, Musa ka Ali ta nɛgɛso mina ko a bɛ taga buru san.
-
-- A ka buru san k'a bila bɔrɔ kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "borocin"
 description: "Entrée du lexique (julakan) : borocin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -23,3 +23,4 @@ x-dicts: [julakan]
     - *ex.* i ka corona borocin kɛ wa ? — Est-ce que tu t'es fait vacciné contre le corona ?
     - *cf.* pikeri kɛ, cin
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

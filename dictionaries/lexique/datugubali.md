@@ -4,7 +4,7 @@ title: "dátugubali"
 description: "Entrée du lexique (bamadaba) : dátugubali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (ptcp) non fermé
     - *ex.* bà tɛ́ tɛ̀mɛ  dàa dátugubali lá  ń'á má  à kɔ́nɔna lájɛ — la chèvre ne passe pas à côté d'un canari ouvert sans y jeter un coup d'oeil
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

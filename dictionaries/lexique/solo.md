@@ -4,7 +4,7 @@ title: "solo — solo, sòlo"
 description: "Forme écrite solo : solo, sòlo (sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -58,3 +58,4 @@ x-dicts: [sante, bamadaba]
     - *ex.* sòlo séra — cette période est arrivée
     - *ex.* sòlowaati séra
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

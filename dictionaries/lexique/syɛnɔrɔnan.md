@@ -4,7 +4,7 @@ title: "syɛnɔrɔnan — shyɛ̀ nɔrɔ nan, syɛ̀nɔrɔnan"
 description: "Forme écrite syɛnɔrɔnan : shyɛ̀ nɔrɔ nan, syɛ̀nɔrɔnan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) herbe Setaria verticillata
     - *cf. syn.* ɲínɛminɛnan
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

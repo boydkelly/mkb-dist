@@ -4,7 +4,7 @@ title: "ɲɛmbɛrɛ — ɲɛbɛrɛ, ɲɛmbɛrɛ"
 description: "Forme écrite ɲɛmbɛrɛ : ɲɛbɛrɛ, ɲɛmbɛrɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,8 +16,6 @@ x-surfaces:
   - "ɲɛbɛrɛ"
   - "ɲɛmbɛrɛ"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p302-27", file: "corpus/proverbs/proverbs.md", line: 636, dyu: "Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.", fr: "Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin."}
 ---
 
 ## ɲɛmbɛrɛ
@@ -27,9 +25,4 @@ x-attestations:
 - caffard
     - *ex.* Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma. — Le caffard n'est pas fou pour se permettre d'aller saluer le coq le matin.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

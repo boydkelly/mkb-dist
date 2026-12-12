@@ -4,7 +4,7 @@ title: "kùnntanko"
 description: "Entrée du lexique (bamadaba) : kùnntanko, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) plaisanterie
     - *ex.* á kà sɛ̀bɛko kɛ́, á kàna kùnntanko kɛ́ !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,9 +9,10 @@ tags: []
 description: "SÉANCE 31 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-04T06:38:29Z"
+  at: "2026-12-12T16:53:43Z"
 x-lang: "fr"
 x-category: "cours"
+x-term: ["noun-agent-suffixes"]
 ---
 
 # SÉANCE 31 COURS DE DIOULA
@@ -45,6 +46,8 @@ Des spécialistes parlent de suffixe « resultatif ». Vous pouvez egalement ent
 
 ## QUELQUES EXPLICATIONS CONCERNANT LES SUFFIXES « BAGA » ET « LA »
 
+<!-- okf:grammar-point id=noun-agent-suffixes -->
+
 1. « Baga » (Celui qui…. : agent temporaire, agent de circonstance)
 2. « la » (Celui qui…. : agent dont c’est le metier)
 
@@ -69,3 +72,28 @@ Participe présent introduisant une forme de simultaneité, de concomitance
 - An nantɔ ka mangoro san sira la (Nous avons acheté des mangues en venant)
 - Moussa kumantɔ ka mɔgɔw nɛnin (En parlant, Moussa a insulté les gens)
 - Youssouf bena i ya telefɔni san, a dontɔ so kɔnɔ (Youssouf va acheter ton téléphone en rentrant à la maison)
+
+## EXERCICE DE TRADUCTION
+
+<!-- okf:exercise -->
+
+<a id="exercice-de-traduction"></a>
+**[examples]**
+<!-- okf:examples -->
+
+- **a kɔsigitɔ ka bɔ lakoliso la, a bɛn na ni a ya badɛncɛ ye** :: En revenant de l’école, il a rencontré son frère
+- **fatɔ dow tɛ domuni torinin domu** :: Certains fous ne mangent pas la nourriture avariée
+- **Coulibali ya karamɔgɔ lanin bɛ lafɛn kan** :: Le professeur de  est couché sur le lit
+- **domuni sukarontan man di banabagatɔw ye** :: Les personnes malades n’aiment pas la nourriture sucré
+- **dɛsɛbagatɔw tɛ domuni kɛ siɲɛ saba tere kɔnɔ** :: Les demunis ne mangent pas trois fois par jour
+- **den nin ye dangatɔ ye, a tɛ mɔgɔ si bonya** :: Cet enfant est maudit, il ne respecte personne
+
+<a id="exercice-de-traduction-2"></a>
+**[examples]**
+<!-- okf:examples -->
+
+- **A nantɔ ka nanfenw san lɔgɔfɛ la** :: En venant du marché il a acheté des condiments
+- **Youssouf bɛ yeli kɛ, fiyentɔ tɛ** :: Youssouf est voyant, il n’est pas aveugle
+- **Dangatɔ tɛ mɔgɔkɔrɔbaw bonya** :: Les maudits ne respectent pas les vieux
+- **Muso nin bɛ tiga kɔgɔman feere MADOU ya butiki kɛrɛfɛ** :: Cette femme vend des arachides salées à côté de la boutique de Madou
+- **Den nin ye mɔgo hakiliman ye, a bɛ a kumancogo kɔrɔsi** :: Cet enfant est intelligent, il pèse ses paroles

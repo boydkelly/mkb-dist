@@ -4,7 +4,7 @@ title: "fɛrɛfɛrɛ — fɛ́rɛfɛrɛ, pɛ́rɛpɛrɛ, pɛ́tɛpɛtɛ, wɛ́r�
 description: "Forme écrite fɛrɛfɛrɛ : fɛ́rɛfɛrɛ, pɛ́rɛpɛrɛ, pɛ́tɛpɛtɛ, wɛ́rɛwɛrɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -34,3 +34,4 @@ x-dicts: [bamadaba]
 - (v vt) secouer avec force
     - *ex.* wùlu bɛ́  tòro fɛ́rɛfɛrɛ — le chien secoue avec force le rat voleur
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

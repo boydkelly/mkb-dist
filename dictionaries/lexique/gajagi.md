@@ -4,7 +4,7 @@ title: "gájagi"
 description: "Entrée du lexique (bamadaba) : gájagi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (onomat) énergique
     - *ex.* dén bɛ́  à bá kɔ́ rɔ́ gájagi ! — l'enfant se dresse énergiquement sur le dos de sa mère !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

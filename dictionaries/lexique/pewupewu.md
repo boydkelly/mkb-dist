@@ -4,7 +4,7 @@ title: "pewupewu — pewupewu, péwupewu"
 description: "Forme écrite pewupewu : pewupewu, péwupewu (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -24,3 +24,4 @@ x-dicts: [youssouf]
 - tout à fait, totalement
     - *ex.* wari ban na pewupewu — L’argent est tout à fait fini.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

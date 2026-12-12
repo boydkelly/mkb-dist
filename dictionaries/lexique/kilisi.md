@@ -4,7 +4,7 @@ title: "kilisi — kilisi, kíisi, kílisi, kírisi"
 description: "Forme écrite kilisi : kilisi, kíisi, kílisi, kírisi (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "kílisi"
   - "kírisi"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-10", file: "corpus/proverbs/proverbs.md", line: 1276, dyu: "Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.", fr: "La formule magique qui peut faire sortir quelqu'un du puits, se vérifie avec une puisette d'abord."}
 ---
 
 ## kilisi
@@ -40,9 +38,4 @@ x-attestations:
 
 - (v) prononcer incantation
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kirisi min bɛ mɔgɔ bɔ kɔlɔn kɔnɔ, o bɛ kɔrɔbɔ ni jurufiyɛ le ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

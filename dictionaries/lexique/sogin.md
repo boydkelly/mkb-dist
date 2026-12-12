@@ -4,7 +4,7 @@ title: "sogin — sògin, sógin, sɔ̀gin"
 description: "Forme écrite sogin : sògin, sógin, sɔ̀gin (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -37,3 +37,4 @@ x-dicts: [bamadaba]
 - (v vt) varier
     - *ex.* jí kálan fìla tɛ́ sé  kà ɲɔ́gɔn sógin — deux eaux bouillantes ne peuvent s'attiédir
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "marifa — marfa, marifa, màrafa, màrfa, màrifa"
 description: "Forme écrite marifa : marfa, marifa, màrafa, màrfa, màrifa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,9 +18,6 @@ x-surfaces:
   - "màrfa"
   - "màrifa"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-30", file: "corpus/syllabaire/dyu/syllabaire.md", line: 252, dyu: "A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.", fr: "Arrivé là-bas, il vit le lion et se mît à l'affût pour tirer sur lui."}
-  - {source: contes, anchor: "segment-04", file: "corpus/contes/other/dyu/subagaya.md", line: 18, dyu: "Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»", fr: "L’homme leva son bras et fit entendre un coup de fusil, «\u00a0Kpougoun\u00a0!»"}
 ---
 
 ## màrifa
@@ -54,13 +51,4 @@ x-attestations:
     - *ex.* màrifa cáron
     - *ex.* màrifa gòsi
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A tagara se yɛn, a ka wara ye. A k'a dɛndɛn ka marifa ci a ra.
-
-### 🌿 Contes
-
-- Ayiwa, a k’a boro teren san fɛ ka marifa cikan kɛ ko, « Kpungun !»
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

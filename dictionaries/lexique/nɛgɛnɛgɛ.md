@@ -4,7 +4,7 @@ title: "nɛgɛnɛgɛ — nɛgɛnɛgɛ, nɛ́gɛnɛgɛ"
 description: "Forme écrite nɛgɛnɛgɛ : nɛgɛnɛgɛ, nɛ́gɛnɛgɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -63,3 +63,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
     - *ex.* à b'á kùnu, háli à t'á nɛ́gɛnɛgɛ — il l'avale sans en apprécier le goût
     - *cf. syn.* nɛ́nɛ, nɛ́ɛnɛ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

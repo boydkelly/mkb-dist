@@ -4,7 +4,7 @@ title: "kɛ… ye"
 description: "Entrée du lexique (julakan) : kɛ… ye, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
     - *ex.* o kɛ ra cɛ bɛrɛbɛrɛ ye. — ils sont devenus de vrais hommes.
     - *ex.* a kɛ la karamɔgɔ ɲuman ye. — il est devenu un bon prof.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "garijɛgɛ — garijɛgɛ, gàrasɛgɛ, gàrijɛgɛ, gàrisɛgɛ, gàrj�
 description: "Forme écrite garijɛgɛ : garijɛgɛ, gàrasɛgɛ, gàrijɛgɛ, gàrisɛgɛ, gàrjɛgɛ, gɛ̀rɛsɛgɛ (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -34,7 +34,7 @@ x-dicts: [sante, bamadaba]
 
 *bamadaba (bm)*
 
-- (n) chance
+- (n) **[garjɛgɛ]** — chance
   - progéniture
   - grossesse
     - *ex.* ní  mùso mɛ́na ń'á má  gàrijɛgɛ sɔ̀rɔ... — si l'épouse reste longtemps sans entrer en grossesse...
@@ -48,3 +48,4 @@ x-dicts: [sante, bamadaba]
   - concevoir
     - *ex.* à mùso gàrijɛgɛra — sa femme est tombée enceinte
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

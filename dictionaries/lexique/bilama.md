@@ -4,7 +4,7 @@ title: "bìlama"
 description: "Entrée du lexique (bamadaba) : bìlama, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (adj) d'aujourd'hui
     - *ex.* à bìlama, à tɛ́ sé kà tìgɛ — tel qu'il est aujourd'hui, on ne peut le traverser (marigot en crue)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

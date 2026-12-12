@@ -4,7 +4,7 @@ title: "lakolon — lakolon, lankolon, lákolon"
 description: "Forme écrite lakolon : lakolon, lankolon, lákolon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -16,9 +16,6 @@ x-surfaces:
   - "lankolon"
   - "lákolon"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p305-26", file: "corpus/proverbs/proverbs.md", line: 286, dyu: "Bɔrɔ lakolon tɛ se ka lɔ.", fr: "Le sac vide ne peut pas tenir debout."}
-  - {source: proverbs, anchor: "pothers-77", file: "corpus/proverbs/proverbs.md", line: 291, dyu: "Bɔrɔ lankolon tɛ jɔ.", fr: "Un sac vide ne tient pas debout."}
 ---
 
 ## lákolon
@@ -48,11 +45,4 @@ x-attestations:
     - *ex.* a kun lakolon lo — Sa tête est nue (il ne porte pas une coiffure sur sa tête)
     - *ex.* bon lakolon t'aw fɛ yen wa ? — N'avez-vous pas une maison inoccupée ?
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bɔrɔ lakolon tɛ se ka lɔ.
-
-- Bɔrɔ lankolon tɛ jɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "boda — boda, bòda"
 description: "Forme écrite boda : boda, bòda (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "boda"
   - "bòda"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p300-20", file: "corpus/proverbs/proverbs.md", line: 3311, dyu: "Tiɲɛ ye naloman boda flɛ ye, nka « n bɛ taga n' somɔgɔw wele ka na », i bena a sɔrɔ ko naloman …", fr: "Regarder l'anus du sot, c'est vrai, mais dire : « Je vais chercher mes parents pour venir le regarder !» vous viendrez trouver que le sot est parti !"}
 ---
 
 ## bòda
@@ -50,9 +48,4 @@ x-attestations:
 - (n) anus
     - *cf. syn.* bòdingɛda
 
-## Attestations
-
-### 💡 Proverbes
-
-- Tiɲɛ ye naloman boda flɛ ye, nka « n bɛ taga n' somɔgɔw wele ka na », i bena a sɔrɔ ko naloman …
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

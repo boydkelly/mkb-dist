@@ -4,7 +4,7 @@ title: "gwɛlɛya"
 description: "Entrée du lexique (julakan) : gwɛlɛya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "gwɛlɛya"
 x-form-loose: "gweleya"
 x-surfaces: ["gwɛlɛya"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: verses, anchor: "v-5958e414", file: "corpus/verses/verses-22.md", line: 90, dyu: "I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.", fr: "Courage\u00a0! […] Il faut que tu témoignes à Rome (Actes 23:11)."}
 ---
 
 ## gwɛlɛya
@@ -25,9 +23,4 @@ x-attestations:
 - (n) difficulté; pauvreté; crise; épreuve; tentation
     - *ex.* nɔgɔya ka di bɛɛ ye ni gwɛlɛya ye. — Tous aiment mieux la facilité que les difficultés.
 
-## Attestations
-
-### 📜 Versets
-
-- I jaa gwɛlɛya, . . . fɔɔ i ka taga ne koo fɔ Ɔrɔmukaw ye fana.—Kɛw. 23:11.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

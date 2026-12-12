@@ -4,7 +4,7 @@ title: "citumu — citumu, situmu"
 description: "Forme écrite citumu : citumu, situmu (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -25,3 +25,4 @@ x-dicts: [julakan]
     - *ex.* i ka situmu domu fɔlɔ wa ? — As-tu jamais mangé des chenilles ?
     - *cf. syn.* tumu
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

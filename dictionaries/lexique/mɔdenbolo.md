@@ -4,7 +4,7 @@ title: "mɔ̀denbolo"
 description: "Entrée du lexique (bamadaba) : mɔ̀denbolo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) petits-enfants
     - *ex.* yàn mɔ̀denbolo, àni Fàlajɛ mɔ̀denbolo àni Dában mɔ̀denbolo, ò bɛ́ɛ yé mɔ̀denbolo kélen yé
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

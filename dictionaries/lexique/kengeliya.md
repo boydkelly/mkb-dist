@@ -4,7 +4,7 @@ title: "kèngeliya"
 description: "Entrée du lexique (bamadaba) : kèngeliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* à kèngeliyalen í ń'á fɔ́ : wɔ̀lɔ — il est malin comme un francolin
     - *cf. syn.* kèguya
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

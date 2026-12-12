@@ -4,7 +4,7 @@ title: "miirinata — míiri lata, míirinata"
 description: "Forme écrite miirinata : míiri lata, míirinata (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (n) avis
     - *ex.* kàbi  à ká míirinata nìnnu dágura : — dès que ses prévisions se sont réalisées
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

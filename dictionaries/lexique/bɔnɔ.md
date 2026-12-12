@@ -4,7 +4,7 @@ title: "bɔnɔ — bɔnɔ, bɔ̀nɔ"
 description: "Forme écrite bɔnɔ : bɔnɔ, bɔ̀nɔ (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -26,3 +26,4 @@ x-dicts: [youssouf]
     - *ex.* a bɔnɔ na a nin na — Il a perdu la vie (il est mort sans avoir profité de la vie)
     - *ex.* a kɛ la bɔnɔ ye Musa bolo. — C’est une grande perte pour Moussa.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

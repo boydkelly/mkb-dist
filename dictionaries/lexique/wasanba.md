@@ -4,7 +4,7 @@ title: "wasanba — wásama, wásanba"
 description: "Forme écrite wasanba : wásama, wásanba (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
     - *ex.* wásanba bɛ́ cì  dénkɛ fɔ́lɔ yé — pour le fils aîné on fabrique un "wasanba"
     - *cf. syn.* nkɔ́sɔkɔ
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

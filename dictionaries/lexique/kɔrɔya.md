@@ -4,7 +4,7 @@ title: "kɔrɔya — kɔrɔya, kɔ̀rɔya"
 description: "Forme écrite kɔrɔya : kɔrɔya, kɔ̀rɔya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "kɔrɔya"
   - "kɔ̀rɔya"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p305-25", file: "corpus/proverbs/proverbs.md", line: 246, dyu: "Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.", fr: "La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance."}
 ---
 
 ## kɔrɔya
@@ -47,9 +45,4 @@ x-attestations:
 - (v vt) vieillir
     - *ex.* bàna y'á kɔ̀rɔya — la maladie l'a vieilli
 
-## Attestations
-
-### 💡 Proverbes
-
-- Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n'a ta ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bɔgɔ — bwà, bɔgɔ, bɔ̀gɔ"
 description: "Forme écrite bɔgɔ : bwà, bɔgɔ, bɔ̀gɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,9 +17,6 @@ x-surfaces:
   - "bɔgɔ"
   - "bɔ̀gɔ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p306-13", file: "corpus/proverbs/proverbs.md", line: 406, dyu: "Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.", fr: "L'enfant est comme de la boue humide, la forme qu'on lui donne, il sèche en gardant cette forme."}
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 25, dyu: "O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.", fr: "Il devint tout blanc comme un autre animal."}
 ---
 
 ## bɔ̀gɔ
@@ -53,13 +50,4 @@ x-attestations:
     - *ex.* à bɛ́ sé  bɔ̀gɔ lá — c'est un bon maçon
     - *ex.* í ká kìsɛ tɛ́  bɔ̀gɔ dún — tu es un bon tireur
 
-## Attestations
-
-### 💡 Proverbes
-
-- Den bɛ i ko bɔgɔ kɛnɛ, n'i ka lalaga cogo min na, a bɛ ja ten.
-
-### 🌿 Contes
-
-- O kɔ fɛ, a tagara bɔgɔ gbɛman dɔ flɛ ka o nɔɔni ni ji ye k’a yɛrɛ gbɛ ni o ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

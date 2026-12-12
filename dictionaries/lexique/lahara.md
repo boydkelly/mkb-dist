@@ -4,7 +4,7 @@ title: "láhara"
 description: "Entrée du lexique (bamadaba) : láhara, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -13,8 +13,6 @@ x-langs: [bm]
 x-form: "lahara"
 x-surfaces: ["láhara"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p308-31", file: "corpus/proverbs/proverbs.md", line: 871, dyu: "Hakɛ bɛɛ tɛ bla ka lahara kɔnɔ.", fr: "Toutes les offenses n'attendent pas le dernier jugement."}
 ---
 
 ## láhara
@@ -23,9 +21,4 @@ x-attestations:
 
 - (n) l'autre monde
 
-## Attestations
-
-### 💡 Proverbes
-
-- Hakɛ bɛɛ tɛ bla ka lahara kɔnɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

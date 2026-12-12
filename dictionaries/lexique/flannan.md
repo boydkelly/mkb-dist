@@ -4,7 +4,7 @@ title: "flannan — flannan, flánnan"
 description: "Forme écrite flannan : flannan, flánnan (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "flannan"
   - "flánnan"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
 ---
 
 ## flánnan
@@ -31,9 +29,4 @@ x-attestations:
 
 - balai
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

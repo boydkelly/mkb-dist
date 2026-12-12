@@ -4,7 +4,7 @@ title: "teli — teli, teliya, téli, télin, tɛ́li"
 description: "Forme écrite teli : teli, teliya, téli, télin, tɛ́li (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,10 +18,6 @@ x-surfaces:
   - "télin"
   - "tɛ́li"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "pothers-39", file: "corpus/proverbs/proverbs.md", line: 2476, dyu: "Ngalon ka teli, nga tiɲɛ le bɛ laban.", fr: "Le mensonge est rapide, mais c'est la vérité qui finira."}
-  - {source: verses, anchor: "v-4e9d45a3", file: "corpus/verses/verses-22.md", line: 40, dyu: "Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.", fr: "Sois toujours prêt à écouter, lent à parler (Jacq. 1:19)."}
-  - {source: verses, anchor: "v-23cb945b", file: "corpus/verses/verses-22.md", line: 1395, dyu: "Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.", fr: "Chacun doit être toujours prêt à écouter, lent à parler (Jacq. 1:19)."}
 ---
 
 ## téli
@@ -58,15 +54,4 @@ x-attestations:
   - être très probable
     - *ex.* bála ká tɛ́li kà fɔ́  sú ìn nɔ́ — il est très probable qu'on va jouer du balafon ce soir
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ngalon ka teli, nga tiɲɛ le bɛ laban.
-
-### 📜 Versets
-
-- Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.
-
-- Mɔgɔ kelen kelen bɛɛ ka kan ka lamɛnni kɛ ka ɲa, nga a kana teliya ka kuma.—Zaki 1:19.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sàbaba"
 description: "Entrée du lexique (bamadaba) : sàbaba, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (n) heureuse réalisation
     - *ex.* Ála k'án ní sábaba bɛ̀n ! — Que Dieu nous accorde le bonheur !
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

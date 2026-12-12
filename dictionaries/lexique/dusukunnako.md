@@ -4,7 +4,7 @@ title: "dùsukunnako"
 description: "Entrée du lexique (bamadaba) : dùsukunnako, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
     - *ex.* mɔ̀gɔ sí tɛ́ á cɛ́ lá mín bɛ́ ò kɛ́ à dùsukunnako yé — aucun d'entre vous ne le prend à coeur
     - *cf. syn.* níkanko
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

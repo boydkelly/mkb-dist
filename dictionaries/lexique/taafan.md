@@ -4,7 +4,7 @@ title: "táafan"
 description: "Entrée du lexique (bamadaba) : táafan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
   - sens
     - *ex.* à má  táafan dɔ́n  kúma nìn ná — il n'a pas trouvé de sens à cette parole
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

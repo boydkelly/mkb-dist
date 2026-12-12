@@ -4,7 +4,7 @@ title: "gengele — gwéngele, géngele"
 description: "Forme écrite gengele : gwéngele, géngele (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [bamadaba]
 - (onomat) très dynamique
     - *ex.* í yé  nɛ̀gɛnin tà  géngele ! Í y'á bìla  géngele ! à tɛ́na dɔ́ wɛ́rɛ fɔ́nɛgɛninkan kɔ́ — tu as pris un bout de métal "gling" ! Tu l'as rejeté "gling" !Il ne fera pas d'autre bruit que celui d'un bout de métal (prov)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

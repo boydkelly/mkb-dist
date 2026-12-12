@@ -4,7 +4,7 @@ title: "senna — senna, sènna, sénna"
 description: "Forme écrite senna : senna, sènna, sénna (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "sènna"
   - "sénna"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p301-9", file: "corpus/proverbs/proverbs.md", line: 3246, dyu: "Surugu senna ka teri tabadagamin ma.", fr: "L'hyène n'a pas le temps de fumer une pipe."}
 ---
 
 ## sénna
@@ -45,9 +43,4 @@ x-attestations:
 - (n) marche
     - *ex.* mín sènna ká tɛ́li — celui, celle qui est rapide
 
-## Attestations
-
-### 💡 Proverbes
-
-- Surugu senna ka teri tabadagamin ma.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tɛ́gɛnpon"
 description: "Entrée du lexique (bamadaba) : tɛ́gɛnpon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) creux de la main
     - *ex.* jìginnimuso b'á tɛ́gɛnpon cì dén jùkuna ń'á kɔ́ lá — la sage-femme tapote le derrière et le dos du nouveau-né
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

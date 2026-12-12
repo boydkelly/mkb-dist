@@ -4,7 +4,7 @@ title: "samiɲa — saminya, samiya, sàmiɲa"
 description: "Forme écrite samiɲa : saminya, samiya, sàmiɲa (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "samiya"
   - "sàmiɲa"
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-34", file: "corpus/syllabaire/dyu/syllabaire.md", line: 292, dyu: "Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.", fr: "La saison des pluies est terminée. Moussa a vendu beaucoup de céréales et gagné beaucoup d'argent."}
 ---
 
 ## sàmiɲa
@@ -29,9 +27,4 @@ x-attestations:
     - *ex.* ni samiɲa don na, yɔrɔ bɛ suma. — Quand la saison des pluies arrive, il y a la fraîcheur.
     - *ex.* samiɲa ban na. — La saison des pluies est terminée.
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Samiya banna, Musa ka siman ni kɔrɔni feere ka wari caman sɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ladamu — ladamu, làdamu, ládamu, nádamu"
 description: "Forme écrite ladamu : ladamu, làdamu, ládamu, nádamu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,8 +17,6 @@ x-surfaces:
   - "ládamu"
   - "nádamu"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-26", file: "corpus/udhr/dyu/udhr.md", line: 108, dyu: "3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.", fr: "3. Les parents ont, par priorité, le droit de choisir le genre d’éducation à donner à leurs enfants."}
 ---
 
 ## làdamu
@@ -57,9 +55,4 @@ x-attestations:
 - (n) bonne éducation
     - *ex.* nádamu ìn, hádamadenya látɛmɛcogo dòn  á ní  ɲɔ́gɔn cɛ́ — "nadamu" , c'est la bonne manière de vous comporter entre vous
 
-## Attestations
-
-### ⚖️ UDHR
-
-- 3. Dén’ ládamu cógo ni à ya kàlan’ sífaya’ súgandili’ ye fàcɛ ni bámuso’ tá lè ye fɔlɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

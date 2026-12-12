@@ -4,7 +4,7 @@ title: "gbasi — gbasi, gbisi, gbosi, gbàsi, gbìsi, gbòsi"
 description: "Forme écrite gbasi : gbasi, gbisi, gbosi, gbàsi, gbìsi, gbòsi (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -19,8 +19,6 @@ x-surfaces:
   - "gbìsi"
   - "gbòsi"
 x-dicts: [youssouf, coulibaly]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-38", file: "corpus/syllabaire/dyu/syllabaire.md", line: 348, dyu: "A bɛ o bɛɛ gbasi ɲɔgɔn fɛ ni kafa ye ka tagafe dan.", fr: "Il frappe ensemble les 100 fils et en fait un pagne."}
 ---
 
 ## gbàsi
@@ -39,9 +37,4 @@ x-attestations:
     - *ex.* a k'a muso gbasi — Il a frappé sa femme
     - *ex.* a ka da gbasi — Il a frappé à la porte
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A bɛ o bɛɛ gbasi ɲɔgɔn fɛ ni kafa ye ka tagafe dan.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

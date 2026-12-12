@@ -4,7 +4,7 @@ title: "sisɛfan"
 description: "Entrée du lexique (julakan) : sisɛfan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,11 +14,6 @@ x-form: "sisɛfan"
 x-form-loose: "sisefan"
 x-surfaces: ["sisɛfan"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p291-1", file: "corpus/proverbs/proverbs.md", line: 896, dyu: "Hakiritigi fila le bɛ sisɛfan firi ɲɔgɔn fɛ.", fr: "C'est deux hommes sages qui peuvent se lancer un œuf."}
-  - {source: proverbs, anchor: "p295-26", file: "corpus/proverbs/proverbs.md", line: 2086, dyu: "Muɲu le bɛ si bɔ sisɛfan na.", fr: "C'est la patience qui donne des plumes à l'œuf."}
-  - {source: proverbs, anchor: "p295-27", file: "corpus/proverbs/proverbs.md", line: 2976, dyu: "Sabari le bɛ si bɔ sisɛfan na.", fr: "C'est la douceur qui donne des plumes à l'œuf."}
-  - {source: proverbs, anchor: "p304-31", file: "corpus/proverbs/proverbs.md", line: 3361, dyu: "Tɔnɔ fila tɛ sɔrɔ sisɛfan kelen na.", fr: "On ne peut pas avoir deux bénéfices dans le même œuf."}
 ---
 
 ## sisɛfan
@@ -28,11 +23,4 @@ x-attestations:
 - oeuf de poulet
     - *cf.* sìsɛ
 
-## Attestations
-
-### 💡 Proverbes
-
-- Hakiritigi fila le bɛ sisɛfan firi ɲɔgɔn fɛ.
-
-- Muɲu le bɛ si bɔ sisɛfan na.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

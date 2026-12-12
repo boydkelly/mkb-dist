@@ -4,7 +4,7 @@ title: "filan — filan, flán, fílan"
 description: "Forme écrite filan : filan, flán, fílan (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "flán"
   - "fílan"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-32", file: "corpus/syllabaire/dyu/syllabaire.md", line: 270, dyu: "Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.", fr: "Un jour, Fatimata a laissé, l'enfant dans la maison; elle a pris un balai pour balayer les feuilles de manguier."}
-  - {source: proverbs, anchor: "p305-19", file: "corpus/proverbs/proverbs.md", line: 296, dyu: "Bulonkɔnɔsi tɛ se ka den n'a fa kɛ flan ye.", fr: "Dormir dans le même vestibule ne fait pas que l'enfant et son père soient des camarades d'âge."}
 ---
 
 ## filan
@@ -42,13 +39,4 @@ x-attestations:
 
 - (n) camarade d’âge
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Lon dɔ, Fatimata k'a den bla bon kɔnɔ ka flannan ta ka taga mangoroflaburu flan.
-
-### 💡 Proverbes
-
-- Bulonkɔnɔsi tɛ se ka den n'a fa kɛ flan ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

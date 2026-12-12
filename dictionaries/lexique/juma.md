@@ -4,7 +4,7 @@ title: "juma — juma, jùma, júma"
 description: "Forme écrite juma : juma, jùma, júma (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,9 +16,6 @@ x-surfaces:
   - "jùma"
   - "júma"
 x-dicts: [julakan, coulibaly, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 240, dyu: "Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»", fr: "La femme a pris un sac d'oignon et a dit : « Ali, c'est un crédit. S'il plaît à Dieu, jeudi prochain je viendrai payer ton ragent. »"}
-  - {source: syllabaire, anchor: "segment-29", file: "corpus/syllabaire/dyu/syllabaire.md", line: 241, dyu: "Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…", fr: "Le jeudi arrive. La femme vient jeter 4.500 F sur Ali et se met à crier qu'elle ne paiera pas le reste de l'argent car elle n'a pas eu assez de bénéfice."}
 ---
 
 ## jùma
@@ -40,11 +37,4 @@ x-attestations:
 - (n) vendredi
     - *cf. syn.* júmadon, gèjuma
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Muso ka jababɔrɔ kelen ta ko, «Ali, juru lo. Ni Ala sɔnna, juma lon, n bɛna i ta wari sara.»
-
-- Juma nana se, muso nana kɛmɛ kɔnɔntɔn firi Ali kan ka mankan wuri, ko a tɛ wari tɔ sara katugun…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

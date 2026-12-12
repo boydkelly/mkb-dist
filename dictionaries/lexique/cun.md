@@ -4,7 +4,7 @@ title: "cun — cun, cùn, cún"
 description: "Forme écrite cun : cun, cùn, cún (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "cùn"
   - "cún"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p294-17", file: "corpus/proverbs/proverbs.md", line: 1751, dyu: "Mɔgɔ ka kan ka i senkɔrɔyɔrɔ flɛ sani i ye cun.", fr: "On doit regarder par terre avant de sauter en bas."}
 ---
 
 ## cùn
@@ -57,9 +55,4 @@ x-attestations:
 - (v) se laisser tomber
   - baisser
 
-## Attestations
-
-### 💡 Proverbes
-
-- Mɔgɔ ka kan ka i senkɔrɔyɔrɔ flɛ sani i ye cun.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

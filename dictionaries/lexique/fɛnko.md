@@ -4,7 +4,7 @@ title: "fɛ́nko"
 description: "Entrée du lexique (bamadaba) : fɛ́nko, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) sexualité
     - *ex.* mùsomannin mínnu fɛ́nko ká bòn,  à t'ólu fána fɛ̀... — il ne veut pas non plus de jeune fille assoiffée de plaisirs sexuels (kb 1/06 p. 8)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

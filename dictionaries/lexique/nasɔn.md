@@ -4,7 +4,7 @@ title: "násɔn"
 description: "Entrée du lexique (bamadaba) : násɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -14,8 +14,6 @@ x-form: "nasɔn"
 x-form-loose: "nason"
 x-surfaces: ["násɔn"]
 x-dicts: [bamadaba]
-x-attestations:
-  - {source: udhr, anchor: "udhr-preamble", file: "corpus/udhr/dyu/udhr.md", line: 13, dyu: "Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…", fr: "L’Assemblée générale"}
 ---
 
 ## násɔn
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) espèce
 
-## Attestations
-
-### ⚖️ UDHR
-
-- Dúnya’ tɔnba’ ya ɲgɔnlajɛrɛba’ kà í kán’ bìla kà dunya’ mumɛ mɔgɔya’ hakɛyaw dantigɛlikan gánsi…
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

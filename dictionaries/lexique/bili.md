@@ -4,7 +4,7 @@ title: "bíli"
 description: "Entrée du lexique (bamadaba) : bíli, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -30,3 +30,4 @@ x-dicts: [bamadaba]
     - *ex.* kɔ̀lɔn bíli — recouvrir un puits
     - *ex.* bá bíli — jeter un pont sur une rivière
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

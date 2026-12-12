@@ -4,7 +4,7 @@ title: "ce — cé, cɛ́"
 description: "Forme écrite ce : cé, cɛ́ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "cé"
   - "cɛ́"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: contes, anchor: "segment-03", file: "corpus/contes/other/dyu/dimi.md", line: 31, dyu: "« Bɔgɔgbɛni, i ni ce. »", fr: "Elle le salua en ces termes\u00a0: «\u00a0Boue-Blanche, bonjour\u00a0!»"}
-  - {source: contes, anchor: "segment-05", file: "corpus/contes/other/dyu/dimi.md", line: 43, dyu: "Suruku ka a fo tuguni ko : « Bɔgɔgbɛni, i ni ce. »", fr: "Il courut vite et croisa la hyène plus loin."}
 ---
 
 ## cé
@@ -38,11 +35,4 @@ x-attestations:
     - *ex.* í ní  cé ! (áu sín) — ou merci (pour une bonne action)
     - *ex.* á ní  cé ! — merci  (vous et la bonne oeuvre)
 
-## Attestations
-
-### 🌿 Contes
-
-- « Bɔgɔgbɛni, i ni ce. »
-
-- Suruku ka a fo tuguni ko : « Bɔgɔgbɛni, i ni ce. »
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

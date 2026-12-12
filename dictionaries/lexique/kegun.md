@@ -4,7 +4,7 @@ title: "kegun — kègu, kègun, kèku, kèkun, kèwun"
 description: "Forme écrite kegun : kègu, kègun, kèku, kèkun, kèwun (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -27,3 +27,4 @@ x-dicts: [bamadaba]
 - (vq) rusé
     - *ex.* wɔ̀lɔ ká kègun ní  sònsan yé — le francolin est plus malin que le lièvre
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

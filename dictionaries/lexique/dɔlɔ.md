@@ -4,7 +4,7 @@ title: "dɔlɔ — dlɔ̀, dɔlɔ, dɔ̀lɔ"
 description: "Forme écrite dɔlɔ : dlɔ̀, dɔlɔ, dɔ̀lɔ (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -37,7 +37,8 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 
 *bamadaba (bm)*
 
-- (n) bière de mil
+- (n) **[dl]** — bière de mil
   - boisson alcoolisée
     - *ex.* dɔ̀lɔ y'á mìnɛ — il est saoûl
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

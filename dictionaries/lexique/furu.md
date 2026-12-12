@@ -4,7 +4,7 @@ title: "furu — furu, furuba, fùru, fúru"
 description: "Forme écrite furu : furu, furuba, fùru, fúru (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -17,16 +17,6 @@ x-surfaces:
   - "fùru"
   - "fúru"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-26", file: "corpus/syllabaire/dyu/syllabaire.md", line: 200, dyu: "Ali ni Fatimata ka furu kɛ.", fr: "Ali et Fatimata se sont mariés."}
-  - {source: syllabaire, anchor: "segment-35", file: "corpus/syllabaire/dyu/syllabaire.md", line: 304, dyu: "Musa tericɛ ka kɔɲɔnmuso furu ka o kɛ a ta baramuso ye.", fr: "L'ami de Moussa prit une nouvelle épouse dont il fit sa favorite."}
-  - {source: verses, anchor: "v-e85c0d0e", file: "corpus/verses/verses-22.md", line: 1005, dyu: "Mɔgɔ minw ye furu kɛ ka ban, olu bena tɔɔrɔba sɔrɔ.—1 Kor. 7:28.", fr: "Ceux qui se marient connaîtront des difficultés (1\u00a0Cor. 7:28)."}
-  - {source: contes, anchor: "segment-02", file: "corpus/contes/other/dyu/sula.md", line: 8, dyu: "A ko min sera ka bere bon ngɔnisun kan, ni a ma to yi, o tigi le b’a ta denmuso furu.", fr: "Il appela tous les animaux et leur annonça la nouvelle."}
-  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 67, dyu: "1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/bm/udhr.md", line: 68, dyu: "2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
-  - {source: udhr, anchor: "udhr-25", file: "corpus/udhr/bm/udhr.md", line: 104, dyu: "2. Bange ni deɲa ka kan ni dɛmɛn ni ladonni kɛrɛnkɛrɛnnen ye. Den o den, a kɛra furu den ye o, …", fr: "2. La maternité et l’enfance ont droit à une aide et à une assistance spéciales. Tous les enfants, qu’ils soient nés dans le mariage ou hors mariage, jouissent de la même protection sociale."}
-  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 66, dyu: "1. Cɛ’ ni mùso’ fɛn ó fɛn séra bálikuya’ mà, à be bɛn i ye fúru kɛ, kà gbà kɛ ; lónanya ní dùgu…", fr: "1. A partir de l’âge nubile, l’homme et la femme, sans aucune restriction quant à la race, la nationalité ou la religion, ont le droit de se marier et de fonder une famille. Ils ont des droits égaux au regard du mariage, durant le mariage et lors de sa dissolution."}
-  - {source: udhr, anchor: "udhr-16", file: "corpus/udhr/dyu/udhr.md", line: 67, dyu: "2. Fúru’ te sé kà sìri ní à má kɛ ni fúruɲgɔn’ fìla ya jɛn’ ye.", fr: "2. Le mariage ne peut être conclu qu’avec le libre et plein consentement des futurs époux."}
 ---
 
 ## fúru
@@ -137,25 +127,4 @@ x-attestations:
     - *ex.* dùgumasa yé  mùso dúuru fúru — le roi a épousé cinq femmes
     - *ex.* dénnin dɔ́ fúrula  dùgu dɔ́ lá... — une jeune fille a été donnée en mariage dans un village ...
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- Ali ni Fatimata ka furu kɛ.
-
-- Musa tericɛ ka kɔɲɔnmuso furu ka o kɛ a ta baramuso ye.
-
-### 📜 Versets
-
-- Mɔgɔ minw ye furu kɛ ka ban, olu bena tɔɔrɔba sɔrɔ.—1 Kor. 7:28.
-
-### 🌿 Contes
-
-- A ko min sera ka bere bon ngɔnisun kan, ni a ma to yi, o tigi le b’a ta denmuso furu.
-
-### ⚖️ UDHR
-
-- 1. Cɛ ni muso si mana se furu ye, siyako t’o la, kabilako t’o la, diinɛko t’o la, u ka kan ni f…
-
-- 2. Furu tɛ se ka siri ni cɛ ni muso ma diɲɛ n’a ye faasi.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

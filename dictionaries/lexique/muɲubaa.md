@@ -4,7 +4,7 @@ title: "muɲubaa — mùɲu baga, mùɲubaa"
 description: "Forme écrite muɲubaa : mùɲu baga, mùɲubaa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (n) patient
     - *ex.* mùɲubaa bɛ́  sí bɔ́ syɛ̀fan ná — (prov)celui qui patiente fait sortir des plumes d'un oeuf de poule
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

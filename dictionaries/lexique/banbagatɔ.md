@@ -4,7 +4,7 @@ title: "banbagatɔ — banbagatɔ, bànbagatɔ, bánbagatɔ"
 description: "Forme écrite banbagatɔ : banbagatɔ, bànbagatɔ, bánbagatɔ (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -44,3 +44,4 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 
 - Défunt.
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

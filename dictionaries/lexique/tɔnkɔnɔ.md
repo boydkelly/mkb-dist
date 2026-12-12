@@ -4,7 +4,7 @@ title: "tɔnkɔnɔ — tɔnkɔnɔ, tɔ́nkɔnɔ"
 description: "Forme écrite tɔnkɔnɔ : tɔnkɔnɔ, tɔ́nkɔnɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
-## tɔnkɔnɔ
+## tɔ́nkɔnɔ
 
 *julakan (dyu)*
 
@@ -43,3 +43,4 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 
 - (n) canard domestique
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kùsu"
 description: "Entrée du lexique (bamadaba) : kùsu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -22,3 +22,4 @@ x-dicts: [bamadaba]
 - (v vr) ne plus bouger
     - *ex.* à ɲɛ́ bɛ́  tɔ̀ bɛ́ɛ kùsulen dálen lá — il voit tous les autres (chiens) couchés, inertes (assommés)
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "màdɛ̀mɛ"
 description: "Entrée du lexique (bamadaba) : màdɛ̀mɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (v vt) aider
     - *ex.* kɛ̀mɛ fílɛ ! ò yé  né ká jɔ̀yɔrɔ yé  kà í màdɛmɛ — voici 500 francs, c'est ma part pour t'aider
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

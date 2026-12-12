@@ -4,7 +4,7 @@ title: "dáli"
 description: "Entrée du lexique (bamadaba) : dáli, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -29,3 +29,4 @@ x-dicts: [bamadaba]
 - (n) création
     - *ex.* dáli bɛ́ yɔ́rɔ ó yɔ́rɔ, sàya bɛ́ yèn / Ní à kúmana, dáli bɛ́ kɛ́! — / Ps 33, 9  La parole du Seigneur est créatrice
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

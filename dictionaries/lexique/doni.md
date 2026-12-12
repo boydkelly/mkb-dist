@@ -4,7 +4,7 @@ title: "doni — doni, dòni"
 description: "Forme écrite doni : doni, dòni (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,9 +15,6 @@ x-surfaces:
   - "doni"
   - "dòni"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-33", file: "corpus/syllabaire/dyu/syllabaire.md", line: 286, dyu: "A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…", fr: "Il dit : « Ô peul, approche. Ne sais-tu pas que cultiver est trop difficile pour ça ? Je suis un chef de foyer. Je nourris une famille, or la charge d'une famille est bien lourde. Toi-même, tu le sais bien. Eh bien, chasse les moutons de mon champ, sinon nous allons nous battre. »"}
-  - {source: proverbs, anchor: "p298-23", file: "corpus/proverbs/proverbs.md", line: 2876, dyu: "Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.", fr: "L'œil ne porte pas de bagage, mais il sait reconnaître un bagage lourd."}
 ---
 
 ## dòni
@@ -73,13 +70,4 @@ x-attestations:
     - *ex.* ù y'á dòni  bɔ̀rɔ lá — ils l'ont chargé du sac
     - *ex.* ń'á yé  á sògo dòni  ká sé yàn — puisque vous vous êtes donné la peine de venir jusqu'ici ...
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- A ko, «Flacɛ, gbara yan. Ile m'a lɔn sɛnɛ ka gbɛlɛ nin ma wa ? Ne ye gbatigi ye. N bɛ denbaya l…
-
-### 💡 Proverbes
-
-- Ɲa tɛ doni ta, nka a bɛ doni gwiriman lɔn.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

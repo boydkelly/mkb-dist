@@ -4,7 +4,7 @@ title: "surunya — ortho, surunya, sùrunya"
 description: "Forme écrite surunya : ortho, surunya, sùrunya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -16,8 +16,6 @@ x-surfaces:
   - "surunya"
   - "sùrunya"
 x-dicts: [julakan, sante, bamadaba]
-x-attestations:
-  - {source: proverbs, anchor: "p292-18", file: "corpus/proverbs/proverbs.md", line: 1321, dyu: "Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.", fr: "Tous les murs courts ne sont pas courts parce que les briques ont manqué."}
 ---
 
 ## surunya
@@ -53,9 +51,4 @@ x-attestations:
   - approcher
     - *ex.* fìnita sùrunyana — la circoncision approche
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kogo surunin bɛɛ ta surunya tɛ bɔgɔdɛsɛ ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

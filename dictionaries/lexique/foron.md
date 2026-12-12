@@ -4,7 +4,7 @@ title: "foron — foron, fòron, fóron"
 description: "Forme écrite foron : foron, fòron, fóron (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -48,3 +48,4 @@ x-dicts: [sante, bamadaba]
 - (v vi) s'ouvrir en craquant
     - *ex.* kàba sònyali ká gɛ̀lɛn, à bɛ́ fóron-fóron  tá kàn — difficile de voler des épis de maïs, ils éclatent au feu
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

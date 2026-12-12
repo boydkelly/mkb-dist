@@ -4,7 +4,7 @@ title: "ɲaji — nyaji, ɲaji, ɲáji"
 description: "Forme écrite ɲaji : nyaji, ɲaji, ɲáji (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -17,8 +17,6 @@ x-surfaces:
   - "ɲaji"
   - "ɲáji"
 x-dicts: [julakan]
-x-attestations:
-  - {source: proverbs, anchor: "p302-13", file: "corpus/proverbs/proverbs.md", line: 1261, dyu: "Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.", fr: "On ne reconnait pas des pleurs et des larmes sous la pluie."}
 ---
 
 ## ɲáji
@@ -28,9 +26,4 @@ x-attestations:
 - larme
     - *ex.* ɲaji bɛ bɔ tɔnɔ nɔ fɛ — les larmes coulent à cause de l'intérêt.
 
-## Attestations
-
-### 💡 Proverbes
-
-- Kasi ni ɲaji tɛ lɔn sanji jukɔrɔ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

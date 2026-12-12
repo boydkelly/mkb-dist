@@ -4,7 +4,7 @@ title: "tɛnɛ — tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, 
 description: "Forme écrite tɛnɛ : tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, tɛ́nɛn (youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -35,7 +35,7 @@ x-dicts: [youssouf, bamadaba]
 
 *bamadaba (bm)*
 
-- (n) tabou
+- (n) **[tnɛ]** — tabou
     - *ex.* Kùlubali tɛ̀nɛ yé  wáraba yé — le tabou des "Kulubali" est le lion
   - interdit
     - *ex.* màa sí tɛ̀nɛ tɛ́  à yéli lá — il n'est interdit à personne de les voir (danseurs masqués du "ntomo")
@@ -55,3 +55,4 @@ x-dicts: [youssouf, bamadaba]
 
 - (n) tante paternelle
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

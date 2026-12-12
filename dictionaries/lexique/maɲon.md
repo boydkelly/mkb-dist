@@ -4,7 +4,7 @@ title: "maɲon"
 description: "Entrée du lexique (sante) : maɲon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -24,3 +24,4 @@ x-dicts: [sante]
     - *ex.* maɲon kɛ — nouveau marié ;
     - *ex.* maɲon maga — femme qui apporte la nourriture aux nouveaux mariés, les 8 premiers jours du mariage
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

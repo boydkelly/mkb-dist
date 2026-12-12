@@ -4,7 +4,7 @@ title: "kùnfɔlɔ"
 description: "Entrée du lexique (bamadaba) : kùnfɔlɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
   - première partie
     - *ex.* fúnankɛya kùnfɔlɔ — première étape de l'adolescence (LD p.26) de 10 à 14 ans
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

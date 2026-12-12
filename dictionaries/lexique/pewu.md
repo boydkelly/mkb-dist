@@ -4,7 +4,7 @@ title: "pewu — pewu, péwu"
 description: "Forme écrite pewu : pewu, péwu (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "pewu"
   - "péwu"
 x-dicts: [julakan, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-74ca7e42", file: "corpus/verses/verses-22.md", line: 280, dyu: "A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.", fr: "Ce royaume […] pulvérisera tous ces royaumes et y mettra fin (Dan. 2:44)."}
 ---
 
 ## péwu
@@ -33,9 +31,4 @@ x-attestations:
 
 - (onomat) tout à fait
 
-## Attestations
-
-### 📜 Versets
-
-- A ka masaya . . . bena masa tɔ nunu bɛɛ ka koo nagasi ka ban pewu.—Dan. 2:44.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

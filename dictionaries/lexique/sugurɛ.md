@@ -4,7 +4,7 @@ title: "sùgurɛ"
 description: "Entrée du lexique (bamadaba) : sùgurɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 - (n) maladie cachée
     - *ex.* bàna mín fɔ́li màloya b'í lá, í b'á fɔ́ : sùgurɛ bɛ́ ń ná — une maladie dont tu as honte de dire le nom tu dis, "j'ai une maladie"
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

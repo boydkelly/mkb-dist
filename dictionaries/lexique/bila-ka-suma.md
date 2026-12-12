@@ -4,7 +4,7 @@ title: "bila-ka-suma — blà-kà-súma, bìla-kà-súma"
 description: "Forme écrite bila-ka-suma : blà-kà-súma, bìla-kà-súma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -23,3 +23,4 @@ x-dicts: [bamadaba]
 
 - (n) ajournement
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

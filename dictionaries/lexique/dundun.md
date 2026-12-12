@@ -4,7 +4,7 @@ title: "dundun — dundun, dùndun"
 description: "Forme écrite dundun : dundun, dùndun (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -15,8 +15,6 @@ x-surfaces:
   - "dundun"
   - "dùndun"
 x-dicts: [julakan, youssouf, coulibaly]
-x-attestations:
-  - {source: proverbs, anchor: "p307-15", file: "corpus/proverbs/proverbs.md", line: 2556, dyu: "Ni dundun ka faran, a bɛ kɛ duduntigi kelen ta ye.", fr: "Quand le tam-tam se déchire, ça devient l'affaire du batteur seul."}
 ---
 
 ## dùndun
@@ -38,9 +36,4 @@ x-attestations:
 
 - tambour, tam-tam
 
-## Attestations
-
-### 💡 Proverbes
-
-- Ni dundun ka faran, a bɛ kɛ duduntigi kelen ta ye.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

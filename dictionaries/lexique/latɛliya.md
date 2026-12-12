@@ -4,7 +4,7 @@ title: "latɛliya — lá teli ya, látɛliya"
 description: "Forme écrite latɛliya : lá teli ya, látɛliya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -25,3 +25,4 @@ x-dicts: [bamadaba]
 - (v vt) accélérer
     - *ex.* í k'í bólo látɛliya  báara lá ! — accélère le mouvement au travail
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

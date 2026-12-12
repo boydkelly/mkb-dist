@@ -4,7 +4,7 @@ title: "ɲɔforo"
 description: "Entrée du lexique (julakan) : ɲɔforo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - dyu
@@ -14,8 +14,6 @@ x-form: "ɲɔforo"
 x-form-loose: "nyoforo"
 x-surfaces: ["ɲɔforo"]
 x-dicts: [julakan]
-x-attestations:
-  - {source: syllabaire, anchor: "segment-27", file: "corpus/syllabaire/dyu/syllabaire.md", line: 212, dyu: "San o san, Musa bɛ ɲɔforo sɛnɛ.", fr: "Chaque année, Moussa fait, un champ de mil."}
 ---
 
 ## ɲɔforo
@@ -24,9 +22,4 @@ x-attestations:
 
 - (n) champ de mil
 
-## Attestations
-
-### 🎓 Syllabaire
-
-- San o san, Musa bɛ ɲɔforo sɛnɛ.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kɔrɔbalen — kɔrɔbalen, kɔ̀rɔbalen"
 description: "Forme écrite kɔrɔbalen : kɔrɔbalen, kɔ̀rɔbalen (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -31,3 +31,4 @@ x-dicts: [sante, bamadaba]
 - (n) lorsque on est plus vieux
     - *ex.* mása rɔ́ kɔ̀rɔbalen, ò yé  à mɔ̀kɛ yé — le plus âgé des générations précédentes est son grand'père
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

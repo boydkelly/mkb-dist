@@ -4,7 +4,7 @@ title: "ninakili — ninakili, nínakili"
 description: "Forme écrite ninakili : ninakili, nínakili (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -15,8 +15,6 @@ x-surfaces:
   - "ninakili"
   - "nínakili"
 x-dicts: [sante, bamadaba]
-x-attestations:
-  - {source: verses, anchor: "v-1ae3cd7b", file: "corpus/verses/verses-22.md", line: 630, dyu: "Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.", fr: "Que tout ce qui respire loue Jah\u00a0! (Ps. 150:6)."}
 ---
 
 ## ninakili
@@ -41,9 +39,4 @@ x-attestations:
 
 - (v vi) respirer
 
-## Attestations
-
-### 📜 Versets
-
-- Fɛɛn o fɛɛn be ninakili, olu ka Masaba tando.—Zab. 150:6.
-
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

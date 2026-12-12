@@ -4,7 +4,7 @@ title: "mɔ́rɔn"
 description: "Entrée du lexique (bamadaba) : mɔ́rɔn, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-05T12:54:07Z"
+  at: "2026-12-12T21:29:01Z"
 tags:
   - lexique
   - bm
@@ -35,3 +35,4 @@ x-dicts: [bamadaba]
 - (n) terre blanche
     - *ex.* ń'í bɛ́ kɔ̀lɔn sèn, ń'í sùrunyana  jí lá, í bɛ́ sé  mɔ́rɔn mà — quand tu creuses un puits, à l'approche de l'eau, tu arrives au 'mɔrɔn'
 
+*Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*
