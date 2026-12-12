@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kɔmɔkili — kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkìli"
-description: "Forme écrite kɔmɔkili : kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkìli (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
+title: "kɔmɔkili — kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkili, kɔ́mɔkìli"
+description: "Forme écrite kɔmɔkili : kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkili, kɔ́mɔkìli (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -15,11 +15,12 @@ x-form-loose: "komokili"
 x-surfaces:
   - "kɔmɔkili"
   - "kɔ̀mɔkili"
+  - "kɔ́mɔkili"
   - "kɔ́mɔkìli"
 x-dicts: [julakan, sante, bamadaba]
 ---
 
-## kɔmɔkili
+## kɔ́mɔkili
 
 *julakan (dyu)*
 

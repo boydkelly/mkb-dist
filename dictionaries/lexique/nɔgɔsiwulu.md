@@ -4,7 +4,7 @@ title: "nɔgɔsiwulu — nàasi wulu, nɔ̀gɔsiwulu, nɔ̀nsi wulu"
 description: "Forme écrite nɔgɔsiwulu : nàasi wulu, nɔ̀gɔsiwulu, nɔ̀nsi wulu (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

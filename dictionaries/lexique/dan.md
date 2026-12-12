@@ -4,7 +4,7 @@ title: "dan — a dan cira, daan, dan, dàma, dàn, dán, ná"
 description: "Forme écrite dan : a dan cira, daan, dan, dàma, dàn, dán, ná (julakan, youssouf, coulibaly, sante, bamadaba ; 18 entrées, 19 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

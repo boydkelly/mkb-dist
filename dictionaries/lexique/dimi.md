@@ -4,7 +4,7 @@ title: "dimi — dimi, dimiya, dìmi, dími, dímin"
 description: "Forme écrite dimi : dimi, dimiya, dìmi, dími, dímin (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

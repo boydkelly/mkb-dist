@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "safo — safo, sàfo"
-description: "Forme écrite safo : safo, sàfo (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sàfo"
+description: "Entrée du lexique (julakan, bamadaba) : sàfo, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "safo"
-x-surfaces:
-  - "safo"
-  - "sàfo"
+x-surfaces: ["sàfo"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## safo
+## sàfo
 
 *julakan (dyu)*
 

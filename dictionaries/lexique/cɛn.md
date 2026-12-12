@@ -4,7 +4,7 @@ title: "cɛn — can, càn, cɛn, cɛ̀n, cɛ̀ncɛn, cɛ́n, kɛ̀n, kɛ̀ɲɛ"
 description: "Forme écrite cɛn : can, càn, cɛn, cɛ̀n, cɛ̀ncɛn, cɛ́n, kɛ̀n, kɛ̀ɲɛ (youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "misiden — misiden, mìsiden"
-description: "Forme écrite misiden : misiden, mìsiden (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "mìsiden"
+description: "Entrée du lexique (julakan, bamadaba) : mìsiden, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "misiden"
-x-surfaces:
-  - "misiden"
-  - "mìsiden"
+x-surfaces: ["mìsiden"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## misiden
+## mìsiden
 
 *julakan (dyu)*
 

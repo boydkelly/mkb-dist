@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "subagaya — subagaya, sú baa ya, súbagaya"
-description: "Forme écrite subagaya : subagaya, sú baa ya, súbagaya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "subagaya — sú baa ya, súbagaya"
+description: "Forme écrite subagaya : sú baa ya, súbagaya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "subagaya"
 x-surfaces:
-  - "subagaya"
   - "sú baa ya"
   - "súbagaya"
 x-dicts: [julakan, bamadaba]
 ---
 
-## subagaya
+## súbagaya
 
 *julakan (dyu)*
 

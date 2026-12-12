@@ -4,7 +4,7 @@ title: "cɔnkɔn — cɔ́ngɔ, cɔ́nkɔ, cɔ́nkɔn"
 description: "Forme écrite cɔnkɔn : cɔ́ngɔ, cɔ́nkɔ, cɔ́nkɔn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

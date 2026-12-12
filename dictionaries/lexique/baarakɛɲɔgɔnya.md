@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "baarakɛɲɔgɔnya — baarakɛɲɔgɔnya, báarakɛɲɔgɔnya"
-description: "Forme écrite baarakɛɲɔgɔnya : baarakɛɲɔgɔnya, báarakɛɲɔgɔnya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "báarakɛɲɔgɔnya"
+description: "Entrée du lexique (julakan, bamadaba) : báarakɛɲɔgɔnya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "baarakɛɲɔgɔnya"
 x-form-loose: "baarakenyogonya"
-x-surfaces:
-  - "baarakɛɲɔgɔnya"
-  - "báarakɛɲɔgɔnya"
+x-surfaces: ["báarakɛɲɔgɔnya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## baarakɛɲɔgɔnya
+## báarakɛɲɔgɔnya
 
 *julakan (dyu)*
 

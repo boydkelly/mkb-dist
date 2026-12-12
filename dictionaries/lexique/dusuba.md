@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "dusuba — dusuba, dùsuba"
-description: "Forme écrite dusuba : dusuba, dùsuba (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "dùsuba"
+description: "Entrée du lexique (julakan, bamadaba) : dùsuba, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "dusuba"
-x-surfaces:
-  - "dusuba"
-  - "dùsuba"
+x-surfaces: ["dùsuba"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## dusuba
+## dùsuba
 
 *julakan (dyu)*
 

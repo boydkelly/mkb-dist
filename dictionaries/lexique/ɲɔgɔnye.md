@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ɲɔgɔnye — ɲwánye, ɲɔgɔnye, ɲɔ́gɔnye"
-description: "Forme écrite ɲɔgɔnye : ɲwánye, ɲɔgɔnye, ɲɔ́gɔnye (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ɲɔgɔnye — ɲwánye, ɲɔ́gɔnye"
+description: "Forme écrite ɲɔgɔnye : ɲwánye, ɲɔ́gɔnye (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,11 @@ x-form: "ɲɔgɔnye"
 x-form-loose: "nyogonye"
 x-surfaces:
   - "ɲwánye"
-  - "ɲɔgɔnye"
   - "ɲɔ́gɔnye"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ɲɔgɔnye
+## ɲɔ́gɔnye
 
 *julakan (dyu)*
 

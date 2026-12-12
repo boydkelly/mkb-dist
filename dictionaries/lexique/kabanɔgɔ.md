@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kabanɔgɔ — kabanɔgɔ, kàbanɔgɔ"
-description: "Forme écrite kabanɔgɔ : kabanɔgɔ, kàbanɔgɔ (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "kàbanɔgɔ"
+description: "Entrée du lexique (julakan, bamadaba) : kàbanɔgɔ, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kabanɔgɔ"
 x-form-loose: "kabanogo"
-x-surfaces:
-  - "kabanɔgɔ"
-  - "kàbanɔgɔ"
+x-surfaces: ["kàbanɔgɔ"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kabanɔgɔ
+## kàbanɔgɔ
 
 *julakan (dyu)*
 

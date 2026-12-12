@@ -1,21 +1,21 @@
 ---
 type: Lexeme
-title: "nako"
-description: "Entrée du lexique (julakan) : nako, 1 sens."
+title: "náko"
+description: "Entrée du lexique (julakan) : náko, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
 x-lang: dyu
 x-langs: [dyu]
 x-form: "nako"
-x-surfaces: ["nako"]
+x-surfaces: ["náko"]
 x-dicts: [julakan]
 ---
 
-## nako
+## náko
 
 *julakan (dyu)*
 

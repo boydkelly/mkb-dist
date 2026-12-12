@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "kantigiya — kantigiya, kántigiya"
-description: "Forme écrite kantigiya : kantigiya, kántigiya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "kántigiya"
+description: "Entrée du lexique (julakan, bamadaba) : kántigiya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "kantigiya"
-x-surfaces:
-  - "kantigiya"
-  - "kántigiya"
+x-surfaces: ["kántigiya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kantigiya
+## kántigiya
 
 *julakan (dyu)*
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "yɛrɛkɔ"
-description: "Entrée du lexique (julakan) : yɛrɛkɔ, 1 sens."
+title: "yɛ̀rɛkɔ"
+description: "Entrée du lexique (julakan) : yɛ̀rɛkɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "yɛrɛkɔ"
 x-form-loose: "yereko"
-x-surfaces: ["yɛrɛkɔ"]
+x-surfaces: ["yɛ̀rɛkɔ"]
 x-dicts: [julakan]
 ---
 
-## yɛrɛkɔ
+## yɛ̀rɛkɔ
 
 *julakan (dyu)*
 

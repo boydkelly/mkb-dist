@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "mɔgɔya — màa ya, mɔgɔya, mɔ̀gɔya"
-description: "Forme écrite mɔgɔya : màa ya, mɔgɔya, mɔ̀gɔya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "mɔgɔya — màa ya, mɔ̀gɔya"
+description: "Forme écrite mɔgɔya : màa ya, mɔ̀gɔya (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,11 @@ x-form: "mɔgɔya"
 x-form-loose: "mogoya"
 x-surfaces:
   - "màa ya"
-  - "mɔgɔya"
   - "mɔ̀gɔya"
 x-dicts: [julakan, bamadaba]
 ---
 
-## mɔgɔya
+## mɔ̀gɔya
 
 *julakan (dyu)*
 

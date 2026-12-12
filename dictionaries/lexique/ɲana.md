@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ɲana — ɲana, ɲàna, ɲànan"
-description: "Forme écrite ɲana : ɲana, ɲàna, ɲànan (julakan, bamadaba ; 2 entrées, 3 sens)."
+title: "ɲana — ɲàna, ɲànan"
+description: "Forme écrite ɲana : ɲàna, ɲànan (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -13,13 +13,12 @@ x-langs: [bm, dyu]
 x-form: "ɲana"
 x-form-loose: "nyana"
 x-surfaces:
-  - "ɲana"
   - "ɲàna"
   - "ɲànan"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ɲana
+## ɲàna
 
 *julakan (dyu)*
 

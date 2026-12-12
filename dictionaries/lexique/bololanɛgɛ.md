@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bololanɛgɛ — bololanɛgɛ, bólolanɛgɛ"
-description: "Forme écrite bololanɛgɛ : bololanɛgɛ, bólolanɛgɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "bólolanɛgɛ"
+description: "Entrée du lexique (julakan, bamadaba) : bólolanɛgɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "bololanɛgɛ"
 x-form-loose: "bololanege"
-x-surfaces:
-  - "bololanɛgɛ"
-  - "bólolanɛgɛ"
+x-surfaces: ["bólolanɛgɛ"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## bololanɛgɛ
+## bólolanɛgɛ
 
 *julakan (dyu)*
 

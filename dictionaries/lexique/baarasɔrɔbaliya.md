@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "baarasɔrɔbaliya — baarasɔrɔbaliya, báarasɔrɔbaliya"
-description: "Forme écrite baarasɔrɔbaliya : baarasɔrɔbaliya, báarasɔrɔbaliya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "báarasɔrɔbaliya"
+description: "Entrée du lexique (julakan, bamadaba) : báarasɔrɔbaliya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "baarasɔrɔbaliya"
 x-form-loose: "baarasorobaliya"
-x-surfaces:
-  - "baarasɔrɔbaliya"
-  - "báarasɔrɔbaliya"
+x-surfaces: ["báarasɔrɔbaliya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## baarasɔrɔbaliya
+## báarasɔrɔbaliya
 
 *julakan (dyu)*
 

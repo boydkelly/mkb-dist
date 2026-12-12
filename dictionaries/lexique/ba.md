@@ -4,7 +4,7 @@ title: "ba — ba, baa, bà, bá"
 description: "Forme écrite ba : ba, baa, bà, bá (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

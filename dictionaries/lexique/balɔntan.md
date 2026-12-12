@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "balɔntan"
-description: "Entrée du lexique (julakan) : balɔntan, 1 sens."
+title: "bàlɔntan"
+description: "Entrée du lexique (julakan) : bàlɔntan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "balɔntan"
 x-form-loose: "balontan"
-x-surfaces: ["balɔntan"]
+x-surfaces: ["bàlɔntan"]
 x-dicts: [julakan]
 ---
 
-## balɔntan
+## bàlɔntan
 
 *julakan (dyu)*
 

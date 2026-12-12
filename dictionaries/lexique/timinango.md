@@ -4,7 +4,7 @@ title: "timinango — tími nan ko, tíminango"
 description: "Forme écrite timinango : tími nan ko, tíminango (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

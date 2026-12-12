@@ -4,7 +4,7 @@ title: "npɛrɛ — nfɛ́rɛ, npàra, npɔ̀rɔn, npɛ̀rɛ, npɛ́rɛ, pàara,
 description: "Forme écrite npɛrɛ : nfɛ́rɛ, npàra, npɔ̀rɔn, npɛ̀rɛ, npɛ́rɛ, pàara, tɛ́rɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

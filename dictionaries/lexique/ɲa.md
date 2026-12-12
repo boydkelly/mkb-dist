@@ -4,7 +4,7 @@ title: "ɲa — nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀"
 description: "Forme écrite ɲa : nya, nyɛ, ɲa, ɲan, ɲà, ɲàn, ɲá, ɲán, ɲɛ, ɲɛ̀ (julakan, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

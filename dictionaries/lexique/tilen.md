@@ -4,7 +4,7 @@ title: "tilen — tilen, tilén, tlèn, tlén, tìlen, tílen"
 description: "Forme écrite tilen : tilen, tilén, tlèn, tlén, tìlen, tílen (julakan, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

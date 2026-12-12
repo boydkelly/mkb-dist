@@ -4,7 +4,7 @@ title: "dinɛ — dina, dinɛ, dínɛ"
 description: "Forme écrite dinɛ : dina, dinɛ, dínɛ (julakan, youssouf, coulibaly, sante ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

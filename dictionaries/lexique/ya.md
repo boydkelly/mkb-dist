@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ya — ta, ya, yà"
-description: "Forme écrite ya : ta, ya, yà (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ya — ta, yà"
+description: "Forme écrite ya : ta, yà (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -13,12 +13,11 @@ x-langs: [bm, dyu]
 x-form: "ya"
 x-surfaces:
   - "ta"
-  - "ya"
   - "yà"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ya
+## yà
 
 *julakan (dyu)*
 

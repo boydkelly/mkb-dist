@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "misɛn — misɛn, mìsɛn"
-description: "Forme écrite misɛn : misɛn, mìsɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "mìsɛn"
+description: "Entrée du lexique (julakan, bamadaba) : mìsɛn, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "misɛn"
 x-form-loose: "misen"
-x-surfaces:
-  - "misɛn"
-  - "mìsɛn"
+x-surfaces: ["mìsɛn"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## misɛn
+## mìsɛn
 
 *julakan (dyu)*
 

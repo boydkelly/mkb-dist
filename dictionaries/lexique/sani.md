@@ -4,7 +4,7 @@ title: "sani — sani, saniman, sán', sáni, sánni, sánti, séni"
 description: "Forme écrite sani : sani, saniman, sán', sáni, sánni, sánti, séni (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

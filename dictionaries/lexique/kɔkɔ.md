@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kɔkɔ — kɔkɔ, kɔ́gɔ, kɔ́kɔ"
-description: "Forme écrite kɔkɔ : kɔkɔ, kɔ́gɔ, kɔ́kɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
+title: "kɔkɔ — kɔ́gɔ, kɔ́kɔ"
+description: "Forme écrite kɔkɔ : kɔ́gɔ, kɔ́kɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -13,13 +13,12 @@ x-langs: [dyu]
 x-form: "kɔkɔ"
 x-form-loose: "koko"
 x-surfaces:
-  - "kɔkɔ"
   - "kɔ́gɔ"
   - "kɔ́kɔ"
 x-dicts: [julakan, youssouf, coulibaly]
 ---
 
-## kɔkɔ
+## kɔ́kɔ
 
 *julakan (dyu)*
 

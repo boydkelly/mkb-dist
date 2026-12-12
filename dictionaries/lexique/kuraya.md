@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "kuraya — kuraya, kúraya"
-description: "Forme écrite kuraya : kuraya, kúraya (julakan, bamadaba ; 2 entrées, 3 sens)."
+title: "kúraya"
+description: "Entrée du lexique (julakan, bamadaba) : kúraya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "kuraya"
-x-surfaces:
-  - "kuraya"
-  - "kúraya"
+x-surfaces: ["kúraya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kuraya
+## kúraya
 
 *julakan (dyu)*
 

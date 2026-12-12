@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bɛlɛbɛlɛ"
-description: "Entrée du lexique (julakan) : bɛlɛbɛlɛ, 1 sens."
+title: "bɛ́lɛbɛlɛ"
+description: "Entrée du lexique (julakan) : bɛ́lɛbɛlɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "bɛlɛbɛlɛ"
 x-form-loose: "belebele"
-x-surfaces: ["bɛlɛbɛlɛ"]
+x-surfaces: ["bɛ́lɛbɛlɛ"]
 x-dicts: [julakan]
 ---
 
-## bɛlɛbɛlɛ
+## bɛ́lɛbɛlɛ
 
 *julakan (dyu)*
 

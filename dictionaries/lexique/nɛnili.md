@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "nɛnili"
-description: "Entrée du lexique (julakan) : nɛnili, 1 sens."
+title: "nɛ̀nili"
+description: "Entrée du lexique (julakan) : nɛ̀nili, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "nɛnili"
 x-form-loose: "nenili"
-x-surfaces: ["nɛnili"]
+x-surfaces: ["nɛ̀nili"]
 x-dicts: [julakan]
 ---
 
-## nɛnili
+## nɛ̀nili
 
 *julakan (dyu)*
 

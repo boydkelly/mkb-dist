@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tan — ntàn, tan, tàn, tán"
-description: "Forme écrite tan : ntàn, tan, tàn, tán (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite tan : ntàn, tan, tàn, tán (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -19,21 +19,16 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
 
-## tan
-
-*julakan (dyu)*
-
-- lancer
-    - *ex.* denmisɛnw bɛ balɔn tan. — Les enfants jouent au ballon.
-  - frapper
-    - *ex.* Mobili ka Musa tan k'a ben sira la. — Un voiture a frappé Musa et l'a fait tomber sur la route.
-
 ## tán
 
 *julakan (dyu)*
 
 - (adj) dix
     - *ex.* a den tanan lo. — C'est son dixième enfant.
+- (v) lancer
+    - *ex.* denmisɛnw bɛ balɔn tan. — Les enfants jouent au ballon.
+  - frapper
+    - *ex.* Mobili ka Musa tan k'a ben sira la. — Un voiture a frappé Musa et l'a fait tomber sur la route.
 
 ## tán
 

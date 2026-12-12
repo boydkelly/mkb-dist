@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ntama — ntama, ntàma, ntàman, ntáma"
-description: "Forme écrite ntama : ntama, ntàma, ntàman, ntáma (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "ntama — ntàma, ntàman, ntáma"
+description: "Forme écrite ntama : ntàma, ntàman, ntáma (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,14 +12,13 @@ tags:
 x-langs: [bm, dyu]
 x-form: "ntama"
 x-surfaces:
-  - "ntama"
   - "ntàma"
   - "ntàman"
   - "ntáma"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ntama
+## ntáma
 
 *julakan (dyu)*
 

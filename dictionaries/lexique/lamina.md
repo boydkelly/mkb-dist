@@ -4,7 +4,7 @@ title: "lamina — lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mì
 description: "Forme écrite lamina : lamina, lá mìnɛ, lámina, lámìna, rɔ́ mìna, rɔ́ mìnɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

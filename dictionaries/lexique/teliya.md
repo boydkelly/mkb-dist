@@ -1,21 +1,23 @@
 ---
 type: Lexeme
-title: "teliya"
-description: "Entrée du lexique (julakan) : teliya, 2 sens."
+title: "teliya — teliya, téliya"
+description: "Forme écrite teliya : teliya, téliya (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
 x-lang: dyu
 x-langs: [dyu]
 x-form: "teliya"
-x-surfaces: ["teliya"]
+x-surfaces:
+  - "teliya"
+  - "téliya"
 x-dicts: [julakan]
 ---
 
-## teliya
+## téliya
 
 *julakan (dyu)*
 

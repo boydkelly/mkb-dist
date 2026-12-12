@@ -4,7 +4,7 @@ title: "diyanyemɔgɔ — dí ya n ye maa, díyanyemɔgɔ, já n ye maa, já n y
 description: "Forme écrite diyanyemɔgɔ : dí ya n ye maa, díyanyemɔgɔ, já n ye maa, já n ye mɔgɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

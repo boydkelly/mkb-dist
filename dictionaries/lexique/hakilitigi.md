@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "hakilitigi — hakilitigi, hákilitigi"
-description: "Forme écrite hakilitigi : hakilitigi, hákilitigi (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "hákilitigi"
+description: "Entrée du lexique (julakan, bamadaba) : hákilitigi, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "hakilitigi"
-x-surfaces:
-  - "hakilitigi"
-  - "hákilitigi"
+x-surfaces: ["hákilitigi"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## hakilitigi
+## hákilitigi
 
 *julakan (dyu)*
 

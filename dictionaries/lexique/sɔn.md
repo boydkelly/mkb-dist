@@ -4,7 +4,7 @@ title: "sɔn — sɔn, sɔ̀n, sɔ́n"
 description: "Forme écrite sɔn : sɔn, sɔ̀n, sɔ́n (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
-## sɔn
+## sɔ́n
 
 *julakan (dyu)*
 

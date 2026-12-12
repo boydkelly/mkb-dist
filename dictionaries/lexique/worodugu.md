@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "worodugu — worodugu, wòrodugu"
-description: "Forme écrite worodugu : worodugu, wòrodugu (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "wòrodugu"
+description: "Entrée du lexique (julakan, bamadaba) : wòrodugu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "worodugu"
-x-surfaces:
-  - "worodugu"
-  - "wòrodugu"
+x-surfaces: ["wòrodugu"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## worodugu
+## wòrodugu
 
 *julakan (dyu)*
 

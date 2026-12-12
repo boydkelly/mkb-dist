@@ -4,7 +4,7 @@ title: "nɔnɔ — nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ"
 description: "Forme écrite nɔnɔ : nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

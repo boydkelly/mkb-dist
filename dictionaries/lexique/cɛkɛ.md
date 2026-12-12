@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "cɛkɛ — cɛkɛ, cɛ̀kɛ"
-description: "Forme écrite cɛkɛ : cɛkɛ, cɛ̀kɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "cɛ̀kɛ"
+description: "Entrée du lexique (julakan, bamadaba) : cɛ̀kɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "cɛkɛ"
 x-form-loose: "ceke"
-x-surfaces:
-  - "cɛkɛ"
-  - "cɛ̀kɛ"
+x-surfaces: ["cɛ̀kɛ"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## cɛkɛ
+## cɛ̀kɛ
 
 *julakan (dyu)*
 

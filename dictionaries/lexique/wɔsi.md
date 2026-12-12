@@ -4,7 +4,7 @@ title: "wɔsi — wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi"
 description: "Forme écrite wɔsi : wɔsi, wɔɔsi, wɔ̀si, wɔ̀ɔsi (julakan, youssouf, sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

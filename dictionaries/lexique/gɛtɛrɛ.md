@@ -4,7 +4,7 @@ title: "gɛtɛrɛ — gwɛ́tɛrɛ, gɛ́tɛrɛ"
 description: "Forme écrite gɛtɛrɛ : gwɛ́tɛrɛ, gɛ́tɛrɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

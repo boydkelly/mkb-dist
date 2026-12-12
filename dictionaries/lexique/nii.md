@@ -4,7 +4,7 @@ title: "nii — ni, nii, nìi, ní(i), níi"
 description: "Forme écrite nii : ni, nii, nìi, ní(i), níi (julakan, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu

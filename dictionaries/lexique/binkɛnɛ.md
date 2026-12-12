@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "binkɛnɛ — binkɛnɛ, binkɛnɛlaman, bínkɛnɛ"
-description: "Forme écrite binkɛnɛ : binkɛnɛ, binkɛnɛlaman, bínkɛnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "binkɛnɛ — binkɛnɛlaman, bínkɛnɛ"
+description: "Forme écrite binkɛnɛ : binkɛnɛlaman, bínkɛnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -13,13 +13,12 @@ x-langs: [bm, dyu]
 x-form: "binkɛnɛ"
 x-form-loose: "binkene"
 x-surfaces:
-  - "binkɛnɛ"
   - "binkɛnɛlaman"
   - "bínkɛnɛ"
 x-dicts: [julakan, bamadaba]
 ---
 
-## binkɛnɛ
+## bínkɛnɛ
 
 *julakan (dyu)*
 

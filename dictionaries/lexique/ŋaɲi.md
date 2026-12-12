@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ŋaɲi — nganyi, ŋaɲi"
-description: "Forme écrite ŋaɲi : nganyi, ŋaɲi (julakan ; 1 entrées, 1 sens)."
+title: "ŋaɲi — nganyi, ŋáɲi"
+description: "Forme écrite ŋaɲi : nganyi, ŋáɲi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -14,11 +14,11 @@ x-form: "ŋaɲi"
 x-form-loose: "nganyi"
 x-surfaces:
   - "nganyi"
-  - "ŋaɲi"
+  - "ŋáɲi"
 x-dicts: [julakan]
 ---
 
-## ŋaɲi
+## ŋáɲi
 
 *julakan (dyu)*
 

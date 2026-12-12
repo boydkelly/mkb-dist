@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "jɔnya — jɔnya, jɔ̀nya"
-description: "Forme écrite jɔnya : jɔnya, jɔ̀nya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "jɔ̀nya"
+description: "Entrée du lexique (julakan, bamadaba) : jɔ̀nya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "jɔnya"
 x-form-loose: "jonya"
-x-surfaces:
-  - "jɔnya"
-  - "jɔ̀nya"
+x-surfaces: ["jɔ̀nya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## jɔnya
+## jɔ̀nya
 
 *julakan (dyu)*
 

@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "denbaya — denbaya, dénbaya"
-description: "Forme écrite denbaya : denbaya, dénbaya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "dénbaya"
+description: "Entrée du lexique (julakan, bamadaba) : dénbaya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "denbaya"
-x-surfaces:
-  - "denbaya"
-  - "dénbaya"
+x-surfaces: ["dénbaya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## denbaya
+## dénbaya
 
 *julakan (dyu)*
 

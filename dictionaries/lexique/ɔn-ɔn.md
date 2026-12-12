@@ -4,7 +4,7 @@ title: "ɔn-ɔn — ń-ń, ɔ́n-ɔn, ɔ́n-ɔ̀n, ɔ́n-ɔ́n"
 description: "Forme écrite ɔn-ɔn : ń-ń, ɔ́n-ɔn, ɔ́n-ɔ̀n, ɔ́n-ɔ́n (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

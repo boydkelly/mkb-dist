@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sɛgɛsɛgɛli — sɛgɛsɛgɛli, sɛ́gɛsɛgɛli"
-description: "Forme écrite sɛgɛsɛgɛli : sɛgɛsɛgɛli, sɛ́gɛsɛgɛli (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sɛ́gɛsɛgɛli"
+description: "Entrée du lexique (julakan, bamadaba) : sɛ́gɛsɛgɛli, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "sɛgɛsɛgɛli"
 x-form-loose: "segesegeli"
-x-surfaces:
-  - "sɛgɛsɛgɛli"
-  - "sɛ́gɛsɛgɛli"
+x-surfaces: ["sɛ́gɛsɛgɛli"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sɛgɛsɛgɛli
+## sɛ́gɛsɛgɛli
 
 *julakan (dyu)*
 

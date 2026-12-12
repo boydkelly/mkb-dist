@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kunfiɲa"
-description: "Entrée du lexique (julakan) : kunfiɲa, 1 sens."
+title: "kùnfiɲa"
+description: "Entrée du lexique (julakan) : kùnfiɲa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "kunfiɲa"
 x-form-loose: "kunfinya"
-x-surfaces: ["kunfiɲa"]
+x-surfaces: ["kùnfiɲa"]
 x-dicts: [julakan]
 ---
 
-## kunfiɲa
+## kùnfiɲa
 
 *julakan (dyu)*
 

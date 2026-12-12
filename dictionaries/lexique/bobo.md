@@ -4,7 +4,7 @@ title: "bobo — bobo, bóbo"
 description: "Forme écrite bobo : bobo, bóbo (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -17,7 +17,7 @@ x-surfaces:
 x-dicts: [julakan, sante, bamadaba]
 ---
 
-## bobo
+## bóbo
 
 *julakan (dyu)*
 

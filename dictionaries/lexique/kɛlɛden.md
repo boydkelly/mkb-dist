@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kɛlɛden — kɛlɛden, kɛ̀lɛden"
-description: "Forme écrite kɛlɛden : kɛlɛden, kɛ̀lɛden (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "kɛ̀lɛden"
+description: "Entrée du lexique (julakan, bamadaba) : kɛ̀lɛden, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kɛlɛden"
 x-form-loose: "keleden"
-x-surfaces:
-  - "kɛlɛden"
-  - "kɛ̀lɛden"
+x-surfaces: ["kɛ̀lɛden"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kɛlɛden
+## kɛ̀lɛden
 
 *julakan (dyu)*
 

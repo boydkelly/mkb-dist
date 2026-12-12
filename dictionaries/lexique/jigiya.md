@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "jigiya — jigiya, jìgiya"
-description: "Forme écrite jigiya : jigiya, jìgiya (julakan, bamadaba ; 4 entrées, 4 sens)."
+title: "jìgiya"
+description: "Entrée du lexique (julakan, bamadaba) : jìgiya, 4 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "jigiya"
-x-surfaces:
-  - "jigiya"
-  - "jìgiya"
+x-surfaces: ["jìgiya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## jigiya
+## jìgiya
 
 *julakan (dyu)*
 

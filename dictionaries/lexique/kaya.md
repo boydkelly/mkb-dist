@@ -4,7 +4,7 @@ title: "kaya — kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛy�
 description: "Forme écrite kaya : kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛyɛ, kɛ̀yɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

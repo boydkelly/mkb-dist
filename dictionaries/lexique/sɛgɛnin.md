@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sɛgɛnin — sɛgɛnin, sɛ́gɛnin"
-description: "Forme écrite sɛgɛnin : sɛgɛnin, sɛ́gɛnin (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sɛ́gɛnin"
+description: "Entrée du lexique (julakan, bamadaba) : sɛ́gɛnin, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "sɛgɛnin"
 x-form-loose: "segenin"
-x-surfaces:
-  - "sɛgɛnin"
-  - "sɛ́gɛnin"
+x-surfaces: ["sɛ́gɛnin"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sɛgɛnin
+## sɛ́gɛnin
 
 *julakan (dyu)*
 

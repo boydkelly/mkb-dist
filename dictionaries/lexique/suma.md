@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "suma — siman, suma, sùma, sùman, súma"
-description: "Forme écrite suma : siman, suma, sùma, sùman, súma (julakan, youssouf, coulibaly, sante, bamadaba ; 17 entrées, 18 sens)."
+title: "suma — suma, sùma, sùman, súma"
+description: "Forme écrite suma : suma, sùma, sùman, súma (julakan, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 17 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,7 +12,6 @@ tags:
 x-langs: [bm, dyu]
 x-form: "suma"
 x-surfaces:
-  - "siman"
   - "suma"
   - "sùma"
   - "sùman"
@@ -30,14 +29,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
     - *ex.* i bɛ mɛtrii fila suma n ye. — Mesure-moi deux mètres (de tissu).
     - *ex.* i bɛ taji darasi looru ta suma ka di n ma. — Donne-moi du pétrole pour vingt cinq francs.
     - *ex.* a ka malo suma jaa la. — Il a pesé du riz à la balance.
-
-## suma
-
-*julakan (dyu)*
-
-- récolte
-    - *ex.* a ka siman sɔrɔ kosɔbɛ. — Ses récoltes étaient bonnes.
-    - *cf. syn.* tigɛ
 
 ## sùma
 

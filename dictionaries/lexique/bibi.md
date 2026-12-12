@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bibi — bibi, bìbi, bíbi"
-description: "Forme écrite bibi : bibi, bìbi, bíbi (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "bibi — bìbi, bíbi"
+description: "Forme écrite bibi : bìbi, bíbi (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "bibi"
 x-surfaces:
-  - "bibi"
   - "bìbi"
   - "bíbi"
 x-dicts: [julakan, bamadaba]
 ---
 
-## bibi
+## bíbi
 
 *julakan (dyu)*
 

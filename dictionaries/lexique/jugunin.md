@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "jugunin — jugunin, júgunin"
-description: "Forme écrite jugunin : jugunin, júgunin (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "júgunin"
+description: "Entrée du lexique (julakan, bamadaba) : júgunin, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "jugunin"
-x-surfaces:
-  - "jugunin"
-  - "júgunin"
+x-surfaces: ["júgunin"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## jugunin
+## júgunin
 
 *julakan (dyu)*
 

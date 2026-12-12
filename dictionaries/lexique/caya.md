@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "caya — caya, cáya"
-description: "Forme écrite caya : caya, cáya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "cáya"
+description: "Entrée du lexique (julakan, bamadaba) : cáya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "caya"
-x-surfaces:
-  - "caya"
-  - "cáya"
+x-surfaces: ["cáya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## caya
+## cáya
 
 *julakan (dyu)*
 

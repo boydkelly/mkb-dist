@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sɔ"
-description: "Entrée du lexique (julakan) : sɔ, 1 sens."
+title: "sɔ́"
+description: "Entrée du lexique (julakan) : sɔ́, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu
@@ -12,11 +12,11 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "sɔ"
 x-form-loose: "so"
-x-surfaces: ["sɔ"]
+x-surfaces: ["sɔ́"]
 x-dicts: [julakan]
 ---
 
-## sɔ
+## sɔ́
 
 *julakan (dyu)*
 

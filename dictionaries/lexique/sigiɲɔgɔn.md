@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sigiɲɔgɔn — sigiɲɔgɔn, sìgiɲɔgɔn"
-description: "Forme écrite sigiɲɔgɔn : sigiɲɔgɔn, sìgiɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sìgiɲɔgɔn"
+description: "Entrée du lexique (julakan, bamadaba) : sìgiɲɔgɔn, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "sigiɲɔgɔn"
 x-form-loose: "siginyogon"
-x-surfaces:
-  - "sigiɲɔgɔn"
-  - "sìgiɲɔgɔn"
+x-surfaces: ["sìgiɲɔgɔn"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sigiɲɔgɔn
+## sìgiɲɔgɔn
 
 *julakan (dyu)*
 

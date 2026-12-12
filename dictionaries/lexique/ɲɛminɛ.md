@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ɲɛminɛ — ɲɛminɛ, ɲɛ́mìnɛ"
-description: "Forme écrite ɲɛminɛ : ɲɛminɛ, ɲɛ́mìnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ɲɛminɛ — ɲɛ́minɛ, ɲɛ́mìnɛ"
+description: "Forme écrite ɲɛminɛ : ɲɛ́minɛ, ɲɛ́mìnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -13,12 +13,12 @@ x-langs: [bm, dyu]
 x-form: "ɲɛminɛ"
 x-form-loose: "nyemine"
 x-surfaces:
-  - "ɲɛminɛ"
+  - "ɲɛ́minɛ"
   - "ɲɛ́mìnɛ"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ɲɛminɛ
+## ɲɛ́minɛ
 
 *julakan (dyu)*
 

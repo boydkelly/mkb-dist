@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ladiya — ladiya, lá ja, ládiya"
-description: "Forme écrite ladiya : ladiya, lá ja, ládiya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ladiya — lá ja, ládiya"
+description: "Forme écrite ladiya : lá ja, ládiya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "ladiya"
 x-surfaces:
-  - "ladiya"
   - "lá ja"
   - "ládiya"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ladiya
+## ládiya
 
 *julakan (dyu)*
 

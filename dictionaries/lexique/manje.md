@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "manje — manje, mánje"
-description: "Forme écrite manje : manje, mánje (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "mánje"
+description: "Entrée du lexique (julakan, bamadaba) : mánje, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "manje"
-x-surfaces:
-  - "manje"
-  - "mánje"
+x-surfaces: ["mánje"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## manje
+## mánje
 
 *julakan (dyu)*
 

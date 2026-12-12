@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "mɔgɔɲɔgɔn — màa ɲɔgɔn, mɔgɔɲɔgɔn, mɔ̀gɔɲɔgɔn"
-description: "Forme écrite mɔgɔɲɔgɔn : màa ɲɔgɔn, mɔgɔɲɔgɔn, mɔ̀gɔɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "mɔgɔɲɔgɔn — màa ɲɔgɔn, mɔ̀gɔɲɔgɔn"
+description: "Forme écrite mɔgɔɲɔgɔn : màa ɲɔgɔn, mɔ̀gɔɲɔgɔn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,11 @@ x-form: "mɔgɔɲɔgɔn"
 x-form-loose: "mogonyogon"
 x-surfaces:
   - "màa ɲɔgɔn"
-  - "mɔgɔɲɔgɔn"
   - "mɔ̀gɔɲɔgɔn"
 x-dicts: [julakan, bamadaba]
 ---
 
-## mɔgɔɲɔgɔn
+## mɔ̀gɔɲɔgɔn
 
 *julakan (dyu)*
 

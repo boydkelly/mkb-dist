@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sogofeereyɔrɔ — sogofeereyɔrɔ, sògofeereyɔrɔ"
-description: "Forme écrite sogofeereyɔrɔ : sogofeereyɔrɔ, sògofeereyɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sògofeereyɔrɔ"
+description: "Entrée du lexique (julakan, bamadaba) : sògofeereyɔrɔ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "sogofeereyɔrɔ"
 x-form-loose: "sogofeereyoro"
-x-surfaces:
-  - "sogofeereyɔrɔ"
-  - "sògofeereyɔrɔ"
+x-surfaces: ["sògofeereyɔrɔ"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sogofeereyɔrɔ
+## sògofeereyɔrɔ
 
 *julakan (dyu)*
 

@@ -1,21 +1,31 @@
 ---
 type: Lexeme
-title: "siman — siman, simɔn"
-description: "Forme écrite siman : siman, simɔn (bamadaba ; 1 entrées, 1 sens)."
+title: "siman — siman, simɔn, suman, sìman"
+description: "Forme écrite siman : siman, simɔn, suman, sìman (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
-x-lang: bm
-x-langs: [bm]
+  - dyu
+x-langs: [bm, dyu]
 x-form: "siman"
 x-surfaces:
   - "siman"
   - "simɔn"
-x-dicts: [bamadaba]
+  - "suman"
+  - "sìman"
+x-dicts: [julakan, bamadaba]
 ---
+
+## sìman
+
+*julakan (dyu)*
+
+- récolte
+    - *ex.* a ka siman sɔrɔ kosɔbɛ. — Ses récoltes étaient bonnes.
+    - *cf. syn.* tigɛ
 
 ## siman
 

@@ -4,7 +4,7 @@ title: "ɲɔgɔnna — ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔ
 description: "Forme écrite ɲɔgɔnna : ɲwànna, ɲwán na, ɲɔ̀gɔnna, ɲɔ́gɔnna, ɲɔ́ɔn na (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

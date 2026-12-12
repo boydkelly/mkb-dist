@@ -4,7 +4,7 @@ title: "fa — fa, faa, facɛ, fà, fàcɛ, fá"
 description: "Forme écrite fa : fa, faa, facɛ, fà, fàcɛ, fá (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "dɔgɔmuso — dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso"
-description: "Forme écrite dɔgɔmuso : dwá muso, dɔgɔmuso, dɔ́gɔmuso, jwá muso (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "dɔgɔmuso — dwá muso, dɔ́gɔmuso, jwá muso"
+description: "Forme écrite dɔgɔmuso : dwá muso, dɔ́gɔmuso, jwá muso (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -14,13 +14,12 @@ x-form: "dɔgɔmuso"
 x-form-loose: "dogomuso"
 x-surfaces:
   - "dwá muso"
-  - "dɔgɔmuso"
   - "dɔ́gɔmuso"
   - "jwá muso"
 x-dicts: [julakan, bamadaba]
 ---
 
-## dɔgɔmuso
+## dɔ́gɔmuso
 
 *julakan (dyu)*
 

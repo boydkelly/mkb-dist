@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla"
-description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛnɛkɛla, sɛ̀nɛkɛla (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛ̀nɛkɛla"
+description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛ̀nɛkɛla (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -14,12 +14,11 @@ x-form: "sɛnɛkɛla"
 x-form-loose: "senekela"
 x-surfaces:
   - "sɛnɛkɛbaga"
-  - "sɛnɛkɛla"
   - "sɛ̀nɛkɛla"
 x-dicts: [julakan, bamadaba]
 ---
 
-## sɛnɛkɛla
+## sɛ̀nɛkɛla
 
 *julakan (dyu)*
 

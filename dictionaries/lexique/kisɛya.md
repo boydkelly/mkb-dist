@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kisɛya — kisɛya, kìsɛya"
-description: "Forme écrite kisɛya : kisɛya, kìsɛya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "kìsɛya"
+description: "Entrée du lexique (julakan, bamadaba) : kìsɛya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kisɛya"
 x-form-loose: "kiseya"
-x-surfaces:
-  - "kisɛya"
-  - "kìsɛya"
+x-surfaces: ["kìsɛya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kisɛya
+## kìsɛya
 
 *julakan (dyu)*
 

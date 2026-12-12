@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kari — kari, kàari, kàri, kári"
-description: "Forme écrite kari : kari, kàari, kàri, kári (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
+description: "Forme écrite kari : kari, kàari, kàri, kári (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -19,16 +19,11 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
-## kari
-
-*julakan (dyu)*
-
-- dimanche
-
 ## kári
 
 *julakan (dyu)*
 
+- (n) dimanche
 - (v) casser, briser
     - *ex.* a kolo karila. — Son os a été cassé.
     - *ex.* a k'a numanbolosen kari. — Il s'est cassé la jambe gauche.

@@ -4,7 +4,7 @@ title: "lonan — lonan, lonancɛ, lonanmuso, lónan, lónancɛ(muso)"
 description: "Forme écrite lonan : lonan, lonancɛ, lonanmuso, lónan, lónancɛ(muso) (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - dyu

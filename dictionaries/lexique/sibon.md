@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "sibon — sibon, sìbon"
-description: "Forme écrite sibon : sibon, sìbon (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sìbon"
+description: "Entrée du lexique (julakan, bamadaba) : sìbon, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "sibon"
-x-surfaces:
-  - "sibon"
-  - "sìbon"
+x-surfaces: ["sìbon"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sibon
+## sìbon
 
 *julakan (dyu)*
 

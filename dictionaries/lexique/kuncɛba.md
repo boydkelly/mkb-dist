@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kuncɛba — kuncɛba, kùncɛba"
-description: "Forme écrite kuncɛba : kuncɛba, kùncɛba (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "kùncɛba"
+description: "Entrée du lexique (julakan, bamadaba) : kùncɛba, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T22:07:27Z"
+  at: "2026-12-12T23:05:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kuncɛba"
 x-form-loose: "kunceba"
-x-surfaces:
-  - "kuncɛba"
-  - "kùncɛba"
+x-surfaces: ["kùncɛba"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kuncɛba
+## kùncɛba
 
 *julakan (dyu)*
 
