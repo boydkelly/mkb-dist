@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "dondoli — dondoli, dòndòlí, dóndoli"
-description: "Forme écrite dondoli : dondoli, dòndòlí, dóndoli (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "dondoli — dòndoli, dòndòlí, dóndoli"
+description: "Forme écrite dondoli : dòndoli, dòndòlí, dóndoli (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,13 @@ tags:
 x-langs: [bm, dyu]
 x-form: "dondoli"
 x-surfaces:
-  - "dondoli"
+  - "dòndoli"
   - "dòndòlí"
   - "dóndoli"
 x-dicts: [julakan, bamadaba]
 ---
 
-## dondoli
+## dòndoli
 
 *julakan (dyu)*
 

@@ -4,7 +4,7 @@ title: "dɔrɔgutala — drɔ́gu ta la, dɔrɔgutala, dɔ́rɔgutala"
 description: "Forme écrite dɔrɔgutala : drɔ́gu ta la, dɔrɔgutala, dɔ́rɔgutala (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

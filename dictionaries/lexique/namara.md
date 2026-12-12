@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "namara — namara, námara, nánbara"
-description: "Forme écrite namara : namara, námara, nánbara (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "namara — námara, nánbara"
+description: "Forme écrite namara : námara, nánbara (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "namara"
 x-surfaces:
-  - "namara"
   - "námara"
   - "nánbara"
 x-dicts: [julakan, bamadaba]
 ---
 
-## namara
+## námara
 
 *julakan (dyu)*
 

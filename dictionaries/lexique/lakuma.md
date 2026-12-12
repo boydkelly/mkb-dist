@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "lakuma — lakuma, lákuma"
-description: "Forme écrite lakuma : lakuma, lákuma (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "lákuma"
+description: "Entrée du lexique (julakan, bamadaba) : lákuma, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "lakuma"
-x-surfaces:
-  - "lakuma"
-  - "lákuma"
+x-surfaces: ["lákuma"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## lakuma
+## lákuma
 
 *julakan (dyu)*
 

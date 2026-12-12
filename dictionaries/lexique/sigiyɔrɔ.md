@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "sigiyɔrɔ — sigiyɔrɔ, sìgiyɔrɔ"
-description: "Forme écrite sigiyɔrɔ : sigiyɔrɔ, sìgiyɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "sìgiyɔrɔ"
+description: "Entrée du lexique (julakan, bamadaba) : sìgiyɔrɔ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "sigiyɔrɔ"
 x-form-loose: "sigiyoro"
-x-surfaces:
-  - "sigiyɔrɔ"
-  - "sìgiyɔrɔ"
+x-surfaces: ["sìgiyɔrɔ"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## sigiyɔrɔ
+## sìgiyɔrɔ
 
 *julakan (dyu)*
 

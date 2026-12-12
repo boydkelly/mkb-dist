@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "koɲa — konya, koɲa, koɲɛ"
-description: "Forme écrite koɲa : konya, koɲa, koɲɛ (julakan ; 1 entrées, 1 sens)."
+title: "koɲa — konya, koɲɛ, kóɲa"
+description: "Forme écrite koɲa : konya, koɲɛ, kóɲa (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - dyu
@@ -14,12 +14,12 @@ x-form: "koɲa"
 x-form-loose: "konya"
 x-surfaces:
   - "konya"
-  - "koɲa"
   - "koɲɛ"
+  - "kóɲa"
 x-dicts: [julakan]
 ---
 
-## koɲa
+## kóɲa
 
 *julakan (dyu)*
 

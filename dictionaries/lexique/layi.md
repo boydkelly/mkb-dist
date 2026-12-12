@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "layi — layi, láyi"
-description: "Forme écrite layi : layi, láyi (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "láyi"
+description: "Entrée du lexique (julakan, bamadaba) : láyi, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "layi"
-x-surfaces:
-  - "layi"
-  - "láyi"
+x-surfaces: ["láyi"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## layi
+## láyi
 
 *julakan (dyu)*
 

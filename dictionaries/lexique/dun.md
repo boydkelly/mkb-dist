@@ -4,7 +4,7 @@ title: "dun — dun, dùn, dún"
 description: "Forme écrite dun : dun, dùn, dún (julakan, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -18,7 +18,7 @@ x-surfaces:
 x-dicts: [julakan, sante, bamadaba]
 ---
 
-## dun
+## dùn
 
 *julakan (dyu)*
 

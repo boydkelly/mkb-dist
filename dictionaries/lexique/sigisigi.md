@@ -4,7 +4,7 @@ title: "sigisigi — sigisigi, sígisigi"
 description: "Forme écrite sigisigi : sigisigi, sígisigi (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

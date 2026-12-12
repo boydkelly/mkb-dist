@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "tinba — tinba, tìnba, tínba"
-description: "Forme écrite tinba : tinba, tìnba, tínba (julakan, bamadaba ; 4 entrées, 4 sens)."
+title: "tinba — tìnba, tínba"
+description: "Forme écrite tinba : tìnba, tínba (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "tinba"
 x-surfaces:
-  - "tinba"
   - "tìnba"
   - "tínba"
 x-dicts: [julakan, bamadaba]
 ---
 
-## tinba
+## tìnba
 
 *julakan (dyu)*
 

@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "jabibi — jabibi, jàbibi"
-description: "Forme écrite jabibi : jabibi, jàbibi (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "jàbibi"
+description: "Entrée du lexique (julakan, bamadaba) : jàbibi, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "jabibi"
-x-surfaces:
-  - "jabibi"
-  - "jàbibi"
+x-surfaces: ["jàbibi"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## jabibi
+## jàbibi
 
 *julakan (dyu)*
 

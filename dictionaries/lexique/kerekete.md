@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kerekete — kerekete, kélekele, kérekete"
-description: "Forme écrite kerekete : kerekete, kélekele, kérekete (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "kerekete — kélekele, kérekete"
+description: "Forme écrite kerekete : kélekele, kérekete (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kerekete"
 x-surfaces:
-  - "kerekete"
   - "kélekele"
   - "kérekete"
 x-dicts: [julakan, bamadaba]
 ---
 
-## kerekete
+## kérekete
 
 *julakan (dyu)*
 

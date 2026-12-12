@@ -43,7 +43,7 @@ Le dioula est une langue à tons (haut, bas, modulé).
 Entrées portant une marque de ton, par dictionnaire — la liste des entrées non accentuées est dans `just report::tones` :
 
 - [Bambadaba - Dictionnaire électronique bambara-français](../../dictionaries/bamadaba.md) `bamadaba` — 11 425 / 11 488 (99,5 %)
-- [Vocabulaire Jula](../../dictionaries/julakan.md) `julakan` — 1 026 / 1 618 (63,4 %)
+- [Vocabulaire Jula](../../dictionaries/julakan.md) `julakan` — 1 075 / 1 614 (66,6 %)
 - [Vocabulaire Jula](../../dictionaries/coulibaly.md) `coulibaly` — 1 048 / 1 083 (96,8 %)
 - [Dictionnaire Mandenkan](../../dictionaries/youssouf.md) `youssouf` — 1 216 / 1 251 (97,2 %)
 

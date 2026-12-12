@@ -4,7 +4,7 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 x-author: "personal"
 x-lang: dyu
 x-langs: [dyu, fr]
@@ -311,7 +311,7 @@ pos: n
 2. amulette / talisman
  - *cf. syn.* sɛbɛden
 
-### bakɔrɔnin
+### bàkɔrɔnin
 * bouc
 > *Exemple :* Bonbosi tɛ kɔrɔya sarati ye, bakɔrɔnin bɛ woro n’a ta ye.\
 > | La barbe n'est pas une preuve qu'on est vieux, le bouc en a à sa naissance.
@@ -351,7 +351,7 @@ pos: suff.
 > | Le to est excessivement chaud.
  - *cf. syn.* kojugu
 
-### baliku
+### báliku
 * adulte
 
 ### bálima | balima | bálema | bádema | bádima
@@ -612,7 +612,7 @@ pos: v
 > *Exemple :* basi ka di n ye\
 > | J'aime le couscous
 
-### bato
+### bàto
 * adorer
 
 ### bazɛn
@@ -1039,7 +1039,7 @@ pos: vs.
 > *Exemple :* jamana nin ka bon.\
 > | Ce pays est vaste.
 
-### bonbon | bonbon kun
+### bònbon | bonbon kun
 * menton
 > *Exemple :* bonbonsi li koɲuman\
 > | bien rasé
@@ -1699,7 +1699,7 @@ pos: v
 > *Exemple :* bololadaba\
 > | houe à la main
 
-### dabi
+### dàbi
 * punaise
 
 ### dábla | dabla | dabila
@@ -1990,6 +1990,12 @@ pos: v.
 > *Exemple :* dawulatigi lo\
 > | C'est quelqu'un qui a la faculté de plaire.
 
+### dege
+* dégué
+ - lait caillé avec mil
+> *Exemple :* dege bɛ ladinɛ cogo di ?\
+> | Comment prépare-t-on le dégué ?
+
 ### dègi | degi
 * apprendre, étudier
 > *Exemple :* a bɛ degila sɛbɛli la / a bɛ sebɛli degila.\
@@ -2120,11 +2126,6 @@ pos: part. phr.
 * natte
 > *Exemple :* a bɛ sunɔgɔla dɛbɛ kan.\
 > | Il dort sur la natte.
-
-### dɛgɛ
-* lait caillé avec mil
-> *Exemple :* dɛgɛ bɛ ladinɛ cogo di ?\
-> | Comment prépare-t-on le dégué ?
 
 ### dɛ̀gɛ | dɛgɛ
 * pâte alimentaire
@@ -2273,14 +2274,11 @@ pos: vs
 > | Le récit du griot est agréable
  - *cf. syn.* maana, tariku, ntalen, ziirin
 
-### digi
-* pousser, appuyer
-> *Exemple :* n be bouton digi\
-> | j'appyuies sur le bouton
- - *cf. syn.* 
-
 ### dígi | digi
 1. pousser, presser
+> *Exemple :* n be bouton digi\
+> | j'appyuies sur le bouton
+
 > *Exemple :* a ka mobili digi.\
 > | Il a poussé la voiture.
 2. tresser
@@ -2439,7 +2437,7 @@ pos: part.
 > *Exemple :* so mɔgɔ don?\
 > | Et les gens de la maisonée?
 
-### dondoli
+### dòndoli
 * guêpe
 
 ### dòndon | dondon | dondo
@@ -2725,7 +2723,7 @@ pos: v
 > *Exemple :* donsocɛ ka marfa dulon a kaman na.\
 > | le chasseur a pendu le fusil sur son épaule.
 
-### dun
+### dùn
 pos: vs. 
 * profond
 > *Exemple :* kɔlon ka dun dɛ!\
@@ -2768,7 +2766,7 @@ pos: n.
 > | Il est de mauvaise humeur.
  - *cf. syn.* dusuba
 
-### dute
+### dùte
 pos: n 
 * thé
 
@@ -3011,7 +3009,7 @@ pos: v
 > *Exemple :* a ka kuma fɔ k'a faranfasi.\
 > | Il a expliqué clairement la chose.
 
-### farati
+### fàrati
 * danger
 > *Exemple :* farati b'a la  !\
 > | C'est dangéreux !
@@ -3432,7 +3430,7 @@ pos: vs.
 > *Exemple :* su min bɛ diya, o bɛ lɔn kabini fitiri.\
 > | La nuit agréable, on peut le savoir depuis le crépuscule.
 
-### fiyentɔ
+### fíyentɔ
 * aveugle
 
 ### fiyentɔya
@@ -4450,7 +4448,7 @@ pos: n
 ### jabara
 * television
 
-### jabibi
+### jàbibi
 * ananas
 
 ### jága | jaga | jáka
@@ -4585,7 +4583,7 @@ pos: vs.
 > *Exemple :* cɛ janmanjan lo\
 > | C'est un homme de très grande taille.
 
-### janto
+### jànto
 * prendre soin, faire attention
 > *Exemple :* i bɛna n janto denw la.\
 > | Je vais m’occuper des enfants.
@@ -4712,7 +4710,7 @@ pos: n
 > *Exemple :* jeli bɛ hɔrɔn kɔ\
 > | Le griot suit le noble
 
-### jenbe
+### jènbe
 * tam-tam
 > *Exemple :* Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le bɛ jenbe fɔ.\
 > | Ce n'est pas le tam-tam qui parle mais celui qui joue le tam-tam.
@@ -5112,7 +5110,7 @@ pos: n
 > *Exemple :* nin bɛ fɔ di julakan na ?\
 > | Commment dire ceci en dioula ?
 
-### julaya
+### jùlaya
 1. commerce
 > *Exemple :* n ka julaya kɛ wari sɔrɔ\
 > | J'ai fait du commerce pour gagner de l'argent.
@@ -5234,7 +5232,7 @@ pos: exp.
 ### kaan file file
 * pomme d'adam
 
-### kaankaan
+### káankaan
 * corbeau
 
 ### kába | kaba
@@ -5339,7 +5337,7 @@ pos: n
 ### kálaka | kalaka
 * lit
 
-### kalan
+### kálan
 pos: vs. 
 * chaud
 > *Exemple :* ji ka kalan sisan.\
@@ -5542,7 +5540,7 @@ pos: adj.
 > | Moussa et Idrissa s'aiment bien.
  - *cf. syn.* jarabi, ka di
 
-### kanuya
+### kànuya
 * amour
 > *Exemple :* Ala ma fɛn dan min bɛ kanuya bɔ.\
 > | Dans tout ce que Dieu a créé rien ne vaut l’amour.
@@ -5661,7 +5659,7 @@ pos: adj
 > | Le sorgho est une variété de mil. Il est blanc.
  - *cf. syn.* binbiri
 
-### kerekete
+### kérekete
 pos: n. 
 * escargot
  - *cf. syn.* kɔtɛ
@@ -5837,7 +5835,7 @@ pos: vs.
 * selles
  - *cf. syn.* bo
 
-### kɛwale
+### kɛ́wale
 * action
 > *Exemple :* adamadenw danbew ni o kɛwalew tɛ kelen ye yɔrɔ bɛɛ.\
 > | Les valeurs et actions de l'homme ne sont pas pareils partout.
@@ -6075,7 +6073,7 @@ pos: n
 * affaire
  - *cf. syn.* kó
 
-### koɲa | konya | koɲɛ
+### kóɲa | konya | koɲɛ
 pos: n 
 * affaire
 > *Exemple :* O ka ale jigi ka taga o koɲanw nyanabɔ\
@@ -6461,9 +6459,6 @@ pos: n
 ### kɔ̀rɔmatigɛ | kɔrɔmatigɛ
 * critiquer
 
-### kɔrɔmuso
-* grande soeur
-
 ### kɔ̀rɔmuso | kɔrɔmuso
 * sœur aînée
 
@@ -6688,7 +6683,7 @@ pos: vs.
 > *Exemple :* kunasini kɔfɛ\
 > | un jour avant hier
 
-### kunba
+### kùnba
 pos: vs. 
 * très gros
 > *Exemple :* a ka kunba.\
@@ -6992,7 +6987,7 @@ pos: postp
 > *Exemple :* N ka kan ka i ladiya.\
 > | Je dois te satisfaire.
 
-### ladon
+### ládon
 * faire entrer
 > *Exemple :* paranticɛ bena i ya doniw ladon mobilikɔfuru kɔnɔ.\
 > | L'apprenti va faire entrer vos baggages dans le coffre de la voiture.
@@ -7095,7 +7090,7 @@ pos: adj
 > | le professeur de madou s'appelle karim.
  - *cf. syn.* kalanfa
 
-### lakɔliso | lakɔriso | lakɔli
+### làkɔliso | lakɔriso | lakɔli
 * école
 > *Exemple :* denw bɛ lakɔliso la.\
 > | Les enfants sont à l'école.
@@ -7103,7 +7098,7 @@ pos: adj
 > *Exemple :* lakɔriso fila b'an ya dugu la.\
 > | Il y a deux écoles dans notre village.
 
-### lakuma
+### lákuma
 * faire parler
 
 ### lákunu | lakunu
@@ -7155,7 +7150,7 @@ pos: adj
 ### lámina | lamina
 * répondre
 
-### lana
+### lána
 * faire venir
 > *Exemple :* taga a lana\
 > | Fais le venir.
@@ -7247,7 +7242,7 @@ pos: n
 > *Exemple :* o bɛ tɛgɛrɛ fɔ k'i layɛlɛn.\
 > | On applaudit pour te faire monter (te nommer).
 
-### layi
+### láyi
 * ail
 
 ### láyiru | layiru | layiri | layidu
@@ -7281,13 +7276,10 @@ pos: part. emph.
 > *Exemple :* nan diara lewulewu.\
 > | La sauce a été très bonne.
 
-### lɛ
+### lɛ̀ | lɛ | jɛ
 * porc
 > *Exemple :* lɛsogo\
 > | viande de porc
-
-### lɛ̀ | lɛ | jɛ
-* porc
  - *cf. syn.* jɛ, lɛ, kɔkɔti
 
 ### lɛkɛ
@@ -7683,7 +7675,7 @@ pos: n.
 * riz
  - *cf. syn.* kini
 
-### maloya
+### màloya
 * humilité, timidité, honte
 > *Exemple :* a bɛ maroya la.\
 > | Il est timide.
@@ -7974,7 +7966,7 @@ pos: v
 > *Exemple :* i ka miiriya bɛ di ko nin na ?\
 > | Que penses-tu de cette affaire ?
 
-### miliyɔn
+### míliyɔn
 * million
 > *Exemple :* miliɔn kɛmɛ kɛmɛ\
 > | centaines de million
@@ -8183,7 +8175,7 @@ pos: v.
 > *Exemple :* a ka wari sɔrɔ moriya la.\
 > | Il a gagné de l'argent en étant marabout.
 
-### moriya
+### móriya
 pos: n 
 * état de marabout
 > *Exemple :* « Alahu Akbar, » bɛɛ tɛ moriya ye.\
@@ -8409,7 +8401,7 @@ pos: vd
 > *Exemple :* a ka muruti a facɛ ma.\
 > | Il s'est rébeller contre son père.
 
-### musaka
+### mùsaka
 * dépense
 > *Exemple :* cɛ ya baara ye dɔrɔn ka domuni ni lu musakaw ɲini ka a ya denbaya ladiya.\
 > | Le devoir de l'homme et de satisfaire sa famille en pourvoyant la nourriture et dépenses de la maison.
@@ -8531,7 +8523,7 @@ pos: v.
 ### nagasi
 * affaiblir
 
-### naji | nanji
+### náji | nanji
 * sauce claire
 > *Exemple :* naji\
 > | bouillon
@@ -8552,7 +8544,7 @@ pos: v.
 > *Exemple :* lonaw nali diyara an ye.\
 > | la venue des étrangers nous plaît.
 
-### namara
+### námara
 pos: adj 
 * malhonnête
 > *Exemple :* a ye namara mɔgɔ ye.\
@@ -8971,7 +8963,7 @@ pos: n
 ### nɔnɔman
 * lacté
 
-### nɔrɔ
+### nɔ́rɔ
 * coller
 > *Exemple :* a ya masirifɛnw nɔrɔnin bɛ danan na\
 > | Ses ornaments sont accrochés au mur.
@@ -9027,7 +9019,7 @@ pos: n
 
 * campement des forgerons
 
-### numuya
+### nùmuya
 * métier de forgeron
 > *Exemple :* Ali bɛ numuya lɔn.\
 > | Ali connaît le métier de forgeron.
@@ -9306,7 +9298,7 @@ pos: v
 ### ɲɛminɛ
 * guider
 
-### ɲi | nyi
+### ɲì | nyi
 pos: vs. 
 1. bien, bon
 > *Exemple :* a flɛ, a ka ɲi wa ? Ɔn ɔn, a ma ɲi.\
@@ -9324,7 +9316,7 @@ pos: vs.
 > *Exemple :* Buakekaw ka ɲi ka tɛmɛ Abidjankaw kan.\
 > | Les habitants de Bouaké sont plus gentille que les habitants d'Abidjan.
 
-### ɲimi | nyimi
+### ɲími | nyimi
 * mâcher, croquer
 > *Exemple :* woroɲimi ka di cɛkɔrɔbaw ye.\
 > | Les vieux aiment mâcher la cola.
@@ -9550,7 +9542,7 @@ pos: adj
 > *Exemple :* donsocɛ b’a yɛrɛ labɛn k’a yɛrɛ cɛsiri ŋaɲi.\
 > | Le chasseur se prepare en se ceignant solidement.
 
-### ŋɔni | ŋani
+### ŋɔ́ni | ŋani
 * épine
 > *Exemple :* ŋɔni k'a sɔgɔ a sen na.\
 > | Une épine l'a piqué au pied.
@@ -10225,7 +10217,7 @@ pos: v.
 ### sélidenin
 * fête du Ramadan
 
-### selifana
+### sélifana
 * 2ie prière (14h)
 
 ### seliwagati
@@ -10543,7 +10535,7 @@ pos: adj
 ### sigiɲɔgɔn
 * voisin, coohabitant
 
-### sigiyɔrɔ
+### sìgiyɔrɔ
 * lieu d'habitation/installation
 > *Exemple :* Musa sigiyɔrɔ bɛ min ?\
 > | Où est installé Moussa ?
@@ -10679,7 +10671,7 @@ pos: v
 ### siraba
 * autoroute
 
-### sirakɔgɔma
+### sìrakɔgɔma
 pos: n. 
 * tortue
 > *Exemple :* sirakɔgɔmaw le bɛ ɲɔgɔn kinyɔrɔ lɔn.\
@@ -10931,7 +10923,7 @@ pos: n
 > *Exemple :* sɔgɔma nin na, n bɛ taga lɔgɔfiyɛ la.\
 > | Au matin, je vais aller au marché.
 
-### sɔgɔsɔgɔ
+### sɔ̀gɔsɔgɔ
 * tousser
 
 ### sɔgɔsɔgɔgwɛ
@@ -11142,7 +11134,7 @@ pos: n.
 > | Le sorcier n'a pas de pouvoir à celui qui ne croit pas à la sorcellerie.
  - *cf. syn.* jinamoriya, suya
 
-### sugandi
+### súgandi
 * choisir
  - *cf. syn.* ta
 
@@ -11158,7 +11150,7 @@ pos: n.
 ### suguni | sumuni
 * bouton, furoncle, ampule
 
-### sukaro
+### súkaro
 * sucre
 > *Exemple :* sini kene, ne bena dɔ bɔ sukaro don cogo la kafe kɔnɔ.\
 > | Après demain je vais diminuer la quantité de sucre dans mon café.
@@ -11824,7 +11816,7 @@ pos: adj.
 > *Exemple :* lɛri kelen ɲɔgɔn timinin kɔfɛ.\
 > | Environ une heure plus tard.
 
-### tɛna
+### tɛ́na
 pos: mq f. neg. 
 * mq f. neg.
 > *Exemple :* a tɛna domuni kɛ bi wula fɛ.\
@@ -11864,7 +11856,7 @@ pos: mq f. neg.
 > *Exemple :* tigadɛgɛ na ka di ni turu wulen na ye.\
 > | La sauce à la pâte d'arachide est meilleur que la sauce à l'huile rouge.
 
-### tige
+### tìge
 pos: v 
  *(Comment: @type:source : syllabaire)*
 
@@ -12006,13 +11998,13 @@ pos: suff.
 > *Exemple :* i bɛ tilen lɔgɔfiyɛ la.\
 > | Va tout droit au marché.
 
-### timi
+### tími
 pos: vs. 
 * sucré
 > *Exemple :* a ka timi.\
 > | C'est sucré.
 
-### tinba
+### tìnba
 * oryctérope
 > *Exemple :* Tinba kɔni ye dinga sogira wara yɛrɛ le ye.\
 > | L’oryctérope est un vrai rongeur.
@@ -12066,7 +12058,7 @@ pos: v.
 > *Exemple :* a ka tiriko bɔ.\
 > | Il a enlevé son tee-shirt.
 
-### tiso
+### tìso
 * éternuer
 
 ### tlancɛ
@@ -12612,10 +12604,6 @@ pos: v
 > *Exemple :* n'i bɛ i ya kunkoya fɔ, n bena o walawala.\
 > | Si tu me dit tes soucis, je peux t'aider à les résoudre.
 
-### walayi
-pos: int. 
-* au nom de dieu.
-
 ### wálayi | walayi
 * au nom de Dieu
 > *Exemple :* walayi ne tun m'a lɔn dɛ !\
@@ -12678,7 +12666,7 @@ pos: n
 > *Exemple :* a ya baara ka n wasa.\
 > | Son travail m'a satisfait.
 
-### wele | weele
+### wéle | weele
 * appeler
 > *Exemple :* n bena i weele sini sɔgɔma.\
 > | Je vais t'appeler demain matin.

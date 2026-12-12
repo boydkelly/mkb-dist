@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "selifana — selifana, sélifàna"
-description: "Forme écrite selifana : selifana, sélifàna (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "selifana — sélifana, sélifàna"
+description: "Forme écrite selifana : sélifana, sélifàna (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,12 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "selifana"
 x-surfaces:
-  - "selifana"
+  - "sélifana"
   - "sélifàna"
 x-dicts: [julakan, bamadaba]
 ---
 
-## selifana
+## sélifana
 
 *julakan (dyu)*
 

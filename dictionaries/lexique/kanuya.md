@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "kanuya — kanuya, kànuya"
-description: "Forme écrite kanuya : kanuya, kànuya (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "kànuya"
+description: "Entrée du lexique (julakan, bamadaba) : kànuya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "kanuya"
-x-surfaces:
-  - "kanuya"
-  - "kànuya"
+x-surfaces: ["kànuya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kanuya
+## kànuya
 
 *julakan (dyu)*
 

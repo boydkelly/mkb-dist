@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "numuya — numuya, nùmuya"
-description: "Forme écrite numuya : numuya, nùmuya (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "nùmuya"
+description: "Entrée du lexique (julakan, bamadaba) : nùmuya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "numuya"
-x-surfaces:
-  - "numuya"
-  - "nùmuya"
+x-surfaces: ["nùmuya"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## numuya
+## nùmuya
 
 *julakan (dyu)*
 

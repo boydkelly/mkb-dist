@@ -4,7 +4,7 @@ title: "boso — boso, bosogo, bòso, bóso, bósogo"
 description: "Forme écrite boso : boso, bosogo, bòso, bóso, bósogo (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

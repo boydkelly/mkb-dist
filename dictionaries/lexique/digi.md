@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "digi — digi, dígi"
-description: "Forme écrite digi : digi, dígi (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite digi : digi, dígi (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -17,18 +17,12 @@ x-surfaces:
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
 
-## digi
-
-*julakan (dyu)*
-
-- pousser, appuyer
-    - *ex.* n be bouton digi — j'appyuies sur le bouton
-
 ## dígi
 
 *julakan (dyu)*
 
 - pousser, presser
+    - *ex.* n be bouton digi — j'appyuies sur le bouton
     - *ex.* a ka mobili digi. — Il a poussé la voiture.
   - tresser
     - *ex.* muso b'a kun digi. — La femme se tresse.

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kɛwale — kɛwale, kɛ́wale"
-description: "Forme écrite kɛwale : kɛwale, kɛ́wale (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "kɛ́wale"
+description: "Entrée du lexique (julakan, bamadaba) : kɛ́wale, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,11 @@ tags:
 x-langs: [bm, dyu]
 x-form: "kɛwale"
 x-form-loose: "kewale"
-x-surfaces:
-  - "kɛwale"
-  - "kɛ́wale"
+x-surfaces: ["kɛ́wale"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## kɛwale
+## kɛ́wale
 
 *julakan (dyu)*
 

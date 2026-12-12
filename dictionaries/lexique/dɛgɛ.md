@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɛgɛ — dɛgɛ, dɛ̀gɛ"
-description: "Forme écrite dɛgɛ : dɛgɛ, dɛ̀gɛ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite dɛgɛ : dɛgɛ, dɛ̀gɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -17,13 +17,6 @@ x-surfaces:
   - "dɛ̀gɛ"
 x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 ---
-
-## dɛgɛ
-
-*julakan (dyu)*
-
-- lait caillé avec mil
-    - *ex.* dɛgɛ bɛ ladinɛ cogo di ? — Comment prépare-t-on le dégué ?
 
 ## dɛ̀gɛ
 

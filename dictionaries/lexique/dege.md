@@ -1,19 +1,28 @@
 ---
 type: Lexeme
-title: "dège"
-description: "Entrée du lexique (bamadaba) : dège, 1 sens."
+title: "dege — dege, dège"
+description: "Forme écrite dege : dege, dège (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
-x-lang: bm
-x-langs: [bm]
+  - dyu
+x-langs: [bm, dyu]
 x-form: "dege"
-x-surfaces: ["dège"]
-x-dicts: [bamadaba]
+x-surfaces:
+  - "dege"
+  - "dège"
+x-dicts: [julakan, bamadaba]
 ---
+
+## dege
+
+*julakan (dyu)*
+
+- dégué
+    - *ex.* dege bɛ ladinɛ cogo di ? — Comment prépare-t-on le dégué ?
 
 ## dège
 

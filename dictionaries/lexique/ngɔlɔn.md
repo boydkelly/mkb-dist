@@ -4,7 +4,7 @@ title: "ngɔlɔn — gwɔ̀lɔn, gɔ̀lɔn, ngwɔ̀lɔn, ngɔ̀lɔ, ngɔ̀lɔn, 
 description: "Forme écrite ngɔlɔn : gwɔ̀lɔn, gɔ̀lɔn, ngwɔ̀lɔn, ngɔ̀lɔ, ngɔ̀lɔn, wɔ̀lɔn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

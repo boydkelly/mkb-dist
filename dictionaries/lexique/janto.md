@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "janto — janto, jàntó"
-description: "Forme écrite janto : janto, jàntó (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "janto — jànto, jàntó"
+description: "Forme écrite janto : jànto, jàntó (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,12 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "janto"
 x-surfaces:
-  - "janto"
+  - "jànto"
   - "jàntó"
 x-dicts: [julakan, bamadaba]
 ---
 
-## janto
+## jànto
 
 *julakan (dyu)*
 

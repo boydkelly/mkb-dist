@@ -4,7 +4,7 @@ title: "kolokolo — kòlokolo, kólokolo, kɔ́lɔkɔlɔ"
 description: "Forme écrite kolokolo : kòlokolo, kólokolo, kɔ́lɔkɔlɔ (bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

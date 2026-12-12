@@ -4,7 +4,7 @@ title: "kun — kun, kù(n), kùn, kú, kún"
 description: "Forme écrite kun : kun, kù(n), kùn, kú, kún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

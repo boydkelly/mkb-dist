@@ -4,7 +4,7 @@ title: "ɲɔnfɔn — nɔ́nfɔn, ɲɔ́nfɔn"
 description: "Forme écrite ɲɔnfɔn : nɔ́nfɔn, ɲɔ́nfɔn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

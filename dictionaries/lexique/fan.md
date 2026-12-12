@@ -4,7 +4,7 @@ title: "fan — fan, fàn, fán"
 description: "Forme écrite fan : fan, fàn, fán (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

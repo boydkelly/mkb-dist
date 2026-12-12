@@ -4,7 +4,7 @@ title: "seli — seli, seri, sáli, séli, séri, sɛ́li"
 description: "Forme écrite seli : seli, seri, sáli, séli, séri, sɛ́li (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

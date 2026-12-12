@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "bato — bato, bàto, bàtu"
-description: "Forme écrite bato : bato, bàto, bàtu (julakan, bamadaba ; 3 entrées, 3 sens)."
+title: "bato — bàto, bàtu"
+description: "Forme écrite bato : bàto, bàtu (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "bato"
 x-surfaces:
-  - "bato"
   - "bàto"
   - "bàtu"
 x-dicts: [julakan, bamadaba]
 ---
 
-## bato
+## bàto
 
 *julakan (dyu)*
 

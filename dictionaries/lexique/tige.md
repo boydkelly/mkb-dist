@@ -1,21 +1,21 @@
 ---
 type: Lexeme
-title: "tige"
-description: "Entrée du lexique (julakan) : tige, 1 sens."
+title: "tìge"
+description: "Entrée du lexique (julakan) : tìge, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - dyu
 x-lang: dyu
 x-langs: [dyu]
 x-form: "tige"
-x-surfaces: ["tige"]
+x-surfaces: ["tìge"]
 x-dicts: [julakan]
 ---
 
-## tige
+## tìge
 
 *julakan (dyu)*
 

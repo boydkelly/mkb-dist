@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "lakɔliso — lakɔli, lakɔliso, lakɔriso, làkɔliso"
-description: "Forme écrite lakɔliso : lakɔli, lakɔliso, lakɔriso, làkɔliso (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "lakɔliso — lakɔli, lakɔriso, làkɔliso"
+description: "Forme écrite lakɔliso : lakɔli, lakɔriso, làkɔliso (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -14,13 +14,12 @@ x-form: "lakɔliso"
 x-form-loose: "lakoliso"
 x-surfaces:
   - "lakɔli"
-  - "lakɔliso"
   - "lakɔriso"
   - "làkɔliso"
 x-dicts: [julakan, bamadaba]
 ---
 
-## lakɔliso
+## làkɔliso
 
 *julakan (dyu)*
 

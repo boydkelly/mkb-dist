@@ -4,7 +4,7 @@ title: "susu — susu, sùsu, súsu"
 description: "Forme écrite susu : susu, sùsu, súsu (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

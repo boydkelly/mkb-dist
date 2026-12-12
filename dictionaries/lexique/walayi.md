@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "walayi — walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi"
-description: "Forme écrite walayi : walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite walayi : walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -20,12 +20,6 @@ x-surfaces:
   - "wálayi"
 x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 ---
-
-## walayi
-
-*julakan (dyu)*
-
-- (int.) au nom de dieu.
 
 ## wálayi
 

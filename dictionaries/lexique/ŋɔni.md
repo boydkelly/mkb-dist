@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ŋɔni — mɔ́ni, ŋani, ŋɔni, ŋɔ́ni"
-description: "Forme écrite ŋɔni : mɔ́ni, ŋani, ŋɔni, ŋɔ́ni (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ŋɔni — mɔ́ni, ŋani, ŋɔ́ni"
+description: "Forme écrite ŋɔni : mɔ́ni, ŋani, ŋɔ́ni (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -15,12 +15,11 @@ x-form-loose: "ngoni"
 x-surfaces:
   - "mɔ́ni"
   - "ŋani"
-  - "ŋɔni"
   - "ŋɔ́ni"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ŋɔni
+## ŋɔ́ni
 
 *julakan (dyu)*
 

@@ -4,7 +4,7 @@ title: "ka — k', ka, kà, ká"
 description: "Forme écrite ka : k', ka, kà, ká (julakan, youssouf, coulibaly, bamadaba ; 14 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "jenbe — jenbe, jènbe, jùme, jùnbe"
-description: "Forme écrite jenbe : jenbe, jènbe, jùme, jùnbe (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "jenbe — jènbe, jùme, jùnbe"
+description: "Forme écrite jenbe : jènbe, jùme, jùnbe (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,14 +12,13 @@ tags:
 x-langs: [bm, dyu]
 x-form: "jenbe"
 x-surfaces:
-  - "jenbe"
   - "jènbe"
   - "jùme"
   - "jùnbe"
 x-dicts: [julakan, bamadaba]
 ---
 
-## jenbe
+## jènbe
 
 *julakan (dyu)*
 

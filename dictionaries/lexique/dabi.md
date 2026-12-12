@@ -4,7 +4,7 @@ title: "dabi — dabi, dàbi, dábi, dɛ̀bi, null"
 description: "Forme écrite dabi : dabi, dàbi, dábi, dɛ̀bi, null (julakan, youssouf, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,7 @@ x-surfaces:
 x-dicts: [julakan, youssouf, sante, bamadaba]
 ---
 
-## dabi
+## dàbi
 
 *julakan (dyu)*
 

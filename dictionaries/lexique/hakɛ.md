@@ -4,7 +4,7 @@ title: "hakɛ — hakɛ, hàkɛ, hákɛ"
 description: "Forme écrite hakɛ : hakɛ, hàkɛ, hákɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

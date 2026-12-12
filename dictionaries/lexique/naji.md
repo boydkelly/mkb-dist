@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "naji — naji, nanji, náji"
-description: "Forme écrite naji : naji, nanji, náji (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "naji — nanji, náji"
+description: "Forme écrite naji : nanji, náji (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,13 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "naji"
 x-surfaces:
-  - "naji"
   - "nanji"
   - "náji"
 x-dicts: [julakan, bamadaba]
 ---
 
-## naji
+## náji
 
 *julakan (dyu)*
 

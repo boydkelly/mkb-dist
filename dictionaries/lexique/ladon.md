@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ladon — ladon, ládòn"
-description: "Forme écrite ladon : ladon, ládòn (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "ladon — ládon, ládòn"
+description: "Forme écrite ladon : ládon, ládòn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
@@ -12,12 +12,12 @@ tags:
 x-langs: [bm, dyu]
 x-form: "ladon"
 x-surfaces:
-  - "ladon"
+  - "ládon"
   - "ládòn"
 x-dicts: [julakan, bamadaba]
 ---
 
-## ladon
+## ládon
 
 *julakan (dyu)*
 

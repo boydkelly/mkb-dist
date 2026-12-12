@@ -1,23 +1,21 @@
 ---
 type: Lexeme
-title: "musaka — musaka, mùsaka"
-description: "Forme écrite musaka : musaka, mùsaka (julakan, bamadaba ; 2 entrées, 2 sens)."
+title: "mùsaka"
+description: "Entrée du lexique (julakan, bamadaba) : mùsaka, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
   - dyu
 x-langs: [bm, dyu]
 x-form: "musaka"
-x-surfaces:
-  - "musaka"
-  - "mùsaka"
+x-surfaces: ["mùsaka"]
 x-dicts: [julakan, bamadaba]
 ---
 
-## musaka
+## mùsaka
 
 *julakan (dyu)*
 

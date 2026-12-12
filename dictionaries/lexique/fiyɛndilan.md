@@ -4,7 +4,7 @@ title: "fiyɛndilan — fyɛ́n di lan, fíyɛndilan, fíɲɛ di lan"
 description: "Forme écrite fiyɛndilan : fyɛ́n di lan, fíyɛndilan, fíɲɛ di lan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

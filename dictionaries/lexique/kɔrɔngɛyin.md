@@ -4,7 +4,7 @@ title: "kɔrɔngɛyin — kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin"
 description: "Forme écrite kɔrɔngɛyin : kɔ̀ rɔ́n gwɛ̀yin, kɔ̀rɔ́ngɛ̀yin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm

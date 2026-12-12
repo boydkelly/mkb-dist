@@ -4,7 +4,7 @@ title: "bɛnnsenma — bɛ̀nsenma, bɛ̀nńsènmà"
 description: "Forme écrite bɛnnsenma : bɛ̀nsenma, bɛ̀nńsènmà (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T21:29:01Z"
+  at: "2026-12-12T22:07:27Z"
 tags:
   - lexique
   - bm
