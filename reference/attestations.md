@@ -4,10 +4,10 @@ title: "Attestations : retrouver les occurrences d’un mot dans le corpus"
 description: "Procédure pour retrouver, depuis un concept du lexique par forme, les occurrences du mot dans les collections du corpus, et les citer par ancre."
 generated:
   by: process:scripts/adoc-cli.mjs
-  at: "2026-12-11T20:21:29Z"
+  at: "2026-12-14T21:48:34Z"
 tags: ["attestations", "occurrences", "corpus", "lexique", "citation"]
 x-author: "MKB pipeline"
-x-corpus: "proverbs, verses, syllabaire, udhr, contes, rfi"
+x-corpus: "proverbs, verses, syllabaire, udhr, contes, cours, rfi"
 x-lang: "fr"
 ---
 
@@ -49,7 +49,9 @@ Les occurrences proviennent de concepts de collection, jamais de fichiers d’oc
 
 - les contes de `corpus/contes/other/` (dyu/fr, par histoire) ;
 
-- les titres RFI de `corpus/rfi/` (traductions automatiques, à manier avec prudence).
+- les notes de `corpus/cours/` (prose pédagogique, bloc par bloc) ;
+
+- les titres RFI de `corpus/rfi/` (traductions automatiques, à manier avec prudence ; exclus du corpus par défaut, à demander avec `-corpus rfi`).
 
 <a id="_citer_une_occurrence"></a>
 

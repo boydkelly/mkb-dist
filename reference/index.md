@@ -4,11 +4,12 @@
 
 _Index des documents normatifs : orthographe et grammaire du dioula (avec comparaisons bambara)._
 
-Ce répertoire contient **trois documents de référence** sur les règles d'écriture
-et de transcription du dioula, et une **taxonomie grammaticale**. Ce ne sont **ni
-des textes parallèles, ni des traductions** : ce sont des spécifications
-normatives à appliquer à l'ensemble du corpus (dictionnaires, contes, cours,
-proverbes, UDHR, etc.).
+Ce répertoire contient **trois spécifications** sur les règles d'écriture, la
+transcription du dioula et la taxonomie grammaticale, **65 fiches de grammaire**
+dans [`grammar/`](grammar/index.md), et le **playbook des attestations**. Ce ne
+sont **ni des textes parallèles, ni des traductions** : ce sont des
+spécifications normatives à appliquer à l'ensemble du corpus (dictionnaires,
+contes, cours, proverbes, UDHR, etc.).
 
 ---
 

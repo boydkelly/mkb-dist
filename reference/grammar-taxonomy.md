@@ -4,7 +4,7 @@ title: "Taxonomie grammaticale (x-term)"
 description: "Le vocabulaire contrôlé des faits grammaticaux : un id canonique par notion, avec les noms que chaque source lui donne."
 generated:
   by: process:scripts/adoc-cli.mjs
-  at: "2026-12-11T20:21:29Z"
+  at: "2026-12-14T21:48:34Z"
 status: "draft"
 sources:
   - id: youssouf

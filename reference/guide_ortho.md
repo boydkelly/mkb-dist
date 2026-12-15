@@ -4,7 +4,7 @@ title: "GUIDE DE TRANSCRIPTION ORTHOGRAPHIQUE DU DIOULA"
 description: "Guide de transcription orthographique du dioula"
 generated:
   by: process:scripts/adoc-cli.mjs
-  at: "2026-12-11T20:21:29Z"
+  at: "2026-12-14T21:48:34Z"
 tags: ["dioula", "burkina faso", "jula", "orthographe"]
 x-author: "COMMISSION NATIONALE DES LANGUES BURKINABE SOUS COMMISSION DU DIOULA BURKINA FASO"
 x-date: "2003-04-01"

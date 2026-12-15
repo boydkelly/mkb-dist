@@ -1,132 +1,65 @@
 ---
 okf_version: "0.3"
 title: Manding Language & Lexicographical Corpus (MKB)
-description: Index central du projet de recherche mandingue (dioula / bambara / français).
+description: "Bundle OKF des langues mandingues (dioula dyu, bambara bm, français fr) : lexiques, textes parallèles et références normatives."
 x-maintained-by: bkelly
-x-last-updated: "2026-11-30"
+x-last-updated: "2026-12-15"
 x-supported-languages: ['dyu', 'bm', 'fr']
 ---
 
 # Manding Knowledge Bundle (MKB)
 
-Bienvenue dans le dépôt central de recherche, d'analyse et d'alignement
-linguistique des langues mandingues. Le bundle est structuré au format OKF
-(Open Knowledge Format) v0.3 : l'`index.md` racine porte les métadonnées du
-bundle, tandis que les index de section n'ont pas d'en-tête YAML et commencent
-par un marqueur de type. La navigation est ainsi déterministe pour les agents IA
-locaux (MCP, plugins d'éditeur) et la recherche lexicographique.
+Bundle de connaissances au format **OKF v0.3** consacré aux langues
+mandingues : dioula (`dyu`), bambara (`bm`), avec le français (`fr`) comme
+langue de description et de traduction et l'anglais (`en`) dans l'UDHR.
 
-## Commencer ici
+## Trouver un mot
 
-- [À propos du bundle (`about.md`)](about.md) — Contenu, structure, langues,
-  pipeline de génération, conventions d'index, surfaces de requête et limites de
-  fiabilité.
+**Un mot isolé se cherche dans le lexique par forme écrite.** Chaque forme
+écrite repliée est un concept `Lexeme` (11 226 formes, tous dictionnaires
+confondus, ~1 Ko par fichier). Ouvrir directement
+[`dictionaries/lexique/<forme>.md`](dictionaries/lexique/index.md) :
 
-## Cartographie du bundle
+- Le nom du fichier est la requête en NFD, marques de ton supprimées,
+  minuscules. `ɛ ɔ ɲ ŋ` sont des lettres et restent :
+  `sò`, `só` → `so.md` ; `sɔ` → `sɔ.md` ; `mɔgɔya` → `mɔgɔya.md`.
+- Une approximation ASCII (`mogoya`, `so` pour `sɔ`) est un échec, pas une
+  supposition : signaler la forme proche, ne jamais substituer.
+- Le fichier porte les gloses de chaque dictionnaire et ses variantes dans
+  `x-surfaces` ; `aliases.tsv` et `related.tsv` vivent dans le même répertoire.
+  Règle complète et champs : [`dictionaries/lexique/index.md`](dictionaries/lexique/index.md).
 
-Le bundle a trois rôles, trois répertoires : `dictionaries/` (les lexiques),
-`corpus/` (les textes), `reference/` (les spécifications). Chaque section
-possède son propre `index.md`.
+Ne pas lire un dictionnaire entier pour un seul mot (`bamadaba.md` = 1,7 Mo).
+Le parcours de recherche (forme → occurrences → synthèse) et les règles de
+citation sont dans [`AGENTS.md`](AGENTS.md) ; les occurrences du corpus se
+retrouvent et se citent par ancre selon
+[`reference/attestations.md`](reference/attestations.md).
 
-- [📚 Dictionnaires & lexiques (`dictionaries/`)](dictionaries/index.md) — Cinq dictionnaires
-  compilés depuis les sources XDXF : `bamadaba` (11 488 entrées, bm/fr),
-  `youssouf` (1 251, dyu/fr), `coulibaly` (1 083, dyu/fr), `sante` (1 817, bm/fr)
-  et `julakan` (1 557, dyu/fr). Les entrées sont des titres `### vedette`,
-  suivis de la glose et d'exemples dyu/fr. Pour un mot isolé, préférer le
-  [lexique par forme écrite](dictionaries/lexique/) : un fichier par graphie
-  repliée (`sò`/`só` → `so.md`, `sɔ` → `sɔ.md`), ~1 Ko au lieu de 2,6 Mo.
-- [📖 Contes & récits traditionnels (`corpus/contes/`)](corpus/contes/other/) — Trois
-  collections (`other`) en dioula et en français. Les collections `ca` et
-  `youssouf` ne sont pas distribuées (voir `lib/restricted.txt`) et n'apparaissent
-  donc pas ici.
-  ⚠️ **Alignement en cours de consolidation** : toutes les paires ne partagent
-  pas encore des ancres `segment` identiques. Vérifier le fichier avant de citer
-  un passage parallèle.
-- [🎓 Cours de langues (`corpus/cours/`)](corpus/cours/index.md) — 85 fiches pédagogiques
-  (leçons, séances, études de texte, lexiques) réparties en cinq modules :
-  `julakankaran`, `kodi`, `kodi_additif`, `soumahoro` et `youssouf`. Les
-  explications grammaticales sont en français, les exemples en dioula/bambara.
-- [📖 Syllabaire de lecture (`corpus/syllabaire/`)](corpus/syllabaire/dyu/syllabaire.md) — 41 leçons de
-  lecture en dioula (`Karan N`, numérotation 1–20 puis 22–42, sans leçon 21)
-  avec leur traduction française (`Leçon N`), alignées par les ancres
-  `{#segment-NN}`.
-- [💡 Proverbes & sagesse orale (`corpus/proverbs/`)](corpus/proverbs/proverbs.md) — 692
-  proverbes dioula avec traduction et explication françaises, dans le fichier
-  unique [`proverbs.md`](corpus/proverbs/proverbs.md).
-- [✝️ Versets bibliques (`corpus/verses/`)](corpus/verses/verses-22.md) — 303 versets en dioula
-  avec leur correspondance française, dans le fichier unique
-  [`verses-22.md`](corpus/verses/verses-22.md).
-- [⚖️ Déclaration universelle des droits de l'homme (`corpus/udhr/`)](corpus/udhr/index.md) —
-  Corpus juridique de référence en trois langues (`fr`, `bm`, `dyu`) : préambule
-  et articles alignés 1:1 sur 31 sections, servant d'étalon morphosyntaxique.
-- [📰 Actualités RFI (`corpus/rfi/`)](corpus/rfi/) — Titres RFI en bambara (`bm`)
-  classés par date, accompagnés de traductions automatiques en français et en
-  anglais produites par plusieurs modèles. **Les traductions sont générées par
-  machine** et peuvent être erronées ; chaque ligne indique le modèle source.
-- [⚙️ Références normatives (`reference/`)](reference/index.md) — Deux documents
-  décrivant la **grammaire et l'orthographe du dioula**. Ce ne sont ni des
-  paires ni des traductions, mais des spécifications à appliquer à tout le
-  corpus :
-  - [Guide de transcription orthographique du dioula](reference/guide_ortho.md)
-  - [Noyau du Code orthographique du dioula au Burkina Faso](reference/code_ortho.md)
+## Concepts du bundle
 
-## Registres transversaux
+| Répertoire | Type OKF | Contenu | Volume |
+| :--- | :--- | :--- | :--- |
+| [`dictionaries/`](dictionaries/index.md) | `Dictionary` | Cinq dictionnaires compilés depuis XDXF : `bamadaba` (bm, 11 488), `youssouf` (dyu, 1 251), `coulibaly` (dyu, 1 083), `sante` (bm, 1 817), `julakan` (dyu, 1 610). Entrées `### vedette` avec glose et exemples dyu/fr. | 5 concepts, 17 249 entrées |
+| [`dictionaries/lexique/`](dictionaries/lexique/index.md) | `Lexeme` | Un concept par graphie repliée, tous dictionnaires confondus : gloses par dictionnaire, variantes `x-surfaces`, provenance. | 11 226 formes |
+| [`corpus/contes/`](corpus/contes/other/index.md) | `Conte` | Contes traditionnels dyu/fr appariés par histoire sous `other/`. Les collections `ca` et `youssouf`, non redistribuables, sont absentes de ce bundle. | 5 histoires, 10 fichiers |
+| [`corpus/cours/`](corpus/cours/index.md) | `Cours` | Fiches pédagogiques en cinq modules : `julakankaran`, `kodi`, `kodi_additif`, `soumahoro`, `youssouf`. | 80 fiches |
+| [`corpus/syllabaire/`](corpus/syllabaire/dyu/syllabaire.md) | `ParallelText` | Syllabaire (`Karan N`) et traduction française (`Leçon N`), alignés par `{#segment-NN}`. | 41 leçons (1–20, 22–42) |
+| [`corpus/proverbs/`](corpus/proverbs/proverbs.md) | `ProverbCollection` | Proverbes dioula avec traduction et explication françaises, fichier unique `proverbs.md`. | 692 proverbes |
+| [`corpus/verses/`](corpus/verses/verses-22.md) | `ParallelData` | Versets bibliques dyu avec correspondance française, fichier unique `verses-22.md`. | 303 versets |
+| [`corpus/udhr/`](corpus/udhr/index.md) | `LegalDocument` | Déclaration universelle des droits de l'homme en `fr`, `bm`, `dyu`, `en`, articles alignés 1:1. | 4 fichiers, 31 sections |
+| [`corpus/rfi/`](corpus/rfi/) | `NewsDigest` | Titres RFI en bambara classés par date, avec traductions automatiques fr/en **générées par machine, non fiables**. | 28 jours |
+| [`reference/`](reference/index.md) | `Specification`, `GrammarPoint`, `Playbook` | Trois spécifications (`guide_ortho`, `code_ortho`, `grammar-taxonomy`), 65 fiches de grammaire et le playbook `attestations`. | 69 concepts |
 
-Ces fichiers ne sont **pas des sections de contenu** : ce sont des
-informations de référence qui s'appliquent à l'ensemble du dépôt.
+Registres transversaux, concepts isolés à la racine :
 
-- [Registre des langues (`languages.md`)](languages.md) — table de résolution des
-  codes ISO (`dyu`, `bm`, `fr`) vers les noms français et locaux.
-- [Registre orthographique (`orthography.md`)](orthography.md) — correspondances
-  clavier et expansions de requête (`ɛ`, `ɔ`, `ɲ`, `ŋ`, `gb`/`gw`) à utiliser
-  uniquement côté requête.
-- [Instructions pour agents (`AGENTS.md`)](AGENTS.md) — pipeline d'outils MCP
-  (`text-mcp`/`location-mcp`), recherche transversale et règles de citation.
+- [`languages.md`](languages.md) — `LanguageRegistry` : codes ISO (`dyu`, `bm`, `fr`) et noms français et locaux.
+- [`orthography.md`](orthography.md) — `OrthographyRegistry` : correspondances clavier et expansions de requête (`ɛ`, `ɔ`, `ɲ`, `ŋ`, `gb`/`gw`), appliquées uniquement à la requête.
+- [`AGENTS.md`](AGENTS.md) — instructions destinées aux agents ; fichier sans frontmatter, **pas un concept**.
 
-## Agent directives
+## Structure OKF
 
-The section map above is French because the content is French. These directives
-are English because they are instructions.
-
-### 1. Resolving a term
-
-> - End users rarely have the National Alphabet characters (`ɛ`, `ɔ`, `ɲ`, `ŋ`)
->   and type approximations (`e/è/é` for `ɛ`, `o/ò` for `ɔ`, `ny/gn` for `ɲ`).
-> - **Golden rule:** take the raw query and compare it with the official
->   headwords in `dictionaries/`, applying the rules in `orthography.md`. Tone is
->   inferred when omitted; letters are never guessed.
-> - When the spelling differs, open the report with an **Orthographic mediation**
->   section naming the form that follows the transcription guide
->   (`reference/guide_ortho.md`) and the code (`reference/code_ortho.md`).
-> - For one word, prefer the form-level lexicon (`dictionaries/lexique/`): open
->   `dictionaries/lexique/<form>.md` directly instead of reading a 1.7 MB dictionary.
-
-### 2. Using the corpus, not just the gloss
-
-> - Do not stop at dictionary definitions.
-> - For every term, look for its occurrences (and those of its spelling
->   variants) in `corpus/proverbs/`, `corpus/verses/`, `corpus/contes/`,
->   `corpus/syllabaire/` and `corpus/udhr/`.
->   The lexicon files already list the strongest ones under `## Attestations`.
-> - When a proverb or verse uses the word, use that occurrence: it carries the
->   cultural range that a gloss cannot.
-
-### 3. Citing parallel passages
-
-> - Cite a parallel passage only when both files carry the same anchor
->   (`{#segment-NN}`, `[segment-NN]`, `p<id>`, `v-<hash>`, or a story id).
->   Otherwise present the texts as editorial correspondences, never as a
->   word-for-word alignment.
-> - Cite anchors, not line numbers: a line number moves as soon as anything is
->   inserted above it.
-> - Do not read the big dictionaries end to end; use the indexes and the `###`
->   headwords.
-
-## Maintenance
-
-> - Section indexes (`index.md`) are optional in OKF and this bundle generates
->   none: discovery reads directories and `type:` frontmatter. The generator is
->   kept (`./scripts/genindex.sh -r`) but disabled in every recipe.
-> - The remaining `index.md` files are hand-written prose. After any content
->   regeneration, check that the links in this one still resolve
->   (`just check-okf`).
+Seul cet `index.md` racine porte un en-tête YAML. Les `index.md` de section
+n'en portent pas et sont de la prose de navigation ; certains portent un
+marqueur local `<!-- okf-index: type=... -->`. La découverte des concepts se
+fait par répertoire et par le champ `type:` de leur frontmatter, jamais par
+les index.

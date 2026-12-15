@@ -19,9 +19,11 @@ This directory contains the compiled dictionaries for Dioula (Julakan) and Bamba
 
 ## Form-level lexicon (generated)
 
-* [Lexique par forme écrite](lexique/) - one concept per written form, built
-  from all five dictionaries: 11,233 files, one per folded spelling. There is no
-  `lexique/index.md`: 11k rows of navigation is a browsing page, not a concept.
+* [Lexique par forme écrite](lexique/index.md) - one concept (`Lexeme`) per
+  written form, built from all five dictionaries: 11,226 files, one per folded
+  spelling. There is no exhaustive list in `lexique/index.md` — 11k rows of
+  navigation is a browsing page, not a concept — only the filename rule and the
+  frontmatter fields.
 
   **Use this first for a single word.** The file name is the spelling with tone
   removed and the real letters kept — `sò` and `só` both live in `so.md`, while

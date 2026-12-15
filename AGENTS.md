@@ -41,7 +41,8 @@ citation anchors. In short, occurrences are found in:
 - `corpus/syllabaire/dyu/syllabaire.md` — anchors `segment-NN`
 - `corpus/udhr/dyu/udhr.md` — anchors `udhr-N`
 - `corpus/contes/other/` — by story, dyu/fr
-- `corpus/rfi/` — Bambara headlines; French/English are machine translations
+- `corpus/cours/` — course notes, dyu prose block by block
+- `corpus/rfi/` — Bambara headlines; French/English are machine translations, and RFI is not part of the default corpus
 
 Take spelling variants from `orthography.md` and from the form file's
 `x-surfaces` into account when searching. Quote a parallel passage only when
