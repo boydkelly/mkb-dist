@@ -4,7 +4,7 @@ title: "jende — jende, jene, jénde, jéne"
 description: "Forme écrite jende : jende, jene, jénde, jéne (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,20 +24,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - hache
-    - *ex.* jende bɛ kɛ ka yiri tigɛ, wala a bɛ kɛ ka lɔgɔ ci. — On sert de la hache soit pour couper l'arbre, ou casser le bois.
+    - *ex.* jende bɛ kɛ ka yiri tigɛ, wala a bɛ kɛ ka lɔgɔ ci.
+      — *On sert de la hache soit pour couper l'arbre, ou casser le bois.*
 
 ## jénde
 
 *youssouf (dyu)*
 
 - hache
-    - *ex.* jende bɛ kɛ ka yiri tigɛ wala a bɛ kɛ ka lɔgɔ ci — On se sert de la hache pour couper du bois, ou pour casser du bois.
+    - *ex.* jende bɛ kɛ ka yiri tigɛ wala a bɛ kɛ ka lɔgɔ ci
+      — *On se sert de la hache pour couper du bois, ou pour casser du bois.*
 
 ## jénde
 
 *coulibaly (dyu)*
 
 - hache
-    - *ex.* jende be kɛ ka yiri tigɛ, wala a be kɛ ka lɔgɔ ci — On sert de la hache pour couper du bois, ou pour casser du bois
+    - *ex.* jende be kɛ ka yiri tigɛ, wala a be kɛ ka lɔgɔ ci
+      — *On sert de la hache pour couper du bois, ou pour casser du bois*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

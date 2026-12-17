@@ -4,7 +4,7 @@ title: "nyɛgɛn — nyɛgɛn, nyɛ́gɛn"
 description: "Forme écrite nyɛgɛn : nyɛgɛn, nyɛ́gɛn (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,15 +23,19 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - douche, urinoir
-    - *ex.* nyɛgɛn yɔrɔ yira n na — Montre-moi la douche.
-    - *ex.* n bɛ taga nyɛgɛn na — Je vais uriner (=je vais dans la douche)
+    - *ex.* nyɛgɛn yɔrɔ yira n na
+      — *Montre-moi la douche.*
+    - *ex.* n bɛ taga nyɛgɛn na
+      — *Je vais uriner (=je vais dans la douche)*
 
 ## nyɛ́gɛn
 
 *coulibaly (dyu)*
 
 - douche, urinoir
-    - *ex.* nyɛgɛn yɔrɔ yira n na — Montre-moi la douche
-    - *ex.* n be taga nyɛgɛn na — Je vais uriner
+    - *ex.* nyɛgɛn yɔrɔ yira n na
+      — *Montre-moi la douche*
+    - *ex.* n be taga nyɛgɛn na
+      — *Je vais uriner*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

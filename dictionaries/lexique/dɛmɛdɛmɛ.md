@@ -4,7 +4,7 @@ title: "dɛmɛdɛmɛ — dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀nd
 description: "Forme écrite dɛmɛdɛmɛ : dɛmɛdɛmɛ, dɛ̀mɛdɛmɛ, dɛ̀mɛdɛ̀mɛ, dɛ̀ndɛ, dɛ̀ɛndɛɛn (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - débrouiller
-    - *ex.* i dɛmɛdɛmɛ ka lu lasɔrɔ — Débrouilles- toi pour atteindre la cour.
+    - *ex.* i dɛmɛdɛmɛ ka lu lasɔrɔ
+      — *Débrouilles- toi pour atteindre la cour.*
 
 ## dɛmɛdɛmɛ
 

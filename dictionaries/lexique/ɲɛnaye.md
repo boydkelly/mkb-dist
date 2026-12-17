@@ -4,7 +4,7 @@ title: "ɲɛ́naye"
 description: "Entrée du lexique (bamadaba) : ɲɛ́naye, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) mine
-    - *ex.* í yé mùso yé mín ɲɛ́naye cɛ̀ ká ɲì (gn 12, 11) / í kàna à ɲɛ́naye jàte (1 Sá 16, 7) — tu es une femme belle à voir
+    - *ex.* í yé mùso yé mín ɲɛ́naye cɛ̀ ká ɲì (gn 12, 11) / í kàna à ɲɛ́naye jàte (1 Sá 16, 7)
+      — *tu es une femme belle à voir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kólokun"
 description: "Entrée du lexique (bamadaba) : kólokun, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) tête d'articulation
-  - constitution
-    - *ex.* à kólokun ká kùnba — il est costaud
+- constitution
+    - *ex.* à kólokun ká kùnba
+      — *il est costaud*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

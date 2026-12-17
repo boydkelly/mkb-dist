@@ -4,7 +4,7 @@ title: "waleya — walaya, waleya, wáleya"
 description: "Forme écrite waleya : walaya, waleya, wáleya (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -37,15 +37,16 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) application
-  - respect des accords
-    - *ex.* Bá Bɛ́nba tùn tɛ́ sé wáleya lá, í ń'á fɔ́ à kɔ̀rɔkɛ — Ba Bènba ... ne respectait pas les accords comme son frère
-  - acte
+- respect des accords
+    - *ex.* Bá Bɛ́nba tùn tɛ́ sé wáleya lá, í ń'á fɔ́ à kɔ̀rɔkɛ
+      — *Ba Bènba ... ne respectait pas les accords comme son frère*
+- acte
 
 ## wáleya
 
 *bamadaba (bm)*
 
 - (v vt) concrétiser
-  - conjuguer un verbe
+- conjuguer un verbe
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

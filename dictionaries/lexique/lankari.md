@@ -4,7 +4,7 @@ title: "lankari"
 description: "Entrée du lexique (julakan) : lankari, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - rémède
-    - *ex.* n'i bɛ taga dɔgɔtɔrɔso la, lankari bɛ sɔrɔ i ya bana na. — Si tu vas a l'hôpital, tu troveras la rémède pour ta maladie.
+    - *ex.* n'i bɛ taga dɔgɔtɔrɔso la, lankari bɛ sɔrɔ i ya bana na.
+      — *Si tu vas a l'hôpital, tu troveras la rémède pour ta maladie.*
     - *cf. syn.* fura
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tɛmɛnin — timinin, tɛmɛnin"
 description: "Forme écrite tɛmɛnin : timinin, tɛmɛnin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,8 +23,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (adj.) passé
-    - *ex.* kabini saan tɛmɛnin, o bɛ ɲɔgɔn kɛlɛ la. — Depuis une année, ils se disputent.
-    - *ex.* lɛri kelen ɲɔgɔn timinin kɔfɛ. — Environ une heure plus tard.
+    - *ex.* kabini saan tɛmɛnin, o bɛ ɲɔgɔn kɛlɛ la.
+      — *Depuis une année, ils se disputent.*
+    - *ex.* lɛri kelen ɲɔgɔn timinin kɔfɛ.
+      — *Environ une heure plus tard.*
     - *cf.* tɛ̀mɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

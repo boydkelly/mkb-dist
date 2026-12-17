@@ -4,7 +4,7 @@ title: "ɲoron — ɲóro, ɲóron"
 description: "Forme écrite ɲoron : ɲóro, ɲóron (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi ?) avoir la nausée
-  - sangloter
+- sangloter
 
 ## ɲóron
 
 *bamadaba (bm)*
 
 - (v vt) barbouiller
-  - humecter
-    - *ex.* í táa'ń bɛ́  í ɲóron, nká  í má jɛ́ — tu t'es passé de l'eau, mais tu n'es pas propre
+- humecter
+    - *ex.* í táa'ń bɛ́  í ɲóron, nká  í má jɛ́
+      — *tu t'es passé de l'eau, mais tu n'es pas propre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "lɛ — jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́"
 description: "Forme écrite lɛ : jɛ, jɛ̀, lɛ, lɛɛ, lɛ̀, lɛ̀ɛ, lɛ́ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - porc
-    - *ex.* lɛsogo — viande de porc
+    - *ex.* lɛsogo
+      — *viande de porc*
     - *cf. syn.* jɛ, lɛ, kɔkɔti
     - *cf.* kongolɛ
 
@@ -49,7 +50,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) cochon
-  - phacochère
+- phacochère
     - *cf. syn.* kúngolɛ, wúlarɔlɛ
 
 ## lɛ́

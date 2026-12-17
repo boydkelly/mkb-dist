@@ -4,7 +4,7 @@ title: "li — li, lì, lí"
 description: "Forme écrite li : li, lì, lí (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,15 +23,19 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - miel
-    - *cf. syn.* liden
+    - *ex.* N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.
+      — *Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel.*
+    - *cf.* liden
 
 ## lì
 
 *julakan (dyu)*
 
 - raser
-    - *ex.* bonbosi li koɲuman — bien rasé
-    - *ex.* dendunli — baptême
+    - *ex.* bonbosi li koɲuman
+      — *bien rasé*
+    - *ex.* dendunli
+      — *baptême*
 
 ## lí
 
@@ -44,7 +48,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - raser
-    - *ex.* denkunli — Baptême
+    - *ex.* denkunli
+      — *Baptême*
 
 ## lí
 
@@ -57,6 +62,7 @@ x-dicts: [julakan, youssouf, coulibaly]
 *coulibaly (dyu)*
 
 - raser
-    - *ex.* dendunli — baptême
+    - *ex.* dendunli
+      — *baptême*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

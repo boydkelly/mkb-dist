@@ -4,7 +4,7 @@ title: "cáron"
 description: "Entrée du lexique (bamadaba) : cáron, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) couper
-    - *ex.* nkàlon cáron — mentir
-    - *ex.* bín cáron ní  dàba yé — faucher l'herbe avec la houe
-  - frotter
-  - se détendre brusquement
+    - *ex.* nkàlon cáron
+      — *mentir*
+    - *ex.* bín cáron ní  dàba yé
+      — *faucher l'herbe avec la houe*
+- frotter
+- se détendre brusquement
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

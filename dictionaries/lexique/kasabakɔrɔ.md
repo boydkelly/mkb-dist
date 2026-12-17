@@ -4,7 +4,7 @@ title: "kasabakɔrɔ — kasabakɔrɔ, kàsabakɔrɔ, kɔ̀sabakɔrɔ"
 description: "Forme écrite kasabakɔrɔ : kasabakɔrɔ, kàsabakɔrɔ, kɔ̀sabakɔrɔ (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -31,9 +31,10 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) femme d'âge avancé
-    - *ex.* í kàsabakɔrɔ sɔ̀nna  nìn mà ! : — tu as accepté de faire cela, à ton âge !
-  - femme mûre
-  - homme d'âge avancé
+    - *ex.* í kàsabakɔrɔ sɔ̀nna  nìn mà ! :
+      — *tu as accepté de faire cela, à ton âge !*
+- femme mûre
+- homme d'âge avancé
     - *cf. syn.* kàsabakɔrɔma, kàsabakɔrɔlama, kàsabakɔrɔtɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

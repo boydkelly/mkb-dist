@@ -4,7 +4,7 @@ title: "pi — pí, pín"
 description: "Forme écrite pi : pí, pín (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,14 +28,17 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) forcer
-    - *ex.* à y'í pí kà pá — il a tout tenté, mais en vain
-    - *ex.* à yé dénnin pí kà pá — elle fit tout contre la jeune fille, sans réussir
+    - *ex.* à y'í pí kà pá
+      — *il a tout tenté, mais en vain*
+    - *ex.* à yé dénnin pí kà pá
+      — *elle fit tout contre la jeune fille, sans réussir*
 
 ## pí
 
 *bamadaba (bm)*
 
 - (n) effort
-    - *ex.* à yé pí kɛ́, kà pá kɛ́ — il a tout tenté, mais en vain
+    - *ex.* à yé pí kɛ́, kà pá kɛ́
+      — *il a tout tenté, mais en vain*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

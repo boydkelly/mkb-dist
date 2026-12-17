@@ -4,7 +4,7 @@ title: "sángaɲɔgɔnma"
 description: "Entrée du lexique (bamadaba) : sángaɲɔgɔnma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) comparable
-    - *ex.* sù ní  ɲɛ́nama tɛ́  sángaɲɔgɔnma yé — un mort et un vivant ne sont pas comparables
+    - *ex.* sù ní  ɲɛ́nama tɛ́  sángaɲɔgɔnma yé
+      — *un mort et un vivant ne sont pas comparables*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

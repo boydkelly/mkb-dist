@@ -4,7 +4,7 @@ title: "jatigɛ — jàtigɛ, jàtìgɛ"
 description: "Forme écrite jatigɛ : jàtigɛ, jàtìgɛ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - effrayer
-    - *ex.* a jatigɛla — il a été effrayé
+    - *ex.* a jatigɛla
+      — *il a été effrayé*
 
 ## jàtigɛ
 

@@ -4,7 +4,7 @@ title: "dáɲɔgɔn"
 description: "Entrée du lexique (bamadaba) : dáɲɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) compagnon de chambre
-    - *ex.* "ń bɛ́ táa ń dá", í dáɲɔgɔn ɲínina dòn — dire "Je vais me coucher", c'est chercher un compagnon
+    - *ex.* "ń bɛ́ táa ń dá", í dáɲɔgɔn ɲínina dòn
+      — *dire "Je vais me coucher", c'est chercher un compagnon*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

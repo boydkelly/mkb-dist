@@ -4,7 +4,7 @@ title: "ya — ta, yà"
 description: "Forme écrite ya : ta, yà (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,12 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (pron. p.) son, sa, votre, notre
-    - *ex.* Musa, i ka n ya wari ye wa ? — Moussa, as-tu vu mon argent ?
-    - *ex.* a taga ra a ya jamana na. — Il est parti dans son pays.
-    - *ex.* Musa ya dereke le wa ? ɔnɔn. ne ta le. — Est-ce c'est la chemise de Moussa ? Non, c'est la miennne.
+    - *ex.* Musa, i ka n ya wari ye wa ?
+      — *Moussa, as-tu vu mon argent ?*
+    - *ex.* a taga ra a ya jamana na.
+      — *Il est parti dans son pays.*
+    - *ex.* Musa ya dereke le wa ? ɔnɔn. ne ta le.
+      — *Est-ce c'est la chemise de Moussa ? Non, c'est la miennne.*
 
 ## yà
 

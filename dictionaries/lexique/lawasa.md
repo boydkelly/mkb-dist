@@ -4,7 +4,7 @@ title: "láwàsa"
 description: "Entrée du lexique (bamadaba) : láwàsa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) combler
-    - *ex.* né yé à láwasa àlikama ní ɛ̀rɛzɛndɔlɔ lá (gn 27, 37) — je l'ai pourvu de blé et de vin
+    - *ex.* né yé à láwasa àlikama ní ɛ̀rɛzɛndɔlɔ lá (gn 27, 37)
+      — *je l'ai pourvu de blé et de vin*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

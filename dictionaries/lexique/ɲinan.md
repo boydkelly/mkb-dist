@@ -4,7 +4,7 @@ title: "ɲinan — nyinan, ɲinan, ɲìnan, ɲínan"
 description: "Forme écrite ɲinan : nyinan, ɲinan, ɲìnan, ɲínan (julakan, sante ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, sante]
 *julakan (dyu)*
 
 - cette année
-    - *ex.* a bɛ taga ɲinan le. — C'est cette année qu'il s'en va.
+    - *ex.* a bɛ taga ɲinan le.
+      — *C'est cette année qu'il s'en va.*
     - *cf.* salon
 
 ## ɲìnan
@@ -33,7 +34,8 @@ x-dicts: [julakan, sante]
 *julakan (dyu)*
 
 - souris
-    - *ex.* n ɲinɛ na ɲinan ɲinaw kɔ. — J'ai oublié les souris de cette année.
+    - *ex.* n ɲinɛ na ɲinan ɲinaw kɔ.
+      — *J'ai oublié les souris de cette année.*
 
 ## ɲinan
 

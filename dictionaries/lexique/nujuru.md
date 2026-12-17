@@ -4,7 +4,7 @@ title: "nujuru — nújuru, nún juru"
 description: "Forme écrite nujuru : nújuru, nún juru (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bride
-  - cloison nasale
-    - *ex.* k'ù nújurunin ɲími — leur ronger la cloison nasale
+- cloison nasale
+    - *ex.* k'ù nújurunin ɲími
+      — *leur ronger la cloison nasale*
     - *cf. syn.* dájuru
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

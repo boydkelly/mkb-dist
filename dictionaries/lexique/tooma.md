@@ -4,7 +4,7 @@ title: "tóoma"
 description: "Entrée du lexique (bamadaba) : tóoma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) donner cadeau intéressé
-    - *ex.* nùmukɛ bɛ́ táa  ɲɔ̀masa tóoma ní  dàba yé — le forgeron donne des houes en cadeau au gros paysan (il espère bien recevoir du mil en retour)
+    - *ex.* nùmukɛ bɛ́ táa  ɲɔ̀masa tóoma ní  dàba yé
+      — *le forgeron donne des houes en cadeau au gros paysan (il espère bien recevoir du mil en retour)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

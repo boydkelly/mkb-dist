@@ -4,7 +4,7 @@ title: "maro — malo, maro"
 description: "Forme écrite maro : malo, maro (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,15 +22,20 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n) honte
-    - *ex.* a maro ka dɔgɔ — Il n'a pas honte. (litt. sa honte est petite.)
+    - *ex.* a maro ka dɔgɔ
+      — *Il n'a pas honte. (litt. sa honte est petite.)*
 - (v) humilier
-    - *ex.* i ka n maro ɲɔgɔnye yɔrɔ la. — Tu m'as humilié à la réunion.
+    - *ex.* i ka n maro ɲɔgɔnye yɔrɔ la.
+      — *Tu m'as humilié à la réunion.*
     - *cf.* dɔgɔya, jɔn, mafiɲɛya
-  - avoir honte
-    - *ex.* n bɛ maro ka dɔn kɛ — J'ai honte de danser.
+- avoir honte
+    - *ex.* n bɛ maro ka dɔn kɛ
+      — *J'ai honte de danser.*
     - *cf. syn.* degu
-  - être révérencieux
-    - *ex.* cɛnin nin dɛ maro. — Ce garçon est irrévérencieux.
-    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma. — Ses enfants ne sont pas polis envers les vieux.
+- être révérencieux
+    - *ex.* cɛnin nin dɛ maro.
+      — *Ce garçon est irrévérencieux.*
+    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma.
+      — *Ses enfants ne sont pas polis envers les vieux.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

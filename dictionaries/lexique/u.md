@@ -4,7 +4,7 @@ title: "u — o, u, ù"
 description: "Forme écrite u : o, u, ù (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,12 +30,18 @@ x-dicts: [julakan, youssouf, bamadaba]
 *youssouf (dyu)*
 
 - pr. 3e pl.
-    - *ex.* o bɛ baranda susu — Elles pilent de la banane.
-    - *ex.* dɔw b’o ya foro la — Certains sont dans leurs champs.
-    - *ex.* muru b’o bolo — Ils ont un couteau.
-    - *ex.* n’i taga la, o bɛ diya o ye — Si tu pars, cela leur fera plaisir.
-    - *ex.* i b’i denw nyininga, o b’o ta fɔ — Interroge tes enfants, qu’ils disent ce qu’ils pensent.
-    - *ex.* n b’o daari ko an bɛ taga a flakɛ — Je les supplie de nous laisser aller le soigner.
+    - *ex.* o bɛ baranda susu
+      — *Elles pilent de la banane.*
+    - *ex.* dɔw b’o ya foro la
+      — *Certains sont dans leurs champs.*
+    - *ex.* muru b’o bolo
+      — *Ils ont un couteau.*
+    - *ex.* n’i taga la, o bɛ diya o ye
+      — *Si tu pars, cela leur fera plaisir.*
+    - *ex.* i b’i denw nyininga, o b’o ta fɔ
+      — *Interroge tes enfants, qu’ils disent ce qu’ils pensent.*
+    - *ex.* n b’o daari ko an bɛ taga a flakɛ
+      — *Je les supplie de nous laisser aller le soigner.*
 
 ## ù
 

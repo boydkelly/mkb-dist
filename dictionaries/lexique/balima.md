@@ -4,7 +4,7 @@ title: "balima — balima, bá den ma, bádema, bádima, bálema, bálima, bára
 description: "Forme écrite balima : balima, bá den ma, bádema, bádima, bálema, bálima, bárama (julakan, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,11 +27,16 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - parent, allié
-    - *ex.* anw bɛ balimaw ye. — Nous sommes parents.
-    - *ex.* n balimacɛw ani balimamusow bɛ yan. — Mes frères et sœurs sont ici.
-    - *ex.* a balimaw le ka furu siri. — Ce sont ses parents qui ont arrangé le mariage.
-    - *ex.* anw bɛ balima ye. — Nous sommes parents.
-    - *ex.* Fanta balimaw nan na ka caya a furuko kosɔn. — Les parents de Fanta sont venus nombreux pour son mariage.
+    - *ex.* anw bɛ balimaw ye.
+      — *Nous sommes parents.*
+    - *ex.* n balimacɛw ani balimamusow bɛ yan.
+      — *Mes frères et sœurs sont ici.*
+    - *ex.* a balimaw le ka furu siri.
+      — *Ce sont ses parents qui ont arrangé le mariage.*
+    - *ex.* anw bɛ balima ye.
+      — *Nous sommes parents.*
+    - *ex.* Fanta balimaw nan na ka caya a furuko kosɔn.
+      — *Les parents de Fanta sont venus nombreux pour son mariage.*
     - *cf.* balimacɛ, balimamuso
 
 ## bálima
@@ -39,9 +44,12 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *coulibaly (dyu)*
 
 - parent, allié
-    - *ex.* a balimaw le ka furu siri — Ce sont ses parents qui ont arrangé le mariage
-    - *ex.* anw be balima ye — Nous sommes parents
-    - *ex.* Fanta balimaw nan ka caya a furuko kosɔn — Les parents de Fanta sont venus nombreux pour son mariage
+    - *ex.* a balimaw le ka furu siri
+      — *Ce sont ses parents qui ont arrangé le mariage*
+    - *ex.* anw be balima ye
+      — *Nous sommes parents*
+    - *ex.* Fanta balimaw nan ka caya a furuko kosɔn
+      — *Les parents de Fanta sont venus nombreux pour son mariage*
 
 ## balima
 
@@ -54,14 +62,15 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) louer
-  - flatter
+- flatter
 
 ## bálima
 
 *bamadaba (bm)*
 
 - (n) soeur
-    - *ex.* á ní  Dában yé  bádenma yé — (les gens de) Daban et vous, vous êtes de la même grande famille
-  - frère
+    - *ex.* á ní  Dában yé  bádenma yé
+      — *(les gens de) Daban et vous, vous êtes de la même grande famille*
+- frère
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

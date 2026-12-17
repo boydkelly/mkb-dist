@@ -4,7 +4,7 @@ title: "kulo — kló, kule, kulo, kure, kúle, kúlo"
 description: "Forme écrite kulo : kló, kule, kulo, kure, kúle, kúlo (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -32,7 +32,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) cris
-    - *ex.* ù bɛ́  kúlo cì — ils poussent des hurlements
+    - *ex.* ù bɛ́  kúlo cì
+      — *ils poussent des hurlements*
     - *ex.* ù bɛ́  kúlo bɔ́
     - *cf. syn.* kúlokan
 

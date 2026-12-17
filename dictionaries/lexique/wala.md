@@ -4,7 +4,7 @@ title: "wala — =waa, =wáa, waa, wala, walima, wàla, wàlima, wàya, wála, w
 description: "Forme écrite wala : =waa, =wáa, waa, wala, walima, wàla, wàlima, wàya, wála, wáli, wálima, wúla (julakan, youssouf, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -57,13 +57,15 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (conj) ou bien
-    - *ex.* cɛ̀ dòn, wálima mùso ? — c'est un garçon ou une fille ?...
+    - *ex.* cɛ̀ dòn, wálima mùso ?
+      — *c'est un garçon ou une fille ?...*
 
 ## wála
 
 *bamadaba (bm)*
 
 - (prt) eh
-    - *ex.* Nsàn wúla ! — Eh ! Nsan !
+    - *ex.* Nsàn wúla !
+      — *Eh ! Nsan !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

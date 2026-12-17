@@ -4,7 +4,7 @@ title: "kɔsa — kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà"
 description: "Forme écrite kɔsa : kúsa, kɔsa, kɔ́sa, kɔ́san, kɔ́sà (sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -32,21 +32,24 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) estomac
-    - *ex.* kɔ́sa tɛ́ fɔ́  bínɲimina mà  fùru kɔ́ — "kɔsa" ne se dit pas des ruminants, mais "fùru"
+    - *ex.* kɔ́sa tɛ́ fɔ́  bínɲimina mà  fùru kɔ́
+      — *"kɔsa" ne se dit pas des ruminants, mais "fùru"*
 
 ## kɔ́sa
 
 *bamadaba (bm)*
 
 - (adj/n) dernier
-    - *ex.* kɔ́sa ìn ná — récemment
+    - *ex.* kɔ́sa ìn ná
+      — *récemment*
 
 ## kɔ́sa
 
 *bamadaba (bm)*
 
 - (v vi) être récent
-    - *ex.* à ká màasɛbɛya kɔ́sara — ses bonnes actions sont toutes récentes
+    - *ex.* à ká màasɛbɛya kɔ́sara
+      — *ses bonnes actions sont toutes récentes*
 
 ## kɔ́sa
 

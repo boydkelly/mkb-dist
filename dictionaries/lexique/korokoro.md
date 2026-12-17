@@ -4,7 +4,7 @@ title: "korokoro — korokoro, kòrokòro, kórokoro"
 description: "Forme écrite korokoro : korokoro, kòrokòro, kórokoro (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - très (rouge)
-    - *ex.* a wulen na korokoro — Il est devenu rouge ardent.
+    - *ex.* a wulen na korokoro
+      — *Il est devenu rouge ardent.*
     - *cf. syn.* wulenman
 
 ## kórokoro
@@ -31,14 +32,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - très (rouge)
-    - *ex.* a wulen na korokoro — Il est devenu rouge ardent.
+    - *ex.* a wulen na korokoro
+      — *Il est devenu rouge ardent.*
 
 ## kórokoro
 
 *coulibaly (dyu)*
 
 - très (rouge)
-    - *ex.* a wulenna korokoro — Il est devenu rouge ardent
+    - *ex.* a wulenna korokoro
+      — *Il est devenu rouge ardent*
 
 ## kòrokòro
 

@@ -4,7 +4,7 @@ title: "nege — nege, nège"
 description: "Forme écrite nege : nege, nège (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - désir
-    - *ex.* jinege b'a la. — Il a envie de boire.
+    - *ex.* jinege b'a la.
+      — *Il a envie de boire.*
     - *cf. syn.* lɔgɔ, dungɔ, ko
 
 ## nège
@@ -30,22 +31,26 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - désir
-    - *ex.* jinege b’a la — Il a envie de boire.
-    - *ex.* foyi nege t’a la — Il ne désire rien.
+    - *ex.* jinege b’a la
+      — *Il a envie de boire.*
+    - *ex.* foyi nege t’a la
+      — *Il ne désire rien.*
 
 ## nège
 
 *coulibaly (dyu)*
 
 - désir
-    - *ex.* jinege b'a la — Il a envie de boire
+    - *ex.* jinege b'a la
+      — *Il a envie de boire*
 
 ## nège
 
 *bamadaba (bm)*
 
 - (n) passion
-    - *ex.* à tóra  à nège rɔ́ — sa gourmandise l'a perdu
+    - *ex.* à tóra  à nège rɔ́
+      — *sa gourmandise l'a perdu*
     - *cf. syn.* dɔ́gɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

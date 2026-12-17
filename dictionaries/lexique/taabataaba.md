@@ -4,7 +4,7 @@ title: "taabataaba — tàabataaba, táabataaba"
 description: "Forme écrite taabataaba : tàabataaba, táabataaba (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,14 +22,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) difficulté
-    - *ex.* à yé ń bìla tàabataaba lá — il m'a mis dans l'embarras
+    - *ex.* à yé ń bìla tàabataaba lá
+      — *il m'a mis dans l'embarras*
 
 ## tàabataaba
 
 *bamadaba (bm)*
 
 - (v) ennuyer
-  - aller en tous sens
+- aller en tous sens
 
 ## tàabataaba
 

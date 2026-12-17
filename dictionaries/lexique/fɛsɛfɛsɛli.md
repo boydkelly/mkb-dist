@@ -4,7 +4,7 @@ title: "fɛ́sɛfɛsɛli"
 description: "Entrée du lexique (bamadaba) : fɛ́sɛfɛsɛli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) test
-    - *ex.* mínisiriɲɛmɔgɔ k'ó fɛ́sɛfɛsɛli  ìn bòlila...kàn) — cette enquête du premier ministre portait sur ... (kb 11/04 p.5)
+    - *ex.* mínisiriɲɛmɔgɔ k'ó fɛ́sɛfɛsɛli  ìn bòlila...kàn)
+      — *cette enquête du premier ministre portait sur ... (kb 11/04 p.5)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

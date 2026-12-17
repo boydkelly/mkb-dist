@@ -4,7 +4,7 @@ title: "kali — kàle, kàlen, kàli, kàlin, káli"
 description: "Forme écrite kali : kàle, kàlen, kàli, kàlin, káli (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -31,9 +31,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) faire serment
-    - *ex.* à y'í kàli  bási lá... — il a juré sur les fétiches ...
-  - parier
-    - *ex.* àn k'án kàli  dɔ́rɔmɛ fìla lá — parions dix francs
+    - *ex.* à y'í kàli  bási lá...
+      — *il a juré sur les fétiches ...*
+- parier
+    - *ex.* àn k'án kàli  dɔ́rɔmɛ fìla lá
+      — *parions dix francs*
 
 ## káli
 

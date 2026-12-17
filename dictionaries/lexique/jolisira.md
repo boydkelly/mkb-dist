@@ -4,7 +4,7 @@ title: "jolisira — jolisira, jòlisira"
 description: "Forme écrite jolisira : jolisira, jòlisira (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - vaisseau sanguin
-    - *ex.* jolimadiya — air sympathique, avenant
+    - *ex.* jolimadiya
+      — *air sympathique, avenant*
 
 ## jòlisira
 

@@ -4,7 +4,7 @@ title: "boloci — boloci, bóloci"
 description: "Forme écrite boloci : boloci, bóloci (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,7 +34,8 @@ x-dicts: [youssouf, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) vaccination
-    - *ex.* dén má bóloci bán / dén bólo má cí bán — l'enfant n'a pas encore été vacciné
+    - *ex.* dén má bóloci bán / dén bólo má cí bán
+      — *l'enfant n'a pas encore été vacciné*
     - *cf. syn.* tùguci
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

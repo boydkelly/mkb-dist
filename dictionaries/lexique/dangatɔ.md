@@ -4,7 +4,7 @@ title: "dangatɔ — dangatɔ, dàngatɔ"
 description: "Forme écrite dangatɔ : dangatɔ, dàngatɔ (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (n.) maudit
-    - *ex.* den nin ye dangatɔ ye, a tɛ mɔgɔ si bonya. — Cet enfant est maudit, il ne repecte personne.
+    - *ex.* den nin ye dangatɔ ye, a tɛ mɔgɔ si bonya.
+      — *Cet enfant est maudit, il ne repecte personne.*
 
 ## dangatɔ
 
@@ -36,6 +37,6 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj) malpropre
-  - répugnant
+- répugnant
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

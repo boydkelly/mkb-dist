@@ -4,7 +4,7 @@ title: "masɔrɔ — masɔrɔ, màsɔrɔ, màsɔ̀rɔ"
 description: "Forme écrite masɔrɔ : masɔrɔ, màsɔrɔ, màsɔ̀rɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - opportunité
-    - *ex.* masɔrɔ bɛ mɔgɔ bla ko caaman kɛ la. — L'opportunité permet à l'homme de faire beaucoup de choses.
+    - *ex.* masɔrɔ bɛ mɔgɔ bla ko caaman kɛ la.
+      — *L'opportunité permet à l'homme de faire beaucoup de choses.*
     - *cf. syn.* fɛɛrɛ
 
 ## màsɔrɔ
@@ -32,18 +33,22 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - opportunité
-    - *ex.* masɔrɔ bɛ mɔgɔ bla ko caman kɛ la — La disponibilité conduit l’homme à faire beaucoup de choses.
-  - k’a masɔrɔ=parceque
-    - *ex.* an tun tɛ se ka taga k’a masɔrɔ an tun ma wele — On ne pouvait pas partir parcequ’on n’était pas invité.
+    - *ex.* masɔrɔ bɛ mɔgɔ bla ko caman kɛ la
+      — *La disponibilité conduit l’homme à faire beaucoup de choses.*
+- k’a masɔrɔ=parceque
+    - *ex.* an tun tɛ se ka taga k’a masɔrɔ an tun ma wele
+      — *On ne pouvait pas partir parcequ’on n’était pas invité.*
 
 ## màsɔrɔ
 
 *coulibaly (dyu)*
 
 - opportunité
-    - *ex.* masɔrɔ be mɔgɔ bla ko caman kɛ la — La disponibilité conduit l'homme à faire beaucoup de choses
-  - k'a masɔrɔ = parce que
-    - *ex.* an tun tɛ se ka taa k'a masɔrɔ an tun ma wele — On ne pouvait pas partir parce qu'on n'était pas invité
+    - *ex.* masɔrɔ be mɔgɔ bla ko caman kɛ la
+      — *La disponibilité conduit l'homme à faire beaucoup de choses*
+- k'a masɔrɔ = parce que
+    - *ex.* an tun tɛ se ka taa k'a masɔrɔ an tun ma wele
+      — *On ne pouvait pas partir parce qu'on n'était pas invité*
 
 ## màsɔrɔ
 
@@ -56,8 +61,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) obtenir
-  - avoir le temps
-    - *ex.* ní  mɔ̀gɔ tɛ́  í bólo, í tɛ́  ŋúnani màsɔrɔ — quand tu n'as personne à ta disposition, tu n'as pas le temps de te plaindre (dicton)
-    - *ex.* k'à màsɔrɔ — parce que ..., bien que ...(locution conjonctive)
+- avoir le temps
+    - *ex.* ní  mɔ̀gɔ tɛ́  í bólo, í tɛ́  ŋúnani màsɔrɔ
+      — *quand tu n'as personne à ta disposition, tu n'as pas le temps de te plaindre (dicton)*
+    - *ex.* k'à màsɔrɔ
+      — *parce que ..., bien que ...(locution conjonctive)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

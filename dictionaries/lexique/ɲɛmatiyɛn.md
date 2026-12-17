@@ -4,7 +4,7 @@ title: "ɲɛmatiyɛn — ɲɛ́ ma tiɲɛ, ɲɛ́matiyɛn"
 description: "Forme écrite ɲɛmatiyɛn : ɲɛ́ ma tiɲɛ, ɲɛ́matiyɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) empêcher
-    - *ex.* í kàna  à ɲɛ́matiyɛn  né mà — ne m'empêche pas de le faire ! laisse-moi faire !
+    - *ex.* í kàna  à ɲɛ́matiyɛn  né mà
+      — *ne m'empêche pas de le faire ! laisse-moi faire !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

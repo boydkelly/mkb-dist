@@ -4,7 +4,7 @@ title: "gwa — gba, gwa, gwà"
 description: "Forme écrite gwa : gba, gwa, gwà (julakan ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,17 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n) cuisine
-    - *ex.* Fatu ya gwa sin na ka mɔn. — Le repas de fatu est prêt.
-    - *ex.* i ni gwa. — Salutation a quelqu'un qui fait la cuisine.
-  - foyer, famille
-    - *ex.* gwatigi bɛ yan wa? — Le chef de la famille est la ?
+    - *ex.* Fatu ya gwa sin na ka mɔn.
+      — *Le repas de fatu est prêt.*
+    - *ex.* i ni gwa.
+      — *Salutation a quelqu'un qui fait la cuisine.*
+- foyer, famille
+    - *ex.* gwatigi bɛ yan wa?
+      — *Le chef de la famille est la ?*
     - *cf. syn.* gwàbugu, tobili
 - (v) cuisiner
-    - *ex.* a bɛ gwa kɛ — Elle fait la cuisine.
+    - *ex.* a bɛ gwa kɛ
+      — *Elle fait la cuisine.*
     - *cf.* tobili kɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

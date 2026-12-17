@@ -4,7 +4,7 @@ title: "damadama — damadama, dàmadama, dámadama"
 description: "Forme écrite damadama : damadama, dàmadama, dámadama (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,11 +23,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - quelques
-    - *ex.* lɛɛri daman daman timinin kɔfɛ. — Quelques heures plus tard.
-    - *ex.* cɛ damadama nan na. — Quelques hommes sont venus.
-    - *ex.* kokɔrɔ damadama tununa. — Quelques coutumes anciennes ont disparu.
-    - *ex.* saan damanin o kɔ. — Quelques années plus tard.
-    - *ex.* saan damanin ye nin ye. — Il y a quelques années.
+    - *ex.* lɛɛri daman daman timinin kɔfɛ.
+      — *Quelques heures plus tard.*
+    - *ex.* cɛ damadama nan na.
+      — *Quelques hommes sont venus.*
+    - *ex.* kokɔrɔ damadama tununa.
+      — *Quelques coutumes anciennes ont disparu.*
+    - *ex.* saan damanin o kɔ.
+      — *Quelques années plus tard.*
+    - *ex.* saan damanin ye nin ye.
+      — *Il y a quelques années.*
     - *cf. syn.* damanin
 
 ## dámadama
@@ -35,16 +40,20 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - quelques
-    - *ex.* cɛ damadama nan na — Quelques hommes sont venus.
-    - *ex.* kokɔrɔ damadama tunu na — Quelques coutumes anciennes ont disparus.
+    - *ex.* cɛ damadama nan na
+      — *Quelques hommes sont venus.*
+    - *ex.* kokɔrɔ damadama tunu na
+      — *Quelques coutumes anciennes ont disparus.*
 
 ## dámadama
 
 *coulibaly (dyu)*
 
 - quelques
-    - *ex.* cɛ damadama nana — Quelques hommes sont venus
-    - *ex.* kokɔrɔ damadama tununa — Quelques coutumes anciennes ont disparu
+    - *ex.* cɛ damadama nana
+      — *Quelques hommes sont venus*
+    - *ex.* kokɔrɔ damadama tununa
+      — *Quelques coutumes anciennes ont disparu*
 
 ## dàmadama
 

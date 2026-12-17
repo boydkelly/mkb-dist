@@ -4,7 +4,7 @@ title: "sere — sere, sére"
 description: "Forme écrite sere : sere, sére (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,16 +28,19 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) fruit non-formé
-    - *ex.* sére bɛ́ mángoro lá — le manguier commence sa fructification
-  - grossesses rapprochées
-  - amaigrissement
-    - *ex.* sére bɛ́  dén ná — l'enfant dépérit  (faute de lait)
+    - *ex.* sére bɛ́ mángoro lá
+      — *le manguier commence sa fructification*
+- grossesses rapprochées
+- amaigrissement
+    - *ex.* sére bɛ́  dén ná
+      — *l'enfant dépérit  (faute de lait)*
 
 ## sére
 
 *bamadaba (bm)*
 
 - (v vi) naître à intervalles rapprochés
-    - *ex.* ù dén sérela — leurs enfants se suivaient à intervalles rapprochés
+    - *ex.* ù dén sérela
+      — *leurs enfants se suivaient à intervalles rapprochés*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

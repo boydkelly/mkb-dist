@@ -4,7 +4,7 @@ title: "baraji — baraji, bàlayi, bàraji"
 description: "Forme écrite baraji : baraji, bàlayi, bàraji (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - récompense divine
-    - *ex.* Ala ye i baraji ! — Que Dieu te récompense !
+    - *ex.* Ala ye i baraji !
+      — *Que Dieu te récompense !*
 
 ## bàraji
 
@@ -43,7 +44,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) récompense divine
-    - *ex.* á ní  bàraji ! — soyez-en récompensés !
+    - *ex.* á ní  bàraji !
+      — *soyez-en récompensés !*
 
 ## bàraji
 

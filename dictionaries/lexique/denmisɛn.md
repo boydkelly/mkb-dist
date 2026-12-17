@@ -4,7 +4,7 @@ title: "denmisɛn — denmisɛn, dénmisɛn"
 description: "Forme écrite denmisɛn : denmisɛn, dénmisɛn (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,15 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - enfant, garçon
-    - *ex.* ne ye denmisɛn ye — je ne suis qu’un enfant
+    - *ex.* ne ye denmisɛn ye
+      — *je ne suis qu’un enfant*
 
 ## dénmisɛn
 
 *bamadaba (bm)*
 
 - (n) jeune
-    - *ex.* né yé  dénmisɛn yé — je ne suis qu'un enfant
+    - *ex.* né yé  dénmisɛn yé
+      — *je ne suis qu'un enfant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

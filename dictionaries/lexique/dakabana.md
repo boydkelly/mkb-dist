@@ -4,7 +4,7 @@ title: "dákabana"
 description: "Entrée du lexique (bamadaba) : dákabana, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) prodigieux
-    - *ex.* ò tùn yé  sòkɛ dákabana dɔ́ yé — c'était un cheval merveilleux (est souvent le premier élément d'un mot composé)
-    - *ex.* dákabanamuso dòn — c'est une femme d'une prodigieuse beauté
+    - *ex.* ò tùn yé  sòkɛ dákabana dɔ́ yé
+      — *c'était un cheval merveilleux (est souvent le premier élément d'un mot composé)*
+    - *ex.* dákabanamuso dòn
+      — *c'est une femme d'une prodigieuse beauté*
 
 ## dákabana
 

@@ -4,7 +4,7 @@ title: "èkɔliso"
 description: "Entrée du lexique (coulibaly) : èkɔliso, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [coulibaly]
 *coulibaly (dyu)*
 
 - école
-    - *ex.* ekɔliso b'an ta dugu la — Il y a une école dans notre village
+    - *ex.* ekɔliso b'an ta dugu la
+      — *Il y a une école dans notre village*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

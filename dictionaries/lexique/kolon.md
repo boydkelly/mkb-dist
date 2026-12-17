@@ -4,7 +4,7 @@ title: "kolon — kolon, kòlon, kólon"
 description: "Forme écrite kolon : kolon, kòlon, kólon (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -41,8 +41,9 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) cauris
-  - divination par les cauris
-    - *ex.* kòlonnin fìli — jeter les cauris = faire la divination par les cauris
+- divination par les cauris
+    - *ex.* kòlonnin fìli
+      — *jeter les cauris = faire la divination par les cauris*
 
 ## kòlon
 
@@ -55,22 +56,25 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (vq) paresseux
-    - *ex.* à cɛ̀ ká kólon — son mari est paresseux
+    - *ex.* à cɛ̀ ká kólon
+      — *son mari est paresseux*
 
 ## kólon
 
 *bamadaba (bm)*
 
 - (adj) usé
-    - *ex.* fìnikolon — vieux linge, chiffon
+    - *ex.* fìnikolon
+      — *vieux linge, chiffon*
 
 ## kólon
 
 *bamadaba (bm)*
 
 - (adj) vide
-    - *ex.* tìnbadingɛkolon bɛ́ yèn — il y a là-bas un vieux terrier d'oryctérope (vide)
-  - nu
+    - *ex.* tìnbadingɛkolon bɛ́ yèn
+      — *il y a là-bas un vieux terrier d'oryctérope (vide)*
+- nu
     - *cf. syn.* lánkolon
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

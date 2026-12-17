@@ -4,7 +4,7 @@ title: "looru — looru, lóoru"
 description: "Forme écrite looru : looru, lóoru (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - cinq
-    - *ex.* i bɛ joli ta fɛ?  dɔrɔmɛ bi looru ta. — Tu en veux pour combien? Pour 250 francs.
+    - *ex.* i bɛ joli ta fɛ?  dɔrɔmɛ bi looru ta.
+      — *Tu en veux pour combien? Pour 250 francs.*
 
 ## lóoru
 

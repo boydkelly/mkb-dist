@@ -4,7 +4,7 @@ title: "tɛliman — téli man, tɛ́liman"
 description: "Forme écrite tɛliman : téli man, tɛ́liman (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) bref
-    - *ex.* ù kó : ù kà  ɲɔ́gɔn nɔ́ tɛ́liman lájɛ — ils ont dit de vérifier qui est le plus rapide d'entre eux
+    - *ex.* ù kó : ù kà  ɲɔ́gɔn nɔ́ tɛ́liman lájɛ
+      — *ils ont dit de vérifier qui est le plus rapide d'entre eux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

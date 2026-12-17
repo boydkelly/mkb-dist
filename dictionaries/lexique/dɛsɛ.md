@@ -4,7 +4,7 @@ title: "dɛsɛ — dɛsɛ, dɛ̀sɛ, dɛ́sɛ, dɛ́sɛn"
 description: "Forme écrite dɛsɛ : dɛsɛ, dɛ̀sɛ, dɛ́sɛ, dɛ́sɛn (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - manquer, ne pas arriver à
-    - *ex.* i tɛ dɛsɛ tɔnɔ na. — Tu ne manques pas de réaliser un bénéfice.
-    - *ex.* foyi ma ne dɛsɛ. — Rien ne m'a manqué.
+    - *ex.* i tɛ dɛsɛ tɔnɔ na.
+      — *Tu ne manques pas de réaliser un bénéfice.*
+    - *ex.* foyi ma ne dɛsɛ.
+      — *Rien ne m'a manqué.*
     - *cf. syn.* fɔ̀
 
 ## dɛ̀sɛ
@@ -34,14 +36,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - manquer, ne pas arriver à
-    - *ex.* i tɛ dɛsɛ tɔnɔn na — Tu ne manqueras pas de réaliser un bénéfice.
+    - *ex.* i tɛ dɛsɛ tɔnɔn na
+      — *Tu ne manqueras pas de réaliser un bénéfice.*
 
 ## dɛ̀sɛ
 
 *coulibaly (dyu)*
 
 - manquer, ne pas arriver à
-    - *ex.* i tɛ dɛsɛ tɔnɔ na — Tu ne manqueras pas de réaliser un bénéfice
+    - *ex.* i tɛ dɛsɛ tɔnɔ na
+      — *Tu ne manqueras pas de réaliser un bénéfice*
 
 ## dɛsɛ
 
@@ -60,17 +64,21 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) défaillir
-    - *ex.* ù ná dɛ́sɛ  síra lá — ils vont défaillir en route
-    - *ex.* Ála tɛ́ dɛ́sɛ  fóyi lá — rien n'est impossible à Dieu
+    - *ex.* ù ná dɛ́sɛ  síra lá
+      — *ils vont défaillir en route*
+    - *ex.* Ála tɛ́ dɛ́sɛ  fóyi lá
+      — *rien n'est impossible à Dieu*
     - *cf. syn.* kɛ́ɲɛ
-  - manquer en quantité
-    - *ex.* síramugu dɛ́sɛlen  né dá — je n'ai presque plus de tabac en bouche
+- manquer en quantité
+    - *ex.* síramugu dɛ́sɛlen  né dá
+      — *je n'ai presque plus de tabac en bouche*
 
 ## dɛ́sɛ
 
 *bamadaba (bm)*
 
 - (v vt) équarrir
-    - *ex.* fára dɛ́sɛ — tailler la pierre
+    - *ex.* fára dɛ́sɛ
+      — *tailler la pierre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

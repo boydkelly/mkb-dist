@@ -4,7 +4,7 @@ title: "gun — gú, gún, gúnu"
 description: "Forme écrite gun : gú, gún, gúnu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,11 +30,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) arriver à
-    - *ex.* à gúra à lá — il l'a rejoint
-    - *ex.* né nàtɔ táara gún nsɛ́rɛba dɔ́ lá — en venant, je suis arrivé à un gros ficus
-  - joindre
-    - *ex.* màli yé kúrun gún — l'hippopotame a bousculé la pirogue
-  - soudoyer
-    - *ex.* tɛ́ né gún fɛ́n ná ? — tu ne me fais pas un petit cadeau ?
+    - *ex.* à gúra à lá
+      — *il l'a rejoint*
+    - *ex.* né nàtɔ táara gún nsɛ́rɛba dɔ́ lá
+      — *en venant, je suis arrivé à un gros ficus*
+- joindre
+    - *ex.* màli yé kúrun gún
+      — *l'hippopotame a bousculé la pirogue*
+- soudoyer
+    - *ex.* tɛ́ né gún fɛ́n ná ?
+      — *tu ne me fais pas un petit cadeau ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tɔnɔmada — tnɔ̀ mà dá, tɔ̀nɔmada, tɔ̀nɔmàdá"
 description: "Forme écrite tɔnɔmada : tnɔ̀ mà dá, tɔ̀nɔmada, tɔ̀nɔmàdá (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) gage
-    - *ex.* Ní í yé í mɔ̀gɔɲɔgɔn dɔ́ ká dùlɔkiba mínɛ tɔ̀nɔmada yé...é 22, 25) — Si tu prends en gage le manteau de qn ...
+    - *ex.* Ní í yé í mɔ̀gɔɲɔgɔn dɔ́ ká dùlɔkiba mínɛ tɔ̀nɔmada yé...é 22, 25)
+      — *Si tu prends en gage le manteau de qn ...*
 
 ## tɔ̀nɔmàdá
 

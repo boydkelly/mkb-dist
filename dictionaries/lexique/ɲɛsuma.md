@@ -4,7 +4,7 @@ title: "ɲɛsuma — ɲɛ́suma, ɲɛ́súma"
 description: "Forme écrite ɲɛsuma : ɲɛ́suma, ɲɛ́súma (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,15 +23,17 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) prospérité
-  - accouchement heureux
+- accouchement heureux
 
 ## ɲɛ́súma
 
 *bamadaba (bm)*
 
 - (v vi) être délivré des soucis
-    - *ex.* jàgo y'á ɲɛ́suma — le commerce l'a mis dans l'aisance
-  - accoucher
-    - *ex.* à mùso ɲɛ́sumana — sa femme a accouché
+    - *ex.* jàgo y'á ɲɛ́suma
+      — *le commerce l'a mis dans l'aisance*
+- accoucher
+    - *ex.* à mùso ɲɛ́sumana
+      — *sa femme a accouché*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

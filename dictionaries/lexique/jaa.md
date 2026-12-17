@@ -4,7 +4,7 @@ title: "jaa — jaa, jàa, jàga"
 description: "Forme écrite jaa : jaa, jàa, jàga (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,30 +23,39 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - image, ombre, photo
-    - *ex.* mɔgɔ n'i ja bɛ tagama ɲɔgɔn fɛ. — On marche avec son ombre.
-    - *ex.* jatalan — appareil photographique
-  - balance
-    - *ex.* jaa ta ka na sanu suma. — Apporte la balance pour peser l'or.
+    - *ex.* mɔgɔ n'i ja bɛ tagama ɲɔgɔn fɛ.
+      — *On marche avec son ombre.*
+    - *ex.* jatalan
+      — *appareil photographique*
+- balance
+    - *ex.* jaa ta ka na sanu suma.
+      — *Apporte la balance pour peser l'or.*
 
 ## jàa
 
 *youssouf (dyu)*
 
 - image, ombre, photo
-    - *ex.* mɔgɔ n’a ja bɛ tagama nyɔgɔn fɛ — On marche avec son ombre.
-    - *ex.* jatalan — Objet pour prendre l’image (appareil photographique).
-  - balance
-    - *ex.* ja ta ka nan sanu suma — Apporte la balance pour peser l’or.
+    - *ex.* mɔgɔ n’a ja bɛ tagama nyɔgɔn fɛ
+      — *On marche avec son ombre.*
+    - *ex.* jatalan
+      — *Objet pour prendre l’image (appareil photographique).*
+- balance
+    - *ex.* ja ta ka nan sanu suma
+      — *Apporte la balance pour peser l’or.*
 
 ## jàa
 
 *coulibaly (dyu)*
 
 - image, ombre, photo
-    - *ex.* mɔgɔ n'i ja be tagama nyɔgɔn fɛ — On marche avec son ombre
-    - *ex.* jatalan — objet pour prendre l'image (appareil photographique)
-  - balance
-    - *ex.* jaa ta ka na sanu suma — Apporte la balance pour peser l'or
+    - *ex.* mɔgɔ n'i ja be tagama nyɔgɔn fɛ
+      — *On marche avec son ombre*
+    - *ex.* jatalan
+      — *objet pour prendre l'image (appareil photographique)*
+- balance
+    - *ex.* jaa ta ka na sanu suma
+      — *Apporte la balance pour peser l'or*
 
 ## jàa
 

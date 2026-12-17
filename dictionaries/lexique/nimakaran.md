@@ -4,7 +4,7 @@ title: "nimakaran — nimakaran, nímakaran"
 description: "Forme écrite nimakaran : nimakaran, nímakaran (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - agonie
-    - *ex.* nimakarantɔ — agonissant
+    - *ex.* nimakarantɔ
+      — *agonissant*
 
 ## nímakaran
 
@@ -35,7 +36,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) agoniser
-  - veiller sur sa vie
-    - *ex.* à t'á nímakaran  háli dɔ́ɔnin, à b'í yɛ̀rɛ bìla  fàrati lá — il veille très peu sur sa vie, il prend des risques de lui-même
+- veiller sur sa vie
+    - *ex.* à t'á nímakaran  háli dɔ́ɔnin, à b'í yɛ̀rɛ bìla  fàrati lá
+      — *il veille très peu sur sa vie, il prend des risques de lui-même*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

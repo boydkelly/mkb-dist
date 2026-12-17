@@ -4,7 +4,7 @@ title: "bɔ́li"
 description: "Entrée du lexique (bamadaba) : bɔ́li, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) édition
-    - *ex.* ń yé ń ká bɔ́li dábila  kà nà  báara nìn kɛ́  í yé — j'ai renoncé à ma sortie pour venir te faire ce travail
+    - *ex.* ń yé ń ká bɔ́li dábila  kà nà  báara nìn kɛ́  í yé
+      — *j'ai renoncé à ma sortie pour venir te faire ce travail*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

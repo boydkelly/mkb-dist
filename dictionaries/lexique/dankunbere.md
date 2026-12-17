@@ -4,7 +4,7 @@ title: "dankunbere — dànkunbere, dànnkúnbère"
 description: "Forme écrite dankunbere : dànkunbere, dànnkúnbère (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pagne court
-  - petite bonne
-  - pantalon court
-  - jeune homme
+- petite bonne
+- pantalon court
+- jeune homme
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

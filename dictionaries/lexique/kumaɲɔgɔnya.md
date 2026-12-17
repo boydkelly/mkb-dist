@@ -4,7 +4,7 @@ title: "kúmaɲɔgɔnya"
 description: "Entrée du lexique (bamadaba) : kúmaɲɔgɔnya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) dialogue
-    - *ex.* tɔ́gɔ bɛ́ sɔ́rɔ  à ká kúmaɲɔgɔnya ná, — la renommée s'acquiert en s'entretenant avec (la Sagesse) (Sg 8, 18)
+    - *ex.* tɔ́gɔ bɛ́ sɔ́rɔ  à ká kúmaɲɔgɔnya ná,
+      — *la renommée s'acquiert en s'entretenant avec (la Sagesse) (Sg 8, 18)*
     - *cf. syn.* kúmafalenfalen
 
 ## kúmaɲɔgɔnya

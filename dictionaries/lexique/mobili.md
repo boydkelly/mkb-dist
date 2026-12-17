@@ -4,7 +4,7 @@ title: "mobili — mobili, móbili, mɔbili, mɔ́bili"
 description: "Forme écrite mobili : mobili, móbili, mɔbili, mɔ́bili (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,25 +24,32 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - voiture
-    - *ex.* n nan na mobili kɔnɔ. — Je suis venu en voiture.
-    - *ex.* ale bɛ mobili bori. — Il conduit une voiture.
-    - *ex.* mobili belebele. — camion
+    - *ex.* n nan na mobili kɔnɔ.
+      — *Je suis venu en voiture.*
+    - *ex.* ale bɛ mobili bori.
+      — *Il conduit une voiture.*
+    - *ex.* mobili belebele.
+      — *camion*
 
 ## móbili
 
 *youssouf (dyu)*
 
 - voiture
-    - *ex.* ale bɛ mobili bori — Il conduit une voiture.
-    - *ex.* mobili belebele — Camion
+    - *ex.* ale bɛ mobili bori
+      — *Il conduit une voiture.*
+    - *ex.* mobili belebele
+      — *Camion*
 
 ## móbili
 
 *coulibaly (dyu)*
 
 - voiture
-    - *ex.* ale be mobili boli — Il conduit une voiture
-    - *ex.* mobili belebele — camion
+    - *ex.* ale be mobili boli
+      — *Il conduit une voiture*
+    - *ex.* mobili belebele
+      — *camion*
 
 ## móbili
 

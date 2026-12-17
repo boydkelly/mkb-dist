@@ -4,7 +4,7 @@ title: "kulu — kulu, kuru, kùlu, kúlu"
 description: "Forme écrite kulu : kulu, kuru, kùlu, kúlu (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,30 +24,36 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - foule
-    - *ex.* misi kulu — troupeau
+    - *ex.* misi kulu
+      — *troupeau*
 
 ## kúlu
 
 *youssouf (dyu)*
 
 - foule
-    - *ex.* misi kulu — Troupeau
+    - *ex.* misi kulu
+      — *Troupeau*
 
 ## kúlu
 
 *coulibaly (dyu)*
 
 - foule
-    - *ex.* misi kulu — troupeau
+    - *ex.* misi kulu
+      — *troupeau*
 
 ## kulu
 
 *sante (bm)*
 
 - foule, attroupement, bande, troupe, troupeau.
-    - *ex.* dide kulu — essaim d’abeille
-    - *ex.* diyɛgɛ kulu — banc de poisson
-    - *ex.* tama den kulu — caravane de voyageurs
+    - *ex.* dide kulu
+      — *essaim d’abeille*
+    - *ex.* diyɛgɛ kulu
+      — *banc de poisson*
+    - *ex.* tama den kulu
+      — *caravane de voyageurs*
 
 ## kùlu
 
@@ -66,7 +72,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) être en nombre
-    - *ex.* ù kúlula  ɲɔ́gɔn kàn — ils se sont regroupés
+    - *ex.* ù kúlula  ɲɔ́gɔn kàn
+      — *ils se sont regroupés*
 
 ## kúlu
 

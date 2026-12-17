@@ -4,7 +4,7 @@ title: "nakan — dakan, nakan, nàkan"
 description: "Forme écrite nakan : dakan, nakan, nàkan (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - destin
-    - *ex.* Ala k'a nakan diya. — Que Dieu rende son destin agréable.
+    - *ex.* Ala k'a nakan diya.
+      — *Que Dieu rende son destin agréable.*
 
 ## nàkan
 
 *youssouf (dyu)*
 
 - destin
-    - *ex.* Ala y’a nakan diya — Que Dieu rende son destin agréable.
+    - *ex.* Ala y’a nakan diya
+      — *Que Dieu rende son destin agréable.*
 
 ## nàkan
 
 *coulibaly (dyu)*
 
 - destin
-    - *ex.* Ala k'a nakan diya — Que Dieu rende son destin agréable
+    - *ex.* Ala k'a nakan diya
+      — *Que Dieu rende son destin agréable*
 
 ## nakan
 
@@ -50,6 +53,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) destinée
-    - *ex.* Ála k'á nàkan díya ! — Que Dieu lui accorde un heureux destin !
+    - *ex.* Ála k'á nàkan díya !
+      — *Que Dieu lui accorde un heureux destin !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

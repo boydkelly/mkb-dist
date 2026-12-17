@@ -4,7 +4,7 @@ title: "nɛ — nɛ̀, nɛ̀n"
 description: "Forme écrite nɛ : nɛ̀, nɛ̀n (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) langue
-  - bande de tissu
-    - *ex.* nɛ̀ kélen bɛ́  npògo lá — le cache-sexe "npogo" n'a qu'une bande
+- bande de tissu
+    - *ex.* nɛ̀ kélen bɛ́  npògo lá
+      — *le cache-sexe "npogo" n'a qu'une bande*
 
 ## nɛ̀
 
 *bamadaba (bm)*
 
 - (n) pus
-    - *ex.* fúnu yé  nɛ̀ dòn — l'abcès a mûri (a fait du pus)
+    - *ex.* fúnu yé  nɛ̀ dòn
+      — *l'abcès a mûri (a fait du pus)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

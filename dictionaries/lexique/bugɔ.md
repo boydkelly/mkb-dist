@@ -4,7 +4,7 @@ title: "bugɔ — bugɔ, bùgɔ"
 description: "Forme écrite bugɔ : bugɔ, bùgɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - frapper
-    - *ex.* Musa k'a den bugɔ. — Moussa a frappé son enfant.
+    - *ex.* Musa k'a den bugɔ.
+      — *Moussa a frappé son enfant.*
     - *cf. syn.* gwasi
     - *cf.* kɔkɔ
 
@@ -32,14 +33,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - frapper
-    - *ex.* Musa k’a dencɛ bugɔ — Moussa a frappé son fils.
+    - *ex.* Musa k’a dencɛ bugɔ
+      — *Moussa a frappé son fils.*
 
 ## bùgɔ
 
 *coulibaly (dyu)*
 
 - frapper
-    - *ex.* Musa k'a den bugɔ — Moussa a frappé son enfant
+    - *ex.* Musa k'a den bugɔ
+      — *Moussa a frappé son enfant*
 
 ## bugɔ
 

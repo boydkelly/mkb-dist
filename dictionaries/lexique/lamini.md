@@ -4,7 +4,7 @@ title: "lamini — lamini, lámini"
 description: "Forme écrite lamini : lamini, lámini (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,12 +22,16 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - faire le tour
-    - *ex.* an ka lɔgɔ lamini ka den nyini nka an m’a ye — Nous avons fait le tour du marché à la recherche de l’enfant mais nous ne l’avons pas vu.
-  - encercler, entourer, couvrir une zone
-    - *ex.* o k’an lamini an tɛna se ka bɔsi o la — Nous sommes encerclés on ne pourra pas leur échapper.
-    - *ex.* polisiw ka Abobo lamini — Les policiers ont couvert la zone d’Abobo.
-  - les alentours
-    - *ex.* korhogo n’a lamini — Korhogo et ses alentours (les villes et villages environnants).
+    - *ex.* an ka lɔgɔ lamini ka den nyini nka an m’a ye
+      — *Nous avons fait le tour du marché à la recherche de l’enfant mais nous ne l’avons pas vu.*
+- encercler, entourer, couvrir une zone
+    - *ex.* o k’an lamini an tɛna se ka bɔsi o la
+      — *Nous sommes encerclés on ne pourra pas leur échapper.*
+    - *ex.* polisiw ka Abobo lamini
+      — *Les policiers ont couvert la zone d’Abobo.*
+- les alentours
+    - *ex.* korhogo n’a lamini
+      — *Korhogo et ses alentours (les villes et villages environnants).*
 
 ## lámini
 

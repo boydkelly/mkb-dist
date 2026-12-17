@@ -4,7 +4,7 @@ title: "sikɛrɛti"
 description: "Entrée du lexique (julakan) : sikɛrɛti, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - cigarette
-    - *ex.* Ali ko: an ya lakɔlifa bɛ sikɛrɛti min — Ali dit: Notre professeur fume la cigarette.
+    - *ex.* Ali ko: an ya lakɔlifa bɛ sikɛrɛti min
+      — *Ali dit: Notre professeur fume la cigarette.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

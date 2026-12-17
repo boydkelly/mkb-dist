@@ -4,7 +4,7 @@ title: "dálakon"
 description: "Entrée du lexique (bamadaba) : dálakon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) battant
-  - porte
-    - *ex.* dálakon kári — enfoncer la porte
-    - *ex.* dálakon bɛ́ múnu-múnu à sèn kàn — la porte tourne sur ses gonds
+- porte
+    - *ex.* dálakon kári
+      — *enfoncer la porte*
+    - *ex.* dálakon bɛ́ múnu-múnu à sèn kàn
+      — *la porte tourne sur ses gonds*
     - *cf. syn.* kón
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sinaya — sinaya, sìnaya"
 description: "Forme écrite sinaya : sinaya, sìnaya (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,34 +22,38 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - rivalité
-    - *ex.* sinaya b'i la kojugu ! — Tu es trop jalouse !
+    - *ex.* sinaya b'i la kojugu !
+      — *Tu es trop jalouse !*
 
 ## sìnaya
 
 *youssouf (dyu)*
 
 - rivalité
-    - *ex.* sinaya b’i la kojugu ! — Tu es trop jalouse !(ne s’emploie que pour les femmes)
+    - *ex.* sinaya b’i la kojugu !
+      — *Tu es trop jalouse !(ne s’emploie que pour les femmes)*
 
 ## sìnaya
 
 *coulibaly (dyu)*
 
 - rivalité
-    - *ex.* sinaya b'i la kojugu ! — Tu es trop jalouse ! (N s'emploie que pour les femmes)
+    - *ex.* sinaya b'i la kojugu !
+      — *Tu es trop jalouse ! (N s'emploie que pour les femmes)*
 
 ## sinaya
 
 *sante (bm)*
 
 - rivalité entre co-épouses
-    - *ex.* sinamuso — co-épouse
+    - *ex.* sinamuso
+      — *co-épouse*
 
 ## sìnaya
 
 *bamadaba (bm)*
 
 - (n) condition de coépouse
-  - rivalité entre coépouses
+- rivalité entre coépouses
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

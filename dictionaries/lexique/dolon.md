@@ -4,7 +4,7 @@ title: "dólon"
 description: "Entrée du lexique (bamadaba) : dólon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire des cloques
-    - *ex.* jígoni bɔ̀nna  à bólo kàn, à y'á dólon — l'eau bouillante s'est renversée sur sa main, elle a fait des cloques
+    - *ex.* jígoni bɔ̀nna  à bólo kàn, à y'á dólon
+      — *l'eau bouillante s'est renversée sur sa main, elle a fait des cloques*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

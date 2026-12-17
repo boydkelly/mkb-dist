@@ -4,7 +4,7 @@ title: "jula — jula, jura, jùla, jùra"
 description: "Forme écrite jula : jula, jura, jùla, jùra (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,30 +24,41 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - dioula
-    - *ex.* Jula le b'i ye wa ? / i bɛ Jula ye wa ? — Est-ce que tu es dioula ?
-    - *ex.* Jula caaman tun bɛ lukɔnɔ. — Il y avait beaucoup de dioulas dans la concession.
-  - commerçant
-    - *ex.* Musa ye jula ye. — Moussa est commerçant.
+    - *ex.* Jula le b'i ye wa ? / i bɛ Jula ye wa ?
+      — *Est-ce que tu es dioula ?*
+    - *ex.* Jula caaman tun bɛ lukɔnɔ.
+      — *Il y avait beaucoup de dioulas dans la concession.*
+- commerçant
+    - *ex.* Musa ye jula ye.
+      — *Moussa est commerçant.*
 
 ## jùla
 
 *youssouf (dyu)*
 
 - Dioula
-    - *ex.* jula le b’i ye wa ?=i bɛ jula ye wa? — Est-ce que tu es Dioula ?
-    - *ex.* jula caman tun bɛ lu kɔnɔ — Il y avait beaucoup de Dioula dans la concession.
-    - *ex.* i be julakan mɛn wa ? — Vous comprenez le dioula ?
-    - *ex.* julaya — Commerce
-    - *ex.* n ka julaya kɛ ka wari sɔrɔ — J’ai fait du commerce pour gagner de l’argent.
+    - *ex.* jula le b’i ye wa ?=i bɛ jula ye wa?
+      — *Est-ce que tu es Dioula ?*
+    - *ex.* jula caman tun bɛ lu kɔnɔ
+      — *Il y avait beaucoup de Dioula dans la concession.*
+    - *ex.* i be julakan mɛn wa ?
+      — *Vous comprenez le dioula ?*
+    - *ex.* julaya
+      — *Commerce*
+    - *ex.* n ka julaya kɛ ka wari sɔrɔ
+      — *J’ai fait du commerce pour gagner de l’argent.*
 
 ## jula
 
 *coulibaly (dyu)*
 
 - Dioula
-    - *ex.* Jula le b'i ye wa ? = i be Jula ye wa ? — Est-ce que tu es Dioula ?
-    - *ex.* Jula caman tun be lu kɔnɔ — Il y avait beaucoup de Dioulas dans la concession
-    - *ex.* i be julakan mɛn wa ? — Vous comprenez le dioula ?
+    - *ex.* Jula le b'i ye wa ? = i be Jula ye wa ?
+      — *Est-ce que tu es Dioula ?*
+    - *ex.* Jula caman tun be lu kɔnɔ
+      — *Il y avait beaucoup de Dioulas dans la concession*
+    - *ex.* i be julakan mɛn wa ?
+      — *Vous comprenez le dioula ?*
 
 ## jùla
 
@@ -60,14 +71,17 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) maîtrise de cul
-    - *ex.* à jùla ká júgu — il est malpropre, impudique
+    - *ex.* à jùla ká júgu
+      — *il est malpropre, impudique*
 
 ## jùla
 
 *bamadaba (bm)*
 
 - (pp) à l'endroit de
-    - *ex.* kɛ́ ... jùla — assister à ...
-    - *ex.* ù má táa  ò jùla — ils n'y sont pas allés
+    - *ex.* kɛ́ ... jùla
+      — *assister à ...*
+    - *ex.* ù má táa  ò jùla
+      — *ils n'y sont pas allés*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

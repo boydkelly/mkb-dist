@@ -4,7 +4,7 @@ title: "yɛlɛko — yɛlɛko, yɛ́lɛko"
 description: "Forme écrite yɛlɛko : yɛlɛko, yɛ́lɛko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,28 +23,35 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (v.) rire, se moquer de
-    - *ex.* o bɛ yɛlɛko a ma. — Ils se moquent de lui.
-    - *ex.* i bɛ yɛlɛko dɛ ! — Tu fais rire !
+    - *ex.* o bɛ yɛlɛko a ma.
+      — *Ils se moquent de lui.*
+    - *ex.* i bɛ yɛlɛko dɛ !
+      — *Tu fais rire !*
 - (n.) le rire
-    - *ex.* yɛlɛko bɛ koɲuman ye mɔgɔ ma. — Le rire est bénéfique à l'homme.
+    - *ex.* yɛlɛko bɛ koɲuman ye mɔgɔ ma.
+      — *Le rire est bénéfique à l'homme.*
 
 ## yɛ́lɛko
 
 *youssouf (dyu)*
 
 - se moquer de
-    - *ex.* o bɛ yɛlɛko a ma — Ils se moquent de lui.
-  - le rire
-    - *ex.* yɛlɛko bɛ ko nyuman ye mɔgɔ ma — Le rire est une bonne chose pour l’homme.
+    - *ex.* o bɛ yɛlɛko a ma
+      — *Ils se moquent de lui.*
+- le rire
+    - *ex.* yɛlɛko bɛ ko nyuman ye mɔgɔ ma
+      — *Le rire est une bonne chose pour l’homme.*
 
 ## yɛ́lɛko
 
 *coulibaly (dyu)*
 
 - se moquer de
-    - *ex.* o be yɛlɛko a ma — Ils se moquent de lui
-  - le rire
-    - *ex.* yɛlɛko be ko nyuman ye mɔgɔ ma — Le rire est bénéfique à l'homme
+    - *ex.* o be yɛlɛko a ma
+      — *Ils se moquent de lui*
+- le rire
+    - *ex.* yɛlɛko be ko nyuman ye mɔgɔ ma
+      — *Le rire est bénéfique à l'homme*
 
 ## yɛ́lɛko
 

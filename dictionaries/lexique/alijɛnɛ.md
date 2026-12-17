@@ -4,7 +4,7 @@ title: "alijɛnɛ — ali-jinɛ, alijana, alijɛnɛ, arijana, àlijana, àlijin�
 description: "Forme écrite alijɛnɛ : ali-jinɛ, alijana, alijɛnɛ, arijana, àlijana, àlijinɛ, àlijɛnɛ, àljana, àljinɛ, àrijana (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

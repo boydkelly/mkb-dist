@@ -4,7 +4,7 @@ title: "latigɛ — làtigɛ, látigɛ, látìgɛ, rɔ tigɛ, rɔ́ tìgɛ"
 description: "Forme écrite latigɛ : làtigɛ, látigɛ, látìgɛ, rɔ tigɛ, rɔ́ tìgɛ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,29 +26,35 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - décider, autoriser
-    - *ex.* ni Ala ka ko min latigɛ, foyi tɛ se k’o bali. — Ce que Dieu a décidé, rien ne peut empêcher.
+    - *ex.* ni Ala ka ko min latigɛ, foyi tɛ se k’o bali.
+      — *Ce que Dieu a décidé, rien ne peut empêcher.*
 
 ## làtigɛ
 
 *bamadaba (bm)*
 
 - (n) volonté divine
-    - *ex.* jɔ̀ fìli tún, màa t'ó làtigɛ dɔ́n — lance encore l'épervier, on ne sait jamais
+    - *ex.* jɔ̀ fìli tún, màa t'ó làtigɛ dɔ́n
+      — *lance encore l'épervier, on ne sait jamais*
 
 ## látìgɛ
 
 *bamadaba (bm)*
 
 - (v vt) faire traverser
-    - *ex.* à yé  né látigɛ  kúrun ná — il m'a fait traverser en pirogue
-  - distinguer
-    - *ex.* í y'í ká mùru látigɛ wá ? — tu as retrouvé ton couteau ? (tu l'as retrouvé parmi d'autres objets)
-  - décider
-    - *ex.* án kɔ̀ni tɛ́ sé k'à látigɛ, án kà  à yɛ̀rɛ wéle kà nà — nous ne pouvons pas décider (pour lui), faisons-le venir
-  - éventer
-  - rassurer
-    - *ex.* à hákili látigɛlen dòn — il est rassuré
-  - arranger
-  - déflorer
+    - *ex.* à yé  né látigɛ  kúrun ná
+      — *il m'a fait traverser en pirogue*
+- distinguer
+    - *ex.* í y'í ká mùru látigɛ wá ?
+      — *tu as retrouvé ton couteau ? (tu l'as retrouvé parmi d'autres objets)*
+- décider
+    - *ex.* án kɔ̀ni tɛ́ sé k'à látigɛ, án kà  à yɛ̀rɛ wéle kà nà
+      — *nous ne pouvons pas décider (pour lui), faisons-le venir*
+- éventer
+- rassurer
+    - *ex.* à hákili látigɛlen dòn
+      — *il est rassuré*
+- arranger
+- déflorer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲagami — nyagami, ɲagami, ɲáami, ɲágami"
 description: "Forme écrite ɲagami : nyagami, ɲagami, ɲáami, ɲágami (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,21 +25,24 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - mélanger
-    - *ex.* ji ni nɔnɔ ɲagami ɲɔgɔn na. — Mélange l'eau et le lait.
-    - *ex.* n'i bɛ kuma, i bɛ tubabukan ni julakan ɲagami ɲɔgɔn na. — Quand tu parles, tu mélanges le français et le dioula.
+    - *ex.* ji ni nɔnɔ ɲagami ɲɔgɔn na.
+      — *Mélange l'eau et le lait.*
+    - *ex.* n'i bɛ kuma, i bɛ tubabukan ni julakan ɲagami ɲɔgɔn na.
+      — *Quand tu parles, tu mélanges le français et le dioula.*
 
 ## ɲágami
 
 *bamadaba (bm)*
 
 - (n) mélange
-  - mésentente
+- mésentente
 
 ## ɲágami
 
 *bamadaba (bm)*
 
 - (v vt) brouiller
-    - *ex.* làada bɛ́ɛ ɲágaminen bɛ́ sísan — les coutumes sont toutes embrouillées maintenant
+    - *ex.* làada bɛ́ɛ ɲágaminen bɛ́ sísan
+      — *les coutumes sont toutes embrouillées maintenant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

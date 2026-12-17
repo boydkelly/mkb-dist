@@ -4,7 +4,7 @@ title: "layɛlɛn — layɛlɛ, layɛlɛn, láyɛlɛn, láyɛ̀lɛn"
 description: "Forme écrite layɛlɛn : layɛlɛ, layɛlɛn, láyɛlɛn, láyɛ̀lɛn (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,20 +25,23 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - faire monter
-    - *ex.* o bɛ tɛgɛrɛ fɔ k'i layɛlɛn. — On applaudit pour te faire monter (te nommer).
+    - *ex.* o bɛ tɛgɛrɛ fɔ k'i layɛlɛn.
+      — *On applaudit pour te faire monter (te nommer).*
 
 ## láyɛlɛn
 
 *coulibaly (dyu)*
 
 - faire monter
-    - *ex.* o be tɛgɛrɛ fɔ k'i layɛlɛn — On applaudit pour te faire monter (te nommer)
+    - *ex.* o be tɛgɛrɛ fɔ k'i layɛlɛn
+      — *On applaudit pour te faire monter (te nommer)*
 
 ## láyɛ̀lɛn
 
 *bamadaba (bm)*
 
 - (v vt) faire monter
-    - *ex.* àrajo kán láyɛlɛn — mets la radio plus fort
+    - *ex.* àrajo kán láyɛlɛn
+      — *mets la radio plus fort*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

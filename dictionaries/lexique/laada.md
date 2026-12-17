@@ -4,7 +4,7 @@ title: "laada — laada, lada, làada, láada"
 description: "Forme écrite laada : laada, lada, làada, láada (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -48,9 +48,11 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) coutume
-    - *ex.* án ká làada dòn — c'est notre tradition
-  - règlement
-  - règles
-    - *ex.* à má  à ká làada yé — elle n'a pas "vu" ses règles
+    - *ex.* án ká làada dòn
+      — *c'est notre tradition*
+- règlement
+- règles
+    - *ex.* à má  à ká làada yé
+      — *elle n'a pas "vu" ses règles*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

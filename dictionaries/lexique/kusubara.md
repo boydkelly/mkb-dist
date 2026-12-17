@@ -4,7 +4,7 @@ title: "kusubara"
 description: "Entrée du lexique (julakan) : kusubara, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - coriandre
-    - *ex.* kusubara ma sɔrɔ lɔgɔfiyɛ la. — le coriandre ne se trouve pas au marché.
+    - *ex.* kusubara ma sɔrɔ lɔgɔfiyɛ la.
+      — *le coriandre ne se trouve pas au marché.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

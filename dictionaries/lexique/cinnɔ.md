@@ -4,7 +4,7 @@ title: "cinnɔ"
 description: "Entrée du lexique (julakan) : cinnɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - morsure
-    - *ex.* sa cinnɔ bɛ mɔgɔ dimi kosɔbɛ. — Une morsure de serpent fait beaucoup souffrir.
+    - *ex.* sa cinnɔ bɛ mɔgɔ dimi kosɔbɛ.
+      — *Une morsure de serpent fait beaucoup souffrir.*
     - *cf. syn.* cinda
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

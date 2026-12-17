@@ -4,7 +4,7 @@ title: "ɲɛfin — ɲɛfin, ɲɛ́fin"
 description: "Forme écrite ɲɛfin : ɲɛfin, ɲɛ́fin (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) iris
-    - *ex.* án yé  dɔ̀lɔ mìn  fɔ́ k'án ɲɛ́fin dɔ́gɔya — nous avons bu de la bière de mil jusqu'à nous rétrécir la pupille !
+    - *ex.* án yé  dɔ̀lɔ mìn  fɔ́ k'án ɲɛ́fin dɔ́gɔya
+      — *nous avons bu de la bière de mil jusqu'à nous rétrécir la pupille !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ŋánaŋana"
 description: "Entrée du lexique (bamadaba) : ŋánaŋana, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) crier à tue-tête
-    - *ex.* dɔ̀nkilidala yé  dɔ̀nkili ŋánaŋana kósɛbɛ — les chanteuses ont chanté à pleins poumons
+    - *ex.* dɔ̀nkilidala yé  dɔ̀nkili ŋánaŋana kósɛbɛ
+      — *les chanteuses ont chanté à pleins poumons*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

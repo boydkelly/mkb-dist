@@ -4,7 +4,7 @@ title: "kurukuru — kurukuru, kùrukuru, kúrukuru"
 description: "Forme écrite kurukuru : kurukuru, kùrukuru, kúrukuru (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - plier, replier, plier plusiers fois
-    - *ex.* a ka fani cɛ ka kurukuru. — Elle a détendu le pagne afin de le replier.
+    - *ex.* a ka fani cɛ ka kurukuru.
+      — *Elle a détendu le pagne afin de le replier.*
 
 ## kùrukuru
 
 *youssouf (dyu)*
 
 - plier, replier, plier plusieurs fois
-    - *ex.* i ka fani cɛ ka kurukuru — Tu as detendu le pagne pour le plier plusieurs fois
+    - *ex.* i ka fani cɛ ka kurukuru
+      — *Tu as detendu le pagne pour le plier plusieurs fois*
 
 ## kùrukuru
 
 *coulibaly (dyu)*
 
 - plier, replier, plier plusiers fois
-    - *ex.* i ka fani cɛ ka kurukuru — Tu as détendu le pagne pour le plier plusieurs fois
+    - *ex.* i ka fani cɛ ka kurukuru
+      — *Tu as détendu le pagne pour le plier plusieurs fois*
 
 ## kurukuru
 

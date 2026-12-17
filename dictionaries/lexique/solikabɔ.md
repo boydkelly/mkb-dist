@@ -4,7 +4,7 @@ title: "sòlikabɔ"
 description: "Entrée du lexique (bamadaba) : sòlikabɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) précipitation
-    - *ex.* í dá yé  sòli-kà-bɔ́ kɛ́ dɛ́ ! — tu as parlé avec précipitation (et tu as dit le contraire de ce que tu voulais dire)
-  - sortie matinale
+    - *ex.* í dá yé  sòli-kà-bɔ́ kɛ́ dɛ́ !
+      — *tu as parlé avec précipitation (et tu as dit le contraire de ce que tu voulais dire)*
+- sortie matinale
     - *cf. syn.* sòli-kà-wúli
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

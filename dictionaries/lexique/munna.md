@@ -4,7 +4,7 @@ title: "munna — mun na, muna, munna, mùnna"
 description: "Forme écrite munna : mun na, muna, munna, mùnna (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - pourquoi
-    - *ex.* i tɛ taga bɔ yen munna ? — Pourquoi ne pars-tu pas là-bas ?
+    - *ex.* i tɛ taga bɔ yen munna ?
+      — *Pourquoi ne pars-tu pas là-bas ?*
     - *cf. syn.* mun kosɔn
 
 ## mùnna

@@ -4,7 +4,7 @@ title: "dungɔ — dungɔ, dùngɔ"
 description: "Forme écrite dungɔ : dungɔ, dùngɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - désir, convenance
-    - *ex.* n ni dungɔ ye n jarabi ye. — Le désir de mon âme est mon amour.
+    - *ex.* n ni dungɔ ye n jarabi ye.
+      — *Le désir de mon âme est mon amour.*
     - *cf. syn.* lɔgɔ
     - *cf.* jarabi, kanuya
 
@@ -32,14 +33,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - désir, convenance
-    - *ex.* n ni dungɔ ye n jarabi ye. — Le désir de mon âme est mon amour.
+    - *ex.* n ni dungɔ ye n jarabi ye.
+      — *Le désir de mon âme est mon amour.*
 
 ## dùngɔ
 
 *coulibaly (dyu)*
 
 - désir, convenance
-    - *ex.* n ni dungɔ ye n jarabi ye — Le désir de mon âme est mon amour
+    - *ex.* n ni dungɔ ye n jarabi ye
+      — *Le désir de mon âme est mon amour*
 
 ## dùngɔ
 

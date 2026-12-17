@@ -4,7 +4,7 @@ title: "nya — nya, nyà"
 description: "Forme écrite nya : nya, nyà (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,21 +22,27 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - aller bien
-    - *ex.* baara bɛna nya kosɔbɛ — Le travail ira très bien.
-  - satisfaire, convenir
-    - *ex.* tasa nin bɛ se ka i mako nya wa ? — Est-ce que cette cuvette te convient?
-  - bien faire
-    - *ex.* a bɛ tobili kɛ ka nya — Elle fait bien la cuisine
+    - *ex.* baara bɛna nya kosɔbɛ
+      — *Le travail ira très bien.*
+- satisfaire, convenir
+    - *ex.* tasa nin bɛ se ka i mako nya wa ?
+      — *Est-ce que cette cuvette te convient?*
+- bien faire
+    - *ex.* a bɛ tobili kɛ ka nya
+      — *Elle fait bien la cuisine*
 
 ## nyà
 
 *coulibaly (dyu)*
 
 - aller bien
-    - *ex.* baara bena nya kosɔbɛ — Le travail ira très bien
-  - satisfaire, convenir
-    - *ex.* tasa nin be se ka i mako nya wa ? — Est-ce que cette cuvette te convient ?
-  - bien faire
-    - *ex.* a be tobili kɛ ka nya — Elle fait bien la cuisine
+    - *ex.* baara bena nya kosɔbɛ
+      — *Le travail ira très bien*
+- satisfaire, convenir
+    - *ex.* tasa nin be se ka i mako nya wa ?
+      — *Est-ce que cette cuvette te convient ?*
+- bien faire
+    - *ex.* a be tobili kɛ ka nya
+      — *Elle fait bien la cuisine*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

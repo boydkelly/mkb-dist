@@ -4,7 +4,7 @@ title: "magbɛn — magbɛn, mágbɛn"
 description: "Forme écrite magbɛn : magbɛn, mágbɛn (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,15 +23,19 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - secourir, joindre
-    - *ex.* o k’a magbɛn ni wari ye — Ils lui ont apporté une aide en argent.
-    - *ex.* n b’i magbɛn japon jamana na — Je vais te joindre au Japon.
+    - *ex.* o k’a magbɛn ni wari ye
+      — *Ils lui ont apporté une aide en argent.*
+    - *ex.* n b’i magbɛn japon jamana na
+      — *Je vais te joindre au Japon.*
 
 ## mágbɛn
 
 *coulibaly (dyu)*
 
 - secourir, joindre
-    - *ex.* o k'a magbɛn ni wari ye — Ils lui ont apporté une aide en argent
-    - *ex.* n b'i magbɛn japon jamana na — Je vais te joindre au Japon
+    - *ex.* o k'a magbɛn ni wari ye
+      — *Ils lui ont apporté une aide en argent*
+    - *ex.* n b'i magbɛn japon jamana na
+      — *Je vais te joindre au Japon*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

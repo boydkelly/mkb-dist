@@ -4,7 +4,7 @@ title: "mɛ — mɛ, mɛ́, mɛ́n"
 description: "Forme écrite mɛ : mɛ, mɛ́, mɛ́n (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -37,12 +37,16 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) entendre
-    - *ex.* kása mɛ́n — sentir (une odeur)
-  - entendre parler
-    - *ex.* ń y'í nàko mɛ́ — j'ai appris ta venue.
-  - écouter
-    - *ex.* à yé ń ká délili mɛ́ — il a exaucé ma prière
-  - comprendre
-    - *ex.* à tɛ́ bámanakan mɛ́ fɔ́lɔ — il ne comprend pas encore le bambara
+    - *ex.* kása mɛ́n
+      — *sentir (une odeur)*
+- entendre parler
+    - *ex.* ń y'í nàko mɛ́
+      — *j'ai appris ta venue.*
+- écouter
+    - *ex.* à yé ń ká délili mɛ́
+      — *il a exaucé ma prière*
+- comprendre
+    - *ex.* à tɛ́ bámanakan mɛ́ fɔ́lɔ
+      — *il ne comprend pas encore le bambara*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

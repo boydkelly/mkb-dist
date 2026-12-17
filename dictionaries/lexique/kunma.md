@@ -4,7 +4,7 @@ title: "kùnma"
 description: "Entrée du lexique (bamadaba) : kùnma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) constitution physique
-    - *ex.* ...à kùnma ká dɔ́gɔ — il est chétif
-  - éducation
-    - *ex.* à kùnma ká dɔ́gɔ — il est éhonté, crapule
+    - *ex.* ...à kùnma ká dɔ́gɔ
+      — *il est chétif*
+- éducation
+    - *ex.* à kùnma ká dɔ́gɔ
+      — *il est éhonté, crapule*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

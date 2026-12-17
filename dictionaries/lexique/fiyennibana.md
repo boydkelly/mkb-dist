@@ -4,7 +4,7 @@ title: "fiyennibana — fyén ni bana, fíyennibana"
 description: "Forme écrite fiyennibana : fyén ni bana, fíyennibana (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) onchocercose
-    - *ex.* né síranna  fíyennibana ɲɛ́ — j'ai peur de l'onchocercose
+    - *ex.* né síranna  fíyennibana ɲɛ́
+      — *j'ai peur de l'onchocercose*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sisan — shinsan, shisan, sisan, sishan, sísan, sísàn"
 description: "Forme écrite sisan : shinsan, shisan, sisan, sishan, sísan, sísàn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,9 +26,12 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (adv) maintenant, à l'instant
-    - *ex.* sisan an ka kan ka baara kɛ ! — On doit travailler maintenant !
-    - *ex.* a ya bamuso sara sisan. — Sa mère vient de mourir.
-    - *ex.* n bɛ taga sisan sisan. — Je pars tout de suite.
+    - *ex.* sisan an ka kan ka baara kɛ !
+      — *On doit travailler maintenant !*
+    - *ex.* a ya bamuso sara sisan.
+      — *Sa mère vient de mourir.*
+    - *ex.* n bɛ taga sisan sisan.
+      — *Je pars tout de suite.*
     - *cf.* sìsansisan
 
 ## sísan
@@ -36,16 +39,20 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - maintenant, a l’instant
-    - *ex.* sisan an ka kan ka baara kɛ! — On doit travailler maintenant!
-    - *ex.* a bamuso sa la sisan — Sa mère vient de mourir.
+    - *ex.* sisan an ka kan ka baara kɛ!
+      — *On doit travailler maintenant!*
+    - *ex.* a bamuso sa la sisan
+      — *Sa mère vient de mourir.*
 
 ## sisan
 
 *coulibaly (dyu)*
 
 - maintenant, à l'instant
-    - *ex.* sisan an ka kan ka baara kɛ ! — On doit travailler maintenant !
-    - *ex.* a ta bamuso sara sisan — Sa mère vient de mourir
+    - *ex.* sisan an ka kan ka baara kɛ !
+      — *On doit travailler maintenant !*
+    - *ex.* a ta bamuso sara sisan
+      — *Sa mère vient de mourir*
 
 ## sisan
 
@@ -58,7 +65,9 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (adv/n) maintenant
-    - *ex.* fɔ́ sísan — jusqu'à présent, encore maintenant
-    - *ex.* sísan sɔ̀rɔ kà... — disposer de cet instant pour ...
+    - *ex.* fɔ́ sísan
+      — *jusqu'à présent, encore maintenant*
+    - *ex.* sísan sɔ̀rɔ kà...
+      — *disposer de cet instant pour ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

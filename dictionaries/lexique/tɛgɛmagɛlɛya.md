@@ -4,7 +4,7 @@ title: "tɛgɛmagɛlɛya — tɛ́gɛmagɛlɛya, tɛ́gɛmagɛ̀lɛya"
 description: "Forme écrite tɛgɛmagɛlɛya : tɛ́gɛmagɛlɛya, tɛ́gɛmagɛ̀lɛya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr ?) faire l'avare
-    - *ex.* á kàna á tɛ́gɛmagɛlɛya á bálema fàantan fàn fɛ̀ — tu ne fermeras pas ta main à ton frère pauvre (Dt 15, 7)
+    - *ex.* á kàna á tɛ́gɛmagɛlɛya á bálema fàantan fàn fɛ̀
+      — *tu ne fermeras pas ta main à ton frère pauvre (Dt 15, 7)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

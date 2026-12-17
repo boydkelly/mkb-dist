@@ -4,7 +4,7 @@ title: "ntura — ntúra, túra"
 description: "Forme écrite ntura : ntúra, túra (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) taureau
-    - *ex.* ntúra-kélen-sìnsan-fá — colosse (un seul taureau qui remplit le parc)
+    - *ex.* ntúra-kélen-sìnsan-fá
+      — *colosse (un seul taureau qui remplit le parc)*
 
 ## ntúra
 

@@ -4,7 +4,7 @@ title: "fɔnyɔ — fɔnyɔ, fɔ́nyɔ"
 description: "Forme écrite fɔnyɔ : fɔnyɔ, fɔ́nyɔ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - vent
-    - *ex.* a ka fɔnyɔ mina — Il a pris de l‘air.
+    - *ex.* a ka fɔnyɔ mina
+      — *Il a pris de l‘air.*
     - *cf. syn.* finyɛ
 
 ## fɔ́nyɔ
@@ -31,6 +32,7 @@ x-dicts: [youssouf, coulibaly]
 *coulibaly (dyu)*
 
 - vent
-    - *ex.* a ka fɔnyɔ mina — Il a pris de l'air
+    - *ex.* a ka fɔnyɔ mina
+      — *Il a pris de l'air*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

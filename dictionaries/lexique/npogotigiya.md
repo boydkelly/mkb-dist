@@ -4,7 +4,7 @@ title: "npogotigiya — npogotigiya, npògotigiya"
 description: "Forme écrite npogotigiya : npogotigiya, npògotigiya (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,17 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Virginité
-    - *ex.* a y’a ka npogotigiya ta — il l’a dépucelée
+    - *ex.* a y’a ka npogotigiya ta
+      — *il l’a dépucelée*
 
 ## npògotigiya
 
 *bamadaba (bm)*
 
 - (n) jeunesse de fille
-  - virginité
-    - *ex.* à y'á npògotigiya tà — il l'a déflorée
+- virginité
+    - *ex.* à y'á npògotigiya tà
+      — *il l'a déflorée*
     - *cf. syn.* npògotigiyako
 
 ## npògotigiya

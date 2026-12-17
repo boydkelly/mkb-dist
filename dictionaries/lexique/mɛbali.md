@@ -4,7 +4,7 @@ title: "mɛ́bali"
 description: "Entrée du lexique (bamadaba) : mɛ́bali, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (ptcp) qui n'entend pas
-    - *ex.* ù yé  ù túlo kɛ́  à mɛ́bali yé — ils ont fait ceux qui n'ont pas entendu
+    - *ex.* ù yé  ù túlo kɛ́  à mɛ́bali yé
+      — *ils ont fait ceux qui n'ont pas entendu*
 
 ## mɛ́bali
 

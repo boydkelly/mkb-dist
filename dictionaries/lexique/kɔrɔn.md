@@ -4,7 +4,7 @@ title: "kɔrɔn — kɔrɔn, kɔ́rɔn"
 description: "Forme écrite kɔrɔn : kɔrɔn, kɔ́rɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -42,15 +42,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - orient, Est, soleil levant.
-    - *ex.* kɔrɔn fɛ, kɔrɔn fanfɛ — à l’Est, vers l’Est
-    - *ex.* kɔrɔn kahu — les gens de l’Orient
+    - *ex.* kɔrɔn fɛ, kɔrɔn fanfɛ
+      — *à l’Est, vers l’Est*
+    - *ex.* kɔrɔn kahu
+      — *les gens de l’Orient*
 
 ## kɔ́rɔn
 
 *bamadaba (bm)*
 
 - (n) est
-    - *ex.* kɔ́rɔn fɛ̀ — à l'est
+    - *ex.* kɔ́rɔn fɛ̀
+      — *à l'est*
     - *cf. syn.* kɔ́rɔnyanfan
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

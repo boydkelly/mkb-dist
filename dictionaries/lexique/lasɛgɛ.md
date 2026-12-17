@@ -4,7 +4,7 @@ title: "lasɛgɛ — lasɛgɛ, lásɛgɛ"
 description: "Forme écrite lasɛgɛ : lasɛgɛ, lásɛgɛ (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - épuiser, fatiguer quelqu’un
-    - *ex.* n patɔrɔncɛ ka n lasɛgɛ kojugu — Mon patron m’a trop fatigué.
-    - *ex.* baara nin ka n lasɛgɛ — Ce travail m’a épuisé
+    - *ex.* n patɔrɔncɛ ka n lasɛgɛ kojugu
+      — *Mon patron m’a trop fatigué.*
+    - *ex.* baara nin ka n lasɛgɛ
+      — *Ce travail m’a épuisé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

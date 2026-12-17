@@ -4,7 +4,7 @@ title: "dayɛlɛ — dayɛlɛ, dáyɛlɛ, dáyɛ̀lɛ"
 description: "Forme écrite dayɛlɛ : dayɛlɛ, dáyɛlɛ, dáyɛ̀lɛ (youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,16 +24,20 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - ouvrir
-    - *ex.* à ka buteli dayɛlɛ — Il a ouvert la bouteille.
-    - *ex.* o ka lɔgɔfɛba dayɛlɛ mɔgɔw ye. — Ils ont ouvert le grand marché au public.
+    - *ex.* à ka buteli dayɛlɛ
+      — *Il a ouvert la bouteille.*
+    - *ex.* o ka lɔgɔfɛba dayɛlɛ mɔgɔw ye.
+      — *Ils ont ouvert le grand marché au public.*
 
 ## dáyɛlɛ
 
 *coulibaly (dyu)*
 
 - ouvrir
-    - *ex.* a ka buteli dayɛlɛ — Il a ouvert la bouteille
-    - *ex.* u ka lɔgɔfɛɛba dayɛlɛ mɔgɔ ye — Ils ont ouvert le grand marché au public
+    - *ex.* a ka buteli dayɛlɛ
+      — *Il a ouvert la bouteille*
+    - *ex.* u ka lɔgɔfɛɛba dayɛlɛ mɔgɔ ye
+      — *Ils ont ouvert le grand marché au public*
 
 ## dáyɛlɛ
 

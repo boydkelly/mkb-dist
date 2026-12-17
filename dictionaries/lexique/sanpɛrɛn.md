@@ -4,7 +4,7 @@ title: "sánpɛrɛn"
 description: "Entrée du lexique (bamadaba) : sánpɛrɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) foudre
-    - *ex.* ń'í y'á ɲɛ́fɔ mùso yé, sánpɛrɛn k'í fàa — si tu révèles (le secret du fétiche) aux femmes, que le ciel te foudroie !
+    - *ex.* ń'í y'á ɲɛ́fɔ mùso yé, sánpɛrɛn k'í fàa
+      — *si tu révèles (le secret du fétiche) aux femmes, que le ciel te foudroie !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

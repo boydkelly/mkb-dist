@@ -4,7 +4,7 @@ title: "kùyu"
 description: "Entrée du lexique (bamadaba) : kùyu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) youyou
-    - *ex.* kùyu dá — pousser des "kuyu"
+    - *ex.* kùyu dá
+      — *pousser des "kuyu"*
     - *ex.* kùyu gòsi
     - *ex.* kùyu sàma
 

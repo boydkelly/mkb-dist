@@ -4,7 +4,7 @@ title: "woro — woro, wònton, wòro, wóro"
 description: "Forme écrite woro : woro, wònton, wòro, wóro (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,24 +24,30 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - cola
-    - *ex.* n tɛ dɔlɔ min, n tɛ woro ɲimi. — Je ne bois pas d'alcool, je ne mâche pas de cola.
-    - *ex.* Abijan bɛ kɔtiwari worodugu fɛ. — Abidjan est au sud (pays de la cola) de la Côte d'Ivoire.
+    - *ex.* n tɛ dɔlɔ min, n tɛ woro ɲimi.
+      — *Je ne bois pas d'alcool, je ne mâche pas de cola.*
+    - *ex.* Abijan bɛ kɔtiwari worodugu fɛ.
+      — *Abidjan est au sud (pays de la cola) de la Côte d'Ivoire.*
 
 ## wòro
 
 *youssouf (dyu)*
 
 - cola
-    - *ex.* n tɛ dɔlɔ min, n tɛ woro nyimi — Je ne bois pas d’alcool, je ne mâche pas de cola.
-    - *ex.* Abijan bɛ kɔdiwari worodugu fɛ — Abidjan est au sud (pays de la cola) de la Côte d’Ivoire.
+    - *ex.* n tɛ dɔlɔ min, n tɛ woro nyimi
+      — *Je ne bois pas d’alcool, je ne mâche pas de cola.*
+    - *ex.* Abijan bɛ kɔdiwari worodugu fɛ
+      — *Abidjan est au sud (pays de la cola) de la Côte d’Ivoire.*
 
 ## wòro
 
 *coulibaly (dyu)*
 
 - cola
-    - *ex.* n tɛ dɔlɔ min, n tɛ woro nyimi — Je ne bois pas d'alcool, je ne mâche pas de cola
-    - *ex.* Abidjan be kɔtiwari worodugu fɛ — Abidjan est au sud (pays de la cola) de la Côte d'Ivoire
+    - *ex.* n tɛ dɔlɔ min, n tɛ woro nyimi
+      — *Je ne bois pas d'alcool, je ne mâche pas de cola*
+    - *ex.* Abidjan be kɔtiwari worodugu fɛ
+      — *Abidjan est au sud (pays de la cola) de la Côte d'Ivoire*
 
 ## woro
 
@@ -54,7 +60,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) noix de kola
-  - vrai kolatier
+- vrai kolatier
 
 ## wòro
 
@@ -67,6 +73,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) cuisse
-  - gigot
+- gigot
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "birinti — birinti, bìrinti"
 description: "Forme écrite birinti : birinti, bìrinti (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - ecchymose
-    - *ex.* a ye n’bugo fo ka n’bolo birinti — il m’a frappé jusqu’à me contusionner le bras
+    - *ex.* a ye n’bugo fo ka n’bolo birinti
+      — *il m’a frappé jusqu’à me contusionner le bras*
 
 ## bìrinti
 

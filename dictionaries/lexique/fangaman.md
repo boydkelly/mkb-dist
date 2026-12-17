@@ -4,7 +4,7 @@ title: "fangaman — fangaman, fàngaman"
 description: "Forme écrite fangaman : fangaman, fàngaman (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -28,6 +28,7 @@ x-dicts: [julakan, youssouf]
 *youssouf (dyu)*
 
 - autorité, homme fort
-    - *ex.* dugu fangamanw kuman na bɛɛ fɛ kunu — Les autorités de la ville ont parlé hier à tout le monde.
+    - *ex.* dugu fangamanw kuman na bɛɛ fɛ kunu
+      — *Les autorités de la ville ont parlé hier à tout le monde.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

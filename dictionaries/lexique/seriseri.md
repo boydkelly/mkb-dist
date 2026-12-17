@@ -4,7 +4,7 @@ title: "seriseri — seriseri, sèriseri, sériseri"
 description: "Forme écrite seriseri : seriseri, sèriseri, sériseri (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - se débattre
-    - *ex.* n'i ka sisɛ faga, a bɛ seriseri yani a ka suma. — Quand tu tues le poulet, il se débat avant qu'il ne se refroidisse.
+    - *ex.* n'i ka sisɛ faga, a bɛ seriseri yani a ka suma.
+      — *Quand tu tues le poulet, il se débat avant qu'il ne se refroidisse.*
 
 ## sériseri
 
 *youssouf (dyu)*
 
 - se débattre
-    - *ex.* n’i ka sisɛ faga, a bɛ seriseri yani a ye suma — Quand tu tues le poulet, il se débat avant qu’il ne se refroidisse.
+    - *ex.* n’i ka sisɛ faga, a bɛ seriseri yani a ye suma
+      — *Quand tu tues le poulet, il se débat avant qu’il ne se refroidisse.*
 
 ## sériseri
 
 *coulibaly (dyu)*
 
 - se débattre
-    - *ex.* n'i ka sisɛ faga, a be seriseri yani a ka suma — Quand tu tues le poulet, il se débat avant qu'il ne se refroidisse
+    - *ex.* n'i ka sisɛ faga, a be seriseri yani a ka suma
+      — *Quand tu tues le poulet, il se débat avant qu'il ne se refroidisse*
 
 ## sèriseri
 

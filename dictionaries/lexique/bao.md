@@ -4,7 +4,7 @@ title: "bao — bao, bào, báo"
 description: "Forme écrite bao : bao, bào, báo (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - à cause, parce que
-    - *ex.* à ma se ka nan, bao à ma mobilisara sɔrɔ — Il n’a pu venir, parce qu’il n’a pas eu le frais de transport.
+    - *ex.* à ma se ka nan, bao à ma mobilisara sɔrɔ
+      — *Il n’a pu venir, parce qu’il n’a pas eu le frais de transport.*
 
 ## báo
 
 *coulibaly (dyu)*
 
 - parce que
-    - *ex.* a ma se ka na, bao a ma mobili sara sɔrɔ — Il n'a pu venir, parce qu'il na pas eu les frais de transport
+    - *ex.* a ma se ka na, bao a ma mobili sara sɔrɔ
+      — *Il n'a pu venir, parce qu'il na pas eu les frais de transport*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

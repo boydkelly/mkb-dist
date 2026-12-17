@@ -4,7 +4,7 @@ title: "damu — damu, dá mùn, dámù"
 description: "Forme écrite damu : damu, dá mùn, dámù (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - bonheur, joie, être heureux, jouir de...
-    - *ex.* an damuna a fɛ — il nous a bien traités
+    - *ex.* an damuna a fɛ
+      — *il nous a bien traités*
 
 ## dámù
 

@@ -4,7 +4,7 @@ title: "saamɛ — saamɛ, sáamɛ"
 description: "Forme écrite saamɛ : saamɛ, sáamɛ (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) gêne
-  - modestie
+- modestie
 
 ## sáamɛ
 

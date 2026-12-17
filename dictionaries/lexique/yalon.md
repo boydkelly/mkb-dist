@@ -4,7 +4,7 @@ title: "yalon — yáalon, yálo, yálon, ɲálon"
 description: "Forme écrite yalon : yáalon, yálo, yálon, ɲálon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) bousculer
-    - *ex.* í tɛ́gɛ yálon  màa túlo kɔ́rɔ — gifler qn
-  - abattre
-  - rafler
-  - se pavaner
+    - *ex.* í tɛ́gɛ yálon  màa túlo kɔ́rɔ
+      — *gifler qn*
+- abattre
+- rafler
+- se pavaner
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "farafina — farafina, fàrafina"
 description: "Forme écrite farafina : farafina, fàrafina (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - Afrique (noire)
-    - *ex.* n bɛ bɔ farafina — Je viens de l’Afrique noire.
+    - *ex.* n bɛ bɔ farafina
+      — *Je viens de l’Afrique noire.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

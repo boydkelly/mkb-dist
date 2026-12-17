@@ -4,7 +4,7 @@ title: "kili — kili, kiliden, kíli"
 description: "Forme écrite kili : kili, kiliden, kíli (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,18 +29,21 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) oeuf
-    - *ex.* kíli dá — pondre
-    - *ex.* kíli tɔ́rɔ — couver
+    - *ex.* kíli dá
+      — *pondre*
+    - *ex.* kíli tɔ́rɔ
+      — *couver*
     - *cf. syn.* fán
-  - boule
-  - testicule
+- boule
+- testicule
 
 ## kíli
 
 *bamadaba (bm)*
 
 - (n) bosquet sacré
-    - *ex.* kɔ̀mɔkili — bois sacré du "kɔmɔ"
+    - *ex.* kɔ̀mɔkili
+      — *bois sacré du "kɔmɔ"*
     - *cf. syn.* tú
 
 ## kíli
@@ -48,6 +51,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) appeler
-    - *ex.* á' yé  kàrisa kíli  kà nà yàn — allez dire à un tel de venir
+    - *ex.* á' yé  kàrisa kíli  kà nà yàn
+      — *allez dire à un tel de venir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

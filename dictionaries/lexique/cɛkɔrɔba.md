@@ -4,7 +4,7 @@ title: "cɛkɔrɔba — cɛkɔrɔba, cɛ̀kɔrɔba"
 description: "Forme écrite cɛkɔrɔba : cɛkɔrɔba, cɛ̀kɔrɔba (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - vieillard
-    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma. — Ses enfants ne sont pas polis envers les vieux.
+    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma.
+      — *Ses enfants ne sont pas polis envers les vieux.*
     - *cf.* cɛ̀, cɛkɔrɔnin
 
 ## cɛ̀kɔrɔba
@@ -31,14 +32,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - vieillard
-    - *ex.* à denw tɛ malo cɛkɔrɔbaw ma — Ses enfants ne sont pas polis envers les vieillards (litt. - ses enfants n’ont pas honte des vieillards).
+    - *ex.* à denw tɛ malo cɛkɔrɔbaw ma
+      — *Ses enfants ne sont pas polis envers les vieillards (litt. - ses enfants n’ont pas honte des vieillards).*
 
 ## cɛ̀kɔrɔba
 
 *coulibaly (dyu)*
 
 - vieillard
-    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma — Ses enfants ne sont pas polis envers les vieux
+    - *ex.* a denw tɛ malo cɛkɔrɔbaw ma
+      — *Ses enfants ne sont pas polis envers les vieux*
 
 ## cɛkɔrɔba
 

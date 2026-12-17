@@ -4,7 +4,7 @@ title: "datigɛ — datigɛ, dátigɛ, dátìgɛ"
 description: "Forme écrite datigɛ : datigɛ, dátigɛ, dátìgɛ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,17 +24,21 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - commencer, provoquer
-    - *ex.* jɔn ne ka kɛlɛ datigɛ ? — Qui a provoqué la bagarre.
+    - *ex.* jɔn ne ka kɛlɛ datigɛ ?
+      — *Qui a provoqué la bagarre.*
 
 ## dátìgɛ
 
 *bamadaba (bm)*
 
 - (v) faire une ouverture
-    - *ex.* bàra dátigɛ — ouvrir une calebasse
-  - commencer
-    - *ex.* kúma dátigɛ — ouvrir une conférence, un palabre
-  - ne plus parler à
-    - *ex.* ń bɛ́ ń dátigɛ  í lá — je ne te parle plus
+    - *ex.* bàra dátigɛ
+      — *ouvrir une calebasse*
+- commencer
+    - *ex.* kúma dátigɛ
+      — *ouvrir une conférence, un palabre*
+- ne plus parler à
+    - *ex.* ń bɛ́ ń dátigɛ  í lá
+      — *je ne te parle plus*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jahadi — jahadi, jàhadi, jàhadu"
 description: "Forme écrite jahadi : jahadi, jàhadi, jàhadu (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - grand malheur, catastrophe, accident grave
-    - *ex.* ɲinan kɔngɔ ye jahadi ye — la famine de cette année est une catastrophe
+    - *ex.* ɲinan kɔngɔ ye jahadi ye
+      — *la famine de cette année est une catastrophe*
 
 ## jàhadi
 
 *bamadaba (bm)*
 
 - (n) catastrophe
-    - *ex.* ɲìna kɔ́ngɔ yé  jàhadi yé — la famine de cette année est une catastrophe
-  - guerre sainte
+    - *ex.* ɲìna kɔ́ngɔ yé  jàhadi yé
+      — *la famine de cette année est une catastrophe*
+- guerre sainte
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

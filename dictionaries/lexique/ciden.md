@@ -4,7 +4,7 @@ title: "ciden — ciden, cíden"
 description: "Forme écrite ciden : ciden, cíden (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,7 +34,7 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) envoyé
-  - 'apôtre'
-  - ouvrier au travail en commun
+- 'apôtre'
+- ouvrier au travail en commun
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

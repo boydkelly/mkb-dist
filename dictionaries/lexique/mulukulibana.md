@@ -4,7 +4,7 @@ title: "mulukulibana — mulukubana, mulukulibana"
 description: "Forme écrite mulukulibana : mulukubana, mulukulibana (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

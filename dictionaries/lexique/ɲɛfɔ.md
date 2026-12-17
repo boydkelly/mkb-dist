@@ -4,7 +4,7 @@ title: "ɲɛ́fɔ"
 description: "Entrée du lexique (bamadaba) : ɲɛ́fɔ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) expliquer
-    - *ex.* í ɲɛ́fora  fɛ́n mín ná, í tɛ́ sé k'á ɲɛ́fɔ — ce que tu n'as fait qu'apercevoir, tu ne peux en parler clairement
+    - *ex.* í ɲɛ́fora  fɛ́n mín ná, í tɛ́ sé k'á ɲɛ́fɔ
+      — *ce que tu n'as fait qu'apercevoir, tu ne peux en parler clairement*
 
 ## ɲɛ́fɔ
 

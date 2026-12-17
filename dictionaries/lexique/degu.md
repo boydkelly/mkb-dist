@@ -4,7 +4,7 @@ title: "degu — degu, dègu"
 description: "Forme écrite degu : degu, dègu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,23 +22,29 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - être gêné, oppressé
-    - *ex.* a ma degu. — Il n'est pas oppressé
-    - *ex.* degu t'a kan — Il n'est pas gêné.
+    - *ex.* a ma degu.
+      — *Il n'est pas oppressé*
+    - *ex.* degu t'a kan
+      — *Il n'est pas gêné.*
 
 ## dègu
 
 *youssouf (dyu)*
 
 - être gêné, oppressé
-    - *ex.* a ma degu — Il n’est pas oppressé.
-    - *ex.* degu t’a kan — Il n’est pas gêné.
+    - *ex.* a ma degu
+      — *Il n’est pas oppressé.*
+    - *ex.* degu t’a kan
+      — *Il n’est pas gêné.*
 
 ## dègu
 
 *coulibaly (dyu)*
 
 - être gêné, oppressé
-    - *ex.* a ma degu — Il n'est pas oppressé
-    - *ex.* degu t'a kan — Il n'est pas gêné
+    - *ex.* a ma degu
+      — *Il n'est pas oppressé*
+    - *ex.* degu t'a kan
+      — *Il n'est pas gêné*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲu — ɲú, ɲún"
 description: "Forme écrite ɲu : ɲú, ɲún (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) mettre un fardeau sur la tête
-    - *ex.* í tɛ́  né ɲú  sègi lá ? — pose le panier sur ma tête
+    - *ex.* í tɛ́  né ɲú  sègi lá ?
+      — *pose le panier sur ma tête*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

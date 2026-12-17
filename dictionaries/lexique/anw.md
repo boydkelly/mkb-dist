@@ -4,7 +4,7 @@ title: "anw — ánw, ún"
 description: "Forme écrite anw : ánw, ún (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (pers) 1PL EMPH
-    - *ex.* jɔ́n ní  jɔ́n b'á fɛ̀  kà táa ? - ánw ! — qui veut partir ? - nous !
+    - *ex.* jɔ́n ní  jɔ́n b'á fɛ̀  kà táa ? - ánw !
+      — *qui veut partir ? - nous !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

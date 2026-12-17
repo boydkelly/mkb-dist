@@ -4,7 +4,7 @@ title: "mìsiden"
 description: "Entrée du lexique (julakan, bamadaba) : mìsiden, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,6 +27,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) génisse
-    - *ex.* jùru bɛ́  mìsiden ń'à bá fára — la corde sépare le veau de sa mère (prov) (la dette va séparer le débiteur du créancier, finie l'amitié !)
+    - *ex.* jùru bɛ́  mìsiden ń'à bá fára
+      — *la corde sépare le veau de sa mère (prov) (la dette va séparer le débiteur du créancier, finie l'amitié !)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

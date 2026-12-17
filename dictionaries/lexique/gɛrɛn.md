@@ -4,7 +4,7 @@ title: "gɛrɛn — gwɛ̀rɛn, gwɛ́rɛ, gwɛ́rɛn, gɛ̀rɛn, gɛ́rɛ, gɛ�
 description: "Forme écrite gɛrɛn : gwɛ̀rɛn, gwɛ́rɛ, gwɛ́rɛn, gɛ̀rɛn, gɛ́rɛ, gɛ́rɛn (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,14 +27,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) tarir
-    - *ex.* dàla bɛ́ gɛ̀rɛn fíyɛn ní  tìle fɛ̀ — le vent et le soleil assèchent le marais
+    - *ex.* dàla bɛ́ gɛ̀rɛn fíyɛn ní  tìle fɛ̀
+      — *le vent et le soleil assèchent le marais*
 
 ## gɛ́rɛn
 
 *bamadaba (bm)*
 
 - (n) ocre
-    - *ex.* fìni dònna  gɛ́rɛ lá — l'habit a été teint en ocre
+    - *ex.* fìni dònna  gɛ́rɛ lá
+      — *l'habit a été teint en ocre*
 
 ## gɛ́rɛn
 

@@ -4,7 +4,7 @@ title: "màáni"
 description: "Entrée du lexique (bamadaba) : màáni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) groupe de femmes
-  - groupe d'entr'aide
+- groupe d'entr'aide
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

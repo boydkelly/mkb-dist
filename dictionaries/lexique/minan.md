@@ -4,7 +4,7 @@ title: "minan — minan, mìnan"
 description: "Forme écrite minan : minan, mìnan (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,24 +22,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - affaire, ustensile
-    - *ex.* Awa taga ra minanw ko kɔda la. — Awa est allée laver les ustensiles au bord du marigot.
-    - *ex.* baaraminan — outil
+    - *ex.* Awa taga ra minanw ko kɔda la.
+      — *Awa est allée laver les ustensiles au bord du marigot.*
+    - *ex.* baaraminan
+      — *outil*
 
 ## mìnan
 
 *youssouf (dyu)*
 
 - affaire, ustensile
-    - *ex.* Awa taga la minanw ko kɔda la — Awa est allé laver les ustensiles au bord du marigot.
-    - *ex.* baaraminan — Outil
+    - *ex.* Awa taga la minanw ko kɔda la
+      — *Awa est allé laver les ustensiles au bord du marigot.*
+    - *ex.* baaraminan
+      — *Outil*
 
 ## mìnan
 
 *coulibaly (dyu)*
 
 - affaire, ustensile
-    - *ex.* Awa taara minanw ko kɔda la — Awa est allée laver les ustensiles au bord du marigot
-    - *ex.* baaraminan — outil
+    - *ex.* Awa taara minanw ko kɔda la
+      — *Awa est allée laver les ustensiles au bord du marigot*
+    - *ex.* baaraminan
+      — *outil*
 
 ## mìnan
 

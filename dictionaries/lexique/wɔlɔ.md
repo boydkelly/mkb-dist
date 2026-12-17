@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "wɔlɔ — wɔlɔ, wɔ̀lɔ, wɔ́lɔ"
-description: "Forme écrite wɔlɔ : wɔlɔ, wɔ̀lɔ, wɔ́lɔ (youssouf, bamadaba ; 3 entrées, 3 sens)."
+title: "wɔlɔ — wɔlɔ, wɔlɔni, wɔlɔnin, wɔ̀lɔ, wɔ́lɔ"
+description: "Forme écrite wɔlɔ : wɔlɔ, wɔlɔni, wɔlɔnin, wɔ̀lɔ, wɔ́lɔ (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -14,10 +14,22 @@ x-form: "wɔlɔ"
 x-form-loose: "wolo"
 x-surfaces:
   - "wɔlɔ"
+  - "wɔlɔni"
+  - "wɔlɔnin"
   - "wɔ̀lɔ"
   - "wɔ́lɔ"
-x-dicts: [youssouf, bamadaba]
+x-dicts: [julakan, youssouf, bamadaba]
 ---
+
+## wɔlɔ
+
+*julakan (dyu)*
+
+- (n) perdrix
+    - *ex.* Ele ka wɔlɔni min faga, dɔ ka o fan cɛ.
+      — *La perdrix que tu as tuée, quelqu’un d’autre en a ramassé les œufs.*
+    - *ex.* Wɔlɔnin ma kuru ban, kiri kɔnɔntɔn !
+      — *La perdrix ne couve pas encore, et déjà neuf œufs !*
 
 ## wɔ̀lɔ
 
@@ -36,6 +48,6 @@ x-dicts: [youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) badamiers
-  - jaune sale
+- jaune sale
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

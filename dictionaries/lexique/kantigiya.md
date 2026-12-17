@@ -4,7 +4,7 @@ title: "kántigiya"
 description: "Entrée du lexique (julakan, bamadaba) : kántigiya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,13 +26,15 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) fidélité
-    - *ex.* kántigiya mán ɲì  fàn kélen fɛ̀ — la fidélité doit être réciproque
+    - *ex.* kántigiya mán ɲì  fàn kélen fɛ̀
+      — *la fidélité doit être réciproque*
 
 ## kántigiya
 
 *bamadaba (bm)*
 
 - (v vi) être fidèle
-    - *ex.* í yé  mín fɔ́, í y'á bɔ́  ò síra fɛ̀, í kántigiyara — tu as fait ce que tu as promis, tu as été fidèle
+    - *ex.* í yé  mín fɔ́, í y'á bɔ́  ò síra fɛ̀, í kántigiyara
+      — *tu as fait ce que tu as promis, tu as été fidèle*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

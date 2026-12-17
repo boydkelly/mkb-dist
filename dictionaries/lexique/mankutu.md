@@ -4,7 +4,7 @@ title: "mànkutu"
 description: "Entrée du lexique (bamadaba) : mànkutu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,13 +20,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) éloge
-  - adjectif qualificatif
+- adjectif qualificatif
 
 ## mànkutu
 
 *bamadaba (bm)*
 
 - (v vt) faire l'éloge
-    - *ex.* mɔ̀gɔ ɲà ó ɲà, í tɛ́ sé k'í yɛ̀rɛ mànkutu — si bon qu'on soit, on ne fait pas son propre éloge
+    - *ex.* mɔ̀gɔ ɲà ó ɲà, í tɛ́ sé k'í yɛ̀rɛ mànkutu
+      — *si bon qu'on soit, on ne fait pas son propre éloge*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

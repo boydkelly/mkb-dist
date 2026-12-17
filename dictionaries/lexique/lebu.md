@@ -4,7 +4,7 @@ title: "lebu — lebu, lèbu"
 description: "Forme écrite lebu : lebu, lèbu (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,6 +35,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) déshonorer
-    - *ex.* à y'á lèbu  jàma bɛ́ɛ ɲɛ́ ná — il l'a humilié devant toute la foule
+    - *ex.* à y'á lèbu  jàma bɛ́ɛ ɲɛ́ ná
+      — *il l'a humilié devant toute la foule*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

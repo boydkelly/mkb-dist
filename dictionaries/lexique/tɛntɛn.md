@@ -4,7 +4,7 @@ title: "tɛntɛn — tɛntɛn, tɛ́ntɛn"
 description: "Forme écrite tɛntɛn : tɛntɛn, tɛ́ntɛn (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,27 +23,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - tamiser
-    - *ex.* muso ka mugu tɛntɛn. — La femme a tamisé la poudre.
+    - *ex.* muso ka mugu tɛntɛn.
+      — *La femme a tamisé la poudre.*
 
 ## tɛ́ntɛn
 
 *youssouf (dyu)*
 
 - tamiser
-    - *ex.* muso ka mugu tɛntɛn — La femme a tamisé la poudre.
+    - *ex.* muso ka mugu tɛntɛn
+      — *La femme a tamisé la poudre.*
 
 ## tɛ́ntɛn
 
 *coulibaly (dyu)*
 
 - tamiser
-    - *ex.* muso ka mugu tɛntɛn — La femme a tamisé la poudre
+    - *ex.* muso ka mugu tɛntɛn
+      — *La femme a tamisé la poudre*
 
 ## tɛ́ntɛn
 
 *bamadaba (bm)*
 
 - (v vt) tamiser
-  - vanner
+- vanner
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

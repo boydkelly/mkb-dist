@@ -4,7 +4,7 @@ title: "dolo — dolo, dòlo, lolo"
 description: "Forme écrite dolo : dolo, dòlo, lolo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,9 +23,12 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Étoile
-    - *ex.* sigi dolo — étoile du matin, vénus
-    - *ex.* dolo kujan, dolo kuma — comète
-    - *ex.* dolo binta — étoile filante
+    - *ex.* sigi dolo
+      — *étoile du matin, vénus*
+    - *ex.* dolo kujan, dolo kuma
+      — *comète*
+    - *ex.* dolo binta
+      — *étoile filante*
 
 ## dòlo
 

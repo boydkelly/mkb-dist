@@ -4,7 +4,7 @@ title: "jagokɛla — jagokɛla, jàgokɛla"
 description: "Forme écrite jagokɛla : jagokɛla, jàgokɛla (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - commerçant
-    - *ex.* bɛɛ kɛ la jagokɛla ye sisan. — Tout le monde est devenu commerçant aujourd'hui.
+    - *ex.* bɛɛ kɛ la jagokɛla ye sisan.
+      — *Tout le monde est devenu commerçant aujourd'hui.*
 
 ## jàgokɛla
 
 *youssouf (dyu)*
 
 - commercant
-    - *ex.* bɛɛ kɛ la jagokɛla ye sisan — Tout le monde est devenu commerçant aujourd’hui.
+    - *ex.* bɛɛ kɛ la jagokɛla ye sisan
+      — *Tout le monde est devenu commerçant aujourd’hui.*
 
 ## jàgokɛla
 
 *coulibaly (dyu)*
 
 - commerçant
-    - *ex.* bɛɛ kɛla jagokɛla ye sisan — Tout le monde est devenu commerçant aujourd'hui
+    - *ex.* bɛɛ kɛla jagokɛla ye sisan
+      — *Tout le monde est devenu commerçant aujourd'hui*
 
 ## jàgokɛla
 

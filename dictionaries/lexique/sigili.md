@@ -4,7 +4,7 @@ title: "sìgili"
 description: "Entrée du lexique (bamadaba) : sìgili, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) action de fonder
-  - circoncision
-    - *ex.* ní  sìgili kɛ́ra kàban... — quand la circoncision est terminée ...
+- circoncision
+    - *ex.* ní  sìgili kɛ́ra kàban...
+      — *quand la circoncision est terminée ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

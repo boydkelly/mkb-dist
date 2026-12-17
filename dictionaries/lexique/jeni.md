@@ -4,7 +4,7 @@ title: "jeni — jeni, jèni"
 description: "Forme écrite jeni : jeni, jèni (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,40 +22,56 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - brûler
-    - *ex.* n ya bon jenina. — Ma maison a brûlé.
-    - *ex.* a ka sɛbɛfle jeni — Il a brûlé une feuille de papier.
-    - *ex.* n ka n yɛrɛ jeni. — Je me suis brûlé.
-    - *ex.* sogo jeninen le wa ? — Est-ce que la viande est grillée.
-    - *ex.* jenili caaman b'a disi la. — Il a beaucoup de brûlures sur la poitrine.
+    - *ex.* n ya bon jenina.
+      — *Ma maison a brûlé.*
+    - *ex.* a ka sɛbɛfle jeni
+      — *Il a brûlé une feuille de papier.*
+    - *ex.* n ka n yɛrɛ jeni.
+      — *Je me suis brûlé.*
+    - *ex.* sogo jeninen le wa ?
+      — *Est-ce que la viande est grillée.*
+    - *ex.* jenili caaman b'a disi la.
+      — *Il a beaucoup de brûlures sur la poitrine.*
 
 ## jèni
 
 *youssouf (dyu)*
 
 - brûler
-    - *ex.* n ya bon jeni na — Ma maison a brûlé.
-    - *ex.* a ka sɛbɛ fla jeni — Il a brûlé une feuille de papier.
-    - *ex.* n ka n yɛrɛ jeni — Je me suis brûlé.
-    - *ex.* sogo jeninin le wa ? — Est-ce que c’est de la viande grillée ?
-    - *ex.* jenili caman b’a disi la — Il a beaucoup de brûlures sur la poitrine.
+    - *ex.* n ya bon jeni na
+      — *Ma maison a brûlé.*
+    - *ex.* a ka sɛbɛ fla jeni
+      — *Il a brûlé une feuille de papier.*
+    - *ex.* n ka n yɛrɛ jeni
+      — *Je me suis brûlé.*
+    - *ex.* sogo jeninin le wa ?
+      — *Est-ce que c’est de la viande grillée ?*
+    - *ex.* jenili caman b’a disi la
+      — *Il a beaucoup de brûlures sur la poitrine.*
 
 ## jèni
 
 *coulibaly (dyu)*
 
 - brûler
-    - *ex.* n ta bon jenina — Ma maison a brûlé
-    - *ex.* a ka sɛbɛfle jeni — Il a brûlé une feuille de papier
-    - *ex.* n ka n yɛrɛ jeni — Je me suis brûlé
-    - *ex.* sogo jeninen lo wa ? — Est-ce que la viande est grillée
-    - *ex.* jenili caman b'a disi la — Il a beaucoup de brûlures sur la poitrine
+    - *ex.* n ta bon jenina
+      — *Ma maison a brûlé*
+    - *ex.* a ka sɛbɛfle jeni
+      — *Il a brûlé une feuille de papier*
+    - *ex.* n ka n yɛrɛ jeni
+      — *Je me suis brûlé*
+    - *ex.* sogo jeninen lo wa ?
+      — *Est-ce que la viande est grillée*
+    - *ex.* jenili caman b'a disi la
+      — *Il a beaucoup de brûlures sur la poitrine*
 
 ## jèni
 
 *bamadaba (bm)*
 
 - (v vt) griller
-  - émouvoir fortement
-    - *ex.* ò kúma yé  né sɔ̀n jèni — cette parole m'a remué jusqu'au tréfonds de l'âme
+- émouvoir fortement
+    - *ex.* ò kúma yé  né sɔ̀n jèni
+      — *cette parole m'a remué jusqu'au tréfonds de l'âme*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

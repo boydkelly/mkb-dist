@@ -4,7 +4,7 @@ title: "láfoni"
 description: "Entrée du lexique (bamadaba) : láfoni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) déplier
-    - *ex.* í sèn láfoni — s'étirer les jambes
-  - libérer
-    - *ex.* nìn kúma yé  bɛ́ɛ láfoni — ces paroles ont soulagé tout le monde
+    - *ex.* í sèn láfoni
+      — *s'étirer les jambes*
+- libérer
+    - *ex.* nìn kúma yé  bɛ́ɛ láfoni
+      — *ces paroles ont soulagé tout le monde*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

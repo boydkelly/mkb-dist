@@ -4,7 +4,7 @@ title: "fingifɔngɔ — fìngifɔngɔ, fíngifɔngɔ"
 description: "Forme écrite fingifɔngɔ : fìngifɔngɔ, fíngifɔngɔ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) essouflé
-    - *ex.* à fíngifɔngɔ dòn — il est essoufflé
+    - *ex.* à fíngifɔngɔ dòn
+      — *il est essoufflé*
 
 ## fíngifɔngɔ
 
 *bamadaba (bm)*
 
 - (v vi) perdre ses forces
-    - *ex.* à bòlila  fɔ́ kà fíngifɔngɔ — il courut à perdre haleine
+    - *ex.* à bòlila  fɔ́ kà fíngifɔngɔ
+      — *il courut à perdre haleine*
 
 ## fíngifɔngɔ
 

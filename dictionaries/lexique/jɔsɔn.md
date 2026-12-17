@@ -4,7 +4,7 @@ title: "jɔ́sɔn"
 description: "Entrée du lexique (bamadaba) : jɔ́sɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) bourrer
-    - *ex.* ɲɛ́najɛyɔrɔ lá, mɔ̀gɔ jɔ́sɔnnen ɲɔ́gɔn kàn — au spectacle, les gens sont pressés les uns sur les autres
-    - *ex.* ń nú jɔ́sɔnnen — j'ai le nez bouché
+    - *ex.* ɲɛ́najɛyɔrɔ lá, mɔ̀gɔ jɔ́sɔnnen ɲɔ́gɔn kàn
+      — *au spectacle, les gens sont pressés les uns sur les autres*
+    - *ex.* ń nú jɔ́sɔnnen
+      — *j'ai le nez bouché*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "syɛdenba — shyɛ̀ den ba, shɛ̀ den ba, syɛ̀denba, sɛ̀ den ba"
 description: "Forme écrite syɛdenba : shyɛ̀ den ba, shɛ̀ den ba, syɛ̀denba, sɛ̀ den ba (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,6 +25,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) **[shyɛ...]** — poule avec ses petits
-  - Les Pléiades
+- Les Pléiades
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

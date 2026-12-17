@@ -4,7 +4,7 @@ title: "mɔn — mɔn, mɔ̀n, mɔ́, mɔ́n"
 description: "Forme écrite mɔn : mɔn, mɔ̀n, mɔ́, mɔ́n (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,17 +25,21 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - pêcher
-    - *ex.* a taga ra kɔ la ka jɛge mɔn. — Il est allé à la rivière pour pêcher.
-    - *ex.* mɔnnikɛla lo. — C'est un pêcheur.
-  - mettre en boule
-    - *ex.* a ka tulu mɔn. — Il a mis l'huile en boule.
+    - *ex.* a taga ra kɔ la ka jɛge mɔn.
+      — *Il est allé à la rivière pour pêcher.*
+    - *ex.* mɔnnikɛla lo.
+      — *C'est un pêcheur.*
+- mettre en boule
+    - *ex.* a ka tulu mɔn.
+      — *Il a mis l'huile en boule.*
 
 ## mɔ̀n
 
 *julakan (dyu)*
 
 - frotter
-    - *ex.* su o su a bɛ tulufariman mɔn a fari la. — Chaque soir il se frotte le corps avec de la pommade.
+    - *ex.* su o su a bɛ tulufariman mɔn a fari la.
+      — *Chaque soir il se frotte le corps avec de la pommade.*
     - *cf. syn.* jɔsi
 
 ## mɔ́n
@@ -43,44 +47,52 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - pêcher
-    - *ex.* a taga la kɔ la ka jɛgɛ mɔn — Il est allé à la rivière pour pêcher.
-    - *ex.* mɔnnikɛla le — C’est un pêcheur.
+    - *ex.* a taga la kɔ la ka jɛgɛ mɔn
+      — *Il est allé à la rivière pour pêcher.*
+    - *ex.* mɔnnikɛla le
+      — *C’est un pêcheur.*
 
 ## mɔ́n
 
 *youssouf (dyu)*
 
 - mettre en boule
-    - *ex.* a ka tulu mɔn — Il a mis l’huile en boule.
+    - *ex.* a ka tulu mɔn
+      — *Il a mis l’huile en boule.*
 
 ## mɔ̀n
 
 *youssouf (dyu)*
 
 - frotter
-    - *ex.* su o su a bɛ tulufariman mɔn a fari la — Chaque soir il se frotte le corps avec de la pommade brulante.
+    - *ex.* su o su a bɛ tulufariman mɔn a fari la
+      — *Chaque soir il se frotte le corps avec de la pommade brulante.*
 
 ## mɔ́n
 
 *coulibaly (dyu)*
 
 - mettre en boule
-    - *ex.* a ka tulu mɔn — Il a mis l'huile en boule
+    - *ex.* a ka tulu mɔn
+      — *Il a mis l'huile en boule*
 
 ## mɔ̀n
 
 *coulibaly (dyu)*
 
 - pêcher
-    - *ex.* a taara kɔ la ka jɛge mɔn — Il est allé à la rivière pour pêcher
-    - *ex.* mɔnnikɛla lo — C'est un pêcheur
+    - *ex.* a taara kɔ la ka jɛge mɔn
+      — *Il est allé à la rivière pour pêcher*
+    - *ex.* mɔnnikɛla lo
+      — *C'est un pêcheur*
 
 ## mɔ̀n
 
 *coulibaly (dyu)*
 
 - frotter
-    - *ex.* su o su a be tulufariman mɔn a fari la — Chaque soir il se frotte le corps avec de la pommade brulante
+    - *ex.* su o su a be tulufariman mɔn a fari la
+      — *Chaque soir il se frotte le corps avec de la pommade brulante*
 
 ## mɔ́n
 

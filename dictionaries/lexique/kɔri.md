@@ -4,7 +4,7 @@ title: "kɔri — kɔ̀ri, kɔ́ri"
 description: "Forme écrite kɔri : kɔ̀ri, kɔ́ri (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (prt) est-ce que
-    - *ex.* kɔ̀'í ká kɛ́nɛ ? — tu vas bien ? (nuances diverses : insistance ...)
+    - *ex.* kɔ̀'í ká kɛ́nɛ ?
+      — *tu vas bien ? (nuances diverses : insistance ...)*
 
 ## kɔ̀ri
 
@@ -36,7 +37,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) toucher légèrement
-  - mordiller à l'hameçon
-  - gratter
+- mordiller à l'hameçon
+- gratter
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

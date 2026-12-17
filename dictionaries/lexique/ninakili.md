@@ -4,7 +4,7 @@ title: "ninakili — ninakili, nínakili"
 description: "Forme écrite ninakili : ninakili, nínakili (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - respirer
-    - *ex.* banabaatɔ bɛ ninakili koɲuman — le malade respire bien
+    - *ex.* banabaatɔ bɛ ninakili koɲuman
+      — *le malade respire bien*
 - respiration
 
 ## nínakili
@@ -30,8 +31,10 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) respiration
-    - *ex.* à yé nínakili dòn ò núwo kɔ́nɔ ní à dáfiyɛn yé (gn 2, 7) — il lui insuffla dans ses narines le souffle de vie
-    - *ex.* sìisan b'á nínakili dègun, à tɛ́ sé  kà fíyɛn mìna k'à bìla — l'asthme gêne sa respiration, il ne peut  ni inspirer ni expirer
+    - *ex.* à yé nínakili dòn ò núwo kɔ́nɔ ní à dáfiyɛn yé (gn 2, 7)
+      — *il lui insuffla dans ses narines le souffle de vie*
+    - *ex.* sìisan b'á nínakili dègun, à tɛ́ sé  kà fíyɛn mìna k'à bìla
+      — *l'asthme gêne sa respiration, il ne peut  ni inspirer ni expirer*
 
 ## nínakili
 

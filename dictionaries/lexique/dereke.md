@@ -4,7 +4,7 @@ title: "dereke — derege, dereke, dèreke"
 description: "Forme écrite dereke : derege, dereke, dèreke (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - **derege** — chemise
-    - *ex.* dereke bɛ ne fɛ. — J'ai une chemise.
+    - *ex.* dereke bɛ ne fɛ.
+      — *J'ai une chemise.*
     - *cf. syn.* tiriko
 
 ## dèreke
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - chemise
-    - *ex.* derekeba — Boubou
+    - *ex.* derekeba
+      — *Boubou*
 
 ## dèreke
 
 *coulibaly (dyu)*
 
 - chemise
-    - *ex.* dèrekeba — boubou
+    - *ex.* dèrekeba
+      — *boubou*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

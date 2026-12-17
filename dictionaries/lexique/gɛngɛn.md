@@ -4,7 +4,7 @@ title: "gɛngɛn — gwɛ́ngwɛn, gɛ́ngɛn"
 description: "Forme écrite gɛngɛn : gwɛ́ngwɛn, gɛ́ngɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire paître
-    - *ex.* fúla bɛ́  kà mìsi gɛ́n-gɛ́n  kà nà — le peul est en train de ramener les vaches
+    - *ex.* fúla bɛ́  kà mìsi gɛ́n-gɛ́n  kà nà
+      — *le peul est en train de ramener les vaches*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

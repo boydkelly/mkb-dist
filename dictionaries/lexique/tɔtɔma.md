@@ -4,7 +4,7 @@ title: "tɔ̀tɔma"
 description: "Entrée du lexique (bamadaba) : tɔ̀tɔma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi/vr) reculer
-    - *ex.* à y'í tɔ̀tɔma à kɔ́ lá — il a marché à reculons
+    - *ex.* à y'í tɔ̀tɔma à kɔ́ lá
+      — *il a marché à reculons*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

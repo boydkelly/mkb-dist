@@ -4,7 +4,7 @@ title: "fu — fu, fù, fú"
 description: "Forme écrite fu : fu, fù, fú (julakan, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - fibre, éponge
-    - *ex.* kɔrɔninfu — fibre de coton
+    - *ex.* kɔrɔninfu
+      — *fibre de coton*
 
 ## fú
 
@@ -42,7 +43,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - fibre, éponge
-    - *ex.* kɔrɔninfu — Fibre de coton
+    - *ex.* kɔrɔninfu
+      — *Fibre de coton*
 
 ## fú
 
@@ -55,19 +57,23 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - fibre, éponge
-    - *ex.* kɔrɔninfu — fibre de coton
+    - *ex.* kɔrɔninfu
+      — *fibre de coton*
 
 ## fù
 
 *bamadaba (bm)*
 
 - (n) fibre
-    - *ex.* dàfu fúgan — tresser des fibres de chanvre
-  - lanière d'écorce fibreuse
-    - *ex.* ɲámafu — écorce de "ɲama" (sert de lien)
-  - éponge végétale
-  - fibre de viande
-    - *ex.* sògofu bálanna  né ɲí ná — il me reste des fibres de viande entre les dents
+    - *ex.* dàfu fúgan
+      — *tresser des fibres de chanvre*
+- lanière d'écorce fibreuse
+    - *ex.* ɲámafu
+      — *écorce de "ɲama" (sert de lien)*
+- éponge végétale
+- fibre de viande
+    - *ex.* sògofu bálanna  né ɲí ná
+      — *il me reste des fibres de viande entre les dents*
 
 ## fú
 
@@ -80,15 +86,18 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (adv) inutilement
-    - *ex.* né ká wári tíɲɛna fú — j'ai dépensé mon argent pour rien
-  - gratis
-    - *ex.* à díra  é mà fú — on te le donne gratis
+    - *ex.* né ká wári tíɲɛna fú
+      — *j'ai dépensé mon argent pour rien*
+- gratis
+    - *ex.* à díra  é mà fú
+      — *on te le donne gratis*
 
 ## fú
 
 *bamadaba (bm)*
 
 - (adj) inutile
-    - *ex.* kúmafu — parole sans valeur
+    - *ex.* kúmafu
+      — *parole sans valeur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

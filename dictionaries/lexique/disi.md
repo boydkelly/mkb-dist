@@ -4,7 +4,7 @@ title: "disi — disi, dìsi, dísi"
 description: "Forme écrite disi : disi, dìsi, dísi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -41,7 +41,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - poitrine, thorax
-    - *ex.* disida — poitrine, poitrail
+    - *ex.* disida
+      — *poitrine, poitrail*
 
 ## dìsi
 
@@ -54,8 +55,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) poitrine
-    - *ex.* à dísi b'á dími — il a mal à la poitrine
-    - *ex.* à b'á dísi wúsu — il fait des inhalations
+    - *ex.* à dísi b'á dími
+      — *il a mal à la poitrine*
+    - *ex.* à b'á dísi wúsu
+      — *il fait des inhalations*
     - *cf. syn.* kɔ́gɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "gbangalan — gbangalan, gbàngalan"
 description: "Forme écrite gbangalan : gbangalan, gbàngalan (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - exposé a l’air
-    - *ex.* a nyin bɛ gbangalan — Sa dent est exposée à l’air
+    - *ex.* a nyin bɛ gbangalan
+      — *Sa dent est exposée à l’air*
 
 ## gbàngalan
 
 *coulibaly (dyu)*
 
 - exposé à l'air
-    - *ex.* a nyin be gbangalan — Sa dent est exposée à l'air
+    - *ex.* a nyin be gbangalan
+      — *Sa dent est exposée à l'air*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

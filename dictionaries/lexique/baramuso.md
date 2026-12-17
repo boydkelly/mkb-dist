@@ -4,7 +4,7 @@ title: "baramuso — baramuso, báramuso"
 description: "Forme écrite baramuso : baramuso, báramuso (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - femme préferée d'un polygame
-    - *ex.* baramuso, i ta ye i ka kow ye. — Femme préférée tes affaires t'appartiennent.
+    - *ex.* baramuso, i ta ye i ka kow ye.
+      — *Femme préférée tes affaires t'appartiennent.*
 
 ## báramuso
 

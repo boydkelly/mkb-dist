@@ -4,7 +4,7 @@ title: "jara — jara, jàra"
 description: "Forme écrite jara : jara, jàra (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - lion
-    - *ex.* misiden tɛ jara lɔn, nka a facɛ k’a lɔn. — Le veau ne connait pas le lion, mais son père le connait.
-    - *ex.* n bena jara mina. — Je vais à la scelle.
+    - *ex.* misiden tɛ jara lɔn, nka a facɛ k’a lɔn.
+      — *Le veau ne connait pas le lion, mais son père le connait.*
+    - *ex.* n bena jara mina.
+      — *Je vais à la scelle.*
     - *cf.* wara
 
 ## jàra
@@ -44,6 +46,6 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 
 - (n) lion
     - *cf. syn.* wáraba
-  - fétiche
+- fétiche
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

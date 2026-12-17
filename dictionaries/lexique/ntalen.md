@@ -4,7 +4,7 @@ title: "ntalen — ntalen, ntàlen, ntàlon, talen"
 description: "Forme écrite ntalen : ntalen, ntàlen, ntàlon, talen (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (n) conte, proverbe
-  - araignée
+- araignée
 - (v) raconter
-    - *ex.* a bɛ talen la. — Il raconte une histoire.
+    - *ex.* a bɛ talen la.
+      — *Il raconte une histoire.*
     - *cf. syn.* zaana
     - *cf.* digamu
 
@@ -53,6 +54,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) conte
-    - *ex.* ntàlen dá — dire des proverbes
+    - *ex.* ntàlen dá
+      — *dire des proverbes*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

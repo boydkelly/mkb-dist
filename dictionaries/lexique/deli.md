@@ -4,7 +4,7 @@ title: "deli — dèli, déli, dɛ̀li, dɛ́li"
 description: "Forme écrite deli : dèli, déli, dɛ̀li, dɛ́li (coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,40 +24,48 @@ x-dicts: [coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - être habitué
-    - *ex.* u delila nɛnɛ la — Ils sont habitués au froid
-    - *ex.* a ma deli ka taa yan — Il n'a pas l'habitude d'aller là-bas
+    - *ex.* u delila nɛnɛ la
+      — *Ils sont habitués au froid*
+    - *ex.* a ma deli ka taa yan
+      — *Il n'a pas l'habitude d'aller là-bas*
 
 ## dèli
 
 *bamadaba (bm)*
 
 - (n) habitude
-  - amitié
-  - ami
-    - *ex.* dèli fára mán dí ! — il est diificile de se séparer d'un ami
+- amitié
+- ami
+    - *ex.* dèli fára mán dí !
+      — *il est diificile de se séparer d'un ami*
 
 ## dèli
 
 *bamadaba (bm)*
 
 - (v vi) avoir l'habitude
-    - *ex.* ń dèlila  kà táa Bàmakɔ — il m'est arrivé d'aller à Bamakɔ
-    - *ex.* ń tɛ́ sé  kà dèli yàn — je n'arriverai pas à m'habituer ici
+    - *ex.* ń dèlila  kà táa Bàmakɔ
+      — *il m'est arrivé d'aller à Bamakɔ*
+    - *ex.* ń tɛ́ sé  kà dèli yàn
+      — *je n'arriverai pas à m'habituer ici*
 
 ## déli
 
 *bamadaba (bm)*
 
 - (n) supplique
-    - *ex.* déli dòn — c'est une prière (sous-entendu : ce n'est pas une contrainte)
+    - *ex.* déli dòn
+      — *c'est une prière (sous-entendu : ce n'est pas une contrainte)*
 
 ## déli
 
 *bamadaba (bm)*
 
 - (v vt) supplier
-    - *ex.* à yé ń déli  wári lá — il m'a demandé de l'argent
-    - *ex.* à yé  wári déli  né lá — je t'en prie, je t'en supplie, s'il te plaît
+    - *ex.* à yé ń déli  wári lá
+      — *il m'a demandé de l'argent*
+    - *ex.* à yé  wári déli  né lá
+      — *je t'en prie, je t'en supplie, s'il te plaît*
     - *ex.* ń b'í déli
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

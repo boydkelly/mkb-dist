@@ -4,7 +4,7 @@ title: "kolɔnbaga — kolɔnbaga, kólɔnbaga"
 description: "Forme écrite kolɔnbaga : kolɔnbaga, kólɔnbaga (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - intellectuel
-    - *ex.* Mɔgɔ bɛ se ka kɛ kolɔnbaga ye, nka i tɛ se ka kɛ ko bɛɛ lɔnbaga ye. — On peut être un savant, mais on ne peut pas tout savoir.
+    - *ex.* Mɔgɔ bɛ se ka kɛ kolɔnbaga ye, nka i tɛ se ka kɛ ko bɛɛ lɔnbaga ye.
+      — *On peut être un savant, mais on ne peut pas tout savoir.*
 
 ## kólɔnbaga
 

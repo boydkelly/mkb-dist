@@ -4,7 +4,7 @@ title: "ntumu — ntumu, ntumuni, ntùmu"
 description: "Forme écrite ntumu : ntumu, ntumuni, ntùmu (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) chenille
-    - *ex.* ní  sìlantumu má jìgin, myɛ̀tɔ nà yɛ̀lɛn — (prov)si la chenille du karité ne descend pas, le gourmand va monter
+    - *ex.* ní  sìlantumu má jìgin, myɛ̀tɔ nà yɛ̀lɛn
+      — *(prov)si la chenille du karité ne descend pas, le gourmand va monter*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

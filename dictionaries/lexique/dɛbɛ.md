@@ -4,7 +4,7 @@ title: "dɛbɛ — dɛbɛ, dɛ̀bɛ, dɛ́bɛ"
 description: "Forme écrite dɛbɛ : dɛbɛ, dɛ̀bɛ, dɛ́bɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,21 +24,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - natte
-    - *ex.* a bɛ sunɔgɔla dɛbɛ kan. — Il dort sur la natte.
+    - *ex.* a bɛ sunɔgɔla dɛbɛ kan.
+      — *Il dort sur la natte.*
 
 ## dɛ̀bɛ
 
 *youssouf (dyu)*
 
 - natte
-    - *ex.* à bɛ sunɔgɔ la dɛbɛ kan — Il dort sur la natte.
+    - *ex.* à bɛ sunɔgɔ la dɛbɛ kan
+      — *Il dort sur la natte.*
 
 ## dɛ̀bɛ
 
 *coulibaly (dyu)*
 
 - natte
-    - *ex.* a be sunɔgɔla dɛbɛ kan — Il dort sur la natte
+    - *ex.* a be sunɔgɔla dɛbɛ kan
+      — *Il dort sur la natte*
 
 ## dɛbɛ
 
@@ -51,7 +54,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (num) quarante
-    - *ex.* dɛ̀bɛ ní  tán — cinquante  (40 et 10 = 50)
+    - *ex.* dɛ̀bɛ ní  tán
+      — *cinquante  (40 et 10 = 50)*
     - *cf. syn.* bí náani
 
 ## dɛ́bɛ
@@ -59,7 +63,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) utérus
-    - *ex.* à yé  dɛ́bɛ tà — elle a conçu
+    - *ex.* à yé  dɛ́bɛ tà
+      — *elle a conçu*
 
 ## dɛ́bɛ
 

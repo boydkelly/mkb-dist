@@ -4,7 +4,7 @@ title: "kɔgɛn — kɔ́ gwɛ́n, kɔ́gɛ́n"
 description: "Forme écrite kɔgɛn : kɔ́ gwɛ́n, kɔ́gɛ́n (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) **[gw]** — pourchasser
-  - pousser devant soi
+- pousser devant soi
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

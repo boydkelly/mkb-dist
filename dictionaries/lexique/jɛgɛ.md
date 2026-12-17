@@ -4,7 +4,7 @@ title: "jɛgɛ — jɛgɛ, jɛ́gɛ"
 description: "Forme écrite jɛgɛ : jɛgɛ, jɛ́gɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - poisson
-    - *ex.* jɛgɛ ma di ni sogo ye wa? — Est-ce que tu n'aimes pas mieux le poisson que la viande?
-    - *ex.* jɛgɛ wusu — poisson fumée
+    - *ex.* jɛgɛ ma di ni sogo ye wa?
+      — *Est-ce que tu n'aimes pas mieux le poisson que la viande?*
+    - *ex.* jɛgɛ wusu
+      — *poisson fumée*
 
 ## jɛ́gɛ
 

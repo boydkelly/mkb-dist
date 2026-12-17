@@ -37,4 +37,5 @@ bɛ / tɛ situent dans un lieu ou un état.
 
 ## Où c’est enseigné
 
+- [Localisation (bɛ / tɛ)](../../corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md) — `corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md`
 - [LOCALISATION](../../corpus/cours/youssouf/seance_3.md) — `corpus/cours/youssouf/seance_3.md`

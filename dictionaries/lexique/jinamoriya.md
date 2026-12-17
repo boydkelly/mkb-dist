@@ -4,7 +4,7 @@ title: "jinamoriya"
 description: "Entrée du lexique (julakan) : jinamoriya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n.) magie
-    - *ex.* subagamuso bɛ jinamoriya kow kɛ. — La sorcière pratique la magie.
+    - *ex.* subagamuso bɛ jinamoriya kow kɛ.
+      — *La sorcière pratique la magie.*
     - *cf. syn.* subagaya, suya
     - *cf.* moriya
 

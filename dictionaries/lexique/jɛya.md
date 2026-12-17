@@ -4,7 +4,7 @@ title: "jɛ́ya"
 description: "Entrée du lexique (bamadaba) : jɛ́ya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,21 +21,24 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) blancheur
-  - propreté
-  - éclat
-  - innocence
+- propreté
+- éclat
+- innocence
 
 ## jɛ́ya
 
 *bamadaba (bm)*
 
 - (v) blanchir
-  - rendre propre
-  - rendre clair
-    - *ex.* à tùn y'á fɔ́  k'à jɛ́ya — il l'avait dit clairement
-  - justifier
-    - *ex.* kàna nkàlon tìgɛ  k'í yɛ̀rɛ jɛ́ya ! — ne mens pas pour te disculper !
-  - être convaincu
-    - *ex.* né jɛ́yalen b'á lá — j'en suis sûr
+- rendre propre
+- rendre clair
+    - *ex.* à tùn y'á fɔ́  k'à jɛ́ya
+      — *il l'avait dit clairement*
+- justifier
+    - *ex.* kàna nkàlon tìgɛ  k'í yɛ̀rɛ jɛ́ya !
+      — *ne mens pas pour te disculper !*
+- être convaincu
+    - *ex.* né jɛ́yalen b'á lá
+      — *j'en suis sûr*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

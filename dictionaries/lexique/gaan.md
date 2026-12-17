@@ -4,7 +4,7 @@ title: "gaan — gwáan, gáan"
 description: "Forme écrite gaan : gwáan, gáan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (onomat) bruit violent
-    - *ex.* à yé  dá túgu gáan ! — il a fermé violemment la porte, pan !
+    - *ex.* à yé  dá túgu gáan !
+      — *il a fermé violemment la porte, pan !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

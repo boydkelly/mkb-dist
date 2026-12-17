@@ -4,7 +4,7 @@ title: "ɲuman — nyuman, ɲuman, ɲùman, ɲúman"
 description: "Forme écrite ɲuman : nyuman, ɲuman, ɲùman, ɲúman (julakan, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,11 +25,15 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (adj) bon
-    - *ex.* buru ɲuman tɛ yen wa ? — Il n'y pas de bon pain là-bas ?
-    - *ex.* Jagofɛn ɲuman le bɛ a yɛrɛ fiyeere. — La bonne marchandise se vend d’elle-même.
-  - gentil
-    - *ex.* Ali ye mɔgɔ ɲuman ye. — Ali est une bonne personne.
-    - *ex.* o tun ye muso kɔrɔba ɲuman ye o ! — C'était une vieille très gentille !
+    - *ex.* buru ɲuman tɛ yen wa ?
+      — *Il n'y pas de bon pain là-bas ?*
+    - *ex.* Jagofɛn ɲuman le bɛ a yɛrɛ fiyeere.
+      — *La bonne marchandise se vend d’elle-même.*
+- gentil
+    - *ex.* Ali ye mɔgɔ ɲuman ye.
+      — *Ali est une bonne personne.*
+    - *ex.* o tun ye muso kɔrɔba ɲuman ye o !
+      — *C'était une vieille très gentille !*
     - *cf. syn.* diiman
 
 ## ɲuman
@@ -37,7 +41,8 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - bon
-    - *ex.* ɲumandɔnbaliya — ingratitude
+    - *ex.* ɲumandɔnbaliya
+      — *ingratitude*
 - beau, joli
 
 ## ɲùman
@@ -51,6 +56,7 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) bienfait
-    - *ex.* ɲùman kɛ́ — bien agir
+    - *ex.* ɲùman kɛ́
+      — *bien agir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲɛ́bɔ"
 description: "Entrée du lexique (bamadaba) : ɲɛ́bɔ, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,16 +21,19 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) désirer
-    - *ex.* à ɲɛ́bɔra  à fɛ̀ — il en a eu envie
-  - détourner regard
-    - *ex.* í ɲɛ́bɔ ń ná ! — arrête de me fixer des yeux !
+    - *ex.* à ɲɛ́bɔra  à fɛ̀
+      — *il en a eu envie*
+- détourner regard
+    - *ex.* í ɲɛ́bɔ ń ná !
+      — *arrête de me fixer des yeux !*
 
 ## ɲɛ́bɔ
 
 *bamadaba (bm)*
 
 - (v vi) grener
-    - *ex.* ɲɔ̀ ɲɛ́bɔlen, nká, à jí má lámin fɔ́lɔ — le mil est en grains, mais il n'est pas encore sec
+    - *ex.* ɲɔ̀ ɲɛ́bɔlen, nká, à jí má lámin fɔ́lɔ
+      — *le mil est en grains, mais il n'est pas encore sec*
 
 ## ɲɛ́bɔ
 

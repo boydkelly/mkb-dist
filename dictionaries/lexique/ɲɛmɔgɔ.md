@@ -4,7 +4,7 @@ title: "ɲɛmɔgɔ — ɲɛmɔgɔ, ɲɛ́ maa, ɲɛ́mɔgɔ"
 description: "Forme écrite ɲɛmɔgɔ : ɲɛmɔgɔ, ɲɛ́ maa, ɲɛ́mɔgɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) dirigeant
-  - devancier
-    - *ex.* kàmi bɛ́  à ɲɛ́mɔgɔ tɔ̀n fílɛ — (prov) la pintade regarde la nuque de celle qui la précède
+- devancier
+    - *ex.* kàmi bɛ́  à ɲɛ́mɔgɔ tɔ̀n fílɛ
+      — *(prov) la pintade regarde la nuque de celle qui la précède*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

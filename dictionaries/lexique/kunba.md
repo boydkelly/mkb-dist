@@ -4,7 +4,7 @@ title: "kunba — kunba, kùnba"
 description: "Forme écrite kunba : kunba, kùnba (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (vs.) très gros
-    - *ex.* a ka kunba. — Il est très gros.
+    - *ex.* a ka kunba.
+      — *Il est très gros.*
     - *cf.* belebele
 
 ## kunba
@@ -30,14 +31,16 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - Gros
-    - *ex.* kunbaya — grosseur, faire grossira ka kunba = il est gros
+    - *ex.* kunbaya
+      — *grosseur, faire grossira ka kunba = il est gros*
 
 ## kùnba
 
 *bamadaba (bm)*
 
 - (vq/adj) gros
-    - *ex.* à ká kùnba — il est gros, elle est grosse
+    - *ex.* à ká kùnba
+      — *il est gros, elle est grosse*
     - *cf. syn.* bòn, bèlebele, -bá
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

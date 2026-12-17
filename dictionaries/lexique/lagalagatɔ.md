@@ -4,7 +4,7 @@ title: "lagalagatɔ — lagalagatɔ, lágalagatɔ"
 description: "Forme écrite lagalagatɔ : lagalagatɔ, lágalagatɔ (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - bête, idiot
-    - *ex.* cɛ nin ye lagalagatɔ yɛrɛ le ye — Cet homme est un véritable idiot.
+    - *ex.* cɛ nin ye lagalagatɔ yɛrɛ le ye
+      — *Cet homme est un véritable idiot.*
 
 ## lagalagatɔ
 

@@ -4,7 +4,7 @@ title: "dádo"
 description: "Entrée du lexique (bamadaba) : dádo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) rendre trop pâteux
-    - *ex.* ɲɔ̀ dádolen dɛ́ ! — il y a trop d'eau dans le mil à piler
+    - *ex.* ɲɔ̀ dádolen dɛ́ !
+      — *il y a trop d'eau dans le mil à piler*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

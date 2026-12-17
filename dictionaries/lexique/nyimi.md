@@ -4,7 +4,7 @@ title: "nyimi — nyimi, nyími"
 description: "Forme écrite nyimi : nyimi, nyími (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,15 +22,19 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - mâcher, croquer
-    - *ex.* woronyimi ka di cɛkɔrɔbaw ye — Les vieux aiment mâcher la cola
-    - *ex.* mɔgɔ bɛ kolo di wulu ma a ye a nyimi — Les gens donnent un os au chien pourqu’il le croque.
+    - *ex.* woronyimi ka di cɛkɔrɔbaw ye
+      — *Les vieux aiment mâcher la cola*
+    - *ex.* mɔgɔ bɛ kolo di wulu ma a ye a nyimi
+      — *Les gens donnent un os au chien pourqu’il le croque.*
 
 ## nyimi
 
 *coulibaly (dyu)*
 
 - mâcher, croquer
-    - *ex.* woronyimi ka di cɛkɔrɔbaw ye — Les vieux aiment mâcher la cola
-    - *ex.* mɔgɔw be kolo di wulu ma a ye a nyimi — Les gens donnent un os au chien pour qu'il le croque
+    - *ex.* woronyimi ka di cɛkɔrɔbaw ye
+      — *Les vieux aiment mâcher la cola*
+    - *ex.* mɔgɔw be kolo di wulu ma a ye a nyimi
+      — *Les gens donnent un os au chien pour qu'il le croque*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

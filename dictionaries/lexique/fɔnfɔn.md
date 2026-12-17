@@ -4,7 +4,7 @@ title: "fɔ́nfɔn"
 description: "Entrée du lexique (bamadaba) : fɔ́nfɔn, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,6 +27,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire une pente
-    - *ex.* nkákan fɔ́nfɔn — faire une pente dans la fondrière
+    - *ex.* nkákan fɔ́nfɔn
+      — *faire une pente dans la fondrière*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

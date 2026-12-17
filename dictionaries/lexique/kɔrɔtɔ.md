@@ -4,7 +4,7 @@ title: "kɔrɔtɔ — kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ"
 description: "Forme écrite kɔrɔtɔ : kɔrɔtɔ, kɔ̀rɔtɔ, kɔ́rɔtɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,41 +24,51 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - se presser, s'impatienter
-    - *ex.* i ma kan ka kɔrɔtɔ. — Tu ne dois pas t'impatienter.
-    - *ex.* n kɔrɔtɔla. — Je suis impatient.
-    - *ex.* a kɔrɔtɔla ka taga n ɲa. — Il s'est pressé pour me devancer.
+    - *ex.* i ma kan ka kɔrɔtɔ.
+      — *Tu ne dois pas t'impatienter.*
+    - *ex.* n kɔrɔtɔla.
+      — *Je suis impatient.*
+    - *ex.* a kɔrɔtɔla ka taga n ɲa.
+      — *Il s'est pressé pour me devancer.*
 
 ## kɔ̀rɔtɔ
 
 *youssouf (dyu)*
 
 - se presser, s’impatienter
-    - *ex.* i kana kɔrɔtɔ, ko bɛɛ n’a wagati — Ne t’impatientes pas, chaque chose son temps.
-    - *ex.* a kɔrɔtɔ la ka taga n nya — Il s’est pressé pour me devancer.
+    - *ex.* i kana kɔrɔtɔ, ko bɛɛ n’a wagati
+      — *Ne t’impatientes pas, chaque chose son temps.*
+    - *ex.* a kɔrɔtɔ la ka taga n nya
+      — *Il s’est pressé pour me devancer.*
 
 ## kɔ̀rɔtɔ
 
 *coulibaly (dyu)*
 
 - se presser, s'impatienter
-    - *ex.* a kɔrɔtɔla ka taa n nya — Il s'est pressé pour me devancer
+    - *ex.* a kɔrɔtɔla ka taa n nya
+      — *Il s'est pressé pour me devancer*
 
 ## kɔ́rɔtɔ
 
 *bamadaba (bm)*
 
 - (n) cas urgent
-    - *ex.* ní  kɔ́rɔtɔ dòn... — si c'est urgent ...
-  - impatience
-    - *ex.* kɔ́rɔtɔ mán ɲì, nàfa t'ó lá, nímisa kɔ́ : — l'impatience est déplorable, elle ne sert à rien elle n'apporte que des regrets
+    - *ex.* ní  kɔ́rɔtɔ dòn...
+      — *si c'est urgent ...*
+- impatience
+    - *ex.* kɔ́rɔtɔ mán ɲì, nàfa t'ó lá, nímisa kɔ́ :
+      — *l'impatience est déplorable, elle ne sert à rien elle n'apporte que des regrets*
 
 ## kɔ́rɔtɔ
 
 *bamadaba (bm)*
 
 - (v vi) se presser
-    - *ex.* à kɔ́rɔtɔra  fúru kɔ́rɔ — il est pressé de se marier
-    - *ex.* sù kɔ́rɔtɔra cógo ó cógo, à nà  à tàbaa kɔ̀nɔ : (dícton) — si pressé que soit le mort, il attendra les brancardiers
-  - s'impatienter
+    - *ex.* à kɔ́rɔtɔra  fúru kɔ́rɔ
+      — *il est pressé de se marier*
+    - *ex.* sù kɔ́rɔtɔra cógo ó cógo, à nà  à tàbaa kɔ̀nɔ : (dícton)
+      — *si pressé que soit le mort, il attendra les brancardiers*
+- s'impatienter
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

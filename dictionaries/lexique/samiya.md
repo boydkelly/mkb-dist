@@ -4,7 +4,7 @@ title: "samiya — samiya, sàmiya, sàmiyɛ"
 description: "Forme écrite samiya : samiya, sàmiya, sàmiyɛ (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) hivernage
-    - *ex.* sáni  sàmiya kà wó — avant que ne se termine l'hivernage
+    - *ex.* sáni  sàmiya kà wó
+      — *avant que ne se termine l'hivernage*
 
 ## sàmiya
 

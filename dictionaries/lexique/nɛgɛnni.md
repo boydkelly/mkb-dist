@@ -4,7 +4,7 @@ title: "nɛ́gɛnni"
 description: "Entrée du lexique (bamadaba) : nɛ́gɛnni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) flatterie
-    - *ex.* ní nɛ́gɛnni má fɛ́n ó fɛ́n ɲɛ̀, díyagoya t'ò ɲɛ̀  (2340) — ce qu'on n'a pu obtenir en essayant d'amadouer une personne, la contrainte ne l'obtiendra pas
+    - *ex.* ní nɛ́gɛnni má fɛ́n ó fɛ́n ɲɛ̀, díyagoya t'ò ɲɛ̀  (2340)
+      — *ce qu'on n'a pu obtenir en essayant d'amadouer une personne, la contrainte ne l'obtiendra pas*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

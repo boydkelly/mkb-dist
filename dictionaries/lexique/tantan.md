@@ -4,7 +4,7 @@ title: "tantan — tàntan, tántan, tɛ̀ntɛn"
 description: "Forme écrite tantan : tàntan, tántan, tɛ̀ntɛn (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adv) récemment
-    - *ex.* à tàntan-ná dòn — il vient d'arriver
-    - *ex.* fɛ́nkura tàntan-sɔ́rɔ, í bɛ́ nísɔndiya kósɛbɛ — quand tu viens d'avoir quelque chose de tout neuf, tu es très content
+    - *ex.* à tàntan-ná dòn
+      — *il vient d'arriver*
+    - *ex.* fɛ́nkura tàntan-sɔ́rɔ, í bɛ́ nísɔndiya kósɛbɛ
+      — *quand tu viens d'avoir quelque chose de tout neuf, tu es très content*
 
 ## tántan
 

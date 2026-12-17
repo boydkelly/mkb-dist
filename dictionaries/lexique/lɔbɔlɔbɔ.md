@@ -4,7 +4,7 @@ title: "lɔ́bɔlɔbɔ"
 description: "Entrée du lexique (bamadaba) : lɔ́bɔlɔbɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adv) très
-    - *ex.* sì mɔ̀na lɔ́bɔlɔbɔ ! — les noix de karité sont très mûres
+    - *ex.* sì mɔ̀na lɔ́bɔlɔbɔ !
+      — *les noix de karité sont très mûres*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

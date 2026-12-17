@@ -4,7 +4,7 @@ title: "kìsɛya"
 description: "Entrée du lexique (julakan, bamadaba) : kìsɛya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,13 +28,15 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) ardeur
-    - *ex.* kàbi dénmisɛn ncíninnin, à ní  kìsɛya bɛ́ wúli — depuis qu'il est tout petit, il se réveille plein d'ardeur au travail
+    - *ex.* kàbi dénmisɛn ncíninnin, à ní  kìsɛya bɛ́ wúli
+      — *depuis qu'il est tout petit, il se réveille plein d'ardeur au travail*
 
 ## kìsɛya
 
 *bamadaba (bm)*
 
 - (v vt) encourager
-    - *ex.* wòro bɛ́  màa kìsɛya — la noix de kola donne de l'énergie
+    - *ex.* wòro bɛ́  màa kìsɛya
+      — *la noix de kola donne de l'énergie*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

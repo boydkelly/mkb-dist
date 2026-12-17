@@ -4,7 +4,7 @@ title: "juguya — ennemi, jugu, juguya, júguya, méchant"
 description: "Forme écrite juguya : ennemi, jugu, juguya, júguya, méchant (julakan, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (v) empirer, aggraver, rendre méchant
-    - *ex.* a ya bana juguyara. — Sa maladie s'est aggravée.
-    - *ex.* malo sɔngɔ juguyara. — Le prix du riz a augmenté.
+    - *ex.* a ya bana juguyara.
+      — *Sa maladie s'est aggravée.*
+    - *ex.* malo sɔngɔ juguyara.
+      — *Le prix du riz a augmenté.*
 - (n) méchanceté
 
 ## juguya
@@ -34,8 +36,10 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - aggraver, faire empirer ; autres sens : rendre méchant, sévère...
-    - *ex.* tuma dɔ la, i ka jugu ; tuma dɔ la, i ka ɲi — à certains moments tu es méchant ; à certains moments tu es gentil
-    - *ex.* mɔgɔ min bɛ i juguya, i ka o sɔn — celui qui te fait du mal, fais-lui du bien
+    - *ex.* tuma dɔ la, i ka jugu ; tuma dɔ la, i ka ɲi
+      — *à certains moments tu es méchant ; à certains moments tu es gentil*
+    - *ex.* mɔgɔ min bɛ i juguya, i ka o sɔn
+      — *celui qui te fait du mal, fais-lui du bien*
 - faire du tort à quelqu'un...
 
 ## júguya
@@ -43,16 +47,17 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) haine
-  - gravité
+- gravité
 
 ## júguya
 
 *bamadaba (bm)*
 
 - (v vt) être mauvais
-  - aggraver
-  - aggraver
-  - faire du tort
-    - *ex.* mɔ̀gɔ mín bɛ́  í júguya, í kà  ò sɔ́n — celui qui te fait du mal, fais-lui du bien
+- aggraver
+- aggraver
+- faire du tort
+    - *ex.* mɔ̀gɔ mín bɛ́  í júguya, í kà  ò sɔ́n
+      — *celui qui te fait du mal, fais-lui du bien*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

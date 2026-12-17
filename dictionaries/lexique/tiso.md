@@ -4,7 +4,7 @@ title: "tiso — tiso, tìso, tìson"
 description: "Forme écrite tiso : tiso, tìso, tìson (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,14 +29,16 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - Éternuer
-    - *ex.* e ! tiso ! — atchoum !
+    - *ex.* e ! tiso !
+      — *atchoum !*
 
 ## tìso
 
 *bamadaba (bm)*
 
 - (onomat) atchoum
-    - *ex.* é ! tìso ! — atchoum !
+    - *ex.* é ! tìso !
+      — *atchoum !*
 
 ## tìso
 

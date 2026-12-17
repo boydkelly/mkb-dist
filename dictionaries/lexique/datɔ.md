@@ -4,7 +4,7 @@ title: "datɔ — dàtɔ, dátɔ"
 description: "Forme écrite datɔ : dàtɔ, dátɔ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,13 +29,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) (fruit) attaqué
-  - blessé
+- blessé
 
 ## dátɔ
 
 *bamadaba (bm)*
 
 - (n) reste d'un repas
-    - *ex.* ń'í fálen, í dátɔ dí yàn — si tu es rassasié, passe-moi ton reste
+    - *ex.* ń'í fálen, í dátɔ dí yàn
+      — *si tu es rassasié, passe-moi ton reste*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

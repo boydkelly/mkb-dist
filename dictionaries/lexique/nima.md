@@ -4,7 +4,7 @@ title: "nima — nima, niman, níma"
 description: "Forme écrite nima : nima, niman, níma (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - qui est en vie
-    - *ex.* mɔgɔ niman le — C’est une personne qui a une vie prolongée.
+    - *ex.* mɔgɔ niman le
+      — *C’est une personne qui a une vie prolongée.*
 
 ## níma
 

@@ -4,7 +4,7 @@ title: "baaraden — baaraden, báaraden"
 description: "Forme écrite baaraden : baaraden, báaraden (youssouf, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - employé
-    - *ex.* Mayimuna ye an ya baraden ye — Maїmouna est notre servante.
+    - *ex.* Mayimuna ye an ya baraden ye
+      — *Maїmouna est notre servante.*
 
 ## baaraden
 

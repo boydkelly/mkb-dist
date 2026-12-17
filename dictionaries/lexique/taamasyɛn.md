@@ -4,7 +4,7 @@ title: "taamasyɛn — tàamashyɛn, tàamasyɛn"
 description: "Forme écrite taamasyɛn : tàamashyɛn, tàamasyɛn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) **[...shyɛn]** — repère
-    - *ex.* tàamasyɛn mìnɛ  fɛ́n ná kó... — deviner à tel signe que ...
-  - modèle
+    - *ex.* tàamasyɛn mìnɛ  fɛ́n ná kó...
+      — *deviner à tel signe que ...*
+- modèle
 
 ## tàamasyɛn
 
 *bamadaba (bm)*
 
 - (v vt) marquer
-    - *ex.* à yé  síra tàamasyɛn  à yé — il lui a indiqué la route
+    - *ex.* à yé  síra tàamasyɛn  à yé
+      — *il lui a indiqué la route*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

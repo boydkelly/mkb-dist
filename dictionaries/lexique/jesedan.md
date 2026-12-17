@@ -4,7 +4,7 @@ title: "jesedan — jesedan, jèsedan"
 description: "Forme écrite jesedan : jesedan, jèsedan (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - (n.) tissage
-    - *ex.* jesedanbaga — tisserand
+    - *ex.* jesedanbaga
+      — *tisserand*
 
 ## jèsedan
 
 *youssouf (dyu)*
 
 - tissage
-    - *ex.* jesedanla — Tissérand
+    - *ex.* jesedanla
+      — *Tissérand*
 
 ## jèsedan
 
 *coulibaly (dyu)*
 
 - tissage
-    - *ex.* jesedanbaga — tisserand
+    - *ex.* jesedanbaga
+      — *tisserand*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

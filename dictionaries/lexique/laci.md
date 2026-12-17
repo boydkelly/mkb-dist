@@ -4,7 +4,7 @@ title: "laci — laci, láci, lácì, rɔ́ cì"
 description: "Forme écrite laci : laci, láci, lácì, rɔ́ cì (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - dégonfler, amaigrir
-    - *ex.* a lacira — il a maigri
+    - *ex.* a lacira
+      — *il a maigri*
 
 ## láci
 
@@ -37,6 +38,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) amaigrir
-    - *ex.* fùnteni y'á láci — la chaleur l'a fait maigrir
+    - *ex.* fùnteni y'á láci
+      — *la chaleur l'a fait maigrir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

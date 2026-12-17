@@ -4,7 +4,7 @@ title: "nɛ̀lɛ"
 description: "Entrée du lexique (bamadaba) : nɛ̀lɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) chance
-    - *ex.* à nɛ̀lɛ ká ɲì — il a de la chance
-    - *ex.* à nɛ̀lɛ ká júgu — il n'a pas de chance
+    - *ex.* à nɛ̀lɛ ká ɲì
+      — *il a de la chance*
+    - *ex.* à nɛ̀lɛ ká júgu
+      — *il n'a pas de chance*
     - *cf. syn.* kùnna, tère
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

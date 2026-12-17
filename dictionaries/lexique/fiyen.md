@@ -4,7 +4,7 @@ title: "fiyen — fiyen, fyén, fíyen"
 description: "Forme écrite fiyen : fiyen, fyén, fíyen (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,22 +23,26 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Cécité
-    - *ex.* a fiyennen don — il est aveugle
-    - *ex.* fiyentɔya — cécité
+    - *ex.* a fiyennen don
+      — *il est aveugle*
+    - *ex.* fiyentɔya
+      — *cécité*
 
 ## fíyen
 
 *bamadaba (bm)*
 
 - (n) **[fy]** — aveugle
-    - *ex.* ù yé  fíyen ɲìninka — ils ont interrogé l'aveugle
-  - cécité
+    - *ex.* ù yé  fíyen ɲìninka
+      — *ils ont interrogé l'aveugle*
+- cécité
 
 ## fíyen
 
 *bamadaba (bm)*
 
 - (v vt) rendre aveugle
-    - *ex.* màra bɛ́  màa fíyen — l'onchocercose rend les gens aveugles
+    - *ex.* màra bɛ́  màa fíyen
+      — *l'onchocercose rend les gens aveugles*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

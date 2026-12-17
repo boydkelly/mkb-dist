@@ -4,7 +4,7 @@ title: "kalaya — kalaya, kálaya"
 description: "Forme écrite kalaya : kalaya, kálaya (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - (v) chauffer, rechauffer
-    - *ex.* a ka ji kalaya. — Elle a chauffé de l'eau.
+    - *ex.* a ka ji kalaya.
+      — *Elle a chauffé de l'eau.*
     - *cf. syn.* gwan
 
 ## kálaya
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - chauffer, rechauffer
-    - *ex.* a ka ji kalaya — Elle a chauffé de l’eau.
+    - *ex.* a ka ji kalaya
+      — *Elle a chauffé de l’eau.*
 
 ## kálaya
 
 *coulibaly (dyu)*
 
 - chauffer, rechauffer
-    - *ex.* a ka ji kalaya — Elle a chauffé de l'eau
+    - *ex.* a ka ji kalaya
+      — *Elle a chauffé de l'eau*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bolokuru — bolokuru, bólo kuru nin, bólokuru"
 description: "Forme écrite bolokuru : bolokuru, bólo kuru nin, bólokuru (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - poing, coup de poing
-    - *ex.* o bɛ bolokuru di la nyɔgɔn ma. — Ils sont en train de se donner des coups de poing.
+    - *ex.* o bɛ bolokuru di la nyɔgɔn ma.
+      — *Ils sont en train de se donner des coups de poing.*
 
 ## bólokuru
 
 *coulibaly (dyu)*
 
 - poing, coup de poing
-    - *ex.* u be bolokuru di nyɔgɔn ma — Ils se donne des coups de poing
+    - *ex.* u be bolokuru di nyɔgɔn ma
+      — *Ils se donne des coups de poing*
 
 ## bólokuru
 

@@ -4,7 +4,7 @@ title: "terela"
 description: "Entrée du lexique (julakan) : terela, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - repas de midi
-    - *ex.* hakɛ to, n tun bɛ terela le tobi la. — Pardon, j'étais en train de préparer le repas de midi.
+    - *ex.* hakɛ to, n tun bɛ terela le tobi la.
+      — *Pardon, j'étais en train de préparer le repas de midi.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

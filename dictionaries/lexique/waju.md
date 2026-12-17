@@ -4,7 +4,7 @@ title: "waju — waju, wáju"
 description: "Forme écrite waju : waju, wáju (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - prêcher
-    - *ex.* wajulikɛla — prêcheur
+    - *ex.* wajulikɛla
+      — *prêcheur*
 
 ## wáju
 
 *youssouf (dyu)*
 
 - prêcher
-    - *ex.* wajulikɛla — Prêcheur
+    - *ex.* wajulikɛla
+      — *Prêcheur*
 
 ## wáju
 
 *coulibaly (dyu)*
 
 - prêcher
-    - *ex.* wajulikɛla — prêcheur
+    - *ex.* wajulikɛla
+      — *prêcheur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

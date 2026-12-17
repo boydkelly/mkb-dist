@@ -4,7 +4,7 @@ title: "lakɔlifa"
 description: "Entrée du lexique (julakan) : lakɔlifa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,8 +21,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - professeur
-    - *ex.* lakɔlifa ka mobili san. — Le professeur a acheté une voiture.
-    - *ex.* madu ya lakɔlifa tɔgɔ ye karim. — le professeur de madou s'appelle karim.
+    - *ex.* lakɔlifa ka mobili san.
+      — *Le professeur a acheté une voiture.*
+    - *ex.* madu ya lakɔlifa tɔgɔ ye karim.
+      — *le professeur de madou s'appelle karim.*
     - *cf. syn.* kalanfa
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

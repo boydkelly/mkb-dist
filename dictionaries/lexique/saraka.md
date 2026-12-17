@@ -4,7 +4,7 @@ title: "saraka — saraka, sáraka"
 description: "Forme écrite saraka : saraka, sáraka (julakan, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,44 +22,54 @@ x-dicts: [julakan, youssouf, sante, bamadaba]
 *julakan (dyu)*
 
 - sacrifier
-    - *ex.* A ka wagati, ni wari, ani fɛn caaman saraka. — Il a sacrifié son temps, argent et beaucoup de choses.
+    - *ex.* A ka wagati, ni wari, ani fɛn caaman saraka.
+      — *Il a sacrifié son temps, argent et beaucoup de choses.*
 
 ## sáraka
 
 *youssouf (dyu)*
 
 - offrande, sacrifice
-    - *ex.* juma lon bɛɛ, n bɛ saraka bɔ — Tous les vendredis, je fais un sacrifice.
+    - *ex.* juma lon bɛɛ, n bɛ saraka bɔ
+      — *Tous les vendredis, je fais un sacrifice.*
 
 ## saraka
 
 *sante (bm)*
 
 - aumône, offrande sacrée, consécration par l’imposition des mains
-    - *ex.* saraka bɔ — faire l’aumône ;
-    - *ex.* saraka nɔgɔ — vaurien, maudit, sacripant
+    - *ex.* saraka bɔ
+      — *faire l’aumône ;*
+    - *ex.* saraka nɔgɔ
+      — *vaurien, maudit, sacripant*
 
 ## sáraka
 
 *bamadaba (bm)*
 
 - (n) aumône
-    - *ex.* sáraka déli ( ɲíni ) — demander l'aumône
-  - offrande à Dieu
-    - *ex.* sáraka bɔ́ — faire une aumône, faire une offrande un sacrifice à Dieu
-    - *ex.* sáraka yé  fɛ́n mín yé, dùgu bɛ́ jɛ̀  k'à bɔ́, wála  gà... — un sacrifice offert à Dieu, c'est l'affaire de tout le village ou bien de toute la grande famille ...
-  - remède
-    - *ex.* sáraka dɔ́ bɛ́ kɛ́  béreke lá yɛ̀rɛ, sùnsunbere lá... — certains remèdes prescrits sont des bâtons ... de "sùnsun" (pour qu'un vieillard tienne le coup jusqu'à la récolte ...)
+    - *ex.* sáraka déli ( ɲíni )
+      — *demander l'aumône*
+- offrande à Dieu
+    - *ex.* sáraka bɔ́
+      — *faire une aumône, faire une offrande un sacrifice à Dieu*
+    - *ex.* sáraka yé  fɛ́n mín yé, dùgu bɛ́ jɛ̀  k'à bɔ́, wála  gà...
+      — *un sacrifice offert à Dieu, c'est l'affaire de tout le village ou bien de toute la grande famille ...*
+- remède
+    - *ex.* sáraka dɔ́ bɛ́ kɛ́  béreke lá yɛ̀rɛ, sùnsunbere lá...
+      — *certains remèdes prescrits sont des bâtons ... de "sùnsun" (pour qu'un vieillard tienne le coup jusqu'à la récolte ...)*
 
 ## sáraka
 
 *bamadaba (bm)*
 
 - (v vt) donner en aumône
-    - *ex.* í kà  ò fèere  k'ò sáraka  fàantan mà — vends-le et donne-le en aumône aux pauvres
-  - jeter un sort à
-    - *ex.* dàbalifɛn mínnu fɔ́ra, ù yé  òlu ɲíni  kà ù sáraka — ils ont cherché les ingrédients prescrits pour en faire des sortilèges
+    - *ex.* í kà  ò fèere  k'ò sáraka  fàantan mà
+      — *vends-le et donne-le en aumône aux pauvres*
+- jeter un sort à
+    - *ex.* dàbalifɛn mínnu fɔ́ra, ù yé  òlu ɲíni  kà ù sáraka
+      — *ils ont cherché les ingrédients prescrits pour en faire des sortilèges*
     - *cf. syn.* dàbali
-  - donner de la force à un remède
+- donner de la force à un remède
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

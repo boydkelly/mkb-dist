@@ -4,7 +4,7 @@ title: "màako"
 description: "Entrée du lexique (bamadaba) : màako, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) tout ce qui concerne l'homme
-  - besoin de main-d'oeuvre
-    - *ex.* à bɛ́ màako kɛ́ — il s'occupe des gens, s'intéresse à eux
+- besoin de main-d'oeuvre
+    - *ex.* à bɛ́ màako kɛ́
+      — *il s'occupe des gens, s'intéresse à eux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

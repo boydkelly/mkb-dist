@@ -4,7 +4,7 @@ title: "dɔkɔtɔrɔya — dɔkɔtɔrɔya, dɔ̀gɔtɔrɔ ya, dɔ̀kɔtɔrɔya"
 description: "Forme écrite dɔkɔtɔrɔya : dɔkɔtɔrɔya, dɔ̀gɔtɔrɔ ya, dɔ̀kɔtɔrɔya (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - médecine, connaissances médicales
-    - *ex.* a bi dɔkɔtɔrɔya kɛ — il fait la médecine
+    - *ex.* a bi dɔkɔtɔrɔya kɛ
+      — *il fait la médecine*
 
 ## dɔ̀kɔtɔrɔya
 

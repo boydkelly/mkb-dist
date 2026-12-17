@@ -4,7 +4,7 @@ title: "mɔ́rɔtɔtɔ"
 description: "Entrée du lexique (bamadaba) : mɔ́rɔtɔtɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (intj) sérieusement!
-    - *ex.* né tìgɛra  í lá mɔ́rɔtɔtɔ ! — je ne te fais plus confiance du tout !
+    - *ex.* né tìgɛra  í lá mɔ́rɔtɔtɔ !
+      — *je ne te fais plus confiance du tout !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

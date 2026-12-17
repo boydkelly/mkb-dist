@@ -4,7 +4,7 @@ title: "fiyentɔya — fiyentɔya, fyén tɔ ya, fíyentɔya"
 description: "Forme écrite fiyentɔya : fiyentɔya, fyén tɔ ya, fíyentɔya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - cécité
-    - *ex.* Fiyentɔya ladegi man gwo. — Faire l’aveugle n’est pas difficile.
+    - *ex.* Fiyentɔya ladegi man gwo.
+      — *Faire l’aveugle n’est pas difficile.*
 
 ## fiyentɔya
 

@@ -4,7 +4,7 @@ title: "kɛn — kɛn, kɛ́, kɛ́n"
 description: "Forme écrite kɛn : kɛn, kɛ́, kɛ́n (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,8 +30,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) graisse
-  - profit
-    - *ex.* úsalahakuma, à tɔ̀lɔlen, nká, kɛ́n t'á lá — les flatteries sont onctueuses, mais sans profit
+- profit
+    - *ex.* úsalahakuma, à tɔ̀lɔlen, nká, kɛ́n t'á lá
+      — *les flatteries sont onctueuses, mais sans profit*
 
 ## kɛ́n
 

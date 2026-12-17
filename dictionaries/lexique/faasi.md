@@ -4,7 +4,7 @@ title: "faasi — faasi, fáasi"
 description: "Forme écrite faasi : faasi, fáasi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,27 +22,31 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - tout à fait
-    - *ex.* a taga ra faasi. — Il est parti exactement.
+    - *ex.* a taga ra faasi.
+      — *Il est parti exactement.*
 
 ## fáasi
 
 *youssouf (dyu)*
 
 - tout à fait
-    - *ex.* à taga la faasi — Il est parti exactement.
+    - *ex.* à taga la faasi
+      — *Il est parti exactement.*
 
 ## fáasi
 
 *coulibaly (dyu)*
 
 - tout à fait
-    - *ex.* a taara faasi — Il est parti exactement
+    - *ex.* a taara faasi
+      — *Il est parti exactement*
 
 ## fáasi
 
 *bamadaba (bm)*
 
 - (onomat) parfaitement!
-    - *ex.* fáasi ! — tout à fait ! parfaitement !
+    - *ex.* fáasi !
+      — *tout à fait ! parfaitement !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

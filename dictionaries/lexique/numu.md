@@ -4,7 +4,7 @@ title: "numu — numu, numun, nùmu"
 description: "Forme écrite numu : numu, numun, nùmu (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - forgeron
-    - *ex.* Ali ye numu ye. — Ali est forgeron.
+    - *ex.* Ali ye numu ye.
+      — *Ali est forgeron.*
 
 ## nùmu
 
 *youssouf (dyu)*
 
 - forgéron
-    - *ex.* numuya — Métier de forgéron
+    - *ex.* numuya
+      — *Métier de forgéron*
 
 ## nùmu
 
 *coulibaly (dyu)*
 
 - forgeron
-    - *ex.* numuya — métier de forgeron
+    - *ex.* numuya
+      — *métier de forgeron*
 
 ## nùmu
 

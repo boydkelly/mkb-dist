@@ -4,7 +4,7 @@ title: "nyanabɔ — nyanabɔ, nyánabɔ"
 description: "Forme écrite nyanabɔ : nyanabɔ, nyánabɔ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,17 +23,21 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - régler (une affaire)
-    - *ex.* an bɛna nyɔgɔn ye ka ko nin nyanabɔ — Nous allons nous voir pour régler cette affaire.
-  - tirer au clair
-    - *ex.* kɛlɛ nin nyanabɔ ! — Tire au clair cette dispute !
-  - trier
-    - *ex.* muso bɛ malo nyanabɔ la — La femme est en train de trier le riz.
+    - *ex.* an bɛna nyɔgɔn ye ka ko nin nyanabɔ
+      — *Nous allons nous voir pour régler cette affaire.*
+- tirer au clair
+    - *ex.* kɛlɛ nin nyanabɔ !
+      — *Tire au clair cette dispute !*
+- trier
+    - *ex.* muso bɛ malo nyanabɔ la
+      — *La femme est en train de trier le riz.*
 
 ## nyánabɔ
 
 *coulibaly (dyu)*
 
 - régler (une affaire)
-    - *ex.* an bena nyɔgɔn ye ka ko nin nyanabɔ — Nous allons nous voir pour régler cette affaire
+    - *ex.* an bena nyɔgɔn ye ka ko nin nyanabɔ
+      — *Nous allons nous voir pour régler cette affaire*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

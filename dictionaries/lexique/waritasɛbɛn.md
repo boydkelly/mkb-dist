@@ -4,7 +4,7 @@ title: "wáritasɛbɛn"
 description: "Entrée du lexique (bamadaba) : wáritasɛbɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) mandat
-    - *ex.* wáritasɛbɛn  ń'ó yé 'sɛ́ki' yé — (kb 2/06 p.1)
+    - *ex.* wáritasɛbɛn  ń'ó yé 'sɛ́ki' yé
+      — *(kb 2/06 p.1)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲada — nyada, ɲàda, ɲáda"
 description: "Forme écrite ɲada : nyada, ɲàda, ɲáda (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,6 +30,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) issue
-    - *ex.* à y'á yé mínkɛ kó  ɲàda t'á lá — quand il a vu qu'il n'y avait rien à faire...
+    - *ex.* à y'á yé mínkɛ kó  ɲàda t'á lá
+      — *quand il a vu qu'il n'y avait rien à faire...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

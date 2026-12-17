@@ -4,7 +4,7 @@ title: "dɔgɔ — dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ"
 description: "Forme écrite dɔgɔ : dwa, dwá, dɔgɔ, dɔ́gɔ, jwa, jwá, lɔ́gɔ (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,35 +28,49 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - jeune, cadet
-    - *ex.* Musa ka dɔgɔ. — Moussa est jeune.
-    - *ex.* dɔgɔnin — cadet
-  - peu abondant
-    - *ex.* malo ka dɔgɔ. — Le riz manquent.
-    - *ex.* wari ka dɔgɔ. — Il n'y a pas beaucoup d'argent.
+    - *ex.* Musa ka dɔgɔ.
+      — *Moussa est jeune.*
+    - *ex.* dɔgɔnin
+      — *cadet*
+- peu abondant
+    - *ex.* malo ka dɔgɔ.
+      — *Le riz manquent.*
+    - *ex.* wari ka dɔgɔ.
+      — *Il n'y a pas beaucoup d'argent.*
 
 ## dɔ́gɔ
 
 *youssouf (dyu)*
 
 - jeune, cadet
-    - *ex.* Musa ka dɔgɔ — Moussa est jeune
-    - *ex.* dɔgɔcɛ, dɔgɔmuso. — Frère cadet, sœur cadette
-    - *ex.* dɔgɔnin — Sœur cadette ou frère cadet.
-  - peu abondant
-    - *ex.* malo ka dɔgɔ — Le riz est peu abondant (il n’y a pas beaucoup de riz)
-    - *ex.* wari ka dɔgɔ — Il n’y a pas beaucoup d’argent.
+    - *ex.* Musa ka dɔgɔ
+      — *Moussa est jeune*
+    - *ex.* dɔgɔcɛ, dɔgɔmuso.
+      — *Frère cadet, sœur cadette*
+    - *ex.* dɔgɔnin
+      — *Sœur cadette ou frère cadet.*
+- peu abondant
+    - *ex.* malo ka dɔgɔ
+      — *Le riz est peu abondant (il n’y a pas beaucoup de riz)*
+    - *ex.* wari ka dɔgɔ
+      — *Il n’y a pas beaucoup d’argent.*
 
 ## dɔ́gɔ
 
 *coulibaly (dyu)*
 
 - jeune, cadet
-    - *ex.* Musa ka dɔgɔ — Moussa est jeune
-    - *ex.* dɔgɔcɛ, dɔgɔmuso — frère cadet, sœur cadette,
-    - *ex.* dɔgɔnin — sœur cadette ou frère cadet
-  - peu abondant
-    - *ex.* malo ka dɔgɔ — Le riz est peu abondant (il n'y a pas beaucoup de riz)
-    - *ex.* wari ka dɔgɔ — Il n'y a pas beaucoup d'argent
+    - *ex.* Musa ka dɔgɔ
+      — *Moussa est jeune*
+    - *ex.* dɔgɔcɛ, dɔgɔmuso
+      — *frère cadet, sœur cadette,*
+    - *ex.* dɔgɔnin
+      — *sœur cadette ou frère cadet*
+- peu abondant
+    - *ex.* malo ka dɔgɔ
+      — *Le riz est peu abondant (il n'y a pas beaucoup de riz)*
+    - *ex.* wari ka dɔgɔ
+      — *Il n'y a pas beaucoup d'argent*
 
 ## dɔ́gɔ
 
@@ -69,35 +83,42 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) désir
-    - *ex.* ò dɔ́gɔ b'í lá wá ? — tu en as envie ?
+    - *ex.* ò dɔ́gɔ b'í lá wá ?
+      — *tu en as envie ?*
 
 ## dɔ́gɔ
 
 *bamadaba (bm)*
 
 - (n) **[jwa]** — marché
-    - *ex.* dɔ́gɔ jɔ̀ — aller au marché, faire le marché
-  - semaine
-    - *ex.* né bɛ́ táa  à bára  dɔ́gɔ nàta — je vais chez lui la semaine prochaine
-  - date
-    - *ex.* dɔ́gɔ dá — fixer une date
+    - *ex.* dɔ́gɔ jɔ̀
+      — *aller au marché, faire le marché*
+- semaine
+    - *ex.* né bɛ́ táa  à bára  dɔ́gɔ nàta
+      — *je vais chez lui la semaine prochaine*
+- date
+    - *ex.* dɔ́gɔ dá
+      — *fixer une date*
 
 ## dɔ́gɔ
 
 *bamadaba (bm)*
 
 - (vq) **[jwa]** — étroit
-    - *ex.* à ká dɔ́gɔ — c'est (trop) étroit
-  - rare
-  - pas assez
-    - *ex.* à ká dɔ́gɔ — c'est (trop) peu, c'est rare
+    - *ex.* à ká dɔ́gɔ
+      — *c'est (trop) étroit*
+- rare
+- pas assez
+    - *ex.* à ká dɔ́gɔ
+      — *c'est (trop) peu, c'est rare*
 
 ## dɔ́gɔ
 
 *bamadaba (bm)*
 
 - (n) cadette
-    - *ex.* k'à dɔ́gɔ cáya  à kɔ̀rɔ yé — que ses cadets soient plus nombreux que ses aînés ! (souhait à
+    - *ex.* k'à dɔ́gɔ cáya  à kɔ̀rɔ yé
+      — *que ses cadets soient plus nombreux que ses aînés ! (souhait à*
 
 ## dɔ́gɔ
 

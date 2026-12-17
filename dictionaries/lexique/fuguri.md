@@ -4,7 +4,7 @@ title: "fúguri"
 description: "Entrée du lexique (bamadaba) : fúguri, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) terre poussiéreuse
-    - *ex.* fúguri bɔ́  dàba dá rɔ́ — faire qc par formalité(expression) (m à m: enlever la poussière du fer de la houe)
+    - *ex.* fúguri bɔ́  dàba dá rɔ́
+      — *faire qc par formalité(expression) (m à m: enlever la poussière du fer de la houe)*
     - *cf. syn.* bùguri, fɔ́lɔkɔ, gɔ́ngɔn
 
 ## fúguri
@@ -28,6 +29,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) réduire en poussière
-  - salir avec de la poussière
+- salir avec de la poussière
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

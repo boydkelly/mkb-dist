@@ -4,7 +4,7 @@ title: "basigi — basigi, básigi, básìgi"
 description: "Forme écrite basigi : basigi, básigi, básìgi (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - être sérieux, posé
-    - *ex.* a basigilen don — il est calme, posé, réfléchi
+    - *ex.* a basigilen don
+      — *il est calme, posé, réfléchi*
 - être ordonné, soigneux
 
 ## básigi
@@ -37,7 +38,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) être posé
-    - *ex.* ù ká tériya básigira — leur amitié s'est affermie
-  - être ordonné
+    - *ex.* ù ká tériya básigira
+      — *leur amitié s'est affermie*
+- être ordonné
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

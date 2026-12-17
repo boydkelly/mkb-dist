@@ -4,7 +4,7 @@ title: "nuguya — nuguya, nùguya"
 description: "Forme écrite nuguya : nuguya, nùguya (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - lisser
-    - *ex.* a ka ɲɔ sin k'a nuguya — Il a écrasé le mil pour le rendre lisse.
+    - *ex.* a ka ɲɔ sin k'a nuguya
+      — *Il a écrasé le mil pour le rendre lisse.*
 
 ## nùguya
 
 *youssouf (dyu)*
 
 - lisser
-    - *ex.* a ka nyɔ sin k’a nuguya — Il a écrasé le mil pour le rendre lisse.
+    - *ex.* a ka nyɔ sin k’a nuguya
+      — *Il a écrasé le mil pour le rendre lisse.*
 
 ## nùguya
 
 *coulibaly (dyu)*
 
 - lisser
-    - *ex.* a ka nyɔ sin k'a nuguya — Il a écrasé le mil pour le rendre lisse
+    - *ex.* a ka nyɔ sin k'a nuguya
+      — *Il a écrasé le mil pour le rendre lisse*
 
 ## nùguya
 

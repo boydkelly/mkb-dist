@@ -4,7 +4,7 @@ title: "lagwɛrɛya — lagwɛrɛya, lágwɛrɛya"
 description: "Forme écrite lagwɛrɛya : lagwɛrɛya, lágwɛrɛya (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,9 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - rendre dur
-    - *ex.* an kana duniɲa lagwɛrɛya ɲɔgɔn ma. — Ne nous compliquons pas la vie, l'un l'autre.
-    - *ex.* kow lagwɛrɛya la sisan. — Les choses sont devenues difficiles de nos jours.
+    - *ex.* an kana duniɲa lagwɛrɛya ɲɔgɔn ma.
+      — *Ne nous compliquons pas la vie, l'un l'autre.*
+    - *ex.* kow lagwɛrɛya la sisan.
+      — *Les choses sont devenues difficiles de nos jours.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

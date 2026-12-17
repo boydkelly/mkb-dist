@@ -4,7 +4,7 @@ title: "flanan — flannan, flánan"
 description: "Forme écrite flanan : flannan, flánan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - balaie
-    - *ex.* flanan kisɛden kelen tɛ se ka yɔrɔ flan ka gwɛ. — Une seule balaie en brin ne peut pas nettoyer l'endroit.
+    - *ex.* flanan kisɛden kelen tɛ se ka yɔrɔ flan ka gwɛ.
+      — *Une seule balaie en brin ne peut pas nettoyer l'endroit.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

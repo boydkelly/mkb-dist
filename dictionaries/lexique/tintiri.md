@@ -4,7 +4,7 @@ title: "tintiri — tintiri, tíntiri, tíntìrí"
 description: "Forme écrite tintiri : tintiri, tíntiri, tíntìrí (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,13 +30,14 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) fleurir
-    - *ex.* nɛ̀rɛ tíntirila, sàmiya séra — les "nèrè" sont en fleurs, la saison des pluies est arrivée
+    - *ex.* nɛ̀rɛ tíntirila, sàmiya séra
+      — *les "nèrè" sont en fleurs, la saison des pluies est arrivée*
 
 ## tíntìrí
 
 *bamadaba (bm)*
 
 - (n) chair molle
-  - fleur molletonnée
+- fleur molletonnée
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

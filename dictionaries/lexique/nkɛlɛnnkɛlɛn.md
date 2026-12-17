@@ -4,7 +4,7 @@ title: "nkɛlɛnnkɛlɛn — kɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛn
 description: "Forme écrite nkɛlɛnnkɛlɛn : kɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnkɛ̀lɛn, nkɛ̀lɛnnkɛlɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

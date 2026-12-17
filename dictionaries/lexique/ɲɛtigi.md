@@ -4,7 +4,7 @@ title: "ɲɛ́tigi"
 description: "Entrée du lexique (bamadaba) : ɲɛ́tigi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) qui a des yeux
-  - parties sexuelles
-  - aîné
-    - *ex.* ní  ɲɛ́tigi bɔ́ra, ù fána b'á kɛ́  ù kɔ́tigi lá — quand leurs aînés sont sortis, ils font la même chose à leurs cadets
+- parties sexuelles
+- aîné
+    - *ex.* ní  ɲɛ́tigi bɔ́ra, ù fána b'á kɛ́  ù kɔ́tigi lá
+      — *quand leurs aînés sont sortis, ils font la même chose à leurs cadets*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

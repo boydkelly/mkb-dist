@@ -4,7 +4,7 @@ title: "taamabaa — táama baga, táamabaa"
 description: "Forme écrite taamabaa : táama baga, táamabaa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) marcheur
-    - *ex.* sènnaseginfɛn mín díra sá, fà tá t'ó yé, bá tá t'ó yé, táamabaa mínnu táara, òlu tá yé ò yé — ce qu'on donne pour le retour, n'appartient pas au père ni à la mère, mais à ceux qui ont fait les démarches
+    - *ex.* sènnaseginfɛn mín díra sá, fà tá t'ó yé, bá tá t'ó yé, táamabaa mínnu táara, òlu tá yé ò yé
+      — *ce qu'on donne pour le retour, n'appartient pas au père ni à la mère, mais à ceux qui ont fait les démarches*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

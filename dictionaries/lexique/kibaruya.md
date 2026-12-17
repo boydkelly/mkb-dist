@@ -4,7 +4,7 @@ title: "kibaruya — kibariya, kìbariya, kìbaruya"
 description: "Forme écrite kibaruya : kibariya, kìbariya, kìbaruya (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - nouvelle
-    - *ex.* mun kibaruya b’a fɛ a ya jamana na ? — Quelles nouvelles avez-vous dans votre pays ?
+    - *ex.* mun kibaruya b’a fɛ a ya jamana na ?
+      — *Quelles nouvelles avez-vous dans votre pays ?*
 
 ## kìbaruya
 
 *coulibaly (dyu)*
 
 - nouvelle
-    - *ex.* mun kibaruya b'aw fɛ aw ka jamana na ? — Quelles nouvelles avez-vous de votre pays ?
+    - *ex.* mun kibaruya b'aw fɛ aw ka jamana na ?
+      — *Quelles nouvelles avez-vous de votre pays ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

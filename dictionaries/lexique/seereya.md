@@ -4,7 +4,7 @@ title: "seereya — shyéere ya, séereya"
 description: "Forme écrite seereya : shyéere ya, séereya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) preuve
-    - *ex.* mɔ̀gɔ tɛ́ jɔ̀  bɛ́ɛ séereya kɔ́rɔ — tous les témoignages ne sont pas crédibles aux yeux des gens
+    - *ex.* mɔ̀gɔ tɛ́ jɔ̀  bɛ́ɛ séereya kɔ́rɔ
+      — *tous les témoignages ne sont pas crédibles aux yeux des gens*
 
 ## séereya
 

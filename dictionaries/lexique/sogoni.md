@@ -4,7 +4,7 @@ title: "sogoni"
 description: "Entrée du lexique (julakan) : sogoni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n) pénis
-    - *ex.* Ka se ka ɲa duniɲa kɔnɔ cɛ kagni ka sogoni ni a da mine. — Pour réussir dans le monde, l'homme doit maitriser son pénis et sa bouche.
+    - *ex.* Ka se ka ɲa duniɲa kɔnɔ cɛ kagni ka sogoni ni a da mine.
+      — *Pour réussir dans le monde, l'homme doit maitriser son pénis et sa bouche.*
     - *cf. syn.* fɔrɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

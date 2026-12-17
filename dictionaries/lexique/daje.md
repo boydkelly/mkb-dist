@@ -4,7 +4,7 @@ title: "daje — daje, dáje"
 description: "Forme écrite daje : daje, dáje (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - se taire
-    - *ex.* i dáje, n den. i kana kasi. — Tais toi, mon enfant. Ne pleures pas.
+    - *ex.* i dáje, n den. i kana kasi.
+      — *Tais toi, mon enfant. Ne pleures pas.*
     - *cf. syn.* da (tugu), makun
 
 ## dáje
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - se taire
-    - *ex.* i daje, n den. i kana kasi — Tais-toi, mon enfant. Ne pleure pas.
+    - *ex.* i daje, n den. i kana kasi
+      — *Tais-toi, mon enfant. Ne pleure pas.*
 
 ## dáje
 
 *coulibaly (dyu)*
 
 - se taire
-    - *ex.* i dáje, n den i kana kasi. — Tais toi, mon enfant Ne pleures pas.
+    - *ex.* i dáje, n den i kana kasi.
+      — *Tais toi, mon enfant Ne pleures pas.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

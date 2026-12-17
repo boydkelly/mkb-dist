@@ -4,7 +4,7 @@ title: "jaraki — jalaki, jaraki, jàraki"
 description: "Forme écrite jaraki : jalaki, jaraki, jàraki (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - accuser
-    - *ex.* a ka Musa jaraki. — Il a accusé Moussa.
+    - *ex.* a ka Musa jaraki.
+      — *Il a accusé Moussa.*
     - *cf.* jɔn
 
 ## jàraki
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - accuser
-    - *ex.* a ka Musa jaraki — Il a accusé Moussa
+    - *ex.* a ka Musa jaraki
+      — *Il a accusé Moussa*
 
 ## jaraki
 
 *coulibaly (dyu)*
 
 - accuser
-    - *ex.* a ka Musa jaraki — Il a accusé Moussa
+    - *ex.* a ka Musa jaraki
+      — *Il a accusé Moussa*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

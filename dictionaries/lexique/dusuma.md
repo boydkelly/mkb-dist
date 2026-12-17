@@ -4,7 +4,7 @@ title: "dusuma — dusuma, dùsuma, jusuma"
 description: "Forme écrite dusuma : dusuma, dùsuma, jusuma (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - humeur
-    - *ex.* a dusuma ka gwo. — Il est de mauvaise humeur.
+    - *ex.* a dusuma ka gwo.
+      — *Il est de mauvaise humeur.*
     - *cf. syn.* dusuba
 
 ## dùsuma
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - humeur
-    - *ex.* à dusuma ka gbo — Il est de mauvaise humeur.
+    - *ex.* à dusuma ka gbo
+      — *Il est de mauvaise humeur.*
 
 ## dùsuma
 
 *coulibaly (dyu)*
 
 - humeur
-    - *ex.* a dusuma ka gbo — Il est de mauvaise humeur
+    - *ex.* a dusuma ka gbo
+      — *Il est de mauvaise humeur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

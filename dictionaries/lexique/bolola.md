@@ -4,7 +4,7 @@ title: "bolola — bólo lan, bólola"
 description: "Forme écrite bolola : bólo lan, bólola (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,19 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) poignée
-    - *ex.* ɲɔ̀bolola — poignée de mil
+    - *ex.* ɲɔ̀bolola
+      — *poignée de mil*
 
 ## bólola
 
 *bamadaba (bm)*
 
 - (n) ce que fait la main
-    - *ex.* à bólola ká dí — il est habile, généreux
-    - *ex.* à bólola ká fíɲɛ — il touche à tout
-    - *ex.* í bólola ká júgu — tu travailles mal
+    - *ex.* à bólola ká dí
+      — *il est habile, généreux*
+    - *ex.* à bólola ká fíɲɛ
+      — *il touche à tout*
+    - *ex.* í bólola ká júgu
+      — *tu travailles mal*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

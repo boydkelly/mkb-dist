@@ -4,7 +4,7 @@ title: "bula — bula, bùla, búla, bɔ́lan"
 description: "Forme écrite bula : bula, bùla, búla, bɔ́lan (youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,14 +24,16 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - bleu
-    - *ex.* a ya dereke ye bulalaman ye — Sa chemise est bleue.
+    - *ex.* a ya dereke ye bulalaman ye
+      — *Sa chemise est bleue.*
 
 ## búla
 
 *coulibaly (dyu)*
 
 - blue
-    - *ex.* a ta dereke be bulalaman — Sa chemise est bleue
+    - *ex.* a ta dereke be bulalaman
+      — *Sa chemise est bleue*
 
 ## bùla
 

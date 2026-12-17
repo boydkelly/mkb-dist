@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "kongolɛ"
-description: "Entrée du lexique (julakan) : kongolɛ, 1 sens."
+title: "kongolɛ — jɛɛ, kongolɛ"
+description: "Forme écrite kongolɛ : jɛɛ, kongolɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -12,7 +12,9 @@ x-lang: dyu
 x-langs: [dyu]
 x-form: "kongolɛ"
 x-form-loose: "kongole"
-x-surfaces: ["kongolɛ"]
+x-surfaces:
+  - "jɛɛ"
+  - "kongolɛ"
 x-dicts: [julakan]
 ---
 
@@ -21,7 +23,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - phacochère
-    - *ex.* ɲii jan bɛ jɛɛ fɛ. — Le phacochère a de long dents.
+    - *ex.* ɲii jan bɛ jɛɛ fɛ.
+      — *Le phacochère a de long dents.*
     - *cf. syn.* jɛ
     - *cf.* lɛ, kɔkɔti
 

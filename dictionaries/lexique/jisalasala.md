@@ -4,7 +4,7 @@ title: "jisalasala — jisalasala, jísalasala"
 description: "Forme écrite jisalasala : jisalasala, jísalasala (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,8 +29,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) liquide peu concentré
-  - lymphe
-  - sérum
-    - *ex.* án tɔ̀ yé  jísalasala yé — "il ne nous reste que de l'eau claire" (disent les coépouses d'un polygame volage !)
+- lymphe
+- sérum
+    - *ex.* án tɔ̀ yé  jísalasala yé
+      — *"il ne nous reste que de l'eau claire" (disent les coépouses d'un polygame volage !)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

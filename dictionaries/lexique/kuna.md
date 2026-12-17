@@ -4,7 +4,7 @@ title: "kuna — kuna, kunan, kúna, kúnan"
 description: "Forme écrite kuna : kuna, kunan, kúna, kúnan (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,25 +24,31 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (n.) lèpre
-    - *ex.* kunatɔ — lépreux
+    - *ex.* kunatɔ
+      — *lépreux*
 - (vs.) amer
-    - *ex.* kuna kuna — vesicule bilaire
-    - *ex.* a man kuman. — Ce n'est pas amer.
-    - *ex.* nɔnɔ kuman man di mɔgɔ bɛɛ ye. — Le lait caillé ne plait pas à tous.
+    - *ex.* kuna kuna
+      — *vesicule bilaire*
+    - *ex.* a man kuman.
+      — *Ce n'est pas amer.*
+    - *ex.* nɔnɔ kuman man di mɔgɔ bɛɛ ye.
+      — *Le lait caillé ne plait pas à tous.*
 
 ## kúna
 
 *youssouf (dyu)*
 
 - amer
-    - *ex.* lemurukumu ka kuna — Le citron est amer.
+    - *ex.* lemurukumu ka kuna
+      — *Le citron est amer.*
 
 ## kúna
 
 *youssouf (dyu)*
 
 - lèpre
-    - *ex.* kunatɔ — Lèpreux
+    - *ex.* kunatɔ
+      — *Lèpreux*
 
 ## kúna
 
@@ -89,9 +95,11 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (vq) amer
-    - *ex.* nìn fúra ìn ká kúna — ce remède est amer
-  - pénible
-  - avare
-    - *ex.* kàrisa ká kúna — un tel est avare
+    - *ex.* nìn fúra ìn ká kúna
+      — *ce remède est amer*
+- pénible
+- avare
+    - *ex.* kàrisa ká kúna
+      — *un tel est avare*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

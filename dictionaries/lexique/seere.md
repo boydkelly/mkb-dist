@@ -4,7 +4,7 @@ title: "seere — seere, shyéere, syére, séere"
 description: "Forme écrite seere : seere, shyéere, syére, séere (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,18 +24,23 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Témoin
-    - *ex.* seereya — témoignage ;
-    - *ex.* seerejuguya — mauvais témoignage ;
-    - *ex.* seerewumaya — bon témoignage
+    - *ex.* seereya
+      — *témoignage ;*
+    - *ex.* seerejuguya
+      — *mauvais témoignage ;*
+    - *ex.* seerewumaya
+      — *bon témoignage*
 
 ## séere
 
 *bamadaba (bm)*
 
 - (n) **[shyeere]** — témoin
-    - *ex.* í jɔ̀ ! án kà  séere ɲíni ! — Attends ! Cherchons un témoin !
-  - preuve
-  - conscience
-    - *ex.* né má bɔ́  ò séere mà — je ne m'en suis pas aperçu,je ne me suis pas rendu compte, je ne suis pas au courant
+    - *ex.* í jɔ̀ ! án kà  séere ɲíni !
+      — *Attends ! Cherchons un témoin !*
+- preuve
+- conscience
+    - *ex.* né má bɔ́  ò séere mà
+      — *je ne m'en suis pas aperçu,je ne me suis pas rendu compte, je ne suis pas au courant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

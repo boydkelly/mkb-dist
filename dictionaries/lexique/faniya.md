@@ -4,7 +4,7 @@ title: "faniya — faninya, faniya, fàniya"
 description: "Forme écrite faniya : faninya, faniya, fàniya (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - mensonge
-    - *ex.* a bɛ faniya fɔ tuma dɔw la. — Il ment de temps en temps.
+    - *ex.* a bɛ faniya fɔ tuma dɔw la.
+      — *Il ment de temps en temps.*
     - *cf. syn.* wuya
 
 ## fàniya
@@ -31,22 +32,26 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - mensonge
-    - *ex.* a bɛ faniya fɔ tuma dɔw la — Il ment de temps à temps.
-    - *ex.* Musa ye faniyafɔla ye — Moussa est un menteur.
+    - *ex.* a bɛ faniya fɔ tuma dɔw la
+      — *Il ment de temps à temps.*
+    - *ex.* Musa ye faniyafɔla ye
+      — *Moussa est un menteur.*
 
 ## fàniya
 
 *coulibaly (dyu)*
 
 - mensonge
-    - *ex.* a be faniya fɔ tuma dɔw la — Il ment de temps en temps
+    - *ex.* a be faniya fɔ tuma dɔw la
+      — *Il ment de temps en temps*
 
 ## fàniya
 
 *bamadaba (bm)*
 
 - (n) mensonge
-    - *ex.* fàniya fɔ́ — calomnier qn
+    - *ex.* fàniya fɔ́
+      — *calomnier qn*
     - *ex.* fàniya kɛ́  màa ná
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

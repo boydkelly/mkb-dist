@@ -4,7 +4,7 @@ title: "toron — tolon, toron, tóron"
 description: "Forme écrite toron : tolon, toron, tóron (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,10 +23,13 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n.) amusement, plaisanterie
-    - *ex.* dɔn man di a ye, tolon man di a ye. — Il n'aime pas la danse et il n'aime pas s'amuser.
+    - *ex.* dɔn man di a ye, tolon man di a ye.
+      — *Il n'aime pas la danse et il n'aime pas s'amuser.*
 - (v.) s'amuser, plaisanter
-    - *ex.* n tun bɛ tolon kɛ i fɛ. — Je plaisantais avec toi.
-    - *ex.* o bɛ tolon kɛ abobo bi. — ils font des réjouissances aujourd'hui à Abobo.
+    - *ex.* n tun bɛ tolon kɛ i fɛ.
+      — *Je plaisantais avec toi.*
+    - *ex.* o bɛ tolon kɛ abobo bi.
+      — *ils font des réjouissances aujourd'hui à Abobo.*
 
 ## tóron
 

@@ -4,7 +4,7 @@ title: "dáyayaya"
 description: "Entrée du lexique (bamadaba) : dáyayaya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bavardage incessant et fatigant
-    - *ex.* í dáyayaya bɛ́ ń ná — tu me casses les oreilles
+    - *ex.* í dáyayaya bɛ́ ń ná
+      — *tu me casses les oreilles*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

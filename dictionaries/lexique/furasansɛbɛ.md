@@ -4,7 +4,7 @@ title: "furasansɛbɛ"
 description: "Entrée du lexique (julakan) : furasansɛbɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - ordonnance
-    - *ex.* dɔtɔrɔcɛ ka furasansɛbɛ d'a ma janko a ya bana furakɛ. — le docteur lui a donné une ordonnance pour guérir sa maladie.
+    - *ex.* dɔtɔrɔcɛ ka furasansɛbɛ d'a ma janko a ya bana furakɛ.
+      — *le docteur lui a donné une ordonnance pour guérir sa maladie.*
     - *cf.* flá, fura
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

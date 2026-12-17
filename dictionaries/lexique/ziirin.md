@@ -4,7 +4,7 @@ title: "ziirin — siirin, ziirin, zìirin"
 description: "Forme écrite ziirin : siirin, ziirin, zìirin (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf]
 *julakan (dyu)*
 
 - (n.) conte
-    - *ex.* a ka ziirin ziirin fɔ. — Il a raconté une histoire.
+    - *ex.* a ka ziirin ziirin fɔ.
+      — *Il a raconté une histoire.*
     - *cf. syn.* ntalen
 
 ## zìirin
@@ -31,6 +32,7 @@ x-dicts: [julakan, youssouf]
 *youssouf (dyu)*
 
 - conte
-    - *ex.* Ne mamamuso ka ziirin la — Ma grande mère a dit un conte.
+    - *ex.* Ne mamamuso ka ziirin la
+      — *Ma grande mère a dit un conte.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

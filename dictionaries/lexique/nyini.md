@@ -4,7 +4,7 @@ title: "nyini — nyini, nyíni"
 description: "Forme écrite nyini : nyini, nyíni (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,27 +22,37 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - chercher
-    - *ex.* a ka baara nyini nka a ma foyi sɔrɔ — Il a cherché du travail mais il n’en a pas trouvé.
-    - *ex.* a taga la tu kɔnɔ ka sogo nyini — Il est allé chasser en brousse.
-  - chercher les filles
-    - *ex.* ale tɛ muso nyini fewu ! — Lui ne court pas les filles, pas du tout !
-  - faire environ
-    - *ex.* a taga la a bɛ nyini ka tere naani bɔ — Il est parti ça fait environ quatre jours.
-  - être sur le point de
-    - *ex.* minnɔgɔ b’ale la, a ko a bɛ nyini ka sa — Il a soif, il dit qu’il est sur le point de mourir.
+    - *ex.* a ka baara nyini nka a ma foyi sɔrɔ
+      — *Il a cherché du travail mais il n’en a pas trouvé.*
+    - *ex.* a taga la tu kɔnɔ ka sogo nyini
+      — *Il est allé chasser en brousse.*
+- chercher les filles
+    - *ex.* ale tɛ muso nyini fewu !
+      — *Lui ne court pas les filles, pas du tout !*
+- faire environ
+    - *ex.* a taga la a bɛ nyini ka tere naani bɔ
+      — *Il est parti ça fait environ quatre jours.*
+- être sur le point de
+    - *ex.* minnɔgɔ b’ale la, a ko a bɛ nyini ka sa
+      — *Il a soif, il dit qu’il est sur le point de mourir.*
 
 ## nyíni
 
 *coulibaly (dyu)*
 
 - chercher
-    - *ex.* a ka baara nyini nka a ma foyi sɔrɔ — Il a cherché du travail mais il n'en a pas trouvé
-    - *ex.* a tagala tu kɔnɔ ka sogo nyini — Il est allé chasser en brousse
-  - chercher les filles
-    - *ex.* ale tɛ muso nyini fewu ! — Lui ne court pas les filles, pas du tout !
-  - faire environ
-    - *ex.* a be tagala a be nyini ka tle naani bɔ — Il est parti ça fait environ quatre jours
-  - être sur le point de
-    - *ex.* minnɔgɔ b'ale la, a ko a be nyini ka sa — Il a soif, il dit qu'il est sur le point de mourir
+    - *ex.* a ka baara nyini nka a ma foyi sɔrɔ
+      — *Il a cherché du travail mais il n'en a pas trouvé*
+    - *ex.* a tagala tu kɔnɔ ka sogo nyini
+      — *Il est allé chasser en brousse*
+- chercher les filles
+    - *ex.* ale tɛ muso nyini fewu !
+      — *Lui ne court pas les filles, pas du tout !*
+- faire environ
+    - *ex.* a be tagala a be nyini ka tle naani bɔ
+      — *Il est parti ça fait environ quatre jours*
+- être sur le point de
+    - *ex.* minnɔgɔ b'ale la, a ko a be nyini ka sa
+      — *Il a soif, il dit qu'il est sur le point de mourir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dùgujɛnda"
 description: "Entrée du lexique (bamadaba) : dùgujɛnda, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) petit jour
-    - *ex.* ní  dùgujɛnda sùrunyana... — quand l'aube est toute proche ...
+    - *ex.* ní  dùgujɛnda sùrunyana...
+      — *quand l'aube est toute proche ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "baliman — badenma, badima, baleman, baliman, báliman"
 description: "Forme écrite baliman : badenma, badima, baleman, baliman, báliman (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -25,7 +25,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - parent
-    - *ex.* Siriki ni Musa ye balima ye. — Siriki et Moussa sont parents.
-    - *ex.* an balimanw ka ca Abijan — Nous avons beaucoup de parents à Abidjan.
+    - *ex.* Siriki ni Musa ye balima ye.
+      — *Siriki et Moussa sont parents.*
+    - *ex.* an balimanw ka ca Abijan
+      — *Nous avons beaucoup de parents à Abidjan.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

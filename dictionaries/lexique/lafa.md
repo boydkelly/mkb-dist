@@ -4,7 +4,7 @@ title: "lafa — lafa, làafa, làfa, láfa, rɔ́ fa"
 description: "Forme écrite lafa : lafa, làafa, làfa, láfa, rɔ́ fa (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - remplir
-    - *ex.* n bɛna daga lafa ji la kasɔrɔ ka bɔ — Je vais remplir la jarre d’eau avant de sortir.
+    - *ex.* n bɛna daga lafa ji la kasɔrɔ ka bɔ
+      — *Je vais remplir la jarre d’eau avant de sortir.*
 
 ## làfa
 

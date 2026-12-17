@@ -4,7 +4,7 @@ title: "jɔ́njɔn"
 description: "Entrée du lexique (bamadaba) : jɔ́njɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,10 +21,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) authentique
-    - *ex.* né má kɔ́rɔ jɔ́njɔn sɔ̀rɔ  kúma nín ná — je n'ai pas trouvé le sens exact de cette parole
-  - convenable
-  - de bonne qualité
-    - *ex.* bɔ̀rɔ jɔ́njɔn — un bon sac
+    - *ex.* né má kɔ́rɔ jɔ́njɔn sɔ̀rɔ  kúma nín ná
+      — *je n'ai pas trouvé le sens exact de cette parole*
+- convenable
+- de bonne qualité
+    - *ex.* bɔ̀rɔ jɔ́njɔn
+      — *un bon sac*
     - *cf. syn.* ɲɛ́nama
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

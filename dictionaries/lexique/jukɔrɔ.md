@@ -4,7 +4,7 @@ title: "jukɔrɔ — jukɔrɔ, jùkɔrɔ"
 description: "Forme écrite jukɔrɔ : jukɔrɔ, jùkɔrɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,19 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - le dessous
-    - *ex.* mobili jukɔrɔ tiɲɛna. — Le dessous de la voiture est abimé.
-  - sous, en bas
-    - *ex.* jakuma bɛ tabali jukɔrɔ. — le chat est sous la table.
-    - *ex.* a b'a jukɔrɔ. — Il est dessous.
-    - *ex.* a bla jukɔrɔ. — Mets le en bas.
-    - *ex.* a da jukɔrɔ ko… — il a dit doucement…
-    - *ex.* a da jukɔrɔ kuma fɔ — ?
+    - *ex.* mobili jukɔrɔ tiɲɛna.
+      — *Le dessous de la voiture est abimé.*
+- sous, en bas
+    - *ex.* jakuma bɛ tabali jukɔrɔ.
+      — *le chat est sous la table.*
+    - *ex.* a b'a jukɔrɔ.
+      — *Il est dessous.*
+    - *ex.* a bla jukɔrɔ.
+      — *Mets le en bas.*
+    - *ex.* a da jukɔrɔ ko…
+      — *il a dit doucement…*
+    - *ex.* a da jukɔrɔ kuma fɔ
+      — *?*
     - *cf. syn.* duguman
 
 ## jùkɔrɔ
@@ -37,22 +43,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - le dessous
-    - *ex.* mobili jukɔrɔyɔrɔ cɛn na — Le dessous de la voiture est abimé
-  - sous, en bas
-    - *ex.* a siginin bɛ tabali jukɔrɔ — Il est assis sous la table.
-    - *ex.* a b’a jukɔrɔ — Il est dessous.
-    - *ex.* a bla jukɔrɔ — Mets-le en bas.
+    - *ex.* mobili jukɔrɔyɔrɔ cɛn na
+      — *Le dessous de la voiture est abimé*
+- sous, en bas
+    - *ex.* a siginin bɛ tabali jukɔrɔ
+      — *Il est assis sous la table.*
+    - *ex.* a b’a jukɔrɔ
+      — *Il est dessous.*
+    - *ex.* a bla jukɔrɔ
+      — *Mets-le en bas.*
 
 ## jùkɔrɔ
 
 *coulibaly (dyu)*
 
 - le dessous
-    - *ex.* mobili jukɔrɔ cɛnna — Le dessous de la voiture est abimé
-  - sous, en bas
-    - *ex.* a sigilen be tabali jukɔrɔ — Il est assis sous la table
-    - *ex.* a b'a jukɔrɔ — Il est dessous
-    - *ex.* a bla jukɔrɔ — Mets le en bas
+    - *ex.* mobili jukɔrɔ cɛnna
+      — *Le dessous de la voiture est abimé*
+- sous, en bas
+    - *ex.* a sigilen be tabali jukɔrɔ
+      — *Il est assis sous la table*
+    - *ex.* a b'a jukɔrɔ
+      — *Il est dessous*
+    - *ex.* a bla jukɔrɔ
+      — *Mets le en bas*
 
 ## jùkɔrɔ
 

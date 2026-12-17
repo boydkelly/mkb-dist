@@ -4,7 +4,7 @@ title: "bɔmɔn — bɔmɔn, bɔ̀mɔn"
 description: "Forme écrite bɔmɔn : bɔmɔn, bɔ̀mɔn (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf]
 *julakan (dyu)*
 
 - bonbon
-    - *ex.* A ka bᴐmᴐn ni denminsɛnw la. — Il a distribué des bonbons aux enfants.
+    - *ex.* A ka bᴐmᴐn ni denminsɛnw la.
+      — *Il a distribué des bonbons aux enfants.*
 
 ## bɔ̀mɔn
 

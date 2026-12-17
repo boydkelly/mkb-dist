@@ -4,7 +4,7 @@ title: "haminanko — hamiko, haminako, haminanko, hàmiko, hàminanko, háminan
 description: "Forme écrite haminanko : hamiko, haminako, haminanko, hàmiko, hàminanko, háminanko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - préoccupation, soucis
-    - *ex.* n haminanko fɔlɔ ye baarako ye. — Mon premier souci, c'est les affaires de travail.
+    - *ex.* n haminanko fɔlɔ ye baarako ye.
+      — *Mon premier souci, c'est les affaires de travail.*
     - *cf. syn.* hami, jɔrɔ
 
 ## hàminanko
@@ -34,20 +35,22 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - préoccupation
-    - *ex.* n haminanko fɔlɔ ye baarako ye — Mon premier souci est le problème de travail.
+    - *ex.* n haminanko fɔlɔ ye baarako ye
+      — *Mon premier souci est le problème de travail.*
 
 ## hàminanko
 
 *coulibaly (dyu)*
 
 - préoccupation
-    - *ex.* n haminanko fɔlɔ ye baarako ye — Mon premier souci est le problème de travail
+    - *ex.* n haminanko fɔlɔ ye baarako ye
+      — *Mon premier souci est le problème de travail*
 
 ## háminanko
 
 *bamadaba (bm)*
 
 - (n) souci
-  - désir
+- désir
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

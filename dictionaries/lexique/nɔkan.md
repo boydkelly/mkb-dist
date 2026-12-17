@@ -4,7 +4,7 @@ title: "nɔ̀kàn"
 description: "Entrée du lexique (bamadaba) : nɔ̀kàn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (pp) à la place de
-    - *ex.* né yé  mín yé  ò nɔ̀ kàn — ce que j'ai vu ensuite ...
+    - *ex.* né yé  mín yé  ò nɔ̀ kàn
+      — *ce que j'ai vu ensuite ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tàasi"
 description: "Entrée du lexique (bamadaba) : tàasi, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) réfléchir
-    - *ex.* ń yé  mín fɔ́  í yé, í m'í tàasi  ó lá ? — tu n'as pas réfléchi à ce que je t'ai dit ?
+    - *ex.* ń yé  mín fɔ́  í yé, í m'í tàasi  ó lá ?
+      — *tu n'as pas réfléchi à ce que je t'ai dit ?*
 
 ## tàasi
 

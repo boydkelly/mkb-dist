@@ -4,7 +4,7 @@ title: "bani — bá, bán, báni, bánni"
 description: "Forme écrite bani : bá, bán, báni, bánni (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (prt) **[ban-n]** — seulement
-    - *ex.* í kó dì bá ? — que veux-tu dire au juste ?
-    - *ex.* í jɔ̀ bánni ! — attends donc (un peu) !
-    - *ex.* í jɔ̀ bánni ! — patiente seulement !
-  - d'abord
+    - *ex.* í kó dì bá ?
+      — *que veux-tu dire au juste ?*
+    - *ex.* í jɔ̀ bánni !
+      — *attends donc (un peu) !*
+    - *ex.* í jɔ̀ bánni !
+      — *patiente seulement !*
+- d'abord
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

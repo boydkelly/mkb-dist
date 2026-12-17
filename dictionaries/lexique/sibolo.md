@@ -4,7 +4,7 @@ title: "síbolo"
 description: "Entrée du lexique (bamadaba) : síbolo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) tribu
-    - *ex.* kà kɛ́nyɛ ní ù síbolo ní ù fàbulonda yé (nó 1, 2) — d'après leur clan et leur famille
+    - *ex.* kà kɛ́nyɛ ní ù síbolo ní ù fàbulonda yé (nó 1, 2)
+      — *d'après leur clan et leur famille*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

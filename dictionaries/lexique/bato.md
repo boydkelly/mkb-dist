@@ -4,7 +4,7 @@ title: "bato — bàto, bàtu"
 description: "Forme écrite bato : bàto, bàtu (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,16 +28,18 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) adoration
-  - prière
-    - *ex.* Ála kà  bàto mìnɛ! — Que Dieu accueille favorablement vos prières !
+- prière
+    - *ex.* Ála kà  bàto mìnɛ!
+      — *Que Dieu accueille favorablement vos prières !*
 
 ## bàto
 
 *bamadaba (bm)*
 
 - (v vt) adorer
-  - vénérer
-  - respecter
-    - *ex.* fúru bàto — respecter le mariage, être fidèle
+- vénérer
+- respecter
+    - *ex.* fúru bàto
+      — *respecter le mariage, être fidèle*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

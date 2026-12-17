@@ -4,7 +4,7 @@ title: "fisamanciya — fìsamanciya, fùsa baa nci ya"
 description: "Forme écrite fisamanciya : fìsamanciya, fùsa baa nci ya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) discrimination
-  - préférence
-    - *ex.* fìsamanciyaba bɛ́ kán ní ɲɔ́gɔn cɛ́ — il existe des langues très privilégiées (très prisées)  (kb 5/05 p.4)
-  - amélioration de la santé
+- préférence
+    - *ex.* fìsamanciyaba bɛ́ kán ní ɲɔ́gɔn cɛ́
+      — *il existe des langues très privilégiées (très prisées)  (kb 5/05 p.4)*
+- amélioration de la santé
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

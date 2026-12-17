@@ -4,7 +4,7 @@ title: "fásan"
 description: "Entrée du lexique (bamadaba) : fásan, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) abrutir
-    - *ex.* í yé  fɛ́n fásannen dàn yé — tu es le roi des abrutis !
-  - affaiblir
+    - *ex.* í yé  fɛ́n fásannen dàn yé
+      — *tu es le roi des abrutis !*
+- affaiblir
 
 ## fásan
 

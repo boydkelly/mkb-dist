@@ -4,7 +4,7 @@ title: "ɲɛ́ɲini"
 description: "Entrée du lexique (bamadaba) : ɲɛ́ɲini, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,10 +21,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) résoudre
-  - jeter un sort
-    - *ex.* básitigi y'á ɲɛ́nini  à kàna báara sɔ̀rɔ — le féticheur lui a jeté un sort pour qu'il ne puisse trouver du travail
-  - chercher la cause
-    - *ex.* ń táa'ń tùn bɛ́  bàna ɲɛ́nini  cɛ̀ndala fɛ̀ — j'étais allé chercher l'origine de la maladie auprès d'un devin
+- jeter un sort
+    - *ex.* básitigi y'á ɲɛ́nini  à kàna báara sɔ̀rɔ
+      — *le féticheur lui a jeté un sort pour qu'il ne puisse trouver du travail*
+- chercher la cause
+    - *ex.* ń táa'ń tùn bɛ́  bàna ɲɛ́nini  cɛ̀ndala fɛ̀
+      — *j'étais allé chercher l'origine de la maladie auprès d'un devin*
 
 ## ɲɛ́ɲini
 

@@ -4,7 +4,7 @@ title: "wurukutu — wulukutu, wurukutu"
 description: "Forme écrite wurukutu : wulukutu, wurukutu (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - luxer, fouler
-    - *ex.* wulukutuli — luxation
+    - *ex.* wulukutuli
+      — *luxation*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

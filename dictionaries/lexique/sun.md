@@ -4,7 +4,7 @@ title: "sun — sun, sún"
 description: "Forme écrite sun : sun, sún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,22 +22,29 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (n) jeûne
-    - *ex.* ile tɛ sun don wa ? — Toi, tu n'observes pas le jeûne ?
+    - *ex.* ile tɛ sun don wa ?
+      — *Toi, tu n'observes pas le jeûne ?*
 - (v) jeûner
-    - *ex.* ile ma sun sabu i tɛ jula ye. — Tu n'as pas jeûné parce que tu n'es pas Dioula.
+    - *ex.* ile ma sun sabu i tɛ jula ye.
+      — *Tu n'as pas jeûné parce que tu n'es pas Dioula.*
 - (n) pied de plante / tronc de l'arbre
-    - *ex.* a bɛ sinɔgɔla mangorosun dɔ le kɔrɔ. — Il dort sous le mangier.
-    - *ex.* kafe sun bɛ turu cogo di ? — Comment plante-t-on un pied de café ?
+    - *ex.* a bɛ sinɔgɔla mangorosun dɔ le kɔrɔ.
+      — *Il dort sous le mangier.*
+    - *ex.* kafe sun bɛ turu cogo di ?
+      — *Comment plante-t-on un pied de café ?*
 
 ## sún
 
 *youssouf (dyu)*
 
 - jeûne
-    - *ex.* sunkalo bɛ nyini ka sa — Le mois de jeûne est presque terminé.
-    - *ex.* ile tɛ sun don wa? — Toi, tu n’observes pas le jeûne ?
-  - jeûner
-    - *ex.* ile ma su sabu i tɛ silamɛ ye — Tu n’as pas jeûné parceque tu n’es pas musulman.
+    - *ex.* sunkalo bɛ nyini ka sa
+      — *Le mois de jeûne est presque terminé.*
+    - *ex.* ile tɛ sun don wa?
+      — *Toi, tu n’observes pas le jeûne ?*
+- jeûner
+    - *ex.* ile ma su sabu i tɛ silamɛ ye
+      — *Tu n’as pas jeûné parceque tu n’es pas musulman.*
 
 ## sún
 
@@ -50,10 +57,13 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *coulibaly (dyu)*
 
 - jeûne
-    - *ex.* sunkalo be nyini ka sa — Le mois de jeûne est presque terminé
-    - *ex.* ile tɛ sun don wa ? — Toi, tu n'observes pas le jeûne ?
-  - jeûner
-    - *ex.* ile ma sun sabu i tɛ jula ye — Tu n'as pas jeûné parce que tu n'es pas Dioula
+    - *ex.* sunkalo be nyini ka sa
+      — *Le mois de jeûne est presque terminé*
+    - *ex.* ile tɛ sun don wa ?
+      — *Toi, tu n'observes pas le jeûne ?*
+- jeûner
+    - *ex.* ile ma sun sabu i tɛ jula ye
+      — *Tu n'as pas jeûné parce que tu n'es pas Dioula*
 
 ## sún
 
@@ -72,25 +82,32 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) pied d'arbre
-  - origine
+- origine
 
 ## sún
 
 *bamadaba (bm)*
 
 - (n) jeûne
-    - *ex.* à bɛ́  sún ná — il jeûne
-    - *ex.* sún tìgɛ — rompre le jeûne
-    - *ex.* sún dòn ( kɛ́ ) — jeûner
-    - *ex.* dòn  sún ná — commencer un jeûne
+    - *ex.* à bɛ́  sún ná
+      — *il jeûne*
+    - *ex.* sún tìgɛ
+      — *rompre le jeûne*
+    - *ex.* sún dòn ( kɛ́ )
+      — *jeûner*
+    - *ex.* dòn  sún ná
+      — *commencer un jeûne*
 
 ## sún
 
 *bamadaba (bm)*
 
 - (v vi/vt/vr) jeûner
-    - *ex.* à sunna — il a observé le jeûne
-    - *ex.* à ye  tìlè tan sun — il a fait dix jours de jeûne
-    - *ex.* à y'í sún — il a jeûné
+    - *ex.* à sunna
+      — *il a observé le jeûne*
+    - *ex.* à ye  tìlè tan sun
+      — *il a fait dix jours de jeûne*
+    - *ex.* à y'í sún
+      — *il a jeûné*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

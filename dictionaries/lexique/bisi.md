@@ -4,7 +4,7 @@ title: "bisi — bisi, bísi"
 description: "Forme écrite bisi : bisi, bísi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - bus
-    - *ex.* bisi lɔyɔrɔ le bɛ yan. — C'est ici l'arrêt de bus.
+    - *ex.* bisi lɔyɔrɔ le bɛ yan.
+      — *C'est ici l'arrêt de bus.*
 
 ## bísi
 
 *youssouf (dyu)*
 
 - traire, presser
-    - *ex.* à ka lemuru bisi — Il a presse l’orange.
-    - *ex.* à ka misi sin bisi — Il a trait la vache.
+    - *ex.* à ka lemuru bisi
+      — *Il a presse l’orange.*
+    - *ex.* à ka misi sin bisi
+      — *Il a trait la vache.*
 
 ## bísi
 
@@ -49,13 +52,15 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - presser
-    - *ex.* u bɛ lemuru bisi k’a ji bɔ — ils expriment le jus des citrons
+    - *ex.* u bɛ lemuru bisi k’a ji bɔ
+      — *ils expriment le jus des citrons*
 
 ## bísi
 
 *bamadaba (bm)*
 
 - (v vt) étreindre
-    - *ex.* ù bɛ́  lèmuru bísi  k'à jí bɔ́ — ils expriment le jus des citrons
+    - *ex.* ù bɛ́  lèmuru bísi  k'à jí bɔ́
+      — *ils expriment le jus des citrons*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

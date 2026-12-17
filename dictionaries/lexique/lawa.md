@@ -4,7 +4,7 @@ title: "lawa — lawa, lawaji, làwa, láwà"
 description: "Forme écrite lawa : lawa, lawaji, làwa, láwà (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,9 +30,10 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) désir
-  - sperme
-  - étoile de la circoncision
-    - *ex.* án b'á fɔ́  ò dòlo mà kó : làwa, nká  à tɔ́gɔ Ngála ní  tìɲɛ kó : sìgidolo — nous appelons cette étoile "lawa", mais son vrai nom est "étoile de la circoncision"
+- sperme
+- étoile de la circoncision
+    - *ex.* án b'á fɔ́  ò dòlo mà kó : làwa, nká  à tɔ́gɔ Ngála ní  tìɲɛ kó : sìgidolo
+      — *nous appelons cette étoile "lawa", mais son vrai nom est "étoile de la circoncision"*
 
 ## láwà
 

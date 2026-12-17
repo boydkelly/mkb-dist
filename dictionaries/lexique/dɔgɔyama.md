@@ -4,7 +4,7 @@ title: "dɔgɔyama — dwá ya ma, dɔ́gɔyama, jwá ya ma"
 description: "Forme écrite dɔgɔyama : dwá ya ma, dɔ́gɔyama, jwá ya ma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,6 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) manière d'agir humiliante
-    - *ex.* ń'í yé  "bàancinin" mɛ́n, dɔ́ b'á míiri kó : dɔ́gɔyama dòn, dɔ́gɔyama tɛ́ : — si tu entends dire "petit papa", certains pensent que c'est une manière de dire humiliante, non, ce n'en est pas une
+    - *ex.* ń'í yé  "bàancinin" mɛ́n, dɔ́ b'á míiri kó : dɔ́gɔyama dòn, dɔ́gɔyama tɛ́ :
+      — *si tu entends dire "petit papa", certains pensent que c'est une manière de dire humiliante, non, ce n'en est pas une*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

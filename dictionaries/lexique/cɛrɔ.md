@@ -4,7 +4,7 @@ title: "cɛ̀rɔ"
 description: "Entrée du lexique (bamadaba) : cɛ̀rɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) remplir à moitié
-    - *ex.* fílen cɛ̀rɔla — la calebasse est à moitié remplie
-  - traverser
+    - *ex.* fílen cɛ̀rɔla
+      — *la calebasse est à moitié remplie*
+- traverser
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

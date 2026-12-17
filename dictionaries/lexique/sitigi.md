@@ -4,7 +4,7 @@ title: "sitigi — sitigi, sítigi"
 description: "Forme écrite sitigi : sitigi, sítigi (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [julakan, youssouf]
 *julakan (dyu)*
 
 - personne de longue vie
-    - *ex.* sitigiya — longévité
+    - *ex.* sitigiya
+      — *longévité*
 
 ## sítigi
 
 *youssouf (dyu)*
 
 - personne de longue vie
-    - *ex.* sitigiya — Longévité
+    - *ex.* sitigiya
+      — *Longévité*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dafa — dafa, dáfa"
 description: "Forme écrite dafa : dafa, dáfa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,11 +22,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - achever, compléter
-    - *ex.* bololabaarakɛlaw bɛɛ bɛ o ya layiriw dafa wa ? — Est-ce que tous les travailleurs gardent leur promesses ?
-    - *ex.* a ya kalan ma dafa. — Il n'a pas achevé ses études.
-    - *ex.* a ka wari dafa. — Il a complété la somme.
-    - *ex.* a tun b'a fɛ ka taga sinema na, nka a ya wari tun ma dafa. — Il voulait aller au cinéma, mais il n'avait pas assez d'argent.
-    - *ex.* lɔgɔkun saba dafa la tuma min na, a nan na. — Au bout de trois semaines, il est venu.
+    - *ex.* bololabaarakɛlaw bɛɛ bɛ o ya layiriw dafa wa ?
+      — *Est-ce que tous les travailleurs gardent leur promesses ?*
+    - *ex.* a ya kalan ma dafa.
+      — *Il n'a pas achevé ses études.*
+    - *ex.* a ka wari dafa.
+      — *Il a complété la somme.*
+    - *ex.* a tun b'a fɛ ka taga sinema na, nka a ya wari tun ma dafa.
+      — *Il voulait aller au cinéma, mais il n'avait pas assez d'argent.*
+    - *ex.* lɔgɔkun saba dafa la tuma min na, a nan na.
+      — *Au bout de trois semaines, il est venu.*
     - *cf. syn.* tila
 
 ## dáfa
@@ -34,26 +39,35 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - achever, compléter
-    - *ex.* à ya kalan ma dafa — Il n’a pas achevé ses études.
-    - *ex.* à ka wari dafa — Il a complété la somme.
-    - *ex.* à tun b’a fɛ ka taga sinema na nka a ya wari ma dafa — Il voulait aller au cinéma mais il n’avait pas assez d’argent.
-    - *ex.* lɔgɔkun fila dafa la minkɛ, à nan na — Au bout de trois semaines, il est venu.
+    - *ex.* à ya kalan ma dafa
+      — *Il n’a pas achevé ses études.*
+    - *ex.* à ka wari dafa
+      — *Il a complété la somme.*
+    - *ex.* à tun b’a fɛ ka taga sinema na nka a ya wari ma dafa
+      — *Il voulait aller au cinéma mais il n’avait pas assez d’argent.*
+    - *ex.* lɔgɔkun fila dafa la minkɛ, à nan na
+      — *Au bout de trois semaines, il est venu.*
 
 ## dáfa
 
 *coulibaly (dyu)*
 
 - achever, compléter
-    - *ex.* a ta kalan ma dafa — Il n'a pas achevé ses études
-    - *ex.* a ka wari dafa — Il a complété la somme
-    - *ex.* a tun b'a fɛ ka taga sinema na, nka a ta wari tun ma dafa — Il voulait aller au cinéma, mais il n'avait pas assez d'argent
-    - *ex.* lɔgɔkun saba dafala tuma min na, a nana — Au bout de trois semaines, il est venu
+    - *ex.* a ta kalan ma dafa
+      — *Il n'a pas achevé ses études*
+    - *ex.* a ka wari dafa
+      — *Il a complété la somme*
+    - *ex.* a tun b'a fɛ ka taga sinema na, nka a ta wari tun ma dafa
+      — *Il voulait aller au cinéma, mais il n'avait pas assez d'argent*
+    - *ex.* lɔgɔkun saba dafala tuma min na, a nana
+      — *Au bout de trois semaines, il est venu*
 
 ## dáfa
 
 *bamadaba (bm)*
 
 - (v vt) achever
-    - *ex.* à bɛ́ɛ kámalen dáfalen — ce sont tous des jeunes gens en pleine force
+    - *ex.* à bɛ́ɛ kámalen dáfalen
+      — *ce sont tous des jeunes gens en pleine force*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

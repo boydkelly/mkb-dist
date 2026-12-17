@@ -4,7 +4,7 @@ title: "jɔjɔlibaga — jɔ̀jɔ li baa, jɔ̀jɔlibaga"
 description: "Forme écrite jɔjɔlibaga : jɔ̀jɔ li baa, jɔ̀jɔlibaga (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) espion
-    - *ex.* Né ɲɛ́ yé né jɔ̀jɔlibaga yé kà à lása, — mon oeil repère ceux qui m'espionnent (Ps 92, 12)
+    - *ex.* Né ɲɛ́ yé né jɔ̀jɔlibaga yé kà à lása,
+      — *mon oeil repère ceux qui m'espionnent (Ps 92, 12)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

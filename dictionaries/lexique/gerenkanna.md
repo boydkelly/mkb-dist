@@ -4,7 +4,7 @@ title: "gérenkanna"
 description: "Entrée du lexique (bamadaba) : gérenkanna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) littoral
-    - *ex.* ò yɔ́rɔnin bɛ́ɛ lá, jíkulu wúlila kà gérenkanna bɛ́ɛ mìnɛ — en un instant, les vagues se sont élevées et ont envahi tout le littoral (kb 1/05 p.12)
+    - *ex.* ò yɔ́rɔnin bɛ́ɛ lá, jíkulu wúlila kà gérenkanna bɛ́ɛ mìnɛ
+      — *en un instant, les vagues se sont élevées et ont envahi tout le littoral (kb 1/05 p.12)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

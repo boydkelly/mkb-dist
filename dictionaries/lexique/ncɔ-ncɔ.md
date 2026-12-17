@@ -4,7 +4,7 @@ title: "ncɔ́-ncɔ́"
 description: "Entrée du lexique (bamadaba) : ncɔ́-ncɔ́, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) piqueter
-  - repiquer en série
+- repiquer en série
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

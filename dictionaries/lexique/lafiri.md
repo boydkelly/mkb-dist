@@ -4,7 +4,7 @@ title: "lafiri — lafili, lafiri, láfiri"
 description: "Forme écrite lafiri : lafili, lafiri, láfiri (julakan ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -29,6 +29,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (v) tromper
-    - *ex.* a ka n lafiri. — Il m'a trompé.
+    - *ex.* a ka n lafiri.
+      — *Il m'a trompé.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

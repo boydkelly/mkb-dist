@@ -4,7 +4,7 @@ title: "wèleku"
 description: "Entrée du lexique (bamadaba) : wèleku, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) ravir
-  - avorter
-    - *ex.* ò tɛ́ wèleku — ça ne va pas être annulé, ça aura lieu
+- avorter
+    - *ex.* ò tɛ́ wèleku
+      — *ça ne va pas être annulé, ça aura lieu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

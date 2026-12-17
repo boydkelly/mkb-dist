@@ -4,7 +4,7 @@ title: "kaya — kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛy�
 description: "Forme écrite kaya : kaya, kayabaraba, kayajurujan, kayá, kili, kàya, káya, kɛyɛ, kɛ̀yɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -57,6 +57,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) bourses
     - *cf. syn.* kíli, dóro
-  - hydrocèle
+- hydrocèle
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -40,4 +40,5 @@ Le « verbe être » n'existe pas en dioula ; le concept est rendu par des copul
 ## Où c’est enseigné
 
 - [Système de conjugaison](../../corpus/cours/julakankaran/julakankaran.md) — `corpus/cours/julakankaran/julakankaran.md`
+- [Le verbe « être » en dioula](../../corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md) — `corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md`
 - [Cas 1 : dans les différents contextes du verbe « être »](../../corpus/cours/youssouf/seance_10.md) — `corpus/cours/youssouf/seance_10.md`

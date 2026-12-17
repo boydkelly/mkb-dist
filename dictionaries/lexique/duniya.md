@@ -4,7 +4,7 @@ title: "duniya — dúniya, dúnuya"
 description: "Forme écrite duniya : dúniya, dúnuya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) monde
-    - *ex.* ní  né tùn y'á dɔ́n  dúniya bɛ́ tàn... — si j'avais su que le monde était ainsi ...
+    - *ex.* ní  né tùn y'á dɔ́n  dúniya bɛ́ tàn...
+      — *si j'avais su que le monde était ainsi ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

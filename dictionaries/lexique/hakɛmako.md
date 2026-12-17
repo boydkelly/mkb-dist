@@ -4,7 +4,7 @@ title: "hàkɛmako"
 description: "Entrée du lexique (bamadaba) : hàkɛmako, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) préjudice
-  - péché
-    - *ex.* í yé  hàkɛmako kɛ́  né lá — tu m'as porté préjudice
+- péché
+    - *ex.* í yé  hàkɛmako kɛ́  né lá
+      — *tu m'as porté préjudice*
     - *cf. syn.* hàkɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

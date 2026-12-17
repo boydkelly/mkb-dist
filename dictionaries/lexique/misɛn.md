@@ -4,7 +4,7 @@ title: "mìsɛn"
 description: "Entrée du lexique (julakan, bamadaba) : mìsɛn, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - petit
-    - *ex.* wari misɛn tɛ yan. — Il n'y a pas de monnaie.
+    - *ex.* wari misɛn tɛ yan.
+      — *Il n'y a pas de monnaie.*
     - *cf. syn.* fitini, surun
 
 ## mìsɛn
@@ -29,9 +30,12 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (vq/adj) mince
-    - *ex.* à ɲɛ́ ká mìsɛn — les mailles sont petites (filet) les caractères sont fins (écriture), il est attentif, raffiné (personne)
-  - tatillon
-    - *ex.* à bólo ká mìsɛn — c'est un touche-à-tout
-    - *ex.* à dála ká mìsɛn — il ne tient pas sa langue
+    - *ex.* à ɲɛ́ ká mìsɛn
+      — *les mailles sont petites (filet) les caractères sont fins (écriture), il est attentif, raffiné (personne)*
+- tatillon
+    - *ex.* à bólo ká mìsɛn
+      — *c'est un touche-à-tout*
+    - *ex.* à dála ká mìsɛn
+      — *il ne tient pas sa langue*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

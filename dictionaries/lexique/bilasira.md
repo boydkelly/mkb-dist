@@ -4,7 +4,7 @@ title: "bilasira — blà sira, bìlasira"
 description: "Forme écrite bilasira : blà sira, bìlasira (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) raccompagner
-    - *ex.* ń bìlasirala  kàrisa fɛ̀ — un tel m'a conseillé (mis sur le bon chemin)
+    - *ex.* ń bìlasirala  kàrisa fɛ̀
+      — *un tel m'a conseillé (mis sur le bon chemin)*
     - *ex.* mɔ̀gɔ bìlasira
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

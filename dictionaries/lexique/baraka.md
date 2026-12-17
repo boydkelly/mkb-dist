@@ -4,7 +4,7 @@ title: "baraka — baraka, báraka"
 description: "Forme écrite baraka : baraka, báraka (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - bénédiction, grâce, force
-    - *ex.* Ala baraka la — Grace à Dieu.
-    - *ex.* baraka t’a la — Il n’a pas de force.
+    - *ex.* Ala baraka la
+      — *Grace à Dieu.*
+    - *ex.* baraka t’a la
+      — *Il n’a pas de force.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

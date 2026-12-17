@@ -4,7 +4,7 @@ title: "soden — sòden, sóden"
 description: "Forme écrite soden : sòden, sóden (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,8 +28,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pièce
-  - personne de la famille
-    - *ex.* háli ní í dénmuso fúrula, í ká sóden dòn — même si tu as marié ta fille, elle fait partie de ta famille
-  - originaire du village
+- personne de la famille
+    - *ex.* háli ní í dénmuso fúrula, í ká sóden dòn
+      — *même si tu as marié ta fille, elle fait partie de ta famille*
+- originaire du village
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

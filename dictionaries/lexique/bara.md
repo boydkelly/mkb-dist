@@ -4,7 +4,7 @@ title: "bara — bara, bàra, bára"
 description: "Forme écrite bara : bara, bàra, bára (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -47,20 +47,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) calebasse
-  - contenant sphérique
-    - *ex.* kɔ́nɔbara — ventre
-    - *ex.* dábara — bouche ...
-  - tambour
-  - fétiche
-  - nombril
-    - *ex.* dén bàra bìra — le cordon ombilical de l'enfant est tombé
+- contenant sphérique
+    - *ex.* kɔ́nɔbara
+      — *ventre*
+    - *ex.* dábara
+      — *bouche ...*
+- tambour
+- fétiche
+- nombril
+    - *ex.* dén bàra bìra
+      — *le cordon ombilical de l'enfant est tombé*
 
 ## bára
 
 *bamadaba (bm)*
 
 - (n) préféré
-    - *ex.* mùsocɛ mìnɛcogo bɛ́  mùso kɛ́  bára yé — c'est la manière de traiter le mari qui fait d'une femme la préférée
+    - *ex.* mùsocɛ mìnɛcogo bɛ́  mùso kɛ́  bára yé
+      — *c'est la manière de traiter le mari qui fait d'une femme la préférée*
 
 ## bára
 
@@ -73,6 +77,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (pp) chez
-    - *ex.* nà né bára — viens chez moi
+    - *ex.* nà né bára
+      — *viens chez moi*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "boso — boso, bosogo, bòso, bóso, bósogo"
 description: "Forme écrite boso : boso, bosogo, bòso, bóso, bósogo (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,21 +25,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - dépecer
-    - *ex.* a ka saga boso. — Il a dépecé le mouton.
+    - *ex.* a ka saga boso.
+      — *Il a dépecé le mouton.*
 
 ## bóso
 
 *youssouf (dyu)*
 
 - dépecer
-    - *ex.* à ka saga bosogo — Il a dépecé le mouton.
+    - *ex.* à ka saga bosogo
+      — *Il a dépecé le mouton.*
 
 ## bóso
 
 *coulibaly (dyu)*
 
 - dépecer
-    - *ex.* a ka saga boso — Il a dépecé le mouton
+    - *ex.* a ka saga boso
+      — *Il a dépecé le mouton*
 
 ## boso
 
@@ -59,7 +62,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) dépouiller
-  - retrousser la peau
+- retrousser la peau
     - *cf. syn.* ɲɛ́boso
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

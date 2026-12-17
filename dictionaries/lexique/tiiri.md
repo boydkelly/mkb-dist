@@ -4,7 +4,7 @@ title: "tiiri — ntìiri, ntìri, tìiri"
 description: "Forme écrite tiiri : ntìiri, ntìri, tìiri (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) trait
-    - *ex.* ntìiri cì — tracer
+    - *ex.* ntìiri cì
+      — *tracer*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

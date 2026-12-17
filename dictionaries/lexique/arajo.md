@@ -4,7 +4,7 @@ title: "arajo — arajo, àrajo"
 description: "Forme écrite arajo : arajo, àrajo (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,18 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - radio
-    - *ex.* a bɛ arajo lamɛn na. — Il écoute la radio.
+    - *ex.* a bɛ arajo lamɛn na.
+      — *Il écoute la radio.*
 
 ## àrajo
 
 *youssouf (dyu)*
 
 - radio
-    - *ex.* Musa bɛ arajo lamɛn na. — Moussa est en train d’écouter la radio.
-    - *ex.* kɔdiwari arajobonba bɛ cocody. — La radio nationale est située à cocody.
+    - *ex.* Musa bɛ arajo lamɛn na.
+      — *Moussa est en train d’écouter la radio.*
+    - *ex.* kɔdiwari arajobonba bɛ cocody.
+      — *La radio nationale est située à cocody.*
 
 ## àrajo
 

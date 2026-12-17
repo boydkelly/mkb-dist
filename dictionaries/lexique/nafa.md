@@ -4,7 +4,7 @@ title: "nafa — nafa, nàfa"
 description: "Forme écrite nafa : nafa, nàfa (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,10 +22,14 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - profit, intérêt, bénéfice, importance
-    - *ex.* nafa t'a la. — Ça n'a pas d'importance.
-    - *ex.* nafaman — bénéfique
-    - *ex.* nafantan — sans intérêt
-    - *ex.* kala nafa ka bon. — L'étude est bénéfique.
+    - *ex.* nafa t'a la.
+      — *Ça n'a pas d'importance.*
+    - *ex.* nafaman
+      — *bénéfique*
+    - *ex.* nafantan
+      — *sans intérêt*
+    - *ex.* kala nafa ka bon.
+      — *L'étude est bénéfique.*
     - *cf. syn.* tɔnɔn
     - *cf.* nafaman
 
@@ -34,24 +38,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - intérêt
-    - *ex.* nafatan — Sans interêt
-    - *ex.* kalan nafa ka bon — L’étude est bénéfique.
+    - *ex.* nafatan
+      — *Sans interêt*
+    - *ex.* kalan nafa ka bon
+      — *L’étude est bénéfique.*
 
 ## nàfa
 
 *coulibaly (dyu)*
 
 - intérêt
-    - *ex.* nafatan — sans intérêt
-    - *ex.* kalan nafa ka bon — L'étude est bénéfique
+    - *ex.* nafatan
+      — *sans intérêt*
+    - *ex.* kalan nafa ka bon
+      — *L'étude est bénéfique*
 
 ## nàfa
 
 *bamadaba (bm)*
 
 - (n) utilité
-    - *ex.* nàfa b'á lá — c'est utile
-    - *ex.* bángenni kà kɛ́  jìginniso lá, ò nàfa b'án kàn — accoucher à la maternité nous est très avantageux
+    - *ex.* nàfa b'á lá
+      — *c'est utile*
+    - *ex.* bángenni kà kɛ́  jìginniso lá, ò nàfa b'án kàn
+      — *accoucher à la maternité nous est très avantageux*
 
 ## nàfa
 

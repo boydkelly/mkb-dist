@@ -4,7 +4,7 @@ title: "wote — wóte, wɔ́te"
 description: "Forme écrite wote : wóte, wɔ́te (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) voter
-    - *ex.* jàmanaden mínnu bɛ́ wóte /  kà ń'ú tɛ́ wóte, òlu yé / — les citoyens qui vont voter ...  / mais ceux qui ne peuvent voter ce sont ... (kb 5/06/p.10)
+    - *ex.* jàmanaden mínnu bɛ́ wóte /  kà ń'ú tɛ́ wóte, òlu yé /
+      — *les citoyens qui vont voter ...  / mais ceux qui ne peuvent voter ce sont ... (kb 5/06/p.10)*
 
 ## wóte
 

@@ -4,7 +4,7 @@ title: "ɲɛjo — ɲɛjo, ɲɛ́jo"
 description: "Forme écrite ɲɛjo : ɲɛjo, ɲɛ́jo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Insomnie
-    - *ex.* a ɲɛjora surɔ — il a passé une nuit blanche
+    - *ex.* a ɲɛjora surɔ
+      — *il a passé une nuit blanche*
     - *cf. syn.* sunɔgɔbaliya
 
 ## ɲɛ́jo
@@ -31,9 +32,11 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v) rester éveillé
-    - *ex.* ń ɲɛ́jora  sú rɔ́ — j'ai veillé la nuit dernière
-  - avoir insomnie
-  - provoquer insomnie
-    - *ex.* wòro bɛ́  màa cáman ɲɛ́jo — la noix de kola empêche bien des gens de dormir
+    - *ex.* ń ɲɛ́jora  sú rɔ́
+      — *j'ai veillé la nuit dernière*
+- avoir insomnie
+- provoquer insomnie
+    - *ex.* wòro bɛ́  màa cáman ɲɛ́jo
+      — *la noix de kola empêche bien des gens de dormir*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

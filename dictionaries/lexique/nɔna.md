@@ -4,7 +4,7 @@ title: "nɔna — nɔna, nɔ̀na"
 description: "Forme écrite nɔna : nɔna, nɔ̀na (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,7 +35,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (pp) à la place de
-    - *ex.* í bɛ́ kɛ́  fàantan yé  í nɔ̀ ná — tu redeviens pauvre
-  - en échange de
+    - *ex.* í bɛ́ kɛ́  fàantan yé  í nɔ̀ ná
+      — *tu redeviens pauvre*
+- en échange de
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

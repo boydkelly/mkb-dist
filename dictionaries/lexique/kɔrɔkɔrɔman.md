@@ -4,7 +4,7 @@ title: "kɔ̀rɔkɔrɔman"
 description: "Entrée du lexique (bamadaba) : kɔ̀rɔkɔrɔman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) très ancien
-    - *ex.* súruku kɔ́rɔkɔrɔman, à dá tɛ́ kɛ́  bàtɛmɛsira yé — (prov) la bouche d'une vieille hyène ne devient pas un passage de chèvre
+    - *ex.* súruku kɔ́rɔkɔrɔman, à dá tɛ́ kɛ́  bàtɛmɛsira yé
+      — *(prov) la bouche d'une vieille hyène ne devient pas un passage de chèvre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

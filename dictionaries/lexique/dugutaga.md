@@ -4,7 +4,7 @@ title: "dugutaga — dugutaga, ortho"
 description: "Forme écrite dugutaga : dugutaga, ortho (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (v) voyager
-    - *ex.* Sisɛ tɛ se ka ban dugutaga ma. — Le poulet ne peut pas refuser d’aller en voyage.
+    - *ex.* Sisɛ tɛ se ka ban dugutaga ma.
+      — *Le poulet ne peut pas refuser d’aller en voyage.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

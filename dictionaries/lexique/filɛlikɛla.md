@@ -4,7 +4,7 @@ title: "filɛlikɛla — flɛ́ li kɛ la, fílɛlikɛla"
 description: "Forme écrite filɛlikɛla : flɛ́ li kɛ la, fílɛlikɛla (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) devin
-    - *ex.* ù táara  fílɛlikɛla dɔ́ bára — ils sont allés chez un devin
+    - *ex.* ù táara  fílɛlikɛla dɔ́ bára
+      — *ils sont allés chez un devin*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

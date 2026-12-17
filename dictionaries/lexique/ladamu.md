@@ -4,7 +4,7 @@ title: "ladamu — ladamu, làdamu, ládamu, nádamu"
 description: "Forme écrite ladamu : ladamu, làdamu, ládamu, nádamu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - éduquer
-    - *ex.* ladamubaga — éducateur
+    - *ex.* ladamubaga
+      — *éducateur*
     - *cf. syn.* kolo
 
 ## làdamu
@@ -32,27 +33,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - éduquer
-    - *ex.* ladamubaga — Éducateur
+    - *ex.* ladamubaga
+      — *Éducateur*
 
 ## làdamu
 
 *coulibaly (dyu)*
 
 - éduquer
-    - *ex.* ladamubaga — éducateur
+    - *ex.* ladamubaga
+      — *éducateur*
 
 ## ládamu
 
 *bamadaba (bm)*
 
 - (v vt) entretenir
-  - bien éduquer
+- bien éduquer
 
 ## ládamu
 
 *bamadaba (bm)*
 
 - (n) bonne éducation
-    - *ex.* nádamu ìn, hádamadenya látɛmɛcogo dòn  á ní  ɲɔ́gɔn cɛ́ — "nadamu" , c'est la bonne manière de vous comporter entre vous
+    - *ex.* nádamu ìn, hádamadenya látɛmɛcogo dòn  á ní  ɲɔ́gɔn cɛ́
+      — *"nadamu" , c'est la bonne manière de vous comporter entre vous*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

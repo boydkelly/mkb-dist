@@ -4,7 +4,7 @@ title: "sogolon — sogolon, sògolon, sógolon, sógoo"
 description: "Forme écrite sogolon : sogolon, sògolon, sógolon, sógoo (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,11 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - faire un colis (les valises)
-    - *ex.* a k’a ya doninw sogolon — Il a fait ses valises.
-  - se parer pour une circonstance
-    - *ex.* donsoncɛ ka yɛrɛ sogolon ka bɔ — Le chasseur s’est bien preparé pour sortir
+    - *ex.* a k’a ya doninw sogolon
+      — *Il a fait ses valises.*
+- se parer pour une circonstance
+    - *ex.* donsoncɛ ka yɛrɛ sogolon ka bɔ
+      — *Le chasseur s’est bien preparé pour sortir*
 
 ## sògolon
 

@@ -39,4 +39,5 @@ lò / tɛ́ et la forme discontinue yé…yé / tɛ…yé identifient.
 
 - [La présentation](../../corpus/cours/julakankaran/julakankaran.md) — `corpus/cours/julakankaran/julakankaran.md`
 - [Structures de base de la présentation](../../corpus/cours/julakankaran/julakankaran.md) — `corpus/cours/julakankaran/julakankaran.md`
+- [Présentation et identification (ye … ye / tɛ … ye)](../../corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md) — `corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md`
 - [LA PRESENTATION](../../corpus/cours/youssouf/seance_3.md) — `corpus/cours/youssouf/seance_3.md`

@@ -4,7 +4,7 @@ title: "kɔnɔgwan"
 description: "Entrée du lexique (sante) : kɔnɔgwan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [sante]
 *sante (bm)*
 
 - angoisse, grand embarras
-    - *ex.* kɔnɔgwanbaatɔ — accablé de soucis, de malheurs
-    - *ex.* kɔnɔgwanko — gros ennuis, gros soucis
+    - *ex.* kɔnɔgwanbaatɔ
+      — *accablé de soucis, de malheurs*
+    - *ex.* kɔnɔgwanko
+      — *gros ennuis, gros soucis*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

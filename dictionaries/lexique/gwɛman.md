@@ -4,7 +4,7 @@ title: "gwɛman — gbɛman, gwɛman"
 description: "Forme écrite gwɛman : gbɛman, gwɛman (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,8 +23,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (adj) blanc
-    - *ex.* a ka mobili gwɛman san. — Il a acheté une voiture blanche.
-    - *ex.* a ya mobili ye mobili gwɛman ye. — Sa voiture est blanche.
+    - *ex.* a ka mobili gwɛman san.
+      — *Il a acheté une voiture blanche.*
+    - *ex.* a ya mobili ye mobili gwɛman ye.
+      — *Sa voiture est blanche.*
     - *cf.* gbɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

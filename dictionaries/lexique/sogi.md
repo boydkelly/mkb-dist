@@ -4,7 +4,7 @@ title: "sogi"
 description: "Entrée du lexique (julakan) : sogi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - creuser
-    - *ex.* i mana dinga sogi i bε ji sɔrɔ. — Si tu creuse un trou, tu trouves de l'eau.
+    - *ex.* i mana dinga sogi i bε ji sɔrɔ.
+      — *Si tu creuse un trou, tu trouves de l'eau.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

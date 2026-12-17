@@ -4,7 +4,7 @@ title: "bilakorolama — blàkoro lama, bìlakorolama"
 description: "Forme écrite bilakorolama : blàkoro lama, bìlakorolama (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) dans l'état d'incirconcis
-    - *ex.* á bìlakorolama tùn bɛ́  kó mín kɛ́, á kàna  ò sí kɛ́ bìlen ! — ce que vous faisiez enfants, ne le faites plus !
+    - *ex.* á bìlakorolama tùn bɛ́  kó mín kɛ́, á kàna  ò sí kɛ́ bìlen !
+      — *ce que vous faisiez enfants, ne le faites plus !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

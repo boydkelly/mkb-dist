@@ -4,7 +4,7 @@ title: "mɔni — mɔni, mɔ̀ni"
 description: "Forme écrite mɔni : mɔni, mɔ̀ni (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Bouillie
-    - *ex.* sari — bouillie non pâteuse
+    - *ex.* sari
+      — *bouillie non pâteuse*
     - *cf. syn.* baga
 
 ## mɔ̀ni

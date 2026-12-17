@@ -4,7 +4,7 @@ title: "dusumango — dusumango, dùsumango"
 description: "Forme écrite dusumango : dusumango, dùsumango (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,6 +28,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj) désagréable
-    - *ex.* dùsumango fìla tɛ́  ɲɔ́gɔn láadi — deux irascibles ne se donnent pas de conseil
+    - *ex.* dùsumango fìla tɛ́  ɲɔ́gɔn láadi
+      — *deux irascibles ne se donnent pas de conseil*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "cɛ̀kɛ"
 description: "Entrée du lexique (julakan, bamadaba) : cɛ̀kɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - attieké
-    - *ex.* i ka dege cɛkɛ ni jɛgɛ wa? — As-tu esseyé de l'attieké et poisson ?
-    - *ex.* mun le be, garba ni musocɛkɛ bɔ ɲɔgɔn na? — Quelle est la différance entre le garba et l'attiéké de femmes?
+    - *ex.* i ka dege cɛkɛ ni jɛgɛ wa?
+      — *As-tu esseyé de l'attieké et poisson ?*
+    - *ex.* mun le be, garba ni musocɛkɛ bɔ ɲɔgɔn na?
+      — *Quelle est la différance entre le garba et l'attiéké de femmes?*
 
 ## cɛ̀kɛ
 

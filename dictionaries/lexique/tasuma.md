@@ -4,7 +4,7 @@ title: "tasuma — ta, tasuma, tá, tásuma"
 description: "Forme écrite tasuma : ta, tasuma, tá, tásuma (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - feu
-    - *ex.* o yɔrɔ nin bɛɛ, Fatu ka tasuma mɛnɛ. — Au mème moment, Fatu a allumé le feu.
-    - *ex.* K’a fɔ ko “tasuma !” o tɛ mɔgɔ da jɛnin. — Crier "au feu" ne brûle pas la bouche.
+    - *ex.* o yɔrɔ nin bɛɛ, Fatu ka tasuma mɛnɛ.
+      — *Au mème moment, Fatu a allumé le feu.*
+    - *ex.* K’a fɔ ko “tasuma !” o tɛ mɔgɔ da jɛnin.
+      — *Crier "au feu" ne brûle pas la bouche.*
     - *cf. syn.* ta
     - *cf.* tamɛna
 
@@ -34,24 +36,30 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - feu
-    - *ex.* takala — Allumette (litt.bâton de feu)
-    - *ex.* taji — Pétrole
-    - *ex.* sisi tɛ bɔ ni tasuma tɛ y — La fumée ne sort pas s’il n’y a pas de feu.
+    - *ex.* takala
+      — *Allumette (litt.bâton de feu)*
+    - *ex.* taji
+      — *Pétrole*
+    - *ex.* sisi tɛ bɔ ni tasuma tɛ y
+      — *La fumée ne sort pas s’il n’y a pas de feu.*
 
 ## tásuma
 
 *coulibaly (dyu)*
 
 - feu
-    - *ex.* takala — allumette (litt bâton du feu)
-    - *ex.* taji — pétrole (litt l'eau de feu)
+    - *ex.* takala
+      — *allumette (litt bâton du feu)*
+    - *ex.* taji
+      — *pétrole (litt l'eau de feu)*
 
 ## tasuma
 
 *sante (bm)*
 
 - Feu
-    - *ex.* ta manana — le feu a pris
+    - *ex.* ta manana
+      — *le feu a pris*
 
 ## tásuma
 

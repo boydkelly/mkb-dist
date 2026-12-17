@@ -4,7 +4,7 @@ title: "kiti"
 description: "Entrée du lexique (julakan) : kiti, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,8 +20,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n) procès, jugement
-    - *ex.* Kíti tɛ dugakɔrɔ ni wulusu cɛ. — Il n'y a pas de procès entre le vautour et le cadavre de chien.
-    - *ex.* Mɔgɔ sɔnkɔrɔ bɛ kiti gwoya i ra. — Ton ancien caractère peut te faire perdre le procès.
+    - *ex.* Kíti tɛ dugakɔrɔ ni wulusu cɛ.
+      — *Il n'y a pas de procès entre le vautour et le cadavre de chien.*
+    - *ex.* Mɔgɔ sɔnkɔrɔ bɛ kiti gwoya i ra.
+      — *Ton ancien caractère peut te faire perdre le procès.*
     - *cf. syn.* synonym
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jàlakintanya"
 description: "Entrée du lexique (bamadaba) : jàlakintanya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) innocence
-    - *ex.* mɔ̀gɔ mínnu tùn bɛ́ né ká jàlakintanya láfasa — ceux qui défendaient mon innocence (Ps 35, 27)
+    - *ex.* mɔ̀gɔ mínnu tùn bɛ́ né ká jàlakintanya láfasa
+      — *ceux qui défendaient mon innocence (Ps 35, 27)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

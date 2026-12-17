@@ -4,7 +4,7 @@ title: "farisogo — farisogo, fàrisogo"
 description: "Forme écrite farisogo : farisogo, fàrisogo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,6 +28,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) chair
-    - *ex.* dén yé  í fàrisogo dɔ́ yé — l'enfant est un peu de ta chair
+    - *ex.* dén yé  í fàrisogo dɔ́ yé
+      — *l'enfant est un peu de ta chair*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

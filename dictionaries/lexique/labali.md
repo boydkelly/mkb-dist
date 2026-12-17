@@ -4,7 +4,7 @@ title: "lábàlí"
 description: "Entrée du lexique (bamadaba) : lábàlí, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) confondre
-    - *ex.* ò bɛ́  hákilintan lábali — (la puissance de Dieu) confond les insensés (Sg 1, 3)
+    - *ex.* ò bɛ́  hákilintan lábali
+      — *(la puissance de Dieu) confond les insensés (Sg 1, 3)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

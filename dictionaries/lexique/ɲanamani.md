@@ -4,7 +4,7 @@ title: "ɲanamani — nyanamani, nyanamini, ɲanamani, ɲanamini, ɲánamani"
 description: "Forme écrite ɲanamani : nyanamani, nyanamini, ɲanamani, ɲanamini, ɲánamani (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -26,6 +26,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - vertige
-    - *ex.* ni b'a fɛ ka kɔn ɲanamini ma, i b'i sonsori. — Si tu sens venir la vertige, accroupis-toi.
+    - *ex.* ni b'a fɛ ka kɔn ɲanamini ma, i b'i sonsori.
+      — *Si tu sens venir la vertige, accroupis-toi.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

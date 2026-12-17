@@ -4,7 +4,7 @@ title: "tinba — tìnba, tínba"
 description: "Forme écrite tinba : tìnba, tínba (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - oryctérope
-    - *ex.* Tinba kɔni ye dinga sogira wara yɛrɛ le ye. — L’oryctérope est un vrai rongeur.
-    - *cf. syn.* synonym
+    - *ex.* Tinba kɔni ye dinga sogira wara yɛrɛ le ye.
+      — *L’oryctérope est un vrai rongeur.*
+    - *ex.* Tinba b’a yɛrɛ sɛgɛ bala ye.
+      — *L’oryctérope se fatigue (à creuser les trous) pour le porc-épic.*
 
 ## tìnba
 
@@ -36,8 +38,8 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) labourer profondément
-  - frapper le sol
-  - bastonner
+- frapper le sol
+- bastonner
 
 ## tínba
 

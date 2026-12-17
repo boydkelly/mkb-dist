@@ -4,7 +4,7 @@ title: "ɲɛ́kunna"
 description: "Entrée du lexique (bamadaba) : ɲɛ́kunna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bout de ligne
-    - *ex.* á b'á jɔ̀  ɲɔ́gɔn kɔ́ fɛ̀  ɲɛ́kunna ná — vous vous mettez en rang l'un derrière l'autre dans l'alignement
+    - *ex.* á b'á jɔ̀  ɲɔ́gɔn kɔ́ fɛ̀  ɲɛ́kunna ná
+      — *vous vous mettez en rang l'un derrière l'autre dans l'alignement*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

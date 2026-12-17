@@ -4,7 +4,7 @@ title: "sugu — sugu, suguya, súgu"
 description: "Forme écrite sugu : sugu, suguya, súgu (julakan, youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - sorte, genre
-    - *ex.* balanfɔla ye sugu fila ye. balanbafɔla ani balandenninfɔla. — Il y a deux sortes de joueurs de balafon, celui qui joue le grand balafon, et celui qui joue le plus petit.
-    - *ex.* mɔgɔ suguya ka ca, mɔgɔ ɲuman ani mɔgɔ jugu. — Il ya plusieurs sortes de personnes, les bons et les mauvaises.
+    - *ex.* balanfɔla ye sugu fila ye. balanbafɔla ani balandenninfɔla.
+      — *Il y a deux sortes de joueurs de balafon, celui qui joue le grand balafon, et celui qui joue le plus petit.*
+    - *ex.* mɔgɔ suguya ka ca, mɔgɔ ɲuman ani mɔgɔ jugu.
+      — *Il ya plusieurs sortes de personnes, les bons et les mauvaises.*
     - *cf. syn.* sifa, sifaya
 
 ## súgu
@@ -32,7 +34,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *youssouf (dyu)*
 
 - sorte, espèce
-    - *ex.* i bɛ baara suguya juman le kɛ? — Quelle sorte de travail fais-tu ?
+    - *ex.* i bɛ baara suguya juman le kɛ?
+      — *Quelle sorte de travail fais-tu ?*
 
 ## súgu
 
@@ -46,6 +49,7 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) marché
-    - *ex.* súgu jɔ̀ — aller au marché, faire son marché
+    - *ex.* súgu jɔ̀
+      — *aller au marché, faire son marché*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

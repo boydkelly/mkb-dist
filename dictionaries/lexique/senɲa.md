@@ -4,7 +4,7 @@ title: "senɲa — shyɛ̀n, syɛ̀n, sènɲa, sìnɲɛ, sìyɛn, sìɲɛ"
 description: "Forme écrite senɲa : shyɛ̀n, syɛ̀n, sènɲa, sìnɲɛ, sìyɛn, sìɲɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,8 +27,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pas
-    - *ex.* sènɲa dàma dɔ́  ò kɔ́ — quelques pas plus loin
-  - fois
-    - *ex.* sènɲa jòli — combien de fois
+    - *ex.* sènɲa dàma dɔ́  ò kɔ́
+      — *quelques pas plus loin*
+- fois
+    - *ex.* sènɲa jòli
+      — *combien de fois*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

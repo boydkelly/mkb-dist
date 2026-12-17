@@ -4,7 +4,7 @@ title: "kónkon"
 description: "Entrée du lexique (bamadaba) : kónkon, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,15 +20,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) partie saillante
-  - arcade sourcilière
-  - mâchoire
+- arcade sourcilière
+- mâchoire
 
 ## kónkon
 
 *bamadaba (bm)*
 
 - (v vt) tapoter
-    - *ex.* né ká jìginɛ kónkonna — mon grenier est épousseté (il est vide = mon dernier garçon a été circoncis !)
-  - décharger
+    - *ex.* né ká jìginɛ kónkonna
+      — *mon grenier est épousseté (il est vide = mon dernier garçon a été circoncis !)*
+- décharger
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

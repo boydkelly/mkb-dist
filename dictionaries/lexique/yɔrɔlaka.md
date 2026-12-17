@@ -4,7 +4,7 @@ title: "yɔrɔlaka"
 description: "Entrée du lexique (julakan) : yɔrɔlaka, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n.) autochtone
-    - *ex.* yɔrɔlakaw — autochtones
+    - *ex.* yɔrɔlakaw
+      — *autochtones*
     - *cf. syn.* duguden, dugulen
     - *cf.* yɔ́rɔ
 

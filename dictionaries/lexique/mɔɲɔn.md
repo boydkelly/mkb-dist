@@ -4,7 +4,7 @@ title: "mɔɲɔn — mɔnyɔn, mɔɲɔn, mɔ̀ɲɔn"
 description: "Forme écrite mɔɲɔn : mɔnyɔn, mɔɲɔn, mɔ̀ɲɔn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,6 +24,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - flambeau
-    - *ex.* o bɛ mɔɲɔn tugu su fɛ. — Ils allument le flambeau la nuit.
+    - *ex.* o bɛ mɔɲɔn tugu su fɛ.
+      — *Ils allument le flambeau la nuit.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

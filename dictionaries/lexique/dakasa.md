@@ -4,7 +4,7 @@ title: "dakasa — dakasa, dákasa"
 description: "Forme écrite dakasa : dakasa, dákasa (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - haleine, respiration
-    - *ex.* a ka dakasa bɛ bɔ ka tɛmɛ. — Son haleine sent mauvais.
+    - *ex.* a ka dakasa bɛ bɔ ka tɛmɛ.
+      — *Son haleine sent mauvais.*
     - *cf. syn.* dafiɲɛ
 
 ## dakasa
@@ -30,7 +31,8 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - nauséabond
-    - *ex.* a dakasa bɛ bɔ — il a une haleine nauséabonde
+    - *ex.* a dakasa bɛ bɔ
+      — *il a une haleine nauséabonde*
 - mauvaise haleine
 
 ## dákasa

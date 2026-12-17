@@ -4,7 +4,7 @@ title: "sumu — sumu, sumuni, sùmu, sùmun, súmu, súmuni"
 description: "Forme écrite sumu : sumu, sumuni, sùmu, sùmun, súmu, súmuni (youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - fironcle
-    - *ex.* sumuni bɔ la Musa fari la — Moussa a eu des fironcles au corps.
+    - *ex.* sumuni bɔ la Musa fari la
+      — *Moussa a eu des fironcles au corps.*
 
 ## sumu
 

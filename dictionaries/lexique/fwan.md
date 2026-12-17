@@ -4,7 +4,7 @@ title: "fwan — fwàn, fwán, fàanna"
 description: "Forme écrite fwan : fwàn, fwán, fàanna (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,9 +23,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) découvrir
-    - *ex.* máaɲɔ fwàn — enlever l'enveloppe de l'épi de maïs
-  - déshabiller
-    - *ex.* fìni fwàn  kà bɔ́  à kɔ́ lá — enlever sa chemise
+    - *ex.* máaɲɔ fwàn
+      — *enlever l'enveloppe de l'épi de maïs*
+- déshabiller
+    - *ex.* fìni fwàn  kà bɔ́  à kɔ́ lá
+      — *enlever sa chemise*
 
 ## fwán
 

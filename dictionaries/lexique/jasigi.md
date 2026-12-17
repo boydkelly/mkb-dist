@@ -4,7 +4,7 @@ title: "jàsigi"
 description: "Entrée du lexique (bamadaba) : jàsigi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) assurance
-    - *ex.* à bɛ́ kúma ní  jàsigi yé — il parle avec assurance
+    - *ex.* à bɛ́ kúma ní  jàsigi yé
+      — *il parle avec assurance*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

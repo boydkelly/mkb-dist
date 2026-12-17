@@ -4,7 +4,7 @@ title: "kundama — kundama, kùndama"
 description: "Forme écrite kundama : kundama, kùndama (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Taille
-    - *ex.* deɲɛni kudama bɛ surunya mɛtɛre tilancɛ la — la taille du nouveau-né avoisine un demi-mètre
+    - *ex.* deɲɛni kudama bɛ surunya mɛtɛre tilancɛ la
+      — *la taille du nouveau-né avoisine un demi-mètre*
 
 ## kùndama
 

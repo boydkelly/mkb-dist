@@ -4,7 +4,7 @@ title: "ɲɛ́coron"
 description: "Entrée du lexique (bamadaba) : ɲɛ́coron, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) regarder fixement
-    - *ex.* màa sí tɛ́ sé  k'à ɲɛ́coron  tìle lá — personne ne peut regarder fixement le soleil
+    - *ex.* màa sí tɛ́ sé  k'à ɲɛ́coron  tìle lá
+      — *personne ne peut regarder fixement le soleil*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

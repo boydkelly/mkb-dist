@@ -4,7 +4,7 @@ title: "cɛ̀kɔrɔninkolon"
 description: "Entrée du lexique (bamadaba) : cɛ̀kɔrɔninkolon, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,9 @@ x-dicts: [bamadaba]
 
 - (n) plante Boscia angustifolia
     - *cf. syn.* bère, bèrejɛ
-  - plante Boscia salicifolia
+- plante Boscia salicifolia
     - *cf. syn.* bèrecɛ
-  - plante Boscia senegalensis
+- plante Boscia senegalensis
     - *cf. syn.* bèrefin, bèremuso
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

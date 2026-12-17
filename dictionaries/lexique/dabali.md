@@ -4,7 +4,7 @@ title: "dabali — dabali, dabalibana, dabari, dàbali"
 description: "Forme écrite dabali : dabali, dabalibana, dabari, dàbali (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,24 +24,28 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - ensorceler, maléfice, sortilège
-    - *ex.* a ye u/ dabali — il les a ensorcelés
+    - *ex.* a ye u/ dabali
+      — *il les a ensorcelés*
 
 ## dàbali
 
 *bamadaba (bm)*
 
 - (n) expédient
-    - *ex.* án bɛ́ nà  dàbali kɛ́ — nous allons nous débrouiller
+    - *ex.* án bɛ́ nà  dàbali kɛ́
+      — *nous allons nous débrouiller*
     - *cf. syn.* fɛ̀ɛrɛ
-  - ruse
-  - sortilège
-    - *ex.* sán fìnnen, dàbali bɛ́  fíyɛn fɛ̀ — le ciel est noir, le vent est maléfique
+- ruse
+- sortilège
+    - *ex.* sán fìnnen, dàbali bɛ́  fíyɛn fɛ̀
+      — *le ciel est noir, le vent est maléfique*
 
 ## dàbali
 
 *bamadaba (bm)*
 
 - (v vt) ensorceler
-    - *ex.* à yé  ù dàbali — il les a ensorcelés
+    - *ex.* à yé  ù dàbali
+      — *il les a ensorcelés*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

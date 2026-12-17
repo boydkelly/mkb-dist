@@ -4,7 +4,7 @@ title: "màkàsi"
 description: "Entrée du lexique (bamadaba) : màkàsi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) se plaindre
-    - *ex.* né bɛ́  à ká sɛ̀gɛn màkasi — je plains sa détresse
-    - *ex.* à y'í màkasi  né lá — il m'a imploré
-  - solliciter
+    - *ex.* né bɛ́  à ká sɛ̀gɛn màkasi
+      — *je plains sa détresse*
+    - *ex.* à y'í màkasi  né lá
+      — *il m'a imploré*
+- solliciter
     - *ex.* í màkasi  fɛ́n dɔ́ nɔ̀ fɛ̀
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ntan — ntan, ntàma, ntàn, ntán, tan, tán"
 description: "Forme écrite ntan : ntan, ntàma, ntàn, ntán, tan, tán (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,21 +26,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (suff.) **dan** — sans
-    - *ex.* warintan, mɔgɔntan, cɛntan — sans argent, sans personne, sans mari
+    - *ex.* warintan, mɔgɔntan, cɛntan
+      — *sans argent, sans personne, sans mari*
 
 ## ntan
 
 *youssouf (dyu)*
 
 - sans, privé de
-    - *ex.* warintan, mɔgɔntan, cɛntan — Sans argent, sans personne, sans mari
+    - *ex.* warintan, mɔgɔntan, cɛntan
+      — *Sans argent, sans personne, sans mari*
 
 ## ntán
 
 *coulibaly (dyu)*
 
 - sans
-    - *ex.* warintan, mɔgɔntan, cɛntan — sans argent, sans personne, sans mari
+    - *ex.* warintan, mɔgɔntan, cɛntan
+      — *sans argent, sans personne, sans mari*
 
 ## ntàn
 

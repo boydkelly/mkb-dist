@@ -4,7 +4,7 @@ title: "sisɛ — sisɛ, sìsɛ"
 description: "Forme écrite sisɛ : sisɛ, sìsɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,20 +23,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - poule, poulet
-    - *ex.* Ni b’i yɛrɛ kɛ ɲɔ ye, sisɛw b’i domu. — Celui qui se fait son, les poules le picorent.
+    - *ex.* Ni b’i yɛrɛ kɛ ɲɔ ye, sisɛw b’i domu.
+      — *Celui qui se fait son, les poules le picorent.*
 
 ## sìsɛ
 
 *youssouf (dyu)*
 
 - poule, poulet
-    - *ex.* sisɛfan, sisɛden — œuf, poussin
+    - *ex.* sisɛfan, sisɛden
+      — *œuf, poussin*
 
 ## sìsɛ
 
 *coulibaly (dyu)*
 
 - poule, poulet
-    - *ex.* sisɛfan, sisɛden — œuf, poussin
+    - *ex.* sisɛfan, sisɛden
+      — *œuf, poussin*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

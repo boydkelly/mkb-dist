@@ -4,7 +4,7 @@ title: "báarakɛɲɔgɔnya"
 description: "Entrée du lexique (julakan, bamadaba) : báarakɛɲɔgɔnya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,7 +27,9 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) travail collectif
-    - *ex.* gɛ̀lɛya fànba yé  mín yé : báarakɛɲɔgɔnya tɛ́  ɲíninikɛla bɛ́ɛ ní  ɲɔ́gɔn cɛ́ — la plus grosse difficulté vient du fait que tous les chercheurs ne s'associent pas entre eux (kb 10/04 p.4)
-    - *ex.* jàgokɛla kà ɲɔ́gɔn dɔ́n  wáasa  báarakɛɲɔgɔnya kà bòli  ù ní ɲɔ́gɔn cɛ́ — que les commerçants se connaissent et que le travail en association ait cours entre eux (kb 3/05 p.10)
+    - *ex.* gɛ̀lɛya fànba yé  mín yé : báarakɛɲɔgɔnya tɛ́  ɲíninikɛla bɛ́ɛ ní  ɲɔ́gɔn cɛ́
+      — *la plus grosse difficulté vient du fait que tous les chercheurs ne s'associent pas entre eux (kb 10/04 p.4)*
+    - *ex.* jàgokɛla kà ɲɔ́gɔn dɔ́n  wáasa  báarakɛɲɔgɔnya kà bòli  ù ní ɲɔ́gɔn cɛ́
+      — *que les commerçants se connaissent et que le travail en association ait cours entre eux (kb 3/05 p.10)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

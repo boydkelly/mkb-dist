@@ -4,7 +4,7 @@ title: "nsɛmɛ — nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma"
 description: "Forme écrite nsɛmɛ : nsɛ́mɛ, nsɛ́ɛmɛ, sɛ́mɛ, sɛ́mɛn, sɛ́ɛma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

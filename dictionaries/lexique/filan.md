@@ -4,7 +4,7 @@ title: "filan — filan, flán, fílan"
 description: "Forme écrite filan : filan, flán, fílan (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,9 +23,12 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - placenta
-    - *ex.* filanan — deuxième
-    - *ex.* filanbolo — classe d’âge, promotion
-    - *ex.* filanfilan — indécision, perplexité, hésitation
+    - *ex.* filanan
+      — *deuxième*
+    - *ex.* filanbolo
+      — *classe d’âge, promotion*
+    - *ex.* filanfilan
+      — *indécision, perplexité, hésitation*
 
 ## fílan
 

@@ -4,7 +4,7 @@ title: "bɔ́lɔnfɛkuma"
 description: "Entrée du lexique (bamadaba) : bɔ́lɔnfɛkuma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) rumeur
-    - *ex.* bɔ́lɔnfɛkuma yé 'ń y'á mɛ́n' yé, fɔ́baga jɔ́njɔn kélen sí t'á lá — (LD p.66)
+    - *ex.* bɔ́lɔnfɛkuma yé 'ń y'á mɛ́n' yé, fɔ́baga jɔ́njɔn kélen sí t'á lá
+      — *(LD p.66)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "adamaden — adamaden, hadamaden, hádamaden, àdamaden, ádamaden"
 description: "Forme écrite adamaden : adamaden, hadamaden, hádamaden, àdamaden, ádamaden (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,21 +25,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - être humain
-    - *ex.* adamaden kɔni tɛ foyi ye. — L'homme n'est rien.
+    - *ex.* adamaden kɔni tɛ foyi ye.
+      — *L'homme n'est rien.*
 
 ## àdamaden
 
 *youssouf (dyu)*
 
 - être humain
-    - *ex.* adamanden tɛ foyi ye. — L’être humain n’est rien
+    - *ex.* adamanden tɛ foyi ye.
+      — *L’être humain n’est rien*
 
 ## ádamaden
 
 *coulibaly (dyu)*
 
 - être humain
-    - *ex.* adamaden kɔni tɛ foyi ye — L'homme n'est rien (il n'est que corps et âme)
+    - *ex.* adamaden kɔni tɛ foyi ye
+      — *L'homme n'est rien (il n'est que corps et âme)*
 
 ## adamaden
 
@@ -52,7 +55,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) humain
-    - *ex.* ádamaden bɛ́ɛ ká kán — tous les hommes sont égaux
+    - *ex.* ádamaden bɛ́ɛ ká kán
+      — *tous les hommes sont égaux*
     - *cf. syn.* mɔ̀gɔ, màaninfin
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

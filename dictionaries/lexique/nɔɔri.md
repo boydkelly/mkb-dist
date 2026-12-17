@@ -4,7 +4,7 @@ title: "nɔɔri — nɔ́ɔri, nɔ́ɔrɛ"
 description: "Forme écrite nɔɔri : nɔ́ɔri, nɔ́ɔrɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pas
-    - *ex.* í dén má  nɔ́ɔri kɛ́ fɔ́lɔ ? — ton enfant ne marche pas encore ?
+    - *ex.* í dén má  nɔ́ɔri kɛ́ fɔ́lɔ ?
+      — *ton enfant ne marche pas encore ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

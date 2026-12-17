@@ -4,7 +4,7 @@ title: "tiimɛ — tíimɛ, tímɛ"
 description: "Forme écrite tiimɛ : tíimɛ, tímɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,9 +23,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) mener à bien
-    - *ex.* mɔ̀go bɛ́  láyidu tà, Ála dè b'ó tíimɛ — l'homme fait une promesse, (mais) c'est Dieu qui l''aide à l'accomplir
-  - tenir une promesse
-  - réussir
-    - *ex.* à ká jàgo tíimɛna — son commerce a réussi
+    - *ex.* mɔ̀go bɛ́  láyidu tà, Ála dè b'ó tíimɛ
+      — *l'homme fait une promesse, (mais) c'est Dieu qui l''aide à l'accomplir*
+- tenir une promesse
+- réussir
+    - *ex.* à ká jàgo tíimɛna
+      — *son commerce a réussi*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bàla-kà-wúli"
 description: "Entrée du lexique (bamadaba) : bàla-kà-wúli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,10 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) surprise
-  - oiseau ganga sénégalais
-  - oiseau ganga tacheté
-  - oiseau ganga de Gambie
+- oiseau ganga sénégalais
+- oiseau ganga tacheté
+- oiseau ganga de Gambie
     - *cf. syn.* gáragara
-  - plante Dicoma tomentosa
+- plante Dicoma tomentosa
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

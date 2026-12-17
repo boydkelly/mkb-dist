@@ -4,7 +4,7 @@ title: "nátaliye"
 description: "Entrée du lexique (bamadaba) : nátaliye, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) éclat du regard
-    - *ex.* kàrisa ɲɛ́ nátaliye táa'ń bɛ́ — l'oeil d'un tel a perdu de son éclat
+    - *ex.* kàrisa ɲɛ́ nátaliye táa'ń bɛ́
+      — *l'oeil d'un tel a perdu de son éclat*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

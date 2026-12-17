@@ -4,7 +4,7 @@ title: "kɛminɛn — kɛ́ mina, kɛ́minɛn"
 description: "Forme écrite kɛminɛn : kɛ́ mina, kɛ́minɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "gɛdɛgɛdɛ — gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ"
 description: "Forme écrite gɛdɛgɛdɛ : gwɛ̀dɛgwɛdɛ, gɛ̀dɛgɛdɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) gronder au loin
-    - *ex.* sán bɛ́ gɛ̀dɛgɛdɛ — ça tonne dans le lointain
+    - *ex.* sán bɛ́ gɛ̀dɛgɛdɛ
+      — *ça tonne dans le lointain*
 
 ## gɛ̀dɛgɛdɛ
 
 *bamadaba (bm)*
 
 - (v vt) durcir
-    - *ex.* sánji bɛ́  dùgukolo fàri dákɛnyɛ, tìle b'á gɛ̀dɛgɛdɛ — la pluie tasse et aplanit le terrain, le soleil le durcit
+    - *ex.* sánji bɛ́  dùgukolo fàri dákɛnyɛ, tìle b'á gɛ̀dɛgɛdɛ
+      — *la pluie tasse et aplanit le terrain, le soleil le durcit*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

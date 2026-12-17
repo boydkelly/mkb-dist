@@ -4,7 +4,7 @@ title: "sɛ́gɛsɛgɛli"
 description: "Entrée du lexique (julakan, bamadaba) : sɛ́gɛsɛgɛli, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,6 +27,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) contrôle minutieux
-    - *ex.* né nà  ò sɛ́gɛsɛgɛli dàn tàn — je laisse là l'enquête(pour une devinette = je donne ma langue au chat)
+    - *ex.* né nà  ò sɛ́gɛsɛgɛli dàn tàn
+      — *je laisse là l'enquête(pour une devinette = je donne ma langue au chat)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

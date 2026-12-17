@@ -4,7 +4,7 @@ title: "minkɛ — minkɛ, mínkɛ, mînkɛ́, mînkɛ́ni"
 description: "Forme écrite minkɛ : minkɛ, mínkɛ, mînkɛ́, mînkɛ́ni (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,9 +25,12 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - quand, lorsque
-    - *ex.* n k'a ye minkɛ, n sirana. — Quand je l'ai vu, j'ai eu peur.
-    - *ex.* a nan na minkɛ, a k'an sama fani la. — Quand il est revenu, il nous a apporté des pagnes.
-    - *ex.* tulu gwan na minkɛ, a ka jɛgɛ yiran. — Quand l'huile est chaude, elle frit le poisson.
+    - *ex.* n k'a ye minkɛ, n sirana.
+      — *Quand je l'ai vu, j'ai eu peur.*
+    - *ex.* a nan na minkɛ, a k'an sama fani la.
+      — *Quand il est revenu, il nous a apporté des pagnes.*
+    - *ex.* tulu gwan na minkɛ, a ka jɛgɛ yiran.
+      — *Quand l'huile est chaude, elle frit le poisson.*
     - *cf. syn.* tuma min na
 
 ## mínkɛ
@@ -35,20 +38,23 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - quand, lorsque
-    - *ex.* a nan na minkɛ, a k’an sama fani la — Quand il est revenu, il nous a apporté des pagnes.
+    - *ex.* a nan na minkɛ, a k’an sama fani la
+      — *Quand il est revenu, il nous a apporté des pagnes.*
 
 ## mínkɛ
 
 *coulibaly (dyu)*
 
 - quand, lorsque
-    - *ex.* a nana minkɛ, a k'an sama fani la — Quand il est revenu, il nous a apporté des pagnes
+    - *ex.* a nana minkɛ, a k'an sama fani la
+      — *Quand il est revenu, il nous a apporté des pagnes*
 
 ## mînkɛ́
 
 *bamadaba (bm)*
 
 - (conj) dès que
-    - *ex.* à séra mínkɛ — quand il est arrivé ...
+    - *ex.* à séra mínkɛ
+      — *quand il est arrivé ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

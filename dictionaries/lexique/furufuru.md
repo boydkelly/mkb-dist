@@ -4,7 +4,7 @@ title: "furufuru — furufuru, fòroforo, fùrufuru, fúrufuru"
 description: "Forme écrite furufuru : furufuru, fòroforo, fùrufuru, fúrufuru (sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - provoquer des ampoules, des pustules
-    - *ex.* farigan y’a da furufuru — la fièvre a provoqué des pustules sur sa bouche
+    - *ex.* farigan y’a da furufuru
+      — *la fièvre a provoqué des pustules sur sa bouche*
 
 ## fùrufuru
 
@@ -37,7 +38,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) déborder par ébullition
-  - pétiller en fermentant
+- pétiller en fermentant
 
 ## fùrufuru
 
@@ -50,7 +51,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) provoquer des pustules
-    - *ex.* fàrigan yé  né mìnɛ  fɔ́ kà ń dáwolo fùrufuru — j'ai eu un bouton de fièvre aux lèvres
+    - *ex.* fàrigan yé  né mìnɛ  fɔ́ kà ń dáwolo fùrufuru
+      — *j'ai eu un bouton de fièvre aux lèvres*
 
 ## fúrufuru
 

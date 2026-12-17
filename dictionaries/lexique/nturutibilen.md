@@ -4,7 +4,7 @@ title: "ntùrutibilen"
 description: "Entrée du lexique (bamadaba) : ntùrutibilen, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) muqueuse
-    - *ex.* ní  díkisɛ y'í cín, í dácogo bɛ́ júguya k'à ntùruti bɔ́ — si une abeille te pique, ta bouche s'enlaidit et fait apparaître sa muqueuse
+    - *ex.* ní  díkisɛ y'í cín, í dácogo bɛ́ júguya k'à ntùruti bɔ́
+      — *si une abeille te pique, ta bouche s'enlaidit et fait apparaître sa muqueuse*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

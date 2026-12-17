@@ -4,7 +4,7 @@ title: "laadi — laadi, ladi, lá(a)di, láadi, ládi"
 description: "Forme écrite laadi : laadi, ladi, lá(a)di, láadi, ládi (julakan, coulibaly, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -37,10 +37,14 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Conseiller
-    - *ex.* dɔkɔtɔrɔmuso bɛ musokɔnɔmaw ladi — la sage-femme donne des conseils aux femmes enceintes
-    - *ex.* i ka n’ladi ni kɛ tiyoko la — donne-moi un conseil sur la manière de faire cela ;
-    - *ex.* ladibà — conseiller ;
-    - *ex.* ladili — conseil, compliment
+    - *ex.* dɔkɔtɔrɔmuso bɛ musokɔnɔmaw ladi
+      — *la sage-femme donne des conseils aux femmes enceintes*
+    - *ex.* i ka n’ladi ni kɛ tiyoko la
+      — *donne-moi un conseil sur la manière de faire cela ;*
+    - *ex.* ladibà
+      — *conseiller ;*
+    - *ex.* ladili
+      — *conseil, compliment*
 
 ## láadi
 

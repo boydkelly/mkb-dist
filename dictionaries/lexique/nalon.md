@@ -4,7 +4,7 @@ title: "nálon"
 description: "Entrée du lexique (bamadaba) : nálon, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (vq) être bête
-    - *ex.* à ká nálon — il est bête
+    - *ex.* à ká nálon
+      — *il est bête*
 
 ## nálon
 
 *bamadaba (bm)*
 
 - (n) idiot
-  - bêtise
+- bêtise
 
 ## nálon
 

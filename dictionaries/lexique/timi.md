@@ -4,7 +4,7 @@ title: "timi — timi, tími"
 description: "Forme écrite timi : timi, tími (julakan, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (vs.) sucré
-    - *ex.* a ka timi. — C'est sucré.
+    - *ex.* a ka timi.
+      — *C'est sucré.*
     - *cf.* sucaroman, timiya, timiman
 
 ## timi
@@ -30,7 +31,8 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - doux au goût
-    - *ex.* timiya — douceur (au goût)
+    - *ex.* timiya
+      — *douceur (au goût)*
 
 ## tími
 
@@ -43,14 +45,16 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vr) s'appliquer
-    - *ex.* à b'á tími  à ká báara fɛ̀ (kàn) — il s'applique à son travail
+    - *ex.* à b'á tími  à ká báara fɛ̀ (kàn)
+      — *il s'applique à son travail*
 
 ## tími
 
 *bamadaba (bm)*
 
 - (v vi) devenir supportable
-    - *ex.* fɔ́ nɛ́nɛ ká tími í lá, í bɛ́ sɛ̀gɛn — avant que tu ne t'habitues au froid, c'est pénible (avant que le froid ne te devienne supportable ...)
+    - *ex.* fɔ́ nɛ́nɛ ká tími í lá, í bɛ́ sɛ̀gɛn
+      — *avant que tu ne t'habitues au froid, c'est pénible (avant que le froid ne te devienne supportable ...)*
     - *cf. syn.* jó (avec la même construction)
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "flakɛyɔrɔ"
 description: "Entrée du lexique (julakan) : flakɛyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - hôpital
-    - *ex.* dɔgɔtɔrɔso ye bana suguya caaman flakɛyɔrɔ ye. — L'hôpital est l'endroit pour soigner toutes sortes de maladies.
+    - *ex.* dɔgɔtɔrɔso ye bana suguya caaman flakɛyɔrɔ ye.
+      — *L'hôpital est l'endroit pour soigner toutes sortes de maladies.*
     - *cf. syn.* dɔgɔtɔrɔso
     - *cf.* flákɛ
 

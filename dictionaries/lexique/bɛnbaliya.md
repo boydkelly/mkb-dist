@@ -4,7 +4,7 @@ title: "bɛ̀nbaliya"
 description: "Entrée du lexique (bamadaba) : bɛ̀nbaliya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) brouiller
-    - *ex.* nìn kó yé  téri bɛ̀nbaliya — cette histoire a brouillé les amis
+    - *ex.* nìn kó yé  téri bɛ̀nbaliya
+      — *cette histoire a brouillé les amis*
 
 ## bɛ̀nbaliya
 

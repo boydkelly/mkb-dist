@@ -4,7 +4,7 @@ title: "fɔrɔ — fɔrɔ, fɔ́rɔ"
 description: "Forme écrite fɔrɔ : fɔrɔ, fɔ́rɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - pénis
-    - *ex.* Cɛ n'i ma to, o b'i fɔrɔ tige. — Si tu n'arrêtes pas homme, on te coupe le pénis.
+    - *ex.* Cɛ n'i ma to, o b'i fɔrɔ tige.
+      — *Si tu n'arrêtes pas homme, on te coupe le pénis.*
     - *cf. syn.* sɔgɔni
 
 ## fɔ́rɔ
@@ -50,6 +51,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) membre viril
     - *cf. syn.* wúlu
-  - gachette de fusil
+- gachette de fusil
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

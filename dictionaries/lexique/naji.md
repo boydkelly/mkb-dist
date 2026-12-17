@@ -4,7 +4,7 @@ title: "naji — nanji, náji"
 description: "Forme écrite naji : nanji, náji (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - sauce claire
-    - *ex.* naji — bouillon
-    - *ex.* misinaji ka di n ye. — J'aime bien le bouillon de bœuf.
+    - *ex.* naji
+      — *bouillon*
+    - *ex.* misinaji ka di n ye.
+      — *J'aime bien le bouillon de bœuf.*
     - *cf.* ná
 
 ## náji

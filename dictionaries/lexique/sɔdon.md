@@ -4,7 +4,7 @@ title: "sɔ̀dòn"
 description: "Entrée du lexique (bamadaba) : sɔ̀dòn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) approcher
-    - *ex.* à b'á sɔ̀don  dúmuni ná — il s'approche du repas
+    - *ex.* à b'á sɔ̀don  dúmuni ná
+      — *il s'approche du repas*
     - *cf. syn.* màdón
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

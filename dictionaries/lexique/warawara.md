@@ -4,7 +4,7 @@ title: "wárawara"
 description: "Entrée du lexique (bamadaba) : wárawara, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,13 +26,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) chaînette
-  - collier fétichiste
+- collier fétichiste
 
 ## wárawara
 
 *bamadaba (bm)*
 
 - (v vt) tomber à grosses gouttes
-    - *ex.* bà bɛ́ à bò wára-wára — la chèvre fait tomber ses (petites) crottes comme des gouttes de pluie
+    - *ex.* bà bɛ́ à bò wára-wára
+      — *la chèvre fait tomber ses (petites) crottes comme des gouttes de pluie*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

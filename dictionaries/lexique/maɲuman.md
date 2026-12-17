@@ -4,7 +4,7 @@ title: "màɲuman"
 description: "Entrée du lexique (bamadaba) : màɲuman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi/vt) avoir pitié
-    - *ex.* à yé  fàantan màɲuman — il a eu pitié des pauvres
+    - *ex.* à yé  fàantan màɲuman
+      — *il a eu pitié des pauvres*
     - *ex.* à màɲumanna  fàantan ná
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

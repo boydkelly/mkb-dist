@@ -4,7 +4,7 @@ title: "haha — háha, hɛ́hɛ"
 description: "Forme écrite haha : háha, hɛ́hɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) haleter
-    - *ex.* wùlu bɛ́ háha — le chien est haletant
+    - *ex.* wùlu bɛ́ háha
+      — *le chien est haletant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

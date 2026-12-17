@@ -4,7 +4,7 @@ title: "kɔkolo — kɔkolo, kɔ́kolo"
 description: "Forme écrite kɔkolo : kɔkolo, kɔ́kolo (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -37,8 +37,8 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) colonne vertébrale
-  - cache-sexe de garçon
+- cache-sexe de garçon
     - *cf. syn.* npógi
-  - nervure centrale de feuille
+- nervure centrale de feuille
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

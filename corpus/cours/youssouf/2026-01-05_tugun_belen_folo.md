@@ -9,7 +9,7 @@ tags: []
 description: "Quelques précisions sur l'usage de tugun, belen et fɔlɔ"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-12T16:53:43Z"
+  at: "2026-12-15T14:22:45Z"
 x-lang: "fr"
 x-category: "Julakan"
 ---

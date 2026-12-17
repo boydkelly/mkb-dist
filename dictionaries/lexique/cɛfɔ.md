@@ -4,7 +4,7 @@ title: "cɛ́fɔ"
 description: "Entrée du lexique (bamadaba) : cɛ́fɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire dialoguer
-    - *ex.* nùmukɛ nàna  ù cɛ́fɔ  kà kɛ̀lɛ bán — le forgeron est venu les faire dialoguer et clore la querelle
+    - *ex.* nùmukɛ nàna  ù cɛ́fɔ  kà kɛ̀lɛ bán
+      — *le forgeron est venu les faire dialoguer et clore la querelle*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

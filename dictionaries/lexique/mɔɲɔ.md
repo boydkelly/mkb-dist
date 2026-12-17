@@ -4,7 +4,7 @@ title: "mɔɲɔ — mɔ̀ɲɔ, mɔ̀ɲɔn, mɔ́ɲɔ, mɔ́ɲɔn"
 description: "Forme écrite mɔɲɔ : mɔ̀ɲɔ, mɔ̀ɲɔn, mɔ́ɲɔ, mɔ́ɲɔn (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) torche
-    - *ex.* kàlamɔɲɔ — petite gerbe de paille (servant de torche)
+    - *ex.* kàlamɔɲɔ
+      — *petite gerbe de paille (servant de torche)*
 
 ## mɔ́ɲɔ
 

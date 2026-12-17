@@ -4,7 +4,7 @@ title: "binbiri"
 description: "Entrée du lexique (julakan) : binbiri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - sorgho
-    - *ex.* binbiri ye ɲɔ suguya dɔ ye. — Le sorgho est une variété de mil.
+    - *ex.* binbiri ye ɲɔ suguya dɔ ye.
+      — *Le sorgho est une variété de mil.*
     - *cf. syn.* kende
     - *cf.* ɲɔ
 

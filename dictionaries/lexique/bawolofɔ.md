@@ -4,7 +4,7 @@ title: "bàwolofɔ"
 description: "Entrée du lexique (bamadaba) : bàwolofɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) jeu de tambour
-  - joueur de tambour
+- joueur de tambour
     - *cf. syn.* bàwolofɔla, bɔ́nfɔla
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

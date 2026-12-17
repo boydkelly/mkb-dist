@@ -4,7 +4,7 @@ title: "araba — araba, àraba, áraba"
 description: "Forme écrite araba : araba, àraba, áraba (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - mercredi.
-    - *ex.* sini ye araba ye. — Demain est mercredi
+    - *ex.* sini ye araba ye.
+      — *Demain est mercredi*
 
 ## áraba
 
@@ -42,6 +43,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) mercredi
-    - *ex.* àrabasu — mardi soir (m à m : soir du mercredi)
+    - *ex.* àrabasu
+      — *mardi soir (m à m : soir du mercredi)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

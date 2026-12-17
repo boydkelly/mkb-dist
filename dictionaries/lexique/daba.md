@@ -4,7 +4,7 @@ title: "daba — daba, dàba, dába"
 description: "Forme écrite daba : daba, dàba, dába (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - houe
-    - *ex.* bololadaba — houe à la main
+    - *ex.* bololadaba
+      — *houe à la main*
 
 ## dàba
 
@@ -42,7 +43,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) houe
-  - (soc de)charrue
+- (soc de)charrue
 
 ## dàba
 
@@ -55,7 +56,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) encre
-  - encrier
+- encrier
 
 ## dába
 

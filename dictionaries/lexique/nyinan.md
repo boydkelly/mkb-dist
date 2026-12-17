@@ -4,7 +4,7 @@ title: "nyinan — nyinan, nyìnan, nyínan"
 description: "Forme écrite nyinan : nyinan, nyìnan, nyínan (youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,27 +23,31 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - cette année
-    - *ex.* a bɛ taga nyinan le — C’est cette année qu’il s’en va.
+    - *ex.* a bɛ taga nyinan le
+      — *C’est cette année qu’il s’en va.*
 
 ## nyìnan
 
 *youssouf (dyu)*
 
 - souris
-    - *ex.* n nyinɛn na nyinan nyinanw kɔ — J’ai oublié les souris de cette année.
+    - *ex.* n nyinɛn na nyinan nyinanw kɔ
+      — *J’ai oublié les souris de cette année.*
 
 ## nyínan
 
 *coulibaly (dyu)*
 
 - cette année
-    - *ex.* a be taa nyinan le — C'est cette année qu'il s'en va
+    - *ex.* a be taa nyinan le
+      — *C'est cette année qu'il s'en va*
 
 ## nyìnan
 
 *coulibaly (dyu)*
 
 - souris
-    - *ex.* n nyinɛna nyinan nyinaw kɔ — J'ai oublié les souris de cette année
+    - *ex.* n nyinɛna nyinan nyinaw kɔ
+      — *J'ai oublié les souris de cette année*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

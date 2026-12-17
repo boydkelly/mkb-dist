@@ -4,7 +4,7 @@ title: "jumɛn — juman, jumɛn, jùman, jùmɛ, jùmɛn, júman, júmɛn, jɛ�
 description: "Forme écrite jumɛn : juman, jumɛn, jùman, jùmɛ, jùmɛn, júman, júmɛn, jɛ̀ɛn (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,15 +29,19 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - quel(le)
-    - *ex.* i ka mobili jumɛn san? — Tu as acheté quelle voiture?
-    - *ex.* i ka jumɛn le san? — Lequel (laquelle) as-tu acheté?
-    - *ex.* i ka jumɛnw le san? — Lesquels as-tu acheté?
+    - *ex.* i ka mobili jumɛn san?
+      — *Tu as acheté quelle voiture?*
+    - *ex.* i ka jumɛn le san?
+      — *Lequel (laquelle) as-tu acheté?*
+    - *ex.* i ka jumɛnw le san?
+      — *Lesquels as-tu acheté?*
 
 ## jùmɛn
 
 *bamadaba (bm)*
 
 - (prn) lequel
-    - *ex.* wáati jùmɛ ná ? — à quel moment ?
+    - *ex.* wáati jùmɛ ná ?
+      — *à quel moment ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

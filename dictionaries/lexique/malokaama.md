@@ -4,7 +4,7 @@ title: "màlokaama"
 description: "Entrée du lexique (bamadaba) : màlokaama, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) paddy
-    - *ex.* à yé màlokaama tɔ́ni 5 sɔ̀rɔ tári 1 kɔ́nɔ — il a récolté 5 tonnes de paddy à l'hectare (Kb  8/06 p.6)
+    - *ex.* à yé màlokaama tɔ́ni 5 sɔ̀rɔ tári 1 kɔ́nɔ
+      — *il a récolté 5 tonnes de paddy à l'hectare (Kb  8/06 p.6)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

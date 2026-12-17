@@ -4,7 +4,7 @@ title: "walayi — walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi"
 description: "Forme écrite walayi : walayi, wàlláyi, wàláahi, wàláhi, wàláyi, wálayi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,21 +26,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - au nom de Dieu
-    - *ex.* walayi ne tun m'a lɔn dɛ ! — Au nom de Dieu je ne le savais pas du tout !
+    - *ex.* walayi ne tun m'a lɔn dɛ !
+      — *Au nom de Dieu je ne le savais pas du tout !*
 
 ## wálayi
 
 *youssouf (dyu)*
 
 - au nom de Dieu
-    - *ex.* walayi ne tun m’a lɔn dɛ — Au nom de Dieu je ne le savais pas du tout !
+    - *ex.* walayi ne tun m’a lɔn dɛ
+      — *Au nom de Dieu je ne le savais pas du tout !*
 
 ## wálayi
 
 *coulibaly (dyu)*
 
 - au nom de Dieu
-    - *ex.* walayi ne tun m'a lɔn dɛ ! — Au nom de Dieu je ne le savais pas du tout !
+    - *ex.* walayi ne tun m'a lɔn dɛ !
+      — *Au nom de Dieu je ne le savais pas du tout !*
 
 ## walayi
 

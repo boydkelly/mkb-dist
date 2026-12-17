@@ -4,7 +4,7 @@ title: "ɲaɲa — ɲàɲa, ɲáɲa"
 description: "Forme écrite ɲaɲa : ɲàɲa, ɲáɲa (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) plaisir
-    - *ex.* bò tàntan kɛ́, ò ɲàɲa bɛ́  blénba rɔ́ — (prov) un étron tout frais fait la joie des mouches bleues (tout beau, tout nouveau !)
+    - *ex.* bò tàntan kɛ́, ò ɲàɲa bɛ́  blénba rɔ́
+      — *(prov) un étron tout frais fait la joie des mouches bleues (tout beau, tout nouveau !)*
 
 ## ɲáɲa
 

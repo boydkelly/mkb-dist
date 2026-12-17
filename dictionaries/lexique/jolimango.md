@@ -4,7 +4,7 @@ title: "jòlimango"
 description: "Entrée du lexique (bamadaba) : jòlimango, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj/n) peu sociable
-    - *ex.* ntòri yé  fɛ́n jòlimango yé — le crapaud est repoussant
+    - *ex.* ntòri yé  fɛ́n jòlimango yé
+      — *le crapaud est repoussant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

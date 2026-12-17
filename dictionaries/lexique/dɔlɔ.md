@@ -4,7 +4,7 @@ title: "dɔlɔ — dlɔ̀, dɔlɔ, dɔ̀lɔ"
 description: "Forme écrite dɔlɔ : dlɔ̀, dɔlɔ, dɔ̀lɔ (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,21 +24,24 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - boisson alcoolisée
-    - *ex.* nyɔdɔlɔ — Boisson alcoolisée à base de mil.
+    - *ex.* nyɔdɔlɔ
+      — *Boisson alcoolisée à base de mil.*
 
 ## dɔ̀lɔ
 
 *coulibaly (dyu)*
 
 - boisson alcoolisée
-    - *ex.* nyɔdɔlɔ — boisson alcoolisée à base de mil
+    - *ex.* nyɔdɔlɔ
+      — *boisson alcoolisée à base de mil*
 
 ## dɔ̀lɔ
 
 *bamadaba (bm)*
 
 - (n) **[dl]** — bière de mil
-  - boisson alcoolisée
-    - *ex.* dɔ̀lɔ y'á mìnɛ — il est saoûl
+- boisson alcoolisée
+    - *ex.* dɔ̀lɔ y'á mìnɛ
+      — *il est saoûl*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

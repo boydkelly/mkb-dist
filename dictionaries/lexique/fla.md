@@ -4,7 +4,7 @@ title: "fla — fila, fla, flà, flá, fula, fura, fúla"
 description: "Forme écrite fla : fila, fla, flà, flá, fula, fura, fúla (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -34,8 +34,10 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - médicament / soins
-    - *ex.* farafin furaw ani tubabu furaw, o tɛ kɛlɛn ye. — les médicaments africains et européens sont différents.
-    - *ex.* furakɛcogo — manière de soigner
+    - *ex.* farafin furaw ani tubabu furaw, o tɛ kɛlɛn ye.
+      — *les médicaments africains et européens sont différents.*
+    - *ex.* furakɛcogo
+      — *manière de soigner*
     - *cf. syn.* lankari
 
 ## flá
@@ -49,8 +51,10 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - deux
-    - *ex.* flanan — Deuxième
-    - *ex.* a denmuso flanan furu la a kalo seegi ye nin ye — Sa deuxième fille s’est mariée il y a huit mois
+    - *ex.* flanan
+      — *Deuxième*
+    - *ex.* a denmuso flanan furu la a kalo seegi ye nin ye
+      — *Sa deuxième fille s’est mariée il y a huit mois*
 
 ## flá
 
@@ -63,7 +67,9 @@ x-dicts: [julakan, youssouf, coulibaly]
 *coulibaly (dyu)*
 
 - deux
-    - *ex.* flanan — deuxième
-    - *ex.* a denmuso flanan furula a kalo seegi ye nin ye — Sa deuxième fille s'est mariée il y a huit mois
+    - *ex.* flanan
+      — *deuxième*
+    - *ex.* a denmuso flanan furula a kalo seegi ye nin ye
+      — *Sa deuxième fille s'est mariée il y a huit mois*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

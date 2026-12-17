@@ -4,7 +4,7 @@ title: "síjugu"
 description: "Entrée du lexique (bamadaba) : síjugu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,13 +20,13 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) chevelure de nouveau-né
-  - duvet des poussins
+- duvet des poussins
 
 ## síjugu
 
 *bamadaba (bm)*
 
 - (n) noble dégénéré
-  - race de griots exploiteurs
+- race de griots exploiteurs
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "nyininka — nyininga, nyìninga, nyìninka"
 description: "Forme écrite nyininka : nyininga, nyìninga, nyìninka (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,17 +23,23 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - interroger, demander
-    - *ex.* a taga la moriw nyininka — Il est allé interroger les marabouts.
-    - *ex.* a nan na Musa nyininka ko nin na — Il venu interroger Moussa sur cette affaire.
-    - *ex.* a ka n nyininka ni Musa bɛ yan — Il m’a demandé si Moussa est ici.
+    - *ex.* a taga la moriw nyininka
+      — *Il est allé interroger les marabouts.*
+    - *ex.* a nan na Musa nyininka ko nin na
+      — *Il venu interroger Moussa sur cette affaire.*
+    - *ex.* a ka n nyininka ni Musa bɛ yan
+      — *Il m’a demandé si Moussa est ici.*
 
 ## nyìninka
 
 *coulibaly (dyu)*
 
 - interroger, demander
-    - *ex.* a taara moriw nyininka — il est allé interroger les marabouts
-    - *ex.* a nana Musa nyininka ko non na — Il est venu interroger Moussa sur cette affaire
-    - *ex.* a ka n nyininka ni Musa be yan — Il m'a demandé si Moussa est la
+    - *ex.* a taara moriw nyininka
+      — *il est allé interroger les marabouts*
+    - *ex.* a nana Musa nyininka ko non na
+      — *Il est venu interroger Moussa sur cette affaire*
+    - *ex.* a ka n nyininka ni Musa be yan
+      — *Il m'a demandé si Moussa est la*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

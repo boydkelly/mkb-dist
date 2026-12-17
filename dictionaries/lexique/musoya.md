@@ -4,7 +4,7 @@ title: "musoya — musoya, mùsoya"
 description: "Forme écrite musoya : musoya, mùsoya (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - femininité
-    - *ex.* musoya ka gwɛlɛ. — La condition feminine est difficile.
+    - *ex.* musoya ka gwɛlɛ.
+      — *La condition feminine est difficile.*
     - *cf.* mùso
 
 ## musoya
@@ -36,7 +37,7 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) état de femme
-  - sexe féminine
-  - cran de sûreté
+- sexe féminine
+- cran de sûreté
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

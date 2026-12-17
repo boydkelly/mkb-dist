@@ -4,7 +4,7 @@ title: "nyin — nyin, nyín"
 description: "Forme écrite nyin : nyin, nyín (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - dent
-    - *ex.* n nyin bɛ n dimi(na) kojugu — J’ai très mal aux dents.
+    - *ex.* n nyin bɛ n dimi(na) kojugu
+      — *J’ai très mal aux dents.*
 
 ## nyín
 
 *coulibaly (dyu)*
 
 - dent
-    - *ex.* a nyin be n dimi(na) kojugu — J'ai très mal aux dents
+    - *ex.* a nyin be n dimi(na) kojugu
+      — *J'ai très mal aux dents*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tubabu — tubabu, tùbaabu, tùbabu"
 description: "Forme écrite tubabu : tubabu, tùbaabu, tùbabu (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (n) européen
-    - *ex.* tubabucɛ, tubabumuso — europeen, européenne
+    - *ex.* tubabucɛ, tubabumuso
+      — *europeen, européenne*
     - *cf. syn.* tubabukan
 
 ## tùbabu
@@ -31,29 +32,34 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - Européen
-    - *ex.* tubabucɛ, tubabumuso — Européen, européenne
-    - *ex.* tubabukan — Langue française
+    - *ex.* tubabucɛ, tubabumuso
+      — *Européen, européenne*
+    - *ex.* tubabukan
+      — *Langue française*
 
 ## tùbabu
 
 *coulibaly (dyu)*
 
 - Européen
-    - *ex.* tubabucɛ, tubabumuso — europeen, européenne
-    - *ex.* tubabukan — langue française
+    - *ex.* tubabucɛ, tubabumuso
+      — *europeen, européenne*
+    - *ex.* tubabukan
+      — *langue française*
 
 ## tubabu
 
 *sante (bm)*
 
 - blanc, européen
-    - *ex.* tubabu dugu — europe
+    - *ex.* tubabu dugu
+      — *europe*
 
 ## tùbabu
 
 *bamadaba (bm)*
 
 - (n) Blanc
-  - Français
+- Français
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dɔrɔ — dɔlɔ, dɔrɔ, dɔ̀rɔ"
 description: "Forme écrite dɔrɔ : dɔlɔ, dɔrɔ, dɔ̀rɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,6 +24,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - boisson alcoolisée
-    - *ex.* ɲɔdɔlɔ ni kabadɔlɔ, ani binbiridɔlɔ, ye capalo ye. — Le tchapalo est une boisson alcoolisée à base de mil, maïs, ou sorgho.
+    - *ex.* ɲɔdɔlɔ ni kabadɔlɔ, ani binbiridɔlɔ, ye capalo ye.
+      — *Le tchapalo est une boisson alcoolisée à base de mil, maïs, ou sorgho.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kirin — kirin, kìrin"
 description: "Forme écrite kirin : kirin, kìrin (youssouf, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,17 +22,21 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - s’évanouir
-    - *ex.* Musa kirin na — Moussa s’est évanoui
-  - amulettes, grigri
-    - *ex.* Kirin bɛ Musa boro la — Moussa a des amulettes au bras
+    - *ex.* Musa kirin na
+      — *Moussa s’est évanoui*
+- amulettes, grigri
+    - *ex.* Kirin bɛ Musa boro la
+      — *Moussa a des amulettes au bras*
 
 ## kirin
 
 *sante (bm)*
 
 - s’évanouir
-    - *ex.* a kirina — il s’est évanoui
-    - *ex.* kirini — évanouissement
+    - *ex.* a kirina
+      — *il s’est évanoui*
+    - *ex.* kirini
+      — *évanouissement*
 
 ## kìrin
 
@@ -45,9 +49,11 @@ x-dicts: [youssouf, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v) s'évanouir
-    - *ex.* à kìrinna — il s'est évanoui
-  - faire évanouir
-    - *ex.* nɛ́nɛ y'á sèn kìrin — le froid lui a engourdi les jambes
-  - être d'une timidité maladive
+    - *ex.* à kìrinna
+      — *il s'est évanoui*
+- faire évanouir
+    - *ex.* nɛ́nɛ y'á sèn kìrin
+      — *le froid lui a engourdi les jambes*
+- être d'une timidité maladive
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

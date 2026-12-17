@@ -4,7 +4,7 @@ title: "duguden — dùgu len, dùguden"
 description: "Forme écrite duguden : dùgu len, dùguden (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) villageois
-    - *ex.* í kɛ́ra  dùgulen yé — tu fais (maintenant) partie du village
+    - *ex.* í kɛ́ra  dùgulen yé
+      — *tu fais (maintenant) partie du village*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

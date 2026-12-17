@@ -4,7 +4,7 @@ title: "ɲɛnafin — ɲɛnafin, ɲɛ́nafin"
 description: "Forme écrite ɲɛnafin : ɲɛnafin, ɲɛ́nafin (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,9 +30,11 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) tristesse
-    - *ex.* fàso ɲɛ́nafin b'á lá — il a la nostalgie du pays
-    - *ex.* é táali ná  ɲɛ́nafin bìla  án ná — ton départ va nous rendre triste
-  - baisse de vision
+    - *ex.* fàso ɲɛ́nafin b'á lá
+      — *il a la nostalgie du pays*
+    - *ex.* é táali ná  ɲɛ́nafin bìla  án ná
+      — *ton départ va nous rendre triste*
+- baisse de vision
     - *cf.* ɲɛ́goya
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

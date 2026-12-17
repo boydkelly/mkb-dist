@@ -4,7 +4,7 @@ title: "cɛman — cɛman, cɛ̀man"
 description: "Forme écrite cɛman : cɛman, cɛ̀man (julakan ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - parmi
-    - *ex.* mɔgɔ o mɔgɔ bɛ a muso ya wari domun, o ma kan ka kuman cɛ tɔw cɛman. — ????
+    - *ex.* mɔgɔ o mɔgɔ bɛ a muso ya wari domun, o ma kan ka kuman cɛ tɔw cɛman.
+      — *????*
 
 ## cɛ̀man
 

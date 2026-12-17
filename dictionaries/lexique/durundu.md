@@ -4,7 +4,7 @@ title: "durundu — durundu, dúrundu"
 description: "Forme écrite durundu : durundu, dúrundu (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - troubler
-    - *ex.* ni misiw do la kɔji la kaban, a bɛ durundu — Dès que les bœufs entre dans le marigot, l’eau devient trouble
-    - *ex.* ji durundunin bɛ — L’eau est trouble
+    - *ex.* ni misiw do la kɔji la kaban, a bɛ durundu
+      — *Dès que les bœufs entre dans le marigot, l’eau devient trouble*
+    - *ex.* ji durundunin bɛ
+      — *L’eau est trouble*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

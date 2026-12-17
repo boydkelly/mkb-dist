@@ -4,7 +4,7 @@ title: "ngɔ́gɔyɔ"
 description: "Entrée du lexique (bamadaba) : ngɔ́gɔyɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire des excroissances
-    - *ex.* sàbara yé ń sèn ngɔ́gɔyɔ — mes chaussures m'ont donné des durillons
+    - *ex.* sàbara yé ń sèn ngɔ́gɔyɔ
+      — *mes chaussures m'ont donné des durillons*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "cɛtigɛ — cɛ̀tigɛ, cɛ́tigɛ, cɛ́tìgɛ"
 description: "Forme écrite cɛtigɛ : cɛ̀tigɛ, cɛ́tigɛ, cɛ́tìgɛ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,16 +30,17 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) traverse
-  - médiane
-  - traversée
+- médiane
+- traversée
 
 ## cɛ́tìgɛ
 
 *bamadaba (bm)*
 
 - (v vt) traverser
-    - *ex.* jàmana cɛ́tigɛ — traverser un pays
-  - croiser
-  - couper en deux
+    - *ex.* jàmana cɛ́tigɛ
+      — *traverser un pays*
+- croiser
+- couper en deux
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

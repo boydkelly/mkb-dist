@@ -4,7 +4,7 @@ title: "fùrancɛ"
 description: "Entrée du lexique (bamadaba) : fùrancɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) milieu
-    - *ex.* kúrun bɛ́  báji fùrancɛ lá — la barque est au milieu du fleuve
-  - intervalle
-    - *ex.* ò fùrancɛ lá — dans l'intervalle, entre temps
+    - *ex.* kúrun bɛ́  báji fùrancɛ lá
+      — *la barque est au milieu du fleuve*
+- intervalle
+    - *ex.* ò fùrancɛ lá
+      — *dans l'intervalle, entre temps*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

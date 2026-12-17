@@ -4,7 +4,7 @@ title: "kɔrɔba — kɔ̀rɔba, kɔ́rɔba"
 description: "Forme écrite kɔrɔba : kɔ̀rɔba, kɔ́rɔba (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n) un vieux
-    - *ex.* a tɛ cɛkɔrɔbaw bonya. — Il ne respecte pas les vieux.
-    - *ex.* musokɔrɔba dɔ tun bɛ y. — Il y avait une femme d'un certain âge.
+    - *ex.* a tɛ cɛkɔrɔbaw bonya.
+      — *Il ne respecte pas les vieux.*
+    - *ex.* musokɔrɔba dɔ tun bɛ y.
+      — *Il y avait une femme d'un certain âge.*
 
 ## kɔ́rɔba
 

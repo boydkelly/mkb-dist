@@ -4,7 +4,7 @@ title: "ɲɛ́mada"
 description: "Entrée du lexique (bamadaba) : ɲɛ́mada, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) observer
-    - *ex.* dén b'ú ɲɛ́mada  mása ká kɛ́ta mà — les enfants observent ce que font leurs parents
-  - se préoccuper
+    - *ex.* dén b'ú ɲɛ́mada  mása ká kɛ́ta mà
+      — *les enfants observent ce que font leurs parents*
+- se préoccuper
 
 ## ɲɛ́mada
 

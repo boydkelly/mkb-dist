@@ -4,7 +4,7 @@ title: "bìro"
 description: "Entrée du lexique (bamadaba) : bìro, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) honneur
-    - *ex.* bìro dá  màa kàn — honorer qn
+    - *ex.* bìro dá  màa kàn
+      — *honorer qn*
     - *cf. syn.* bònya, kàrama, tànga
 
 ## bìro
@@ -28,6 +29,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bureau
-  - administration
+- administration
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kalansen — kalansen, kàlansen"
 description: "Forme écrite kalansen : kalansen, kàlansen (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - leçon, phrase
-    - *ex.* loon bɛɛ n'a kalansen. — Chaque jour a sa leçon.
+    - *ex.* loon bɛɛ n'a kalansen.
+      — *Chaque jour a sa leçon.*
 
 ## kàlansen
 
 *youssouf (dyu)*
 
 - lecon
-    - *ex.* lon bɛɛ n’a kalansen — Chaque jour a sa leçon.
+    - *ex.* lon bɛɛ n’a kalansen
+      — *Chaque jour a sa leçon.*
 
 ## kàlansen
 
 *coulibaly (dyu)*
 
 - leçon
-    - *ex.* lon bɛɛ n'a kalansen — Chaque jour a sa leçon
+    - *ex.* lon bɛɛ n'a kalansen
+      — *Chaque jour a sa leçon*
 
 ## kàlansen
 

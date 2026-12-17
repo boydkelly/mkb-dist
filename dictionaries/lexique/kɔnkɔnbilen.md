@@ -4,7 +4,7 @@ title: "kɔnkɔnbilen — kɔ́nkɔn blen, kɔ́nkɔnbilen"
 description: "Forme écrite kɔnkɔnbilen : kɔ́nkɔn blen, kɔ́nkɔnbilen (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) **[bl]** — poisson Synodontis vermiculatus
-  - poisson Synodontis schall
+- poisson Synodontis schall
     - *cf. syn.* nkìri
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

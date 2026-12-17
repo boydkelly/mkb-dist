@@ -4,7 +4,7 @@ title: "yelen — yelen, yèlen, yélen"
 description: "Forme écrite yelen : yelen, yèlen, yélen (julakan, youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -35,7 +35,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - (faire) fondre
-    - *ex.* tere bɛ turu yelen — Le soleil fond l’huile.
+    - *ex.* tere bɛ turu yelen
+      — *Le soleil fond l’huile.*
 
 ## yélen
 

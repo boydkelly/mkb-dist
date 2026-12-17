@@ -4,7 +4,7 @@ title: "fɔonɔ — fɔnɔ, fɔnɔnɛma, fɔonɔ, jolifɔno"
 description: "Forme écrite fɔonɔ : fɔnɔ, fɔnɔnɛma, fɔonɔ, jolifɔno (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [sante]
 *sante (bm)*
 
 - vomir
-    - *ex.* fɔonɔni — action de vomirbanabatɔ fɔonɔna = le malade a vomi
-    - *ex.* a fɔonɔ ye nɛrɛmuguma ye — son vomissement est jaune
+    - *ex.* fɔonɔni
+      — *action de vomirbanabatɔ fɔonɔna = le malade a vomi*
+    - *ex.* a fɔonɔ ye nɛrɛmuguma ye
+      — *son vomissement est jaune*
 - vomissement
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dántanya"
 description: "Entrée du lexique (bamadaba) : dántanya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,13 +20,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) mutisme
-  - condition d'animal
+- condition d'animal
 
 ## dántanya
 
 *bamadaba (bm)*
 
 - (v vt) rendre muet
-    - *ex.* jàlibana y'á dántanya — la méningite l'a rendu muet
+    - *ex.* jàlibana y'á dántanya
+      — *la méningite l'a rendu muet*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

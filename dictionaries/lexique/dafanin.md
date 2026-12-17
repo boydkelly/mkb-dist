@@ -4,7 +4,7 @@ title: "dafanin"
 description: "Entrée du lexique (julakan) : dafanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (adj.) complète
-    - *ex.* ne tɔgɔ dafanin ye Amidu Diabaté. — Mon nom complète est Amidu Diabaté.
+    - *ex.* ne tɔgɔ dafanin ye Amidu Diabaté.
+      — *Mon nom complète est Amidu Diabaté.*
     - *cf.* dáfa, yɛrɛ, kururu
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

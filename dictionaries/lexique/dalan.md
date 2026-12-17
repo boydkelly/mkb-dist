@@ -4,7 +4,7 @@ title: "dalan — dalan, dlán, dálan, dílan"
 description: "Forme écrite dalan : dalan, dlán, dálan, dílan (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,6 +30,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) lit
-    - *ex.* dlán ɲíni  fúruɲɔgɔn fɛ̀ — demander au conjoint de remplir son devoir conjugal
+    - *ex.* dlán ɲíni  fúruɲɔgɔn fɛ̀
+      — *demander au conjoint de remplir son devoir conjugal*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

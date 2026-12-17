@@ -4,7 +4,7 @@ title: "furuku — fùruku, fúrugu, fúruku"
 description: "Forme écrite furuku : fùruku, fúrugu, fúruku (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) se fâcher
-    - *ex.* í kàna fùruku  í téri kɔ́rɔ — ne te fâche pas contre ton ami
+    - *ex.* í kàna fùruku  í téri kɔ́rɔ
+      — *ne te fâche pas contre ton ami*
 
 ## fúruku
 

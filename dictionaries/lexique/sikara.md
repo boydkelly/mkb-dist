@@ -4,7 +4,7 @@ title: "sikara — sikara, sìkara, síkara"
 description: "Forme écrite sikara : sikara, sìkara, síkara (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,15 +23,17 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Agonie
-    - *ex.* a bɛ sikara la — il est en agonie
-    - *ex.* a ka sikara gɛlɛyara — son agonie a été difficile
+    - *ex.* a bɛ sikara la
+      — *il est en agonie*
+    - *ex.* a ka sikara gɛlɛyara
+      — *son agonie a été difficile*
 
 ## sìkara
 
 *bamadaba (bm)*
 
 - (n) cadenas
-  - talisman
+- talisman
 
 ## síkara
 

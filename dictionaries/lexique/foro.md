@@ -4,7 +4,7 @@ title: "foro — foro, fòro, fóro"
 description: "Forme écrite foro : foro, fòro, fóro (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - champ
-    - *ex.* a ya malo foro yɔrɔ ka jan dugu la. — Son champ de riz est loin de la ville.
+    - *ex.* a ya malo foro yɔrɔ ka jan dugu la.
+      — *Son champ de riz est loin de la ville.*
 
 ## fòro
 
@@ -42,7 +43,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) champ
-    - *ex.* fòro bìn — commencer un champ
+    - *ex.* fòro bìn
+      — *commencer un champ*
 
 ## fóro
 

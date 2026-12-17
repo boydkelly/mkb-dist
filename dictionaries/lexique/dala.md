@@ -4,7 +4,7 @@ title: "dala — bìla, dlà, dàla, dá rɔ, dála"
 description: "Forme écrite dala : bìla, dlà, dàla, dá rɔ, dála (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -31,8 +31,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) discours
-    - *ex.* à dála ká tɛ́li  nènili fɛ̀ — il est prompt à injurier
-    - *ex.* kànkánkan dála mán tɛ́li — le 'kankankan' ne mord pas vite (serpent)
+    - *ex.* à dála ká tɛ́li  nènili fɛ̀
+      — *il est prompt à injurier*
+    - *ex.* kànkánkan dála mán tɛ́li
+      — *le 'kankankan' ne mord pas vite (serpent)*
 
 ## dála
 

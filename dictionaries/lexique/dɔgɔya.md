@@ -4,7 +4,7 @@ title: "dɔgɔya — dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔ
 description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - diminuer, sous-estimer
-    - *ex.* i kana n dɔgɔya. — Ne me sous-estime pas.
+    - *ex.* i kana n dɔgɔya.
+      — *Ne me sous-estime pas.*
     - *cf.* mafiɲɛya, jɔn
 
 ## dɔ̀gɔya
@@ -36,15 +37,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - diminuer, sous-estimer
-    - *ex.* maro dɔgɔya la — Le riz a diminué
-    - *ex.* i kana n dɔgɔya — Ne me sous-estime pas (ou) ne me manque pas de respect
+    - *ex.* maro dɔgɔya la
+      — *Le riz a diminué*
+    - *ex.* i kana n dɔgɔya
+      — *Ne me sous-estime pas (ou) ne me manque pas de respect*
 
 ## dɔ̀gɔya
 
 *coulibaly (dyu)*
 
 - diminuer, sous-estimer
-    - *ex.* i kana n dɔgɔya — Ne me sous-estime pas
+    - *ex.* i kana n dɔgɔya
+      — *Ne me sous-estime pas*
 
 ## dɔgɔya
 
@@ -57,17 +61,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) **[jwa.]** — étroitesse
-  - diminution
-  - rareté
-  - humiliation
+- diminution
+- rareté
+- humiliation
 
 ## dɔ́gɔya
 
 *bamadaba (bm)*
 
 - (v vt) **[jwa ]** — amoindrir
-    - *ex.* díyanyeko bɛ́  màa bárika dɔ́gɔya — la licence diminue les forces
-  - rendre plus rare
-  - humilier
+    - *ex.* díyanyeko bɛ́  màa bárika dɔ́gɔya
+      — *la licence diminue les forces*
+- rendre plus rare
+- humilier
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

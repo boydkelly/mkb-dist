@@ -4,7 +4,7 @@ title: "mùsaka"
 description: "Entrée du lexique (julakan, bamadaba) : mùsaka, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - dépense
-    - *ex.* cɛ ya baara ye dɔrɔn ka domuni ni lu musakaw ɲini ka a ya denbaya ladiya. — Le devoir de l'homme et de satisfaire sa famille en pourvoyant la nourriture et dépenses de la maison.
+    - *ex.* cɛ ya baara ye dɔrɔn ka domuni ni lu musakaw ɲini ka a ya denbaya ladiya.
+      — *Le devoir de l'homme et de satisfaire sa famille en pourvoyant la nourriture et dépenses de la maison.*
 
 ## mùsaka
 

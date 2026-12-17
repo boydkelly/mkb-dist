@@ -4,7 +4,7 @@ title: "nɛgɛso — nɛgɛso, nɛ̀gɛso"
 description: "Forme écrite nɛgɛso : nɛgɛso, nɛ̀gɛso (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - bicyclette
-    - *ex.* nɛgɛsotigi bɛ min? — Ou se trouve le propriétaire de vélo?
+    - *ex.* nɛgɛsotigi bɛ min?
+      — *Ou se trouve le propriétaire de vélo?*
 
 ## nɛ̀gɛso
 

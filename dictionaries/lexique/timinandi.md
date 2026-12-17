@@ -4,7 +4,7 @@ title: "timinandi — timinandi, tíminandi"
 description: "Forme écrite timinandi : timinandi, tíminandi (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,12 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - assidu
-    - *ex.* timinandiya — bonne application, bonne assiduité
-    - *ex.* timinango — négligent, peu assidu
-    - *ex.* timinangoya — manque d’assiduité, tiédeur au travail
+    - *ex.* timinandiya
+      — *bonne application, bonne assiduité*
+    - *ex.* timinango
+      — *négligent, peu assidu*
+    - *ex.* timinangoya
+      — *manque d’assiduité, tiédeur au travail*
 - appliqué
 
 ## tíminandi

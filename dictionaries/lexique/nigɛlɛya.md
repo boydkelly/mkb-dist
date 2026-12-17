@@ -4,7 +4,7 @@ title: "nígɛlɛya"
 description: "Entrée du lexique (bamadaba) : nígɛlɛya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) résistance
-  - cruauté
-    - *ex.* Í yé nígɛlɛya kɛ́ né lá, — tu es devenu cruel à mon égard (Job 30, 21)
+- cruauté
+    - *ex.* Í yé nígɛlɛya kɛ́ né lá,
+      — *tu es devenu cruel à mon égard (Job 30, 21)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

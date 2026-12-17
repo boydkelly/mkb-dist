@@ -4,7 +4,7 @@ title: "misi — misi, mìsi"
 description: "Forme écrite misi : misi, mìsi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - bovin
-    - *ex.* "misiw kulɛri ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen." — "Il y a plusieurs couleurs de vaches, les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi."
+    - *ex.* "misiw kulɛri ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen."
+      — *"Il y a plusieurs couleurs de vaches, les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi."*
 
 ## mìsi
 
 *youssouf (dyu)*
 
 - bovin
-    - *ex.* a ya misimuso saba n’a ya tora kelen faga la nyinan — Ses trois vaches et son taureau sont morts cette année.
+    - *ex.* a ya misimuso saba n’a ya tora kelen faga la nyinan
+      — *Ses trois vaches et son taureau sont morts cette année.*
 
 ## mìsi
 
 *coulibaly (dyu)*
 
 - bovin
-    - *ex.* a ta misimuso saba ni a ta tura kelen fagara nyinan — Ses trois vaches et son taureau sont morts cette année
+    - *ex.* a ta misimuso saba ni a ta tura kelen fagara nyinan
+      — *Ses trois vaches et son taureau sont morts cette année*
 
 ## mìsi
 

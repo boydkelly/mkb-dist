@@ -4,7 +4,7 @@ title: "dawula — dawula, dáwula"
 description: "Forme écrite dawula : dawula, dáwula (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - charme, renommée
-    - *ex.* dawulatigi lo — C'est quelqu'un qui a la faculté de plaire.
+    - *ex.* dawulatigi lo
+      — *C'est quelqu'un qui a la faculté de plaire.*
 
 ## dáwula
 
 *youssouf (dyu)*
 
 - charme, renommée
-    - *ex.* dawulatigi le — C’est quelqu’un qui a la faculté de plaire.
+    - *ex.* dawulatigi le
+      — *C’est quelqu’un qui a la faculté de plaire.*
 
 ## dáwula
 
 *coulibaly (dyu)*
 
 - charme, renommée
-    - *ex.* dawulatigi lo — C'est quelqu'un qui a la faculté de plaire
+    - *ex.* dawulatigi lo
+      — *C'est quelqu'un qui a la faculté de plaire*
 
 ## dawula
 
@@ -50,13 +53,13 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) beauté
     - *cf. syn.* nɔ́ɔrɔ, dáraja
-  - renom
+- renom
 
 ## dáwula
 
 *bamadaba (bm)*
 
 - (v) rendre glorieux
-  - être beau
+- être beau
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "furakɛliso — furakɛliso, fúra kɛ so, fúrakɛliso"
 description: "Forme écrite furakɛliso : furakɛliso, fúra kɛ so, fúrakɛliso (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

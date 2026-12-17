@@ -4,7 +4,7 @@ title: "waga — waa, waga, wàa, wàga, wága"
 description: "Forme écrite waga : waa, waga, wàa, wàga, wága (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (adj) mille
-    - *ex.* muso waga kelen kunbɛn na lamɛri la. — Mille femmes se sont réunies à la mairie.
-    - *ex.* fani fila bɛ waa kelen — Les deux pagnes coûtent cinq mille francs (1000 x 50)
+    - *ex.* muso waga kelen kunbɛn na lamɛri la.
+      — *Mille femmes se sont réunies à la mairie.*
+    - *ex.* fani fila bɛ waa kelen
+      — *Les deux pagnes coûtent cinq mille francs (1000 x 50)*
 - (n) panier
 
 ## wàga
@@ -35,7 +37,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) savane
 - (v) ouvrir largement
-    - *ex.* a k'a da waga. dɔtɔrɔcɛ k'a ɲin bɔ. — Il a ouvert largement sa bouche. Le docteur a enlevé la dent.
+    - *ex.* a k'a da waga. dɔtɔrɔcɛ k'a ɲin bɔ.
+      — *Il a ouvert largement sa bouche. Le docteur a enlevé la dent.*
 
 ## wága
 
@@ -49,7 +52,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - (n) savane
 - (v) ouvrir largement
-    - *ex.* a k’a da waga. dɔɔtɔrɔcɛ k’a nyin bɔ — Il a ouvert largement sa bouche. Le docteur a enlevé la dent.
+    - *ex.* a k’a da waga. dɔɔtɔrɔcɛ k’a nyin bɔ
+      — *Il a ouvert largement sa bouche. Le docteur a enlevé la dent.*
 
 ## wága
 
@@ -68,22 +72,25 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *coulibaly (dyu)*
 
 - ouvrir largement
-    - *ex.* a k'a da waga dɔtɔrɔcɛ k'a nyin bɔ. — Il a ouvert largement sa bouche Le docteur a enlevé la dent.
+    - *ex.* a k'a da waga dɔtɔrɔcɛ k'a nyin bɔ.
+      — *Il a ouvert largement sa bouche Le docteur a enlevé la dent.*
 
 ## waga
 
 *sante (bm)*
 
 - ouvrir en écartant
-    - *ex.* i bɛ ɲɛwolow waga n’i bologɔniw ye — tu écartes les paupières avec les doigts
+    - *ex.* i bɛ ɲɛwolow waga n’i bologɔniw ye
+      — *tu écartes les paupières avec les doigts*
 
 ## wàga
 
 *bamadaba (bm)*
 
 - (n) brousse
-  - hautes herbes
-    - *ex.* wàa bɔ̀ — défricher une savane
+- hautes herbes
+    - *ex.* wàa bɔ̀
+      — *défricher une savane*
 
 ## wàga
 

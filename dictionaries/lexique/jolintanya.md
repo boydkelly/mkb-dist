@@ -4,7 +4,7 @@ title: "jòlintanya"
 description: "Entrée du lexique (bamadaba) : jòlintanya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) devenir anémié
-    - *ex.* à jòlintanyana  bàna fɛ̀ — la maladie l'a anémié
+    - *ex.* à jòlintanyana  bàna fɛ̀
+      — *la maladie l'a anémié*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

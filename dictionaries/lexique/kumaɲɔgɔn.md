@@ -4,7 +4,7 @@ title: "kúmaɲɔgɔn"
 description: "Entrée du lexique (bamadaba) : kúmaɲɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) interlocuteur
-    - *ex.* í kúmaɲɔgɔn bɛ́na à fɛ̀la fɔ́ — ton interlocuteur va dire ce qu'il a à dire
+    - *ex.* í kúmaɲɔgɔn bɛ́na à fɛ̀la fɔ́
+      — *ton interlocuteur va dire ce qu'il a à dire*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bɛrɛbɛrɛ — bɛrɛbɛrɛ, bɛ̀rɛbɛrɛ, bɛ́rɛbɛrɛ"
 description: "Forme écrite bɛrɛbɛrɛ : bɛrɛbɛrɛ, bɛ̀rɛbɛrɛ, bɛ́rɛbɛrɛ (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - véritable; vrai
-    - *ex.* o tɛ cɛ bɛrɛbɛrɛ ye. — Ils ne sont pas de vrais hommes
+    - *ex.* o tɛ cɛ bɛrɛbɛrɛ ye.
+      — *Ils ne sont pas de vrais hommes*
 
 ## bɛ̀rɛbɛrɛ
 

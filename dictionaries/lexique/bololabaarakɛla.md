@@ -4,7 +4,7 @@ title: "bololabaarakɛla — bololabaarakɛla, bólolabaarakɛla"
 description: "Forme écrite bololabaarakɛla : bololabaarakɛla, bólolabaarakɛla (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - travailleur manuel
-    - *ex.* bololabaarakɛlaw bɛɛ bɛ o ya layiriw dafa wa? — Est-ce que tous les travailleurs gardent leurs promesses?
-    - *ex.* sɛnɛkɛla ye bololabaarakɛla ye. — Le cultivateur est un travailleur manuel.
+    - *ex.* bololabaarakɛlaw bɛɛ bɛ o ya layiriw dafa wa?
+      — *Est-ce que tous les travailleurs gardent leurs promesses?*
+    - *ex.* sɛnɛkɛla ye bololabaarakɛla ye.
+      — *Le cultivateur est un travailleur manuel.*
     - *cf.* bólolabaara
 
 ## bólolabaarakɛla
@@ -32,14 +34,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - travailleur manuel.
-    - *ex.* sɛnɛkɛla ye bololabaarakɛla ye — Le cultivateur est un travailleur manuel.
+    - *ex.* sɛnɛkɛla ye bololabaarakɛla ye
+      — *Le cultivateur est un travailleur manuel.*
 
 ## bólolabaarakɛla
 
 *coulibaly (dyu)*
 
 - travailleur manuel
-    - *ex.* sɛnkɛla ya bololabaarakɛla ye — Le cultivateur est un travailleur manuel
+    - *ex.* sɛnkɛla ya bololabaarakɛla ye
+      — *Le cultivateur est un travailleur manuel*
 
 ## bólolabaarakɛla
 

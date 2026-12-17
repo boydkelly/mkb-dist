@@ -4,7 +4,7 @@ title: "fùradama"
 description: "Entrée du lexique (bamadaba) : fùradama, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) de tout temps
-  - jamais
-    - *ex.* à dámina fùradama  à bɛ́ nà, à má  dón bìla — depuis le début, il n'a pas manqué un seul jour
-    - *ex.* né fùradama, né má sé  Bàmakɔ fɔ́lɔ — de toute ma vie, je ne suis hamais allé à Bamako
+- jamais
+    - *ex.* à dámina fùradama  à bɛ́ nà, à má  dón bìla
+      — *depuis le début, il n'a pas manqué un seul jour*
+    - *ex.* né fùradama, né má sé  Bàmakɔ fɔ́lɔ
+      — *de toute ma vie, je ne suis hamais allé à Bamako*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

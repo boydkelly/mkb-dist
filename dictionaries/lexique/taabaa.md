@@ -4,7 +4,7 @@ title: "táabaa"
 description: "Entrée du lexique (bamadaba) : táabaa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) celui qui part
-  - défunt
-    - *ex.* nàbaa yé  táabaa yé — celui qui est venu, s'en va (chant traditionnel de funérailles, nul n'est éternel)
+- défunt
+    - *ex.* nàbaa yé  táabaa yé
+      — *celui qui est venu, s'en va (chant traditionnel de funérailles, nul n'est éternel)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

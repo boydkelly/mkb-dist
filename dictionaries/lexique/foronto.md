@@ -4,7 +4,7 @@ title: "foronto — foronto, fòronto"
 description: "Forme écrite foronto : foronto, fòronto (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - piment
-    - *ex.* ola, n bena foronto caya a ya zagamɛ la. — Alors, je vais augmenter le piment dans son zagamɛ.
+    - *ex.* ola, n bena foronto caya a ya zagamɛ la.
+      — *Alors, je vais augmenter le piment dans son zagamɛ.*
 
 ## fòronto
 

@@ -4,7 +4,7 @@ title: "nimisa — nimisa, nimisi, nìmisa, nímisa, nímisi"
 description: "Forme écrite nimisa : nimisa, nimisi, nìmisa, nímisa, nímisi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,22 +25,26 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - regretter
-    - *ex.* n ka min kɛ n ma nimisa a la. — Je n'ai pas regretté de ce que j'ai fait.
-    - *ex.* Ali nimisanin bɛ bi sabu a ma wari caaman sɔrɔ. — Ali est déçu, parce qu'il n'a pas gagné beaucoup d'argent.
+    - *ex.* n ka min kɛ n ma nimisa a la.
+      — *Je n'ai pas regretté de ce que j'ai fait.*
+    - *ex.* Ali nimisanin bɛ bi sabu a ma wari caaman sɔrɔ.
+      — *Ali est déçu, parce qu'il n'a pas gagné beaucoup d'argent.*
 
 ## nìmisa
 
 *youssouf (dyu)*
 
 - regretter
-    - *ex.* n ka min kɛ, n ma nimisa a la — Je n’ai pas regretté ce que j’ai fait.
+    - *ex.* n ka min kɛ, n ma nimisa a la
+      — *Je n’ai pas regretté ce que j’ai fait.*
 
 ## nìmisa
 
 *coulibaly (dyu)*
 
 - regretter
-    - *ex.* n ka min kɛ n ma nimisa a la — Je n'ai pas regretté de ce que j'ai fait
+    - *ex.* n ka min kɛ n ma nimisa a la
+      — *Je n'ai pas regretté de ce que j'ai fait*
 
 ## nimisa
 

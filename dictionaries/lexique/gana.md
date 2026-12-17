@@ -4,7 +4,7 @@ title: "gana — gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan"
 description: "Forme écrite gana : gwàna, gwànan, gwána, gwánan, gàna, gànan, gána, gánan (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,11 +34,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) **[gw]** — célibataire
-    - *ex.* cɛ̀ gána — vieux garçon
-  - sans partenaire
-    - *ex.* mùru gána — un couteau sans sa gaine
-  - isolé
-    - *ex.* mùgan gána — une unique pièce de 1OO francs
+    - *ex.* cɛ̀ gána
+      — *vieux garçon*
+- sans partenaire
+    - *ex.* mùru gána
+      — *un couteau sans sa gaine*
+- isolé
+    - *ex.* mùgan gána
+      — *une unique pièce de 1OO francs*
 
 ## gána
 

@@ -4,7 +4,7 @@ title: "fítiriwaleya"
 description: "Entrée du lexique (bamadaba) : fítiriwaleya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,13 +20,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) ingratitude
-    - *ex.* ní  á ká fítiriwaleya tùn tɛ́... — s'il n'y avait pas votre ingratitude ...
+    - *ex.* ní  á ká fítiriwaleya tùn tɛ́...
+      — *s'il n'y avait pas votre ingratitude ...*
 
 ## fítiriwaleya
 
 *bamadaba (bm)*
 
 - (v vt) être ingrat envers qn
-    - *ex.* à y'á fà fítiriwaleya — il s'est montré ingrat envers son père
+    - *ex.* à y'á fà fítiriwaleya
+      — *il s'est montré ingrat envers son père*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

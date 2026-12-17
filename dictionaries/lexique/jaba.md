@@ -4,7 +4,7 @@ title: "jaba — jaba, jàba"
 description: "Forme écrite jaba : jaba, jàba (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - oignon
-    - *ex.* jaba ye joli ye ? — Combien côute l'ognion ?
+    - *ex.* jaba ye joli ye ?
+      — *Combien côute l'ognion ?*
 
 ## jàba
 
@@ -41,13 +42,15 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) oignon
-    - *ex.* jàba bɛ́  kà kú tà — les oignons commencent à faire leur bulbe
+    - *ex.* jàba bɛ́  kà kú tà
+      — *les oignons commencent à faire leur bulbe*
 
 ## jàba
 
 *bamadaba (bm)*
 
 - (v vt) faire mûrir
-    - *ex.* mángoro jàbalen — presque tous les fruits du manguier sont mûrs
+    - *ex.* mángoro jàbalen
+      — *presque tous les fruits du manguier sont mûrs*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "layɔrɔ"
 description: "Entrée du lexique (julakan) : layɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - tas
-    - *ex.* n bɛ gɔyɔ layɔrɔ saba fɛ ani jaba layɔrɔ kelen. — je veux trois tas d'aubergines et un tas d'oignons.
+    - *ex.* n bɛ gɔyɔ layɔrɔ saba fɛ ani jaba layɔrɔ kelen.
+      — *je veux trois tas d'aubergines et un tas d'oignons.*
     - *cf. syn.* layɔrɔ
     - *cf.* yɔ́rɔ
 

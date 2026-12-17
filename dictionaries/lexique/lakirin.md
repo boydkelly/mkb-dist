@@ -4,7 +4,7 @@ title: "lakirin — lakirin, lákìrin"
 description: "Forme écrite lakirin : lakirin, lákìrin (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Anesthésier
-    - *ex.* dɔkɔtɔrɔ ye banabagatɔ lakirin ka sɔrɔ ka opere — le docteur a anesthésié le malade, ensuite il l’a opéré
+    - *ex.* dɔkɔtɔrɔ ye banabagatɔ lakirin ka sɔrɔ ka opere
+      — *le docteur a anesthésié le malade, ensuite il l’a opéré*
 
 ## lákìrin
 

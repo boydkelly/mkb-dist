@@ -4,7 +4,7 @@ title: "bólolasɔ̀n"
 description: "Entrée du lexique (bamadaba) : bólolasɔ̀n, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) rogner la part de
-    - *ex.* ù yé  kàramɔgɔ sɛ̀bɛsɔn  kà kàlanden bólolasɔn — ils ont fait beaucoup de cadeaux au maître et peu aux élèves
+    - *ex.* ù yé  kàramɔgɔ sɛ̀bɛsɔn  kà kàlanden bólolasɔn
+      — *ils ont fait beaucoup de cadeaux au maître et peu aux élèves*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

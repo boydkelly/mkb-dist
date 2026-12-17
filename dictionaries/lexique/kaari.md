@@ -4,7 +4,7 @@ title: "kaari — gáari, káari"
 description: "Forme écrite kaari : gáari, káari (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,7 +34,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) renoncer
-    - *ex.* ń bɛ́ káari ń ná móbili kɔ́  k'à d'í mà — je renonce à ma voiture et te la donne
+    - *ex.* ń bɛ́ káari ń ná móbili kɔ́  k'à d'í mà
+      — *je renonce à ma voiture et te la donne*
 
 ## káari
 

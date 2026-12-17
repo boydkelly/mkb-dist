@@ -4,7 +4,7 @@ title: "kɛnɛya — kɛnɛya, kɛ́nɛya"
 description: "Forme écrite kɛnɛya : kɛnɛya, kɛ́nɛya (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,15 +23,17 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - santé , ardeur / guérir
-    - *ex.* a ka kɛnɛ — être en bonne santé
-    - *ex.* a man kɛnɛ — être en mauvaise santé
+    - *ex.* a ka kɛnɛ
+      — *être en bonne santé*
+    - *ex.* a man kɛnɛ
+      — *être en mauvaise santé*
 
 ## kɛ́nɛya
 
 *bamadaba (bm)*
 
 - (n) pleine forme
-  - bonne qualité
+- bonne qualité
 
 ## kɛ́nɛya
 

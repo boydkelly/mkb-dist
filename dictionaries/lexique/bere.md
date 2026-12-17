@@ -4,7 +4,7 @@ title: "bere — bere, bère, bèri, bére"
 description: "Forme écrite bere : bere, bère, bèri, bére (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,9 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - batôn
-    - *ex.* a ka fatɔcɛ bugɔ ni bere ye. — Il a frappé le fou avec le bâton.
-  - droite
+    - *ex.* a ka fatɔcɛ bugɔ ni bere ye.
+      — *Il a frappé le fou avec le bâton.*
+- droite
     - *cf. syn.* kiri
     - *cf.* ɲuman
 
@@ -34,14 +35,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - bâton.
-    - *ex.* à ka fatɔcɛ bugɔ ni bere ye — Il a battu le fou avec le bâton.
+    - *ex.* à ka fatɔcɛ bugɔ ni bere ye
+      — *Il a battu le fou avec le bâton.*
 
 ## bére
 
 *coulibaly (dyu)*
 
 - batôn
-    - *ex.* a ka fatɔcɛ bugɔ ni bere ye — Il a battu le fou avec le bâton
+    - *ex.* a ka fatɔcɛ bugɔ ni bere ye
+      — *Il a battu le fou avec le bâton*
 
 ## bère
 
@@ -61,7 +64,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) bâton
-    - *ex.* à b'á sínsin  bére kàn — il s'appuie sur son bâton
+    - *ex.* à b'á sínsin  bére kàn
+      — *il s'appuie sur son bâton*
     - *cf. syn.* bèreke
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

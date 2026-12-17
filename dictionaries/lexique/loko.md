@@ -4,7 +4,7 @@ title: "loko — loko, lòko, lóko"
 description: "Forme écrite loko : loko, lòko, lóko (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,24 +23,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - l'affaire de masque
-    - *ex.* loko tɛ muso donko ye. — L'affaire de masque n'est pas l'affaire de la femme.
-    - *ex.* an bɛ loko la. — Nous sommes en train de préparer le masque.
+    - *ex.* loko tɛ muso donko ye.
+      — *L'affaire de masque n'est pas l'affaire de la femme.*
+    - *ex.* an bɛ loko la.
+      — *Nous sommes en train de préparer le masque.*
 
 ## lóko
 
 *youssouf (dyu)*
 
 - l’affaire de masque
-    - *ex.* loko tɛ muso lɔnko ye — L’affaire de masque n’est pas l’affaire de la femme.
-    - *ex.* an bɛ loko la — Nous sommes en train de préparer le masque.
+    - *ex.* loko tɛ muso lɔnko ye
+      — *L’affaire de masque n’est pas l’affaire de la femme.*
+    - *ex.* an bɛ loko la
+      — *Nous sommes en train de préparer le masque.*
 
 ## lóko
 
 *coulibaly (dyu)*
 
 - l'affaire de masque
-    - *ex.* loko tɛ muso donko ye — L'affaire de masque n'est pas l'affaire de la femme
-    - *ex.* an be loko la — Nous sommes en train de préparer le masque
+    - *ex.* loko tɛ muso donko ye
+      — *L'affaire de masque n'est pas l'affaire de la femme*
+    - *ex.* an be loko la
+      — *Nous sommes en train de préparer le masque*
 
 ## lòko
 

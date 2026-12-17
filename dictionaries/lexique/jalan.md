@@ -4,7 +4,7 @@ title: "jalan — jalan, jàlan, jálan"
 description: "Forme écrite jalan : jalan, jàlan, jálan (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,35 +23,43 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - sec
-    - *ex.* tiga jalan — arachide séchée
-    - *ex.* sogo jalan — viande séchée
+    - *ex.* tiga jalan
+      — *arachide séchée*
+    - *ex.* sogo jalan
+      — *viande séchée*
 
 ## jàlan
 
 *youssouf (dyu)*
 
 - sec
-    - *ex.* tigajalan — Arachide séchée
-    - *ex.* sogojalan — viande séchée
+    - *ex.* tigajalan
+      — *Arachide séchée*
+    - *ex.* sogojalan
+      — *viande séchée*
 
 ## jàlan
 
 *coulibaly (dyu)*
 
 - sec
-    - *ex.* tiga jalan — arachide séchée
-    - *ex.* sogo jalan — viande séchée
+    - *ex.* tiga jalan
+      — *arachide séchée*
+    - *ex.* sogo jalan
+      — *viande séchée*
 
 ## jàlan
 
 *bamadaba (bm)*
 
 - (adj) sec
-  - mort
-  - aigu
-    - *ex.* mána jálan — plastique dur
-  - invétéré
-    - *ex.* súngurunya jálan — débauche invétérée (pour une jeune fille)
+- mort
+- aigu
+    - *ex.* mána jálan
+      — *plastique dur*
+- invétéré
+    - *ex.* súngurunya jálan
+      — *débauche invétérée (pour une jeune fille)*
 
 ## jálan
 

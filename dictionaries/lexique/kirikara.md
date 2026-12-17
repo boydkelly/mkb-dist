@@ -4,7 +4,7 @@ title: "kirikara — kìisikaasa, kìrikara, kìrinkaran, kìsikasa"
 description: "Forme écrite kirikara : kìisikaasa, kìrikara, kìrinkaran, kìsikasa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,6 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire perdre sa vitalité
-    - *ex.* ù yé  sòn cì  fɔ́ k'á kìrikara — ils ont battu le voleur et l'ont laissé inerte
+    - *ex.* ù yé  sòn cì  fɔ́ k'á kìrikara
+      — *ils ont battu le voleur et l'ont laissé inerte*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

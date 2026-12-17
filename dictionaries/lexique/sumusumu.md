@@ -4,7 +4,7 @@ title: "sumusumu — sumusumu, sunsun, súmasuma, súmusumu, súmɛsumɛ, súnsu
 description: "Forme écrite sumusumu : sumusumu, sunsun, súmasuma, súmusumu, súmɛsumɛ, súnsun (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - sentir
-    - *ex.* n bɛ se ka latikɔlɔn sumusumu. — Je peux sentir le parfum.
+    - *ex.* n bɛ se ka latikɔlɔn sumusumu.
+      — *Je peux sentir le parfum.*
     - *cf. syn.* kasabɔ
 
 ## súmusumu
@@ -34,14 +35,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - sentir
-    - *ex.* n bɛ se ka latikɔlɔn sumusumu — Je peux sentir le parfum.
+    - *ex.* n bɛ se ka latikɔlɔn sumusumu
+      — *Je peux sentir le parfum.*
 
 ## súmusumu
 
 *coulibaly (dyu)*
 
 - sentir
-    - *ex.* n be se ka latikɔlɔn sumusumu — Je peux sentir le parfum
+    - *ex.* n be se ka latikɔlɔn sumusumu
+      — *Je peux sentir le parfum*
 
 ## súmusumu
 

@@ -4,7 +4,7 @@ title: "sako — sako, sàko"
 description: "Forme écrite sako : sako, sàko (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - choix
-    - *ex.* bɛɛ sako b'i basu la. — Chacun a son choix du cadavre de sa mère(chacun est maître de son oeuvre).
+    - *ex.* bɛɛ sako b'i basu la.
+      — *Chacun a son choix du cadavre de sa mère(chacun est maître de son oeuvre).*
     - *cf. syn.* sugandili
 
 ## sàko
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - choix
-    - *ex.* bɛɛ sago b’i basu la — Chacun a son choix du cadavre de sa mère (chacun est maitre de son œuvre).
+    - *ex.* bɛɛ sago b’i basu la
+      — *Chacun a son choix du cadavre de sa mère (chacun est maitre de son œuvre).*
 
 ## sàko
 
 *coulibaly (dyu)*
 
 - choix
-    - *ex.* bɛɛ sako b'i basu la — Chacun a son choix du cadavre de sa mère(chacun est maître de son oeuvre)
+    - *ex.* bɛɛ sako b'i basu la
+      — *Chacun a son choix du cadavre de sa mère(chacun est maître de son oeuvre)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

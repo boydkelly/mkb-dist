@@ -4,7 +4,7 @@ title: "pánkurunjiginkɛnɛ"
 description: "Entrée du lexique (bamadaba) : pánkurunjiginkɛnɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) aérodrome
-    - *ex.* kà dɔ́ fàra  pánkurunjiginkɛnɛ bònya kàn — allonger la piste d'atterrissage (Kb 4/06 p.1)
+    - *ex.* kà dɔ́ fàra  pánkurunjiginkɛnɛ bònya kàn
+      — *allonger la piste d'atterrissage (Kb 4/06 p.1)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

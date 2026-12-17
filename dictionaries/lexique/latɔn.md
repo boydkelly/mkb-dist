@@ -4,7 +4,7 @@ title: "látɔ̀n"
 description: "Entrée du lexique (bamadaba) : látɔ̀n, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,10 +21,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) retenir
-    - *ex.* jí látɔn — retenir l'eau  (par un barrage)
-  - réserver
-    - *ex.* ò tú látɔnnen — c'est un bois sacré
-  - garder la continence
+    - *ex.* jí látɔn
+      — *retenir l'eau  (par un barrage)*
+- réserver
+    - *ex.* ò tú látɔnnen
+      — *c'est un bois sacré*
+- garder la continence
     - *cf. syn.* lasɔ̀n
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

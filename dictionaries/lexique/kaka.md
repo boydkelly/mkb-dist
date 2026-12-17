@@ -4,7 +4,7 @@ title: "kaka — kàka, káka, kánkan"
 description: "Forme écrite kaka : kàka, káka, kánkan (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) lime
-  - petite scie
+- petite scie
 
 ## kàka
 
 *bamadaba (bm)*
 
 - (v vt) limer
-  - scier
+- scier
 
 ## kàka
 
@@ -43,6 +43,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) caqueter
-    - *ex.* syɛ̀ mána  kíli dá, à bɛ́ kánkan — quand la poule a pondu, elle caquète
+    - *ex.* syɛ̀ mána  kíli dá, à bɛ́ kánkan
+      — *quand la poule a pondu, elle caquète*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sekɔ"
 description: "Entrée du lexique (julakan) : sekɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,9 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - retourner
-    - *ex.* a sekɔ ra ko a bɛ na so kɔnɔ. — Il s'est retourné pour venir chez lui.
-    - *ex.* N’i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sokɔ dinga kɔnɔ. — Si tu tapes l'animal qui en train de sortir du trou il y retourne.
+    - *ex.* a sekɔ ra ko a bɛ na so kɔnɔ.
+      — *Il s'est retourné pour venir chez lui.*
+    - *ex.* N’i ka dingakɔnɔfɛn bɔtɔ bugɔ, a bɛ sokɔ dinga kɔnɔ.
+      — *Si tu tapes l'animal qui en train de sortir du trou il y retourne.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jɛngɛ — jɛngɛ, jɛ́ngɛ"
 description: "Forme écrite jɛngɛ : jɛngɛ, jɛ́ngɛ (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,6 +23,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - pencher, incliner
-    - *ex.* a ka da jɛngɛ dɔɔni — Il a penché la porte un peu
+    - *ex.* a ka da jɛngɛ dɔɔni
+      — *Il a penché la porte un peu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

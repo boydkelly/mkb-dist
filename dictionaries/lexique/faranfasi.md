@@ -4,7 +4,7 @@ title: "faranfasi — faranfasi, fáranfasi"
 description: "Forme écrite faranfasi : faranfasi, fáranfasi (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,35 +22,40 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - difference, différencier, distinguer, expliquer clairement
-    - *ex.* a ka kuma fɔ k'a faranfasi. — Il a expliqué clairement la chose.
+    - *ex.* a ka kuma fɔ k'a faranfasi.
+      — *Il a expliqué clairement la chose.*
 
 ## fáranfasi
 
 *youssouf (dyu)*
 
 - différence, différencier, distinguer, expliquer clairement
-    - *ex.* a ka kuman fɔ k’a faranfasi. — Il a expliqué clairement la chose
+    - *ex.* a ka kuman fɔ k’a faranfasi.
+      — *Il a expliqué clairement la chose*
 
 ## fáranfasi
 
 *coulibaly (dyu)*
 
 - difference, différencier, distinguer, expliquer clairement
-    - *ex.* a ka kuma fɔ k'a faranfasi — Il a expliqué clairement la chose
+    - *ex.* a ka kuma fɔ k'a faranfasi
+      — *Il a expliqué clairement la chose*
 
 ## fáranfasi
 
 *bamadaba (bm)*
 
 - (n) différence
-    - *ex.* fáranfasi dè bɛ́  ù cɛ́ — il y a une différence entre eux
+    - *ex.* fáranfasi dè bɛ́  ù cɛ́
+      — *il y a une différence entre eux*
 
 ## fáranfasi
 
 *bamadaba (bm)*
 
 - (v vt) différencier
-    - *ex.* né t'ú fáranfasi  kà bɔ́  ɲɔ́gɔn ná — je ne les distingue pas bien l'un de l'autre
-  - comprendre
+    - *ex.* né t'ú fáranfasi  kà bɔ́  ɲɔ́gɔn ná
+      — *je ne les distingue pas bien l'un de l'autre*
+- comprendre
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

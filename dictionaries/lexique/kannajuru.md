@@ -4,7 +4,7 @@ title: "kánnajuru"
 description: "Entrée du lexique (bamadaba) : kánnajuru, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) licou
-  - dette
-    - *ex.* í yé  sù mín kánnajuru sàra... — le défunt dont tu as payé la dette ...
+- dette
+    - *ex.* í yé  sù mín kánnajuru sàra...
+      — *le défunt dont tu as payé la dette ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

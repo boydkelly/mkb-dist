@@ -4,7 +4,7 @@ title: "ŋunuma — ngunuma, ŋùnuma, ŋúnuma"
 description: "Forme écrite ŋunuma : ngunuma, ŋùnuma, ŋúnuma (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,13 +24,15 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - marcher à quatre pâtes
-    - *ex.* den ma ŋunuma fɔlɔ. — L'enfant n'a pas encore marché à quatre pâtes.
+    - *ex.* den ma ŋunuma fɔlɔ.
+      — *L'enfant n'a pas encore marché à quatre pâtes.*
 
 ## ŋúnuma
 
 *bamadaba (bm)*
 
 - (v vi) marcher à quatre pattes
-    - *ex.* ò tɛ́ táama fɔ́lɔ, à bɛ́ ŋúnuma — il ne marche pas encore, il se traîne à quatre pattes
+    - *ex.* ò tɛ́ táama fɔ́lɔ, à bɛ́ ŋúnuma
+      — *il ne marche pas encore, il se traîne à quatre pattes*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

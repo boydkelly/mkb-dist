@@ -4,7 +4,7 @@ title: "tiyɛn"
 description: "Entrée du lexique (sante) : tiyɛn, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [sante]
 *sante (bm)*
 
 - vérité
-    - *ex.* tiyɛn don ! — c’est vrai !
-    - *ex.* tiyɛn t’i bolo — tu n’as pas raison
+    - *ex.* tiyɛn don !
+      — *c’est vrai !*
+    - *ex.* tiyɛn t’i bolo
+      — *tu n’as pas raison*
 - raison VARIANTE(S)
 - : tiɲɛ, cɛn
 

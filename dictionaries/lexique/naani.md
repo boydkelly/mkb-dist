@@ -4,7 +4,7 @@ title: "naani — naani, nàani, náani"
 description: "Forme écrite naani : naani, nàani, náani (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,24 +23,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - quatre
-    - *ex.* n ka waa naani tɔnɔ sɔrɔ. — J'ai eu un bénéfice de vingt mille francs.
-    - *ex.* naaninan — le quatrième
+    - *ex.* n ka waa naani tɔnɔ sɔrɔ.
+      — *J'ai eu un bénéfice de vingt mille francs.*
+    - *ex.* naaninan
+      — *le quatrième*
 
 ## náani
 
 *youssouf (dyu)*
 
 - quatre
-    - *ex.* n ka waga naani tɔnɔ sɔrɔ — J’ai eu un bénéfice de vingt mille francs.
-    - *ex.* naaninan — Le quatrième
+    - *ex.* n ka waga naani tɔnɔ sɔrɔ
+      — *J’ai eu un bénéfice de vingt mille francs.*
+    - *ex.* naaninan
+      — *Le quatrième*
 
 ## náani
 
 *coulibaly (dyu)*
 
 - quatre
-    - *ex.* n ka waa naani tɔnɔ sɔrɔ — J'ai eu un bénéfice de vingt mille francs
-    - *ex.* naaninan — le quatrième
+    - *ex.* n ka waa naani tɔnɔ sɔrɔ
+      — *J'ai eu un bénéfice de vingt mille francs*
+    - *ex.* naaninan
+      — *le quatrième*
 
 ## nàani
 
@@ -53,7 +59,9 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (num) quatre
-    - *ex.* tán ní  náani — quatorze (dix et quatre = 14)
-    - *ex.* bí náani — quarante(dix x quatre = 40)
+    - *ex.* tán ní  náani
+      — *quatorze (dix et quatre = 14)*
+    - *ex.* bí náani
+      — *quarante(dix x quatre = 40)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "farafin — farafin, fàrafin, maafin"
 description: "Forme écrite farafin : farafin, fàrafin, maafin (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - peuple noir, africain
-    - *ex.* a bɛ farafin fura ta. — Il prends un remède africain.
+    - *ex.* a bɛ farafin fura ta.
+      — *Il prends un remède africain.*
 
 ## fàrafin
 
@@ -42,7 +43,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Africain noir
-    - *ex.* tubabu fin — noir européanisé
+    - *ex.* tubabu fin
+      — *noir européanisé*
 
 ## fàrafin
 

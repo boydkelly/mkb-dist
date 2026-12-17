@@ -4,7 +4,7 @@ title: "lásiran"
 description: "Entrée du lexique (julakan, bamadaba) : lásiran, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - faire peur
-    - *ex.* su fɛ yirikurun finman, a tɛ mɔgɔ mina, nga a b'i lasiran. — un bois noire la nuit n'attrape pas l'homme mais lui fait peur.
+    - *ex.* su fɛ yirikurun finman, a tɛ mɔgɔ mina, nga a b'i lasiran.
+      — *un bois noire la nuit n'attrape pas l'homme mais lui fait peur.*
     - *cf.* síran
 
 ## lásiran

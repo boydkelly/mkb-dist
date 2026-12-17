@@ -4,7 +4,7 @@ title: "ɲana — ɲàna, ɲànan"
 description: "Forme écrite ɲana : ɲàna, ɲànan (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,11 +23,14 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (adj) selon
-    - *ex.* Musa ɲana, muso ni cɛ baarakɛtaw ye kelen ye. — Selon Moussa, le travail de l'homme et la femme est pareil.
+    - *ex.* Musa ɲana, muso ni cɛ baarakɛtaw ye kelen ye.
+      — *Selon Moussa, le travail de l'homme et la femme est pareil.*
 - (pp.) expliquer
-    - *ex.* a da fɔ n ɲana. — Dis-moi le prix.
-    - *ex.* n'i tun k’a fɔ n nyana jonan n tun bena kow nɔgɔya i ye. — Si tu me l'explque tout de suite je vais te faciliter la chose.
-  - devant
+    - *ex.* a da fɔ n ɲana.
+      — *Dis-moi le prix.*
+    - *ex.* n'i tun k’a fɔ n nyana jonan n tun bena kow nɔgɔya i ye.
+      — *Si tu me l'explque tout de suite je vais te faciliter la chose.*
+- devant
 
 ## ɲàna
 

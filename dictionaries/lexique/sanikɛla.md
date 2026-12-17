@@ -4,7 +4,7 @@ title: "sanikɛla"
 description: "Entrée du lexique (julakan) : sanikɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - client
-    - *ex.* i ye n ya sanikɛla bɛrɛ ye. — Tu est mon vrai client.
+    - *ex.* i ye n ya sanikɛla bɛrɛ ye.
+      — *Tu est mon vrai client.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

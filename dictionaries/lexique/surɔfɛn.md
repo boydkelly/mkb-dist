@@ -4,7 +4,7 @@ title: "surɔfɛn — súrafɛn, súrɔfɛn"
 description: "Forme écrite surɔfɛn : súrafɛn, súrɔfɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pot-de-vin
-  - cadeau donné aux pères de la future épouse au moment des
+- cadeau donné aux pères de la future épouse au moment des
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

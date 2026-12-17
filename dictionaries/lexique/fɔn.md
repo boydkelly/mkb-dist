@@ -4,7 +4,7 @@ title: "fɔn — fwɔ̀n, fwɔ́n, fɔn, fɔ̀n, fɔ́n"
 description: "Forme écrite fɔn : fwɔ̀n, fwɔ́n, fɔn, fɔ̀n, fɔ́n (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -32,7 +32,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) cicatrice
-    - *ex.* fɔ̀n bɛ́  à tɛ́gɛ lá — sa main porte une cicatrice
+    - *ex.* fɔ̀n bɛ́  à tɛ́gɛ lá
+      — *sa main porte une cicatrice*
 
 ## fɔ́n
 

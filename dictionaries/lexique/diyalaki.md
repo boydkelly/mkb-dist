@@ -4,7 +4,7 @@ title: "diyalaki"
 description: "Entrée du lexique (sante) : diyalaki, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,11 @@ x-dicts: [sante]
 *sante (bm)*
 
 - tort, culpabilité,avoir tort, être reconnu coupable, blâmer, condamner
-    - *ex.* diyalaki tigi — coupable, déclarer coupable ou ayant tort par le tribunal ;
-    - *ex.* i diyalaki do — tu as tort ;
-    - *ex.* a diyalaki la ma fali la — il a été déclaré coupable de meurtre
+    - *ex.* diyalaki tigi
+      — *coupable, déclarer coupable ou ayant tort par le tribunal ;*
+    - *ex.* i diyalaki do
+      — *tu as tort ;*
+    - *ex.* a diyalaki la ma fali la
+      — *il a été déclaré coupable de meurtre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

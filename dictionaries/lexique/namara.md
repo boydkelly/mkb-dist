@@ -4,7 +4,7 @@ title: "namara — námara, nánbara"
 description: "Forme écrite namara : námara, nánbara (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (adj) malhonnête
-    - *ex.* a ye namara mɔgɔ ye. — C'est un escroc.
+    - *ex.* a ye namara mɔgɔ ye.
+      — *C'est un escroc.*
     - *cf. syn.* nanbara, namara
 
 ## námara
@@ -30,13 +31,15 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) injustice
-    - *ex.* námara tɛ́  kàrisa lá — c'est un homme droit
+    - *ex.* námara tɛ́  kàrisa lá
+      — *c'est un homme droit*
 
 ## námara
 
 *bamadaba (bm)*
 
 - (v vt) être malhonnête envers
-    - *ex.* à yé  né námara — il m'a volé
+    - *ex.* à yé  né námara
+      — *il m'a volé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

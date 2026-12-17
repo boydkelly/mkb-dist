@@ -4,7 +4,7 @@ title: "daraka — daraka, dàraka, dáraka"
 description: "Forme écrite daraka : daraka, dàraka, dáraka (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - petit déjeuner
-    - *ex.* an tila la daraka domu na. — Nous avons terminé le petit déjeuner.
+    - *ex.* an tila la daraka domu na.
+      — *Nous avons terminé le petit déjeuner.*
 
 ## dáraka
 
 *youssouf (dyu)*
 
 - petit déjeuner
-    - *ex.* an tla la daraka domu na. — Nous avons terminé le petit déjeuner.
+    - *ex.* an tla la daraka domu na.
+      — *Nous avons terminé le petit déjeuner.*
 
 ## dáraka
 
 *coulibaly (dyu)*
 
 - petit déjeuner
-    - *ex.* an tiala daraka domu na — Nous avons terminé le petit déjeuner
+    - *ex.* an tiala daraka domu na
+      — *Nous avons terminé le petit déjeuner*
 
 ## daraka
 

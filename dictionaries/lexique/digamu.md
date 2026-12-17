@@ -4,7 +4,7 @@ title: "digamu — digamu, dìgamu"
 description: "Forme écrite digamu : digamu, dìgamu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - histoire, parole, récit
-    - *ex.* jelicɛ ya digamu ka di. — Le récit du griot est agréable
+    - *ex.* jelicɛ ya digamu ka di.
+      — *Le récit du griot est agréable*
     - *cf. syn.* maana, tariku, ntalen, ziirin
 
 ## dìgamu
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - histoire, parole, récit
-    - *ex.* jelicɛ ya digamu ka di — Le récit du griot est agréable.
+    - *ex.* jelicɛ ya digamu ka di
+      — *Le récit du griot est agréable.*
 
 ## dìgamu
 
 *coulibaly (dyu)*
 
 - histoire, parole, récit
-    - *ex.* jelicɛ ya digamu ka di — Le récit du griot est agréable
+    - *ex.* jelicɛ ya digamu ka di
+      — *Le récit du griot est agréable*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

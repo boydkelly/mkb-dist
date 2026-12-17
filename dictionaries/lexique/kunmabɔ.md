@@ -4,7 +4,7 @@ title: "kùnmabɔ"
 description: "Entrée du lexique (bamadaba) : kùnmabɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) délivrer
-    - *ex.* dénmisɛn tɔ̀nɔmadalen kùnmabɔra — l'enfant mis en gage a été libéré
-  - remplacer
-    - *ex.* à y'á fà kùnmabɔ kàban — il remplace déjà son père
+    - *ex.* dénmisɛn tɔ̀nɔmadalen kùnmabɔra
+      — *l'enfant mis en gage a été libéré*
+- remplacer
+    - *ex.* à y'á fà kùnmabɔ kàban
+      — *il remplace déjà son père*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

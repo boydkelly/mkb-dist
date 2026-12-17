@@ -4,7 +4,7 @@ title: "kɔgɔlen"
 description: "Entrée du lexique (sante) : kɔgɔlen, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - Chronique
-    - *ex.* kɔnɔdimi kɔgɔlen b’a la — il a des maux de ventre chronique
+    - *ex.* kɔnɔdimi kɔgɔlen b’a la
+      — *il a des maux de ventre chronique*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

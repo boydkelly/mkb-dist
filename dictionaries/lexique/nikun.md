@@ -4,7 +4,7 @@ title: "níkun"
 description: "Entrée du lexique (bamadaba) : níkun, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) personne
-    - *ex.* mɔ̀npɛriya bɛ́ à níkun kàn / Zàkɔbu níkun kɛ́nɛyara (gn 45, 27) — il aimerait fort devenir 'prêtre'  / Jacob se ranima
+    - *ex.* mɔ̀npɛriya bɛ́ à níkun kàn / Zàkɔbu níkun kɛ́nɛyara (gn 45, 27)
+      — *il aimerait fort devenir 'prêtre'  / Jacob se ranima*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

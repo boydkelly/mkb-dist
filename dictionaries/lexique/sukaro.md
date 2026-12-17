@@ -4,7 +4,7 @@ title: "sukaro — sukaro, súkaro"
 description: "Forme écrite sukaro : sukaro, súkaro (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - sucre
-    - *ex.* sini kene, ne bena dɔ bɔ sukaro don cogo la kafe kɔnɔ. — Après demain je vais diminuer la quantité de sucre dans mon café.
-    - *ex.* n tɛ sukaro fɛ. — Je ne prend pas de sucre.
+    - *ex.* sini kene, ne bena dɔ bɔ sukaro don cogo la kafe kɔnɔ.
+      — *Après demain je vais diminuer la quantité de sucre dans mon café.*
+    - *ex.* n tɛ sukaro fɛ.
+      — *Je ne prend pas de sucre.*
 
 ## sukaro
 

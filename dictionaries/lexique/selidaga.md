@@ -4,7 +4,7 @@ title: "selidaga"
 description: "Entrée du lexique (julakan) : selidaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - bouilloire
-    - *ex.* ji kɛ selidaga la. — Mets l'eau dans la bouilloire.
+    - *ex.* ji kɛ selidaga la.
+      — *Mets l'eau dans la bouilloire.*
     - *cf.* séli
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

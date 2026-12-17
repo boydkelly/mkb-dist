@@ -4,7 +4,7 @@ title: "ɲɛgonci — ɲɛ́gonci, ɲɛ́n go nci"
 description: "Forme écrite ɲɛgonci : ɲɛ́gonci, ɲɛ́n go nci (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

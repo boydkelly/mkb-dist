@@ -4,7 +4,7 @@ title: "galama — galama, gàlama"
 description: "Forme écrite galama : galama, gàlama (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - petite calebasse servant de cuiller de mesure
-    - *ex.* soli galama — puisette
-    - *ex.* giri galama — cuiller en bois
+    - *ex.* soli galama
+      — *puisette*
+    - *ex.* giri galama
+      — *cuiller en bois*
 
 ## gàlama
 

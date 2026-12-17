@@ -4,7 +4,7 @@ title: "fɛ́nkɛbali"
 description: "Entrée du lexique (bamadaba) : fɛ́nkɛbali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (ptcp) fainéant
-    - *ex.* fɛ́nkɛbali ɲɛ́sigi yé  kɔ́ngɔ yé — l'inactif doit s'attendre à la faim (Pr 19, 15)
+    - *ex.* fɛ́nkɛbali ɲɛ́sigi yé  kɔ́ngɔ yé
+      — *l'inactif doit s'attendre à la faim (Pr 19, 15)*
     - *cf. syn.* dɔ́kɛbali
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "nùmuya"
 description: "Entrée du lexique (julakan, bamadaba) : nùmuya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - métier de forgeron
-    - *ex.* Ali bɛ numuya lɔn. — Ali connaît le métier de forgeron.
+    - *ex.* Ali bɛ numuya lɔn.
+      — *Ali connaît le métier de forgeron.*
 
 ## nùmuya
 

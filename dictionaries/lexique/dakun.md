@@ -4,7 +4,7 @@ title: "dakun — bondakun, dakun, dákun, null"
 description: "Forme écrite dakun : bondakun, dakun, dákun, null (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,13 +30,17 @@ x-dicts: [youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) endroit
-    - *ex.* ...dákun ná — en ce qui concerne, sous le rapport de...
-    - *ex.* í tɛ́nɛmuso, í tɛ́ sé  kà ɲɛ́bɔ  ò fɛ̀  cɛ̀nimusoya dákun ná — la soeur de ton père, tu ne peux la convoiter sur le plan sexuel (inceste)
-  - seuil de la porte
-  - moment
-    - *ex.* à tɛ́  bángen dákun ná bìlen — elle est arrivée à la ménopause
-  - tour
-    - *ex.* dɔ̀lɔdon dákun bɛ́  kàrisa lá — c'est le tour d'un telle de faire de la bière
+    - *ex.* ...dákun ná
+      — *en ce qui concerne, sous le rapport de...*
+    - *ex.* í tɛ́nɛmuso, í tɛ́ sé  kà ɲɛ́bɔ  ò fɛ̀  cɛ̀nimusoya dákun ná
+      — *la soeur de ton père, tu ne peux la convoiter sur le plan sexuel (inceste)*
+- seuil de la porte
+- moment
+    - *ex.* à tɛ́  bángen dákun ná bìlen
+      — *elle est arrivée à la ménopause*
+- tour
+    - *ex.* dɔ̀lɔdon dákun bɛ́  kàrisa lá
+      — *c'est le tour d'un telle de faire de la bière*
 
 ## dákun
 

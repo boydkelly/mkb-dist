@@ -4,7 +4,7 @@ title: "tɛgɛfura — tɛgɛfura, tɛ́gɛfura"
 description: "Forme écrite tɛgɛfura : tɛgɛfura, tɛ́gɛfura (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - paume de la main
-    - *ex.* tɛgɛfa — contenance du creux de la paume de la main (mesure des médicaments traditionnelles)
+    - *ex.* tɛgɛfa
+      — *contenance du creux de la paume de la main (mesure des médicaments traditionnelles)*
 
 ## tɛ́gɛfura
 

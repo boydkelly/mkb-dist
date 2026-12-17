@@ -4,7 +4,7 @@ title: "jɔ̀yɔrɔ"
 description: "Entrée du lexique (bamadaba) : jɔ̀yɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,9 +21,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) position
-  - rôle
-    - *ex.* í jɔ̀yɔrɔ fá — bien remplir son rôle
-  - participation
-    - *ex.* à bɛ́  wári dí kó : "nìn yé  né ká jɔ̀yɔrɔ yé": — il donne l'argent en disant : c'est ma participation
+- rôle
+    - *ex.* í jɔ̀yɔrɔ fá
+      — *bien remplir son rôle*
+- participation
+    - *ex.* à bɛ́  wári dí kó : "nìn yé  né ká jɔ̀yɔrɔ yé":
+      — *il donne l'argent en disant : c'est ma participation*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "safunɛ — safunɛ, sàfinɛ, sàfunɛ"
 description: "Forme écrite safunɛ : safunɛ, sàfinɛ, sàfunɛ (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,14 +24,16 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - savon
-    - *ex.* safunɛmugu, safunɛkuru, safunɛji — Poudre de savon, morceau de savon, savon liquide
+    - *ex.* safunɛmugu, safunɛkuru, safunɛji
+      — *Poudre de savon, morceau de savon, savon liquide*
 
 ## sàfunɛ
 
 *coulibaly (dyu)*
 
 - savon
-    - *ex.* safunɛmugu, safunɛkuru, safunɛji — poudre de savon, morceau de savon, savon liquide
+    - *ex.* safunɛmugu, safunɛkuru, safunɛji
+      — *poudre de savon, morceau de savon, savon liquide*
 
 ## sàfunɛ
 

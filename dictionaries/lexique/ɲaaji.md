@@ -4,7 +4,7 @@ title: "ɲáaji"
 description: "Entrée du lexique (bamadaba) : ɲáaji, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) salive du serpent cracheur
-    - *ex.* à y'á ɲáaji séri ń kàn — il m'a lancé sa salive
+    - *ex.* à y'á ɲáaji séri ń kàn
+      — *il m'a lancé sa salive*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

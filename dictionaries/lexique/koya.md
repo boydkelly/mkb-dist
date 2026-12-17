@@ -4,7 +4,7 @@ title: "koya — koya, kóya"
 description: "Forme écrite koya : koya, kóya (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,12 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - qualité de ce qui est mauvais, désagréable, déplaisir
-    - *ex.* son koya — méchanceté de caractère, malice ;
-    - *ex.* dukukolo koya — stérilité du sol ;
-    - *ex.* sira koya — mauvais état d’un chemin
+    - *ex.* son koya
+      — *méchanceté de caractère, malice ;*
+    - *ex.* dukukolo koya
+      — *stérilité du sol ;*
+    - *ex.* sira koya
+      — *mauvais état d’un chemin*
 - devenir ou rendre mauvais, méchant difficile
 
 ## kóya

@@ -4,7 +4,7 @@ title: "sanji — sanji, sánji"
 description: "Forme écrite sanji : sanji, sánji (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,10 +22,12 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - année
-    - *ex.* i sanji bɛ joli ? — Quel âge as tu ?
+    - *ex.* i sanji bɛ joli ?
+      — *Quel âge as tu ?*
     - *cf. syn.* sàan
-  - pluie
-    - *ex.* sanji ma na a kalo looru ye nin ye. — Il n'a pas plu depuis cinq mois.
+- pluie
+    - *ex.* sanji ma na a kalo looru ye nin ye.
+      — *Il n'a pas plu depuis cinq mois.*
     - *cf. syn.* sàan
 
 ## sánji
@@ -33,27 +35,33 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - pluie
-    - *ex.* i sanjida bɛ joli ? — Quel âge as-tu ?
-  - pluie
-    - *ex.* sanji ma nan a kalo seegi ye nin ye — Cela fait huit mois qu’il n’a pas plu.
+    - *ex.* i sanjida bɛ joli ?
+      — *Quel âge as-tu ?*
+- pluie
+    - *ex.* sanji ma nan a kalo seegi ye nin ye
+      — *Cela fait huit mois qu’il n’a pas plu.*
 
 ## sánji
 
 *coulibaly (dyu)*
 
 - année
-    - *ex.* i sanji be joli ? — Quel âge as tu ?
-  - pluie
-    - *ex.* sanji ma na a kalo seegi ye nin ye — Cela fait huit mois qu'il n'a pas plu
+    - *ex.* i sanji be joli ?
+      — *Quel âge as tu ?*
+- pluie
+    - *ex.* sanji ma na a kalo seegi ye nin ye
+      — *Cela fait huit mois qu'il n'a pas plu*
 
 ## sánji
 
 *bamadaba (bm)*
 
 - (n) pluie
-    - *ex.* sánji jɔ̀ra  kà mɛ́ dɔ́ɔnin — la pluie s'est arrêtée un petit moment
-    - *ex.* sánji tìgɛra / wóra — la pluie s'est arrêtée
-  - saison des pluies
-  - année
+    - *ex.* sánji jɔ̀ra  kà mɛ́ dɔ́ɔnin
+      — *la pluie s'est arrêtée un petit moment*
+    - *ex.* sánji tìgɛra / wóra
+      — *la pluie s'est arrêtée*
+- saison des pluies
+- année
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

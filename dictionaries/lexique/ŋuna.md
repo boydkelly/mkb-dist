@@ -4,7 +4,7 @@ title: "ŋuna — ŋùna, ŋúna, ŋúnan"
 description: "Forme écrite ŋuna : ŋùna, ŋúna, ŋúnan (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) feu de brousse
-    - *ex.* ŋùna bɔ́ — allumer un feu de brousse
+    - *ex.* ŋùna bɔ́
+      — *allumer un feu de brousse*
 
 ## ŋúna
 
@@ -43,6 +44,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) respirer avec peine
-    - *ex.* ní  mɔ̀gɔ tɛ́  í bólo, í tɛ́ ŋúna(ní) màsɔrɔ — si tu n'as personne à ta disposition, tu n'as pas le temps de te plaindre
+    - *ex.* ní  mɔ̀gɔ tɛ́  í bólo, í tɛ́ ŋúna(ní) màsɔrɔ
+      — *si tu n'as personne à ta disposition, tu n'as pas le temps de te plaindre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

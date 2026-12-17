@@ -4,7 +4,7 @@ title: "bàmusokɔrɔ"
 description: "Entrée du lexique (bamadaba) : bàmusokɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) grosse chèvre adulte
-    - *ex.* bàmusokɔrɔ kɔ́ tɛ́  à ŋɛ́ɲɛ ní  à má  dɛ̀nɛ yé (pró) — le dos de la chèvre ne lui démange pas, tant qu'elle n'a pas vu un mur = (créer des besoins, rôle de la publicité)
+    - *ex.* bàmusokɔrɔ kɔ́ tɛ́  à ŋɛ́ɲɛ ní  à má  dɛ̀nɛ yé (pró)
+      — *le dos de la chèvre ne lui démange pas, tant qu'elle n'a pas vu un mur = (créer des besoins, rôle de la publicité)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sawa — sewa, sáwa, séwa, sɛ́wa"
 description: "Forme écrite sawa : sewa, sáwa, séwa, sɛ́wa (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,12 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v.) être content
-    - *ex.* n tericɛ sawa la ka tɛmɛ! — Mon ami est très très content!
-    - *ex.* n muso sawanin le bi. — Ma femme est contente aujourd'hui.
-    - *ex.* n sawanin tɛ; n nisɔ ma di — Je ne suis pas content.
+    - *ex.* n tericɛ sawa la ka tɛmɛ!
+      — *Mon ami est très très content!*
+    - *ex.* n muso sawanin le bi.
+      — *Ma femme est contente aujourd'hui.*
+    - *ex.* n sawanin tɛ; n nisɔ ma di
+      — *Je ne suis pas content.*
     - *cf. syn.* nisɔ, nisɔndiya, kɔntan
 
 ## sáwa

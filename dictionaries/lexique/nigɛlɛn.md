@@ -4,7 +4,7 @@ title: "nígɛlɛn"
 description: "Entrée du lexique (bamadaba) : nígɛlɛn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) résistant
-  - cruel
+- cruel
     - *ex.* sòlo ní jàkuma ní ká gɛ̀lɛn / fàrafin ní ká gɛ̀lɛn tìle bólo
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

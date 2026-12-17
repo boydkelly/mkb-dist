@@ -4,7 +4,7 @@ title: "sɛ̀bɛkɔ̀rɔ"
 description: "Entrée du lexique (bamadaba) : sɛ̀bɛkɔ̀rɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adv.p) fortement
-    - *ex.* ù y'á sɛ̀bɛkɔrɔ-déli — ils l'ont supplié instamment
-    - *ex.* à mán sɛ̀bɛkɔrɔ-ján — il n'est pas très grand
+    - *ex.* ù y'á sɛ̀bɛkɔrɔ-déli
+      — *ils l'ont supplié instamment*
+    - *ex.* à mán sɛ̀bɛkɔrɔ-ján
+      — *il n'est pas très grand*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

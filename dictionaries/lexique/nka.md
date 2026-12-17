@@ -4,7 +4,7 @@ title: "nka — nga, nk', nka, nkà, nká"
 description: "Forme écrite nka : nga, nk', nka, nkà, nká (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,21 +25,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - mais
-    - *ex.* a ka baara ke, nka a m'a ta wari sɔrɔ. — Il a travaillé, mais il n'a pas gagné son argent.
+    - *ex.* a ka baara ke, nka a m'a ta wari sɔrɔ.
+      — *Il a travaillé, mais il n'a pas gagné son argent.*
 
 ## nkà
 
 *youssouf (dyu)*
 
 - mais
-    - *ex.* a ka baara kɛ, nka a m’a ya wari sɔrɔ — Il a travaillé, mais il n’a pas gagné son argent.
+    - *ex.* a ka baara kɛ, nka a m’a ya wari sɔrɔ
+      — *Il a travaillé, mais il n’a pas gagné son argent.*
 
 ## nkà
 
 *coulibaly (dyu)*
 
 - mais
-    - *ex.* a ka baara ke, nka a m'a ta wari sɔrɔ — Il a travaillé, mais il n'a pas gagné son argent
+    - *ex.* a ka baara ke, nka a m'a ta wari sɔrɔ
+      — *Il a travaillé, mais il n'a pas gagné son argent*
 
 ## nká
 

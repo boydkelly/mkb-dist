@@ -4,7 +4,7 @@ title: "piripara — pìripara, pìriparapiri, pìriporo, píripara"
 description: "Forme écrite piripara : pìripara, pìriparapiri, pìriporo, píripara (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) de nulle valeur
-    - *ex.* kúma pìripara dòn — ce sont de vaines paroles
+    - *ex.* kúma pìripara dòn
+      — *ce sont de vaines paroles*
 
 ## pìripara
 

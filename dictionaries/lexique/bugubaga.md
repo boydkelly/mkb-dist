@@ -4,7 +4,7 @@ title: "bùgubaga"
 description: "Entrée du lexique (bamadaba) : bùgubaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) tomber mollement
-    - *ex.* ń bɛ́ táa ń bùgubaga — je pars m'étendre, me coucher
+    - *ex.* ń bɛ́ táa ń bùgubaga
+      — *je pars m'étendre, me coucher*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

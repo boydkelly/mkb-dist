@@ -4,7 +4,7 @@ title: "sɔlɔ — nsɔ́lɔ, sɔ́lɔ, sɔ́lɔn"
 description: "Forme écrite sɔlɔ : nsɔ́lɔ, sɔ́lɔ, sɔ́lɔn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,6 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bissectrice
-    - *ex.* sɔ́lɔ yé  fàn ní  ɲɔ́gɔn cɛ́ yé — "sɔlɔ", c'est le milieu de deux directions
+    - *ex.* sɔ́lɔ yé  fàn ní  ɲɔ́gɔn cɛ́ yé
+      — *"sɔlɔ", c'est le milieu de deux directions*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

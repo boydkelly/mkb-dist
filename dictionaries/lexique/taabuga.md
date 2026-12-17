@@ -4,7 +4,7 @@ title: "tàabùga"
 description: "Entrée du lexique (bamadaba) : tàabùga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 
 - (n) poisson Hemichromis bimaculatus
     - *cf. syn.* sògoforo, kɛ̀rɛbuga
-  - poisson Hemichromis fasciatus
+- poisson Hemichromis fasciatus
     - *cf. syn.* kɛ̀rɛbuga
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲakɔrɔtigɛ"
 description: "Entrée du lexique (julakan) : ɲakɔrɔtigɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (v.) se prémunir contre, prévenir
-    - *ex.* n'i b’a fɛ ka bana ɲakɔrɔtigɛ, i ka kan ka mun kɛ? — Si tu veux prévenir la maladie, qu'est-ce que tu dois faire?
+    - *ex.* n'i b’a fɛ ka bana ɲakɔrɔtigɛ, i ka kan ka mun kɛ?
+      — *Si tu veux prévenir la maladie, qu'est-ce que tu dois faire?*
     - *cf. syn.* synonym
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

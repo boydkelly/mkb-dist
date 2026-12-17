@@ -4,7 +4,7 @@ title: "tɛna — ténà, tínà, tɛ́n', tɛ́na, tɛ́nà"
 description: "Forme écrite tɛna : ténà, tínà, tɛ́n', tɛ́na, tɛ́nà (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,13 +26,15 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (mq f. neg.) mq f. neg.
-    - *ex.* a tɛna domuni kɛ bi wula fɛ. — il ne mangera pas ce soir.
+    - *ex.* a tɛna domuni kɛ bi wula fɛ.
+      — *il ne mangera pas ce soir.*
 
 ## tɛ́nà
 
 *bamadaba (bm)*
 
 - (pm) FUT NEG
-    - *ex.* à tɛ́na táa Bàmakɔ — il n'ira pas à Bamako
+    - *ex.* à tɛ́na táa Bàmakɔ
+      — *il n'ira pas à Bamako*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

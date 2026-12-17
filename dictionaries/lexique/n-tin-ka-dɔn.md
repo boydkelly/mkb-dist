@@ -4,7 +4,7 @@ title: "ń-tìn-kà-dɔ́n"
 description: "Entrée du lexique (bamadaba) : ń-tìn-kà-dɔ́n, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) regret
-    - *ex.* súgujɔ kɛ́ra ń-tìn-kà-dɔ́n yé à bólo — il a regretté d'être allé au marché  (il n'a rien vendu ni acheté)
+    - *ex.* súgujɔ kɛ́ra ń-tìn-kà-dɔ́n yé à bólo
+      — *il a regretté d'être allé au marché  (il n'a rien vendu ni acheté)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

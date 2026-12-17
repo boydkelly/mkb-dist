@@ -4,7 +4,7 @@ title: "janmanjan — janmanjan, jànmanjan"
 description: "Forme écrite janmanjan : janmanjan, jànmanjan (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,23 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - de grande taille
-    - *ex.* cɛ janmanjan lo — C'est un homme de très grande taille.
+    - *ex.* cɛ janmanjan lo
+      — *C'est un homme de très grande taille.*
 
 ## jànmanjan
 
 *coulibaly (dyu)*
 
 - de grande taille
-    - *ex.* cɛ janmanjan lo — C'est un homme de très grande taille
+    - *ex.* cɛ janmanjan lo
+      — *C'est un homme de très grande taille*
 
 ## jànmanjan
 
 *bamadaba (bm)*
 
 - (n) long
-  - haut
-  - éloigné
+- haut
+- éloigné
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

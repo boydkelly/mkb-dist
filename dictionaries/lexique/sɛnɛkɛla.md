@@ -4,7 +4,7 @@ title: "sɛnɛkɛla — sɛnɛkɛbaga, sɛ̀nɛkɛla"
 description: "Forme écrite sɛnɛkɛla : sɛnɛkɛbaga, sɛ̀nɛkɛla (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - cultivateur
-    - *ex.* n facɛ ye sɛnɛkɛla ye. — Mon père est cultivateur.
+    - *ex.* n facɛ ye sɛnɛkɛla ye.
+      — *Mon père est cultivateur.*
     - *cf.* sɛ̀nɛ
 
 ## sɛ̀nɛkɛla

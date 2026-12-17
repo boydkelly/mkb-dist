@@ -4,7 +4,7 @@ title: "jɛn — dìɲɛ, jɛn, jɛ̀n"
 description: "Forme écrite jɛn : dìɲɛ, jɛn, jɛ̀n (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - (v) unir, être ensemble
-    - *ex.* origin ex — trans ex
+    - *ex.* origin ex
+      — *trans ex*
     - *cf. syn.* synonym
 
 ## jɛ̀n
@@ -32,7 +33,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *youssouf (dyu)*
 
 - refuser à
-    - *ex.* a ka n jɛn daba la — Il m’a refusé la daba
+    - *ex.* a ka n jɛn daba la
+      — *Il m’a refusé la daba*
 
 ## jɛ̀n
 

@@ -4,7 +4,7 @@ title: "sulama — silama, silamɛ, sulama, sìlama, sìlamɛ, sùlama"
 description: "Forme écrite sulama : silama, silamɛ, sulama, sìlama, sìlamɛ, sùlama (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -26,20 +26,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - musulman
-    - *ex.* sulamaya — ismal, islamisme
+    - *ex.* sulamaya
+      — *ismal, islamisme*
 
 ## sùlama
 
 *youssouf (dyu)*
 
 - musulman
-    - *ex.* sulamaya — Islam, islamisme
+    - *ex.* sulamaya
+      — *Islam, islamisme*
 
 ## sùlama
 
 *coulibaly (dyu)*
 
 - musulman
-    - *ex.* sulamaya — ismal, islamisme
+    - *ex.* sulamaya
+      — *ismal, islamisme*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,10 +4,10 @@ title: "Vocabulaire Jula"
 description: "Vocabulaire Jula"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 x-author: "personal"
 x-lang: dyu
-x-langs: [dyu, fr]
+x-langs: [dyu, fr en]
 tags: [dictionary, vocabulary, automated-export]
 ---
 
@@ -187,7 +187,7 @@ pos: suff.
 > | Si tu dois périr dans l'eau, rester au lac.
 
 ### bà | ba | baa
-* chèvre, caprin, (cabri)
+* chèvre, caprin
 > *Exemple :* kongo baa\
 > | chèvre de montagne
 
@@ -335,6 +335,9 @@ pos: n
 ### bàli
 pos: v 
 * empêcher
+> *Exemple :* A tɛ ne bali ka kuman\
+> | ça ne m'empêche pas de parler
+
 > *Exemple :* mun k'i bali ka nan ?\
 > | Qu'est-ce qui t'a empêché de venir ?
 pos: suff. 
@@ -491,6 +494,12 @@ pos: n
 ### bànbagatɔ | banbagatɔ
 * défunt
  - *cf. syn.* fule
+
+### banbandennin
+pos: n 
+* petit caïman
+> *Exemple :* N’i ka mɛn ko : « n ta juru be banbandennin na », i k’a layɔrɔ kelen le lɔn.\
+> | Si tu dis que le petit caïman te doit, c’est que tu sais bien où il se couche.
 
 ### bànge | bange
 pos: v 
@@ -2444,6 +2453,9 @@ pos: part.
 * coq
 > *Exemple :* dondon ko "ken ken kileri kɛ".\
 > | Le coq chante "cocorico".
+
+> *Exemple :* Dondokɔrɔ kunkolo tɛ dogo nan na.\
+> | La tête du vieux coq est toujours visible dans la sauce.
 
 ### dònfani | donfani
 * vêtement
@@ -4638,9 +4650,13 @@ pos: v.
 > | Il a accusé Moussa.
 
 ### jása | jasa
-* clôture
+pos: n 
+1. clôture
 > *Exemple :* u ka jasa kɛ ka foro lamini.\
 > | Ils ont clôturé le champ.
+2. douche
+> *Exemple :* a be jasa ra\
+> | il est dans la douche
 
 ### jàte | jate | jati
 pos: v. 
@@ -5055,7 +5071,7 @@ pos: vs.
 3. à gauche
 
 ### júgunin
-* hérison
+* hérisson
 > *Exemple :* bala sara, ka bala wɛrɛ sa, ni jugunin tɛ ɲamɔgɔden ye, dugutigiya sera a yɛrɛ ma sa dɛ !\
 > | Un porc-épic est mort, un autre porc-épic est mort, si le hérisson n'est pas un bâtard, c'est lui qui doit être le chef de village maintenant.
 
@@ -6061,11 +6077,17 @@ pos: v.
 > | Si tu ne veux plus voir de gens, déménages en brousse.
  - *cf. syn.* tu
 
-### kongolɛ
+### kongolɛ | jɛɛ
 * phacochère
 > *Exemple :* ɲii jan bɛ jɛɛ fɛ.\
 > | Le phacochère a de long dents.
  - *cf. syn.* jɛ
+
+### kongosogo
+pos: n 
+* animal de brousse
+> *Exemple :* A ka kongosogow bɛɛ wele.\
+> | Il a appelé tous les animaux.
 
 ### kónya
 pos: n 
@@ -6372,6 +6394,12 @@ pos: v.
 
 ### kɔ̀nɔntɔ | kɔnɔntɔ
 * neuf (9)
+
+### kɔnɔsogolon | kɔnɔsogonin
+pos: n 
+* autruche
+> *Exemple :* N’i ka tuganin ye a ka duga fa nɛni, a jatigicɛ ye kɔnɔsogolon le ye.\
+> | Si tu vois que la tourterelle insulte le vautour, c’est qu’elle a l’autruche comme tuteur.
 
 ### kɔɲinan | kɔɲɛna -
 * agouti
@@ -7302,7 +7330,8 @@ pos: v.
 
 ### lí | li
 * miel
- - *cf. syn.* liden
+> *Exemple :* N'i ka nɛn ye borokandenw cɛ ra, ni li tɛ yi, kɔgɔ le bɛ yi.\
+> | Quand tu vois la langue entre les doigts, c'est qu'il y a du miel, ou du sel.
 
 ### lì | lì
 * raser
@@ -7759,6 +7788,12 @@ pos: n
 > *Exemple :* ni n bɛ sunɔgɔ, n t'a fɛ denmisɛnw ka mankan ci.\
 > | Quand je dors, je ne veux pas que les enfants fassent du bruit.
 
+### mànɔgɔ | manɔgɔ
+pos: n 
+* silure
+> *Exemple :* Ji min ye bɔ ra manɔgɔ da o le suman.\
+> | L’eau qui sort de la gueule du silure est fraiche.
+
 ### mànsa | mansa | masa
 * roi
  - *cf. syn.* màsacɛ
@@ -8072,7 +8107,7 @@ pos: v.
 > *Exemple :* baaraminan\
 > | outil
 
-### miniyan
+### miniyan | mininyan | mininya | mininyanba | mininyaba
 * python
 > *Exemple :* miniyan suruni ani miniyan ba, o fila bɛɛ ka jugu.\
 > | le petit python et le grand python sont tous deux mauvais.
@@ -9290,9 +9325,9 @@ pos: v
 > | Il y a plusieurs couleurs de vaches, les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi.
 
 ### ɲɛmbɛrɛ | ɲɛbɛrɛ
-* caffard
+* cafard
 > *Exemple :* Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.\
-> | Le caffard n'est pas fou pour se permettre d'aller saluer le coq le matin.
+> | Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin.
 
 ### ɲɛ́minɛ
 * guider
@@ -9804,6 +9839,12 @@ pos: conj.
 * berger
  - *cf. syn.* sagadendɛla
 
+### sagajigi
+pos: n 
+* bélier
+> *Exemple :* Sagajigi ta kunbiri bɛɛ tɛ siralɔnbariya ye.\
+> | Toutes les fois que le bélier baisse la tête ne veut pas dire qu’il ne sait pas la route.
+
 ### sáheli | saheli
 * nord
  - *cf. syn.* kɔgɔdugu yan fan fɛ
@@ -9823,7 +9864,7 @@ pos: conj.
 > | Le paresseux n'aime pas travailler.
  - *cf. syn.* fagobagatɔ
 
-### sàliya | saliya
+### sàliya | sariya | saliya
 * paresse
 > *Exemple :* saliya b'a la.\
 > | Il a la paresse.
@@ -9895,6 +9936,12 @@ pos: v.
 
 > *Exemple :* saani\
 > | achat
+
+### sandigi
+pos: n 
+* épervier
+> *Exemple :* Sandigi ta foyi tɛ sisɛdenin ta maɲumankokan na.\
+> | L’épervier s’en fout des cris de détresse du poussin.
 
 ### sánfɛ | sanfɛ
 1. en haut
@@ -10865,7 +10912,7 @@ pos: n
 > *Exemple :* sonw nan na kunu su fɛ.\
 > | Les voleurs sont venus hier nuit.
 
-### sònsanin | sonsanin | sonzanni | sozani | sonzani
+### sònsanin | sonsanin | sonsani | sonzanni | sonzannin | sozani | sonzani
 * lièvre, lapin
 > *Exemple :* mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na.\
 > | On ne gaspille pas sa cartouche pour éléphant sur un lapin.
@@ -10884,7 +10931,7 @@ pos: n
 > *Exemple :* n i t’a fε ka kaso kε, i ma kan ka sonyali kε.\
 > | Si tu ne veux pas faire la prison, il ne faut pas voler.
 
-### sòso | soso
+### sòso | sòsonin | soso | sosonin
 * moustique
 > *Exemple :* sosow ka n cin.\
 > | Les moustiques m'ont piqué.
@@ -11738,6 +11785,12 @@ pos: cop. mq. asp. nég.
 > *Exemple :* baara kɛ ka ɲi n’o tɛ n tɛna i sara.\
 > | Travaille bien sinon je ne vais pas te payer.
 
+### tɛbɛn | ntɛ́bɛn | ntɛbɛn | ntɛfɛn
+pos: n 
+* poisson (Sarotherodon sp.)
+> *Exemple :* O ka jɛgɛ minw sɔrɔ, ma nɔgɔ den kelen ni tɛbɛn den fla.\
+> | Ils ne prirent que trois poissons : un silure et deux carpes.
+
 ### tɛ́gɛ | tɛgɛ
 * paume
 > *Exemple :* a tɛgɛ ka gwɛlɛ dɛ !\
@@ -11999,7 +12052,9 @@ pos: vs.
 * oryctérope
 > *Exemple :* Tinba kɔni ye dinga sogira wara yɛrɛ le ye.\
 > | L’oryctérope est un vrai rongeur.
- - *cf. syn.* synonym
+
+> *Exemple :* Tinba b’a yɛrɛ sɛgɛ bala ye.\
+> | L’oryctérope se fatigue (à creuser les trous) pour le porc-épic.
 
 ### tíɲɛ | tiɲɛ | cɛn
 pos: n 
@@ -12133,7 +12188,7 @@ pos: n.
  - *cf. syn.* gwa
 
 ### tolen
-* chauve souris
+* chauve-souris
 > *Exemple :* tolen ko : ne bɛ n'dulonyɔrɔ le ɲini, ne tɛ kotigiya ɲinina.\
 > | La chauve souris dit: je cherche tout juste un coin pour m'accrocher, je ne cherche pas un grand nom.
 
@@ -12269,7 +12324,7 @@ pos: n
  - *cf. syn.* jankata, ɲagban, gwɛleya
 
 ### tɔri | tori
-* crapeau
+* crapaud
 > *Exemple :* tɔri n’a kɔnɔfɛn bɛɛ ye duga ta ye.\
 > | Le crapaud appartient au vautour, avec tout ce qu'il contient.
 
@@ -12624,6 +12679,8 @@ pos: v
 
 ### warawulen
 * chimpanzé
+> *Exemple :* Warawulen ninugu nan tuman senin, o nan na a sɔrɔ Maga lanin bɛ.\
+> | Les singes arrivèrent et trouvèrent Maga couché.
 
 ### wári | wari
 pos: n 
@@ -12759,6 +12816,15 @@ pos: n
 
 ### wòtoro | wotoro
 * charette
+
+### wɔlɔ | wɔlɔnin | wɔlɔni
+pos: n 
+* perdrix
+> *Exemple :* Ele ka wɔlɔni min faga, dɔ ka o fan cɛ.\
+> | La perdrix que tu as tuée, quelqu’un d’autre en a ramassé les œufs.
+
+> *Exemple :* Wɔlɔnin ma kuru ban, kiri kɔnɔntɔn !\
+> | La perdrix ne couve pas encore, et déjà neuf œufs !
 
 ### wɔ̀ɔrɔ | woɔrɔ
 * six

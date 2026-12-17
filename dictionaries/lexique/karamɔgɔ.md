@@ -4,7 +4,7 @@ title: "karamɔgɔ — karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ"
 description: "Forme écrite karamɔgɔ : karamɔgɔ, karanmɔgɔ, kàramaa, kàramɔgɔ (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - maître, marabout, professeur
-    - *ex.* bɛɛ n'i karanmɔgɔ. — A chacun son maître.
+    - *ex.* bɛɛ n'i karanmɔgɔ.
+      — *A chacun son maître.*
 
 ## kàramɔgɔ
 
@@ -38,6 +39,6 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) instituteur
-  - maître-chasseur
+- maître-chasseur
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

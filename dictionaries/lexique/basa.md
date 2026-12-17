@@ -4,7 +4,7 @@ title: "basa — basa, bása"
 description: "Forme écrite basa : basa, bása (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - margouillat
-    - *ex.* n’i ka basa jannin ye, a su lo. — Dès que tu vois le margouillat sur le dos, c'est qu'il est mort.
-    - *ex.* ni basa ku ma tigɛ a tɛ dinga yɔrɔ lɔn. — Tant qu'on ne coupe la queue du margouillat, il ne saura pas où est son trou.
+    - *ex.* n’i ka basa jannin ye, a su lo.
+      — *Dès que tu vois le margouillat sur le dos, c'est qu'il est mort.*
+    - *ex.* ni basa ku ma tigɛ a tɛ dinga yɔrɔ lɔn.
+      — *Tant qu'on ne coupe la queue du margouillat, il ne saura pas où est son trou.*
 
 ## bása
 
@@ -42,7 +44,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) margouillat
-  - crocodile
+- crocodile
 
 ## bása
 

@@ -4,7 +4,7 @@ title: "duga — duga, dùfa, dùga"
 description: "Forme écrite duga : duga, dùfa, dùga (julakan, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,11 +23,14 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v.) bénir
-    - *ex.* Ala y'i duga! — Que Dieu te bénisse!
+    - *ex.* Ala y'i duga!
+      — *Que Dieu te bénisse!*
 - (n.) bénédiction
-    - *ex.* Ala k'i ya dugaw jaabi. — Que Dieu exhausse tes voeux.
-  - vautour
-    - *ex.* ka Ala to san fɛ, duga tɛ bin domu. — Tant que Dieu reste au ciel, le vautour ne mangera pas de l'herbe.
+    - *ex.* Ala k'i ya dugaw jaabi.
+      — *Que Dieu exhausse tes voeux.*
+- vautour
+    - *ex.* ka Ala to san fɛ, duga tɛ bin domu.
+      — *Tant que Dieu reste au ciel, le vautour ne mangera pas de l'herbe.*
 
 ## dùga
 

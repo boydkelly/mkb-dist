@@ -4,7 +4,7 @@ title: "nyasigi — nyasigi, nyásigi"
 description: "Forme écrite nyasigi : nyasigi, nyásigi (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - prevoir l’arrivée de quelqu’un
-    - *ex.* n nyasigi domuni na — Garde-moi à manger
-    - *ex.* i ka n nyasigi mun na ? — Qu’est ce que tu m’as gardé?
+    - *ex.* n nyasigi domuni na
+      — *Garde-moi à manger*
+    - *ex.* i ka n nyasigi mun na ?
+      — *Qu’est ce que tu m’as gardé?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

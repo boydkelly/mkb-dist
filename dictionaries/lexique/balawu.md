@@ -4,7 +4,7 @@ title: "balawu — bàlawu, bálawu, bárawu"
 description: "Forme écrite balawu : bàlawu, bálawu, bárawu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,13 +24,14 @@ x-dicts: [bamadaba]
 
 - (n) catastrophe
     - *cf. syn.* màsiba
-  - bagarre
+- bagarre
 
 ## bálawu
 
 *bamadaba (bm)*
 
 - (onomat) avec intensité
-    - *ex.* tá mánana bálawu ! — le feu a pris d'un seul coup !
+    - *ex.* tá mánana bálawu !
+      — *le feu a pris d'un seul coup !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

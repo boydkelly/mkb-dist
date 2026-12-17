@@ -4,7 +4,7 @@ title: "ɲɔgɔnye — ɲwánye, ɲɔ́gɔnye"
 description: "Forme écrite ɲɔgɔnye : ɲwánye, ɲɔ́gɔnye (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v) se réunir
-    - *ex.* An bɛ taga ɲɔgɔɲe kɛ dɔtɔrɔso la. — Nous allons pour une réunion avec le docteur.
+    - *ex.* An bɛ taga ɲɔgɔɲe kɛ dɔtɔrɔso la.
+      — *Nous allons pour une réunion avec le docteur.*
     - *cf. syn.* lajɛn
 
 ## ɲɔ́gɔnye
@@ -31,6 +32,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) réunion
-    - *ex.* Ála k'án ɲɔ́gɔnye nɔ̀gɔya ! — que Dieu favorise une nouvelle rencontre !
+    - *ex.* Ála k'án ɲɔ́gɔnye nɔ̀gɔya !
+      — *que Dieu favorise une nouvelle rencontre !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

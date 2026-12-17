@@ -4,7 +4,7 @@ title: "kómaɲìninka"
 description: "Entrée du lexique (bamadaba) : kómaɲìninka, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) demander des nouvelles
-    - *ex.* à yé  Nsán kómaɲininka ń ná — il m'a demandé des nouvelles de Nsan
-    - *ex.* ń yé  báara kómaɲininka  Nsàn ná — j'ai demandé à Nsan des nouvelles du travail
+    - *ex.* à yé  Nsán kómaɲininka ń ná
+      — *il m'a demandé des nouvelles de Nsan*
+    - *ex.* ń yé  báara kómaɲininka  Nsàn ná
+      — *j'ai demandé à Nsan des nouvelles du travail*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

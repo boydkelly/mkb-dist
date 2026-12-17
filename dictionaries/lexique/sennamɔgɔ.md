@@ -4,7 +4,7 @@ title: "sennamɔgɔ — sennamɔgɔ, sènnamɔgɔ, sénnamɔgɔ"
 description: "Forme écrite sennamɔgɔ : sennamɔgɔ, sènnamɔgɔ, sénnamɔgɔ (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Piéton
-    - *ex.* sennayaala — se promener à pied
-    - *ex.* sennatɛliya — presser l’allure (piéton)
+    - *ex.* sennayaala
+      — *se promener à pied*
+    - *ex.* sennatɛliya
+      — *presser l’allure (piéton)*
 
 ## sènnamɔgɔ
 
@@ -38,7 +40,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) personne inférieure
-    - *ex.* í sénnamɔgɔ yé  í dɔ́gɔnin yé — ton cadet est ton inférieur
-    - *ex.* bìlakoro sénnamɔgɔ yé  bása yé — le garçonnet est le maître du margouillat
+    - *ex.* í sénnamɔgɔ yé  í dɔ́gɔnin yé
+      — *ton cadet est ton inférieur*
+    - *ex.* bìlakoro sénnamɔgɔ yé  bása yé
+      — *le garçonnet est le maître du margouillat*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

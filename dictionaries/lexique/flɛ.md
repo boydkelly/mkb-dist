@@ -4,7 +4,7 @@ title: "flɛ — flɛ, flɛ́"
 description: "Forme écrite flɛ : flɛ, flɛ́ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - regarder
-    - *ex.* a bɛ kulun filɛ la — Il regarde la pirogue
+    - *ex.* a bɛ kulun filɛ la
+      — *Il regarde la pirogue*
 
 ## flɛ́
 
 *coulibaly (dyu)*
 
 - regarder
-    - *ex.* a be kurun flɛla — Il regarde la pirogue
+    - *ex.* a be kurun flɛla
+      — *Il regarde la pirogue*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

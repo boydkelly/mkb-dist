@@ -4,7 +4,7 @@ title: "kunbɛn — kùnbɛn, kùnbɛ̀n"
 description: "Forme écrite kunbɛn : kùnbɛn, kùnbɛ̀n (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,16 +23,18 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v) accueiller
-    - *ex.* a tagala Musa kunbɛn. — Il est allé accueillir Moussa.
-    - *ex.* o ka o kunbɛn. — Ils les ont accueilles.
+    - *ex.* a tagala Musa kunbɛn.
+      — *Il est allé accueillir Moussa.*
+    - *ex.* o ka o kunbɛn.
+      — *Ils les ont accueilles.*
 
 ## kùnbɛn
 
 *bamadaba (bm)*
 
 - (n) anniversaire
-  - semaine
-  - rencontre-accueil
+- semaine
+- rencontre-accueil
     - *ex.* fàamakunbɛn
 
 ## kùnbɛ̀n
@@ -40,7 +42,8 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) accueillir
-  - réconcilier
-    - *ex.* à yé  fà ní  à dén kùnbɛn — il a réconcilié le père et ses enfants
+- réconcilier
+    - *ex.* à yé  fà ní  à dén kùnbɛn
+      — *il a réconcilié le père et ses enfants*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

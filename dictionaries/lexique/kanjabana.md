@@ -4,7 +4,7 @@ title: "kánjabana"
 description: "Entrée du lexique (julakan, bamadaba) : kánjabana, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) méningite
-  - tétanos
-  - torticolis
+- tétanos
+- torticolis
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

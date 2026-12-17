@@ -4,7 +4,7 @@ title: "fɛɛrɛn — fyɛ́rɛn, fyɛ́tɛrɛn, fɛ́rɛlɛn, fɛ́rɛn, fɛ́�
 description: "Forme écrite fɛɛrɛn : fyɛ́rɛn, fyɛ́tɛrɛn, fɛ́rɛlɛn, fɛ́rɛn, fɛ́ɛrɛn, pɛ́ɛrɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,9 +27,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) éclat
-  - planche
-  - tranche
-  - cotylédon
-    - *ex.* bólo bɛ́  wòro kɛ́  fɛ́ɛrɛn yé — la main partage la noix de kola en (deux) cotylédons
+- planche
+- tranche
+- cotylédon
+    - *ex.* bólo bɛ́  wòro kɛ́  fɛ́ɛrɛn yé
+      — *la main partage la noix de kola en (deux) cotylédons*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

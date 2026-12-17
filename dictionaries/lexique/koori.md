@@ -4,7 +4,7 @@ title: "koori — koori, kòoli, kòori"
 description: "Forme écrite koori : koori, kòoli, kòori (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - encercler
-    - *ex.* an sigila ka tabali koori. — Nous nous sommes assis pour encercler la table.
+    - *ex.* an sigila ka tabali koori.
+      — *Nous nous sommes assis pour encercler la table.*
 
 ## kòori
 
 *youssouf (dyu)*
 
 - encercler
-    - *ex.* an sigi la ka tabali koori — Nous nous sommes assis pour encercler la table.
+    - *ex.* an sigi la ka tabali koori
+      — *Nous nous sommes assis pour encercler la table.*
     - *cf. syn.* lamini
 
 ## kòori
@@ -38,7 +40,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - encercler
-    - *ex.* an sigila ka tabali koori — Nous nous sommes assis pour encercler la table
+    - *ex.* an sigila ka tabali koori
+      — *Nous nous sommes assis pour encercler la table*
 
 ## kòori
 
@@ -51,6 +54,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) arrondir
-    - *ex.* kálo kòolilen bɛ́ — c'est la pleine lune
+    - *ex.* kálo kòolilen bɛ́
+      — *c'est la pleine lune*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

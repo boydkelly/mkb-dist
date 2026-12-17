@@ -4,7 +4,7 @@ title: "kùnnada"
 description: "Entrée du lexique (bamadaba) : kùnnada, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) humilier
-  - passer par dessus
-    - *ex.* jí yé bárasi kùnnada — le barrage a débordé
+- passer par dessus
+    - *ex.* jí yé bárasi kùnnada
+      — *le barrage a débordé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

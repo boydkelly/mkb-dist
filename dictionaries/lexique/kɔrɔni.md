@@ -4,7 +4,7 @@ title: "kɔrɔni — kɔrɔni, kɔ́rɔni"
 description: "Forme écrite kɔrɔni : kɔrɔni, kɔ́rɔni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - coton
-    - *ex.* Musa b'a fɛ ka kɔrɔni sɛnɛ. — Moussa veut cultiver le coton.
+    - *ex.* Musa b'a fɛ ka kɔrɔni sɛnɛ.
+      — *Moussa veut cultiver le coton.*
 
 ## kɔ́rɔni
 

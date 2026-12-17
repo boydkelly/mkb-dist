@@ -4,7 +4,7 @@ title: "dɛgɛ — dɛgɛ, dɛ̀gɛ"
 description: "Forme écrite dɛgɛ : dɛgɛ, dɛ̀gɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,28 +23,33 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - pâte alimentaire
-    - *ex.* tigadɛgɛ — pâte d'arachide
-    - *ex.* tomatidɛgɛ — pâte de tomate
+    - *ex.* tigadɛgɛ
+      — *pâte d'arachide*
+    - *ex.* tomatidɛgɛ
+      — *pâte de tomate*
 
 ## dɛ̀gɛ
 
 *youssouf (dyu)*
 
 - patte, aliment fluide à base de petit mil ou de riz.
-    - *ex.* tigadɛgɛ, tomati; tamatidɛgɛ, dakodɛgɛ — Pâte d’arachide, pâte de tomate, pâte dentifrice
+    - *ex.* tigadɛgɛ, tomati; tamatidɛgɛ, dakodɛgɛ
+      — *Pâte d’arachide, pâte de tomate, pâte dentifrice*
 
 ## dɛ̀gɛ
 
 *coulibaly (dyu)*
 
 - pâte, sauce consistante, aliment fluide à base de petit mil ou du riz
-    - *ex.* tigadɛgɛ, tomatidɛgɛ — pâte d'arachide, sauce tomate
+    - *ex.* tigadɛgɛ, tomatidɛgɛ
+      — *pâte d'arachide, sauce tomate*
 
 ## dɛ̀gɛ
 
 *bamadaba (bm)*
 
 - (n) farine délayée
-    - *ex.* nálonma dɛ̀gɛ dùlen — idiot ! Bouillie épaisse !
+    - *ex.* nálonma dɛ̀gɛ dùlen
+      — *idiot ! Bouillie épaisse !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

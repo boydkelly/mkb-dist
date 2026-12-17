@@ -4,7 +4,7 @@ title: "kàbanɔgɔ"
 description: "Entrée du lexique (julakan, bamadaba) : kàbanɔgɔ, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n.) nuage
-    - *ex.* a flɛ sankolo la, kabanɔgɔ bɛ yen. — Regarde les nuages dans le ciel.
-    - *ex.* kàbanɔgɔ finman — nuage noir
+    - *ex.* a flɛ sankolo la, kabanɔgɔ bɛ yen.
+      — *Regarde les nuages dans le ciel.*
+    - *ex.* kàbanɔgɔ finman
+      — *nuage noir*
     - *cf. syn.* sankaba
 
 ## kàbanɔgɔ
@@ -36,7 +38,8 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) nuage
-    - *ex.* kàbanɔgɔ kólogirinyana bì — les nuages sont lourds aujourd'hui
+    - *ex.* kàbanɔgɔ kólogirinyana bì
+      — *les nuages sont lourds aujourd'hui*
     - *cf.* kàbasen, bírinka, múnta
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "karisa — karisa, kàarisa, kàrimaasina, kàrimaasinɛ, kàrisa"
 description: "Forme écrite karisa : karisa, kàarisa, kàrimaasina, kàrimaasinɛ, kàrisa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,22 +25,26 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - untel, unetelle
-    - *ex.* jɔn ye karisa ye ? — Qui est untel ?
-    - *ex.* karisa taga ra lɔgɔ ra, ne fana bɛ taga, nka karisa taga ra ni min ye, ni ele ma taga n’o ye, karisa bena segi ni min ye, ele tɛna segi n’o ye dɛ! — Untel est allé au marché, moi aussi j'y vais, mais si tu n'as pas apporté au marché ce qu'un tel a apporté, tu ne pourras pas rapporter du marché ce qu'un tel va rapporter.
+    - *ex.* jɔn ye karisa ye ?
+      — *Qui est untel ?*
+    - *ex.* karisa taga ra lɔgɔ ra, ne fana bɛ taga, nka karisa taga ra ni min ye, ni ele ma taga n’o ye, karisa bena segi ni min ye, ele tɛna segi n’o ye dɛ!
+      — *Untel est allé au marché, moi aussi j'y vais, mais si tu n'as pas apporté au marché ce qu'un tel a apporté, tu ne pourras pas rapporter du marché ce qu'un tel va rapporter.*
 
 ## kàrisa
 
 *youssouf (dyu)*
 
 - untel, unetelle
-    - *ex.* jɔn ye karisa ye? — Qui est untel?
+    - *ex.* jɔn ye karisa ye?
+      — *Qui est untel?*
 
 ## kàrisa
 
 *coulibaly (dyu)*
 
 - untel, unetelle
-    - *ex.* jɔn ye karisa ye ? — Qui est untel ?
+    - *ex.* jɔn ye karisa ye ?
+      — *Qui est untel ?*
 
 ## kàrisa
 

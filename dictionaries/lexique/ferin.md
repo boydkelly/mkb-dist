@@ -4,7 +4,7 @@ title: "ferin — fèrin, fèrun, fɛ̀rin"
 description: "Forme écrite ferin : fèrin, fèrun, fɛ̀rin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) plaquer
-    - *ex.* dénmisɛn b'ú dá  k'ù fèrin  ɲɔ́gɔn ná — les enfants se couchent  en se serrant les uns contre les autres
+    - *ex.* dénmisɛn b'ú dá  k'ù fèrin  ɲɔ́gɔn ná
+      — *les enfants se couchent  en se serrant les uns contre les autres*
     - *cf. syn.* dóroko
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

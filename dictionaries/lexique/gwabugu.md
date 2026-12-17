@@ -4,7 +4,7 @@ title: "gwàbugu"
 description: "Entrée du lexique (julakan) : gwàbugu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - cuisine
-    - *ex.* a bɛ gwabugu kɔnɔ. — Elle est dans la cuisine.
+    - *ex.* a bɛ gwabugu kɔnɔ.
+      — *Elle est dans la cuisine.*
     - *cf. syn.* gwa
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

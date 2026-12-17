@@ -4,7 +4,7 @@ title: "ɲɛ́na"
 description: "Entrée du lexique (bamadaba) : ɲɛ́na, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,18 +21,24 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) vue
-    - *ex.* à ɲɛ́na ká gɛ̀lɛn — il est effronté
-    - *ex.* à ɲɛ́na ká gó — il a une mauvaise vue
-    - *ex.* í ɲɛ́na bɛ́ ń kɔ́nɔ — je t'ai déjà vu quelque part
-  - avis
-    - *ex.* í ɲɛ́nadon — le jour de ton choix
-    - *ex.* án ɲɛ́na tɛ́ yàn — nous n'avons pas le choix
+    - *ex.* à ɲɛ́na ká gɛ̀lɛn
+      — *il est effronté*
+    - *ex.* à ɲɛ́na ká gó
+      — *il a une mauvaise vue*
+    - *ex.* í ɲɛ́na bɛ́ ń kɔ́nɔ
+      — *je t'ai déjà vu quelque part*
+- avis
+    - *ex.* í ɲɛ́nadon
+      — *le jour de ton choix*
+    - *ex.* án ɲɛ́na tɛ́ yàn
+      — *nous n'avons pas le choix*
 
 ## ɲɛ́na
 
 *bamadaba (bm)*
 
 - (pp) en présence de
-    - *ex.* ò má kɛ́  né ɲɛ́ ná — ça n'a pas eu lieu en ma présence
+    - *ex.* ò má kɛ́  né ɲɛ́ ná
+      — *ça n'a pas eu lieu en ma présence*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

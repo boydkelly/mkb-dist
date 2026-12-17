@@ -4,7 +4,7 @@ title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
 description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (julakan, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 *julakan (dyu)*
 
 - langue
-    - *ex.* denin i b'i nɛn ladon ! / denin i nɛ ladon ! — Petit, rentre ta langue !
+    - *ex.* denin i b'i nɛn ladon ! / denin i nɛ ladon !
+      — *Petit, rentre ta langue !*
 
 ## nɛ́n
 
@@ -38,14 +39,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 *youssouf (dyu)*
 
 - langue (organe)
-    - *ex.* denin i b’i nɛn ladon !;  denin i nɛn ladon! — Petit, rentre ta langue!
+    - *ex.* denin i b’i nɛn ladon !;  denin i nɛn ladon!
+      — *Petit, rentre ta langue!*
 
 ## nɛ̀n
 
 *coulibaly (dyu)*
 
 - langue
-    - *ex.* denin i b'i nɛn ladon ! / denin i nɛ ladon ! — Petit, rentre ta langue !
+    - *ex.* denin i b'i nɛn ladon ! / denin i nɛ ladon !
+      — *Petit, rentre ta langue !*
 
 ## nɛn
 

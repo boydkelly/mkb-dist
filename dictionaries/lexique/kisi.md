@@ -4,7 +4,7 @@ title: "kisi — kisi, kísi"
 description: "Forme écrite kisi : kisi, kísi (julakan, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - sauver
-    - *ex.* Ala bɛ mɔgɔ kisi min bɛ koɲuman kɛ. — Dieu sauve celui qui fait du bien.
+    - *ex.* Ala bɛ mɔgɔ kisi min bɛ koɲuman kɛ.
+      — *Dieu sauve celui qui fait du bien.*
 
 ## kísi
 
 *coulibaly (dyu)*
 
 - sauver
-    - *ex.* Ala be mɔgɔ kisi min be konyuman kɛ — Dieu sauve celui qui fait du bien
+    - *ex.* Ala be mɔgɔ kisi min be konyuman kɛ
+      — *Dieu sauve celui qui fait du bien*
 
 ## kisi
 
 *sante (bm)*
 
 - sauver de
-    - *ex.* Ala ka an kisi kɔngɔ ma — que Dieu nous préserve de la famine
+    - *ex.* Ala ka an kisi kɔngɔ ma
+      — *que Dieu nous préserve de la famine*
 - préserver de...
 
 ## kísi
@@ -44,15 +47,18 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) préserver
-    - *ex.* Ála k'án kísi  kɔ́ngɔ mà ! — que Dieu nous préserve de la famine !
-    - *ex.* Ála m'án kísira  ò mà ! — que Dieu nous en préserve !
+    - *ex.* Ála k'án kísi  kɔ́ngɔ mà !
+      — *que Dieu nous préserve de la famine !*
+    - *ex.* Ála m'án kísira  ò mà !
+      — *que Dieu nous en préserve !*
 
 ## kísi
 
 *bamadaba (bm)*
 
 - (v vt) souhaiter
-    - *ex.* í ká kán  kà màa kísi ní  ɲùman yé — on doit souhaiter du bien aux gens
+    - *ex.* í ká kán  kà màa kísi ní  ɲùman yé
+      — *on doit souhaiter du bien aux gens*
 
 ## kísi
 

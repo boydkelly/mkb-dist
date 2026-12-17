@@ -4,7 +4,7 @@ title: "ɲási"
 description: "Entrée du lexique (bamadaba) : ɲási, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) montrer
-    - *ex.* wùlu yé  í ɲí (í dá) ɲási — le chien a montré les dents
+    - *ex.* wùlu yé  í ɲí (í dá) ɲási
+      — *le chien a montré les dents*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

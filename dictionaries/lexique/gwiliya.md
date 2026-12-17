@@ -4,7 +4,7 @@ title: "gwiliya"
 description: "Entrée du lexique (julakan) : gwiliya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (v) s'alourdir
-    - *ex.* a gwiliyala sisan. — Il a pris du poids maintenant.
+    - *ex.* a gwiliyala sisan.
+      — *Il a pris du poids maintenant.*
     - *cf.* gwíli
 - (n) lourdeur
 

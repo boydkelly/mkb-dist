@@ -4,7 +4,7 @@ title: "lalaga — lalaga, lálaga"
 description: "Forme écrite lalaga : lalaga, lálaga (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,9 +22,12 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - réparer
-    - *ex.* i bɛ se ka n ya mobili lalaga wa ? — Peux-tu réparer ma voiture ?
-    - *ex.* lalagali — réparation
-    - *ex.* lalagabaga — réparateur
+    - *ex.* i bɛ se ka n ya mobili lalaga wa ?
+      — *Peux-tu réparer ma voiture ?*
+    - *ex.* lalagali
+      — *réparation*
+    - *ex.* lalagabaga
+      — *réparateur*
     - *cf. syn.* ladinɛ, dilan
 
 ## lálaga
@@ -32,17 +35,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - réparer
-    - *ex.* i bɛ se ka n ya mobili lalaga wa? — Peux-tu réparer ma voiture?
-    - *ex.* lalagali — Réparation
-    - *ex.* lalagabaga — Réparateur
+    - *ex.* i bɛ se ka n ya mobili lalaga wa?
+      — *Peux-tu réparer ma voiture?*
+    - *ex.* lalagali
+      — *Réparation*
+    - *ex.* lalagabaga
+      — *Réparateur*
 
 ## lálaga
 
 *coulibaly (dyu)*
 
 - réparer
-    - *ex.* i be se ka n ta mobili lalaga wa ? — Peux-tu réparer ma voiture ?
-    - *ex.* lalagali — réparation
-    - *ex.* lalagabaga — réparateur
+    - *ex.* i be se ka n ta mobili lalaga wa ?
+      — *Peux-tu réparer ma voiture ?*
+    - *ex.* lalagali
+      — *réparation*
+    - *ex.* lalagabaga
+      — *réparateur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

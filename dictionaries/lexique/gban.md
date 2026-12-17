@@ -4,7 +4,7 @@ title: "gban — gban, gbàn, gbán"
 description: "Forme écrite gban : gban, gbàn, gbán (youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,48 +23,62 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - suivre
-    - *ex.* i kana gban n kɔ — ne me suis pas
-  - gombo
+    - *ex.* i kana gban n kɔ
+      — *ne me suis pas*
+- gombo
 
 ## gbán
 
 *youssouf (dyu)*
 
 - sauter
-    - *ex.* a gban na dingɛ kun na — Il a sauté le trou.
+    - *ex.* a gban na dingɛ kun na
+      — *Il a sauté le trou.*
 
 ## gbàn
 
 *youssouf (dyu)*
 
 - chaud
-    - *ex.* a ka tasa fa ji gbannin na — Il a rempli la cuvette d’eau chaude.
-  - chauffer
-    - *ex.* a bɛ nan gban na — Elle fait chauffer l’eau
-    - *ex.* tere gban na bi — Il fait chaud aujourd’hui.
-    - *ex.* a gban na — C’est chaud (employé en cas de tension)
+    - *ex.* a ka tasa fa ji gbannin na
+      — *Il a rempli la cuvette d’eau chaude.*
+- chauffer
+    - *ex.* a bɛ nan gban na
+      — *Elle fait chauffer l’eau*
+    - *ex.* tere gban na bi
+      — *Il fait chaud aujourd’hui.*
+    - *ex.* a gban na
+      — *C’est chaud (employé en cas de tension)*
 
 ## gbán
 
 *coulibaly (dyu)*
 
 - suivre
-    - *ex.* i kana gban n kɔ — Ne me suis pas
-  - gombo
-  - sauter
-    - *ex.* a gbanna dingɛ kun na — Il a sauté le trou
+    - *ex.* i kana gban n kɔ
+      — *Ne me suis pas*
+- gombo
+- sauter
+    - *ex.* a gbanna dingɛ kun na
+      — *Il a sauté le trou*
 
 ## gbàn
 
 *coulibaly (dyu)*
 
 - Chaud
-    - *ex.* a ka tasa fa ji gbanin na — Il a rempli la cuvette d'eau chaude
-    - *ex.* ji ka gban — L'eau est chaude
-  - chauffer
-    - *ex.* a bena gbanna — Elle fait chauffer la sauce
-    - *ex.* na gbanna — La sauce est chaude
-    - *ex.* tle gbanna bi — Il fait chaud aujourd'hui
-    - *ex.* a gbanna — C'est chaud (employé en cas de tension, palabre, etc…)
+    - *ex.* a ka tasa fa ji gbanin na
+      — *Il a rempli la cuvette d'eau chaude*
+    - *ex.* ji ka gban
+      — *L'eau est chaude*
+- chauffer
+    - *ex.* a bena gbanna
+      — *Elle fait chauffer la sauce*
+    - *ex.* na gbanna
+      — *La sauce est chaude*
+    - *ex.* tle gbanna bi
+      — *Il fait chaud aujourd'hui*
+    - *ex.* a gbanna
+      — *C'est chaud (employé en cas de tension, palabre, etc…)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

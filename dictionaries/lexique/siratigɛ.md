@@ -4,7 +4,7 @@ title: "síratigɛ"
 description: "Entrée du lexique (bamadaba) : síratigɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) perspective
-    - *ex.* ...síratigɛ lá — à propos de ..., en ce qui concerne ..., à l'occasion de
-  - action de traverser
+    - *ex.* ...síratigɛ lá
+      — *à propos de ..., en ce qui concerne ..., à l'occasion de*
+- action de traverser
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

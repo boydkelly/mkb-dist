@@ -4,7 +4,7 @@ title: "baya — bàya, báya"
 description: "Forme écrite baya : bàya, báya (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,9 @@ x-dicts: [bamadaba]
 
 - (n) ceinture de perles
     - *ex.* ù tá yé  cɛ̀laɲini yé
-  - chose publique
-    - *ex.* mùso nìn kɛ́ra  bàya yé — cette femme se donne à tout le monde
+- chose publique
+    - *ex.* mùso nìn kɛ́ra  bàya yé
+      — *cette femme se donne à tout le monde*
 
 ## báya
 

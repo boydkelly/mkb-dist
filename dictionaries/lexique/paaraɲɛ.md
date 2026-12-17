@@ -4,7 +4,7 @@ title: "paaraɲɛ — pàara ɲa, pàaraɲɛ"
 description: "Forme écrite paaraɲɛ : pàara ɲa, pàaraɲɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) enjambée
-    - *ex.* í kà pàaraɲɛ bà fìla kɛ́ ò tìgi fɛ̀ — fais deux mille pas avec cette personne
+    - *ex.* í kà pàaraɲɛ bà fìla kɛ́ ò tìgi fɛ̀
+      — *fais deux mille pas avec cette personne*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

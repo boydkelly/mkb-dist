@@ -4,7 +4,7 @@ title: "ninugu — ninugu, nunu"
 description: "Forme écrite ninugu : ninugu, nunu (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,9 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (d. pl.) ceux-ci / ceux-la / celles-ci / celles-la
-    - *ex.* samara ninugu cɛ ka ɲi — Ces chaussures sont jolies.
-    - *ex.* fani ninugu ani dereke nin bla tasa la. — Mets ces pagnes et ce boubou dans la bassine.
+    - *ex.* samara ninugu cɛ ka ɲi
+      — *Ces chaussures sont jolies.*
+    - *ex.* fani ninugu ani dereke nin bla tasa la.
+      — *Mets ces pagnes et ce boubou dans la bassine.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

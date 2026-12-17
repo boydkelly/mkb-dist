@@ -4,7 +4,7 @@ title: "dɛɛmu — dɛ̀ɛmu, jɛ̀mu"
 description: "Forme écrite dɛɛmu : dɛ̀ɛmu, jɛ̀mu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) prendre la parole
-  - réprimander
+- réprimander
 
 ## dɛ̀ɛmu
 

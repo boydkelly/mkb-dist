@@ -4,7 +4,7 @@ title: "tulogeren —  kulogeren,  tulogweren, filogeren, tló gweren, tulogeren
 description: "Forme écrite tulogeren :  kulogeren,  tulogweren, filogeren, tló gweren, tulogeren, túlogeren (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,8 +26,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Sourd
-    - *ex.* tulogerenya — surdité
-    - *ex.* ulokɔrɔgwan — assourdir, casser les oreilles
+    - *ex.* tulogerenya
+      — *surdité*
+    - *ex.* ulokɔrɔgwan
+      — *assourdir, casser les oreilles*
 
 ## túlogeren
 

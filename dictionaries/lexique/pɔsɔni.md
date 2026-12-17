@@ -4,7 +4,7 @@ title: "pɔsɔni — pɔsɔni, pɔ́sɔn, pɔ́sɔni"
 description: "Forme écrite pɔsɔni : pɔsɔni, pɔ́sɔn, pɔ́sɔni (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) empoisonner
-    - *ex.* bánakɔtaa kàmalili bɛ́ jòli pɔ́sɔni... — l'entassement des excréments (dans l'intestin) empoisonne le sang (donniya 5/6 p.23)
+    - *ex.* bánakɔtaa kàmalili bɛ́ jòli pɔ́sɔni...
+      — *l'entassement des excréments (dans l'intestin) empoisonne le sang (donniya 5/6 p.23)*
 
 ## pɔ́sɔni
 

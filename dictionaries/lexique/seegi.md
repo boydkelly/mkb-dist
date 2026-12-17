@@ -4,7 +4,7 @@ title: "seegi — seegi, séegi"
 description: "Forme écrite seegi : seegi, séegi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - huit
-    - *ex.* a den seeginan flɛ nin ye. — Voici son huitième enfant.
+    - *ex.* a den seeginan flɛ nin ye.
+      — *Voici son huitième enfant.*
 
 ## séegi
 
 *youssouf (dyu)*
 
 - huit
-    - *ex.* a den seeginan flɛ — Voici son huitième enfant.
+    - *ex.* a den seeginan flɛ
+      — *Voici son huitième enfant.*
 
 ## séegi
 
 *coulibaly (dyu)*
 
 - huit
-    - *ex.* a den seeginan flɛ — Voici son huitième enfant
+    - *ex.* a den seeginan flɛ
+      — *Voici son huitième enfant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

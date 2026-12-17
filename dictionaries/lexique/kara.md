@@ -4,7 +4,7 @@ title: "kara — kàra, kára"
 description: "Forme écrite kara : kàra, kára (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) jeu de cartes
-    - *ex.* kàra bɔ́ — jouer aux cartes
+    - *ex.* kàra bɔ́
+      — *jouer aux cartes*
 
 ## kàra
 
@@ -35,7 +36,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) mauvais sort
-    - *ex.* fàama kɛ̀lɛbaa, kára b'á lá — celui qui se bat avec un puissant,  ça lui retombe dessus
+    - *ex.* fàama kɛ̀lɛbaa, kára b'á lá
+      — *celui qui se bat avec un puissant,  ça lui retombe dessus*
 
 ## kára
 

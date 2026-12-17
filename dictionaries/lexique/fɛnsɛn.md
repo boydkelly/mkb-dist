@@ -4,7 +4,7 @@ title: "fɛnsɛn — fyɛ̀nɛ, fɛ̀nfɛn, fɛ̀nsɛn, fɛ̀ɛnɛ"
 description: "Forme écrite fɛnsɛn : fyɛ̀nɛ, fɛ̀nfɛn, fɛ̀nsɛn, fɛ̀ɛnɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,6 +25,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) étendre
-    - *ex.* màlo fɛ̀nsɛn  bìlali kàn — étendre du riz sur une natte
+    - *ex.* màlo fɛ̀nsɛn  bìlali kàn
+      — *étendre du riz sur une natte*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

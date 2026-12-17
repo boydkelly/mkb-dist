@@ -4,7 +4,7 @@ title: "kɛɲɛ — cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́
 description: "Forme écrite kɛɲɛ : cɛ̀n, cɛ̀ncɛn, kanya, káɲa, kɛɲɛ, kɛ̀ɲɛ, kɛ́ɲɛ (julakan, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - rendre équitable
-    - *ex.* Ala ka danni kɛ, a ma kɛɲɛni kɛ. — Dieu a crée, mais il n'a pas rendu les gens égaux.
+    - *ex.* Ala ka danni kɛ, a ma kɛɲɛni kɛ.
+      — *Dieu a crée, mais il n'a pas rendu les gens égaux.*
 
 ## kɛ̀ɲɛ
 
@@ -47,10 +48,12 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v) empêcher
-    - *ex.* fóyi tɛ́  Ála kɛ́ɲɛ — rien n'est impossible à Dieu
+    - *ex.* fóyi tɛ́  Ála kɛ́ɲɛ
+      — *rien n'est impossible à Dieu*
     - *cf. syn.* bàli
-  - échouer
-    - *ex.* ù kɛ́ɲɛna  có ! — ils ont échoué complètement
+- échouer
+    - *ex.* ù kɛ́ɲɛna  có !
+      — *ils ont échoué complètement*
     - *cf. syn.* dɛ́sɛ
 
 ## kɛ́ɲɛ

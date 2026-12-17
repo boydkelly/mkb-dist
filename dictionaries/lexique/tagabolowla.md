@@ -4,7 +4,7 @@ title: "tagabolowla"
 description: "Entrée du lexique (julakan) : tagabolowla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - fonctionnement
-    - *ex.* Ile ma foyi faamu dunuɲa tagabolowla. — Tu ne comprends rien comment fonctionne le monde.
+    - *ex.* Ile ma foyi faamu dunuɲa tagabolowla.
+      — *Tu ne comprends rien comment fonctionne le monde.*
     - *cf.* tága
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

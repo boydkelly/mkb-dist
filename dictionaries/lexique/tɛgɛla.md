@@ -4,7 +4,7 @@ title: "tɛgɛla — tɛ́gɛla, tɛ́gɛrɔ"
 description: "Forme écrite tɛgɛla : tɛ́gɛla, tɛ́gɛrɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) main
-    - *ex.* à tɛ́gɛla ká dí — il est adroit
-    - *ex.* à tɛ́gɛla ká mìsɛn — c'est un touche-à-tout
+    - *ex.* à tɛ́gɛla ká dí
+      — *il est adroit*
+    - *ex.* à tɛ́gɛla ká mìsɛn
+      — *c'est un touche-à-tout*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

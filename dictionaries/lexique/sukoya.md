@@ -4,7 +4,7 @@ title: "sukoya"
 description: "Entrée du lexique (julakan) : sukoya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n.) obsèques
-    - *ex.* mɔgɔ caaman na na musow sukoya la. — Beaucoup sont venus aux obsèques de la femme.
+    - *ex.* mɔgɔ caaman na na musow sukoya la.
+      — *Beaucoup sont venus aux obsèques de la femme.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

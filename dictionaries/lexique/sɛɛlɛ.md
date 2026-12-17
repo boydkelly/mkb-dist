@@ -4,7 +4,7 @@ title: "sɛɛlɛ — sɛ̀lɛ, sɛ̀ɛlɛ"
 description: "Forme écrite sɛɛlɛ : sɛ̀lɛ, sɛ̀ɛlɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

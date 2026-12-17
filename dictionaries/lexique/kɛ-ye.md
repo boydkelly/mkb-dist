@@ -4,7 +4,7 @@ title: "kɛ… ye"
 description: "Entrée du lexique (julakan) : kɛ… ye, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,8 +21,11 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (vd) devenir
-    - *ex.* a kɛ la kuntigi ye. — il est devenu un chef.
-    - *ex.* o kɛ ra cɛ bɛrɛbɛrɛ ye. — ils sont devenus de vrais hommes.
-    - *ex.* a kɛ la karamɔgɔ ɲuman ye. — il est devenu un bon prof.
+    - *ex.* a kɛ la kuntigi ye.
+      — *il est devenu un chef.*
+    - *ex.* o kɛ ra cɛ bɛrɛbɛrɛ ye.
+      — *ils sont devenus de vrais hommes.*
+    - *ex.* a kɛ la karamɔgɔ ɲuman ye.
+      — *il est devenu un bon prof.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

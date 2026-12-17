@@ -4,7 +4,7 @@ title: "lakɔliso — lakɔli, lakɔriso, làkɔliso"
 description: "Forme écrite lakɔliso : lakɔli, lakɔriso, làkɔliso (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - école
-    - *ex.* denw bɛ lakɔliso la. — Les enfants sont à l'école.
-    - *ex.* lakɔriso fila b'an ya dugu la. — Il y a deux écoles dans notre village.
+    - *ex.* denw bɛ lakɔliso la.
+      — *Les enfants sont à l'école.*
+    - *ex.* lakɔriso fila b'an ya dugu la.
+      — *Il y a deux écoles dans notre village.*
 
 ## làkɔliso
 

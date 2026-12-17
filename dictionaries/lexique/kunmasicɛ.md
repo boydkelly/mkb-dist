@@ -4,7 +4,7 @@ title: "kunmasicɛ — kùnmasicɛ, kùnmasícɛ̀"
 description: "Forme écrite kunmasicɛ : kùnmasicɛ, kùnmasícɛ̀ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) effroi
-    - *ex.* Kùnmasicɛ yé né dègun. — je suis submergé par l'effroi (Ps 55, 6)
+    - *ex.* Kùnmasicɛ yé né dègun.
+      — *je suis submergé par l'effroi (Ps 55, 6)*
 
 ## kùnmasícɛ̀
 

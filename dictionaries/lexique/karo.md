@@ -4,7 +4,7 @@ title: "kàro"
 description: "Entrée du lexique (bamadaba) : kàro, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) surveillance
-    - *ex.* í nà dòn  kàro lá bì — on t'aura à l'oeil aujourd'hui
+    - *ex.* í nà dòn  kàro lá bì
+      — *on t'aura à l'oeil aujourd'hui*
 
 ## kàro
 
 *bamadaba (bm)*
 
 - (v vt) voler
-    - *ex.* fɛ́n kàro — acheter qc et partir sans payer
+    - *ex.* fɛ́n kàro
+      — *acheter qc et partir sans payer*
 
 ## kàro
 

@@ -4,7 +4,7 @@ title: "kèleku"
 description: "Entrée du lexique (bamadaba) : kèleku, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) branler
-    - *ex.* bànabaatɔ b'í kùn kèleku — le malade branle la tête
-  - tituber
-  - ébranler
-  - danser
+    - *ex.* bànabaatɔ b'í kùn kèleku
+      — *le malade branle la tête*
+- tituber
+- ébranler
+- danser
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

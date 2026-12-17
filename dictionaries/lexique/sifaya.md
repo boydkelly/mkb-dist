@@ -4,7 +4,7 @@ title: "sifaya — sifaya, sífaya"
 description: "Forme écrite sifaya : sifaya, sífaya (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - sorte, genre
-    - *ex.* mɔgɔ sifaya ka ca, mɔgɔ nyuman ani nɔgɔ jugu — Il y a plusieurs sortes de personnes, les bons et les mauvais.
+    - *ex.* mɔgɔ sifaya ka ca, mɔgɔ nyuman ani nɔgɔ jugu
+      — *Il y a plusieurs sortes de personnes, les bons et les mauvais.*
 
 ## sífaya
 
 *coulibaly (dyu)*
 
 - sorte, genre
-    - *ex.* mɔgɔ sifaya ka ca, mɔgɔ nyuman ani mɔgɔ jugu — Il ya plusieurs sortes de personnes, les bons et les mauvaises
+    - *ex.* mɔgɔ sifaya ka ca, mɔgɔ nyuman ani mɔgɔ jugu
+      — *Il ya plusieurs sortes de personnes, les bons et les mauvaises*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

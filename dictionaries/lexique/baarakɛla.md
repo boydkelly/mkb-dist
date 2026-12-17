@@ -4,7 +4,7 @@ title: "baarakɛla — baarakɛla, báarakɛla, ortho"
 description: "Forme écrite baarakɛla : baarakɛla, báarakɛla, ortho (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - travailleur
-    - *ex.* a ka baarakɛlaw bɛɛ sara janko o bɛ o ya kunkoyaw ɲanabɔ. — Il a payé tous les travailleurs, pourqu'ils réglent leurs problèmes.
+    - *ex.* a ka baarakɛlaw bɛɛ sara janko o bɛ o ya kunkoyaw ɲanabɔ.
+      — *Il a payé tous les travailleurs, pourqu'ils réglent leurs problèmes.*
 
 ## báarakɛla
 
@@ -49,6 +50,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) travailleur
-    - *ex.* à ɲɔ̀gɔn báarakɛla tɛ́ — il n'y a pas de travailleur semblable à lui
+    - *ex.* à ɲɔ̀gɔn báarakɛla tɛ́
+      — *il n'y a pas de travailleur semblable à lui*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

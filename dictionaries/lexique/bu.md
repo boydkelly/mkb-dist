@@ -4,7 +4,7 @@ title: "bu — bu, bù, bú"
 description: "Forme écrite bu : bu, bù, bú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,42 +23,50 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (n) chair
-    - *ex.* sogo bu ni kolo kun tɛ kelen ye. — la chair de l'animal est différente de son os.
+    - *ex.* sogo bu ni kolo kun tɛ kelen ye.
+      — *la chair de l'animal est différente de son os.*
     - *cf.* farisogo
 - (v) rendre poudreux
-    - *ex.* a ka ɲɔ bu. — Elle a rendu le mil poudreux.
+    - *ex.* a ka ɲɔ bu.
+      — *Elle a rendu le mil poudreux.*
 
 ## bú
 
 *youssouf (dyu)*
 
 - chair
-    - *ex.* sogo bu ni sogo kolo tɛ kelen ye — La chair de l’animal est différente de son os.
-  - son
-    - *ex.* nyɔbu — Son de mil
+    - *ex.* sogo bu ni sogo kolo tɛ kelen ye
+      — *La chair de l’animal est différente de son os.*
+- son
+    - *ex.* nyɔbu
+      — *Son de mil*
 
 ## bù
 
 *youssouf (dyu)*
 
 - rendre poudreux
-    - *ex.* à ka nyɔ bu — Elle a rendu le mil poudreux.
+    - *ex.* à ka nyɔ bu
+      — *Elle a rendu le mil poudreux.*
 
 ## bú
 
 *coulibaly (dyu)*
 
 - chair
-    - *ex.* sogo bu ni sogo kolo tɛ kelen ye — la chair de l'animal est différente de son os
-  - son
-    - *ex.* nyɔbu — son de mil
+    - *ex.* sogo bu ni sogo kolo tɛ kelen ye
+      — *la chair de l'animal est différente de son os*
+- son
+    - *ex.* nyɔbu
+      — *son de mil*
 
 ## bù
 
 *coulibaly (dyu)*
 
 - rendre poudreux
-    - *ex.* a ka nyɔ bu — Elle a rendu le mil poudreux
+    - *ex.* a ka nyɔ bu
+      — *Elle a rendu le mil poudreux*
 
 ## bu
 
@@ -71,16 +79,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) triturer
-    - *ex.* sèn kélen tɛ́  síra bù — un seul pied ne rend pas la route poudreuse
-  - rendre difficile
+    - *ex.* sèn kélen tɛ́  síra bù
+      — *un seul pied ne rend pas la route poudreuse*
+- rendre difficile
 
 ## bù
 
 *bamadaba (bm)*
 
 - (n) chair
-    - *ex.* bù dá — prendre du poids
-  - pulpe
+    - *ex.* bù dá
+      — *prendre du poids*
+- pulpe
 
 ## bù
 

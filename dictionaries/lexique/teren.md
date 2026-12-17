@@ -4,7 +4,7 @@ title: "teren — teren, terèn, tilen, tilèn"
 description: "Forme écrite teren : teren, terèn, tilen, tilèn (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,9 +24,12 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - passer la journée
-    - *ex.* a teren na baara ɲini na. — Il a passé la journée à chercher du travail
-    - *ex.* a teren na miiri la, a bena min kɛ sini. — Il a passé la journée à penser à ce qu'il fera demain.
-    - *ex.* hɛrɛ teren na ! — Salutation-réponse à 'i ni tle !'
+    - *ex.* a teren na baara ɲini na.
+      — *Il a passé la journée à chercher du travail*
+    - *ex.* a teren na miiri la, a bena min kɛ sini.
+      — *Il a passé la journée à penser à ce qu'il fera demain.*
+    - *ex.* hɛrɛ teren na !
+      — *Salutation-réponse à 'i ni tle !'*
     - *cf. syn.* si
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

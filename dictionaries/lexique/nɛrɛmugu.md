@@ -4,7 +4,7 @@ title: "nɛrɛmugu — nɛrɛmugu, nɛ̀rɛmugu"
 description: "Forme écrite nɛrɛmugu : nɛrɛmugu, nɛ̀rɛmugu (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,6 +35,6 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) pulpe du fruit de nèrè
-  - couleur jaune
+- couleur jaune
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

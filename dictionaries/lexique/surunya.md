@@ -4,7 +4,7 @@ title: "surunya — ortho, surunya, sùrunya"
 description: "Forme écrite surunya : ortho, surunya, sùrunya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,32 +23,37 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (v) rapprocher / raccourcir
-    - *ex.* kafe tɛrɛti surunyana. — La vente du café est proche.
-    - *ex.* tayɛricɛ ka n ya derekeba surunya. — Le tailleur a raccourci mon boubou.
+    - *ex.* kafe tɛrɛti surunyana.
+      — *La vente du café est proche.*
+    - *ex.* tayɛricɛ ka n ya derekeba surunya.
+      — *Le tailleur a raccourci mon boubou.*
 
 ## surunya
 
 *sante (bm)*
 
 - petit de taille, courte de taille
-    - *ex.* a ka surun — il est court de taille
-    - *ex.* a ka surun Segu la — c’est près de Segou
+    - *ex.* a ka surun
+      — *il est court de taille*
+    - *ex.* a ka surun Segu la
+      — *c’est près de Segou*
 
 ## sùrunya
 
 *bamadaba (bm)*
 
 - (n) courte taille
-  - brièveté
-  - proximité
+- brièveté
+- proximité
 
 ## sùrunya
 
 *bamadaba (bm)*
 
 - (v) raccourcir
-  - abréger
-  - approcher
-    - *ex.* fìnita sùrunyana — la circoncision approche
+- abréger
+- approcher
+    - *ex.* fìnita sùrunyana
+      — *la circoncision approche*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

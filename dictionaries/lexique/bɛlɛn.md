@@ -4,7 +4,7 @@ title: "bɛlɛn — bɛlɛn, bɛ́lɛn"
 description: "Forme écrite bɛlɛn : bɛlɛn, bɛ́lɛn (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,18 +23,23 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - (se) guetter
-    - *ex.* kabini tuman jan, o bɛ nyɔgɔn bɛlɛnbɛlɛn na — Depuis très longtemps ils se guettent.
-    - *ex.* jakuma bɛ nyina bɛlɛn na ka mina — Le chat guette la souris pour l’attrapper.
+    - *ex.* kabini tuman jan, o bɛ nyɔgɔn bɛlɛnbɛlɛn na
+      — *Depuis très longtemps ils se guettent.*
+    - *ex.* jakuma bɛ nyina bɛlɛn na ka mina
+      — *Le chat guette la souris pour l’attrapper.*
 
 ## bɛ́lɛn
 
 *bamadaba (bm)*
 
 - (v) faire aborder
-    - *ex.* ù yé  kúrun bɛ́lɛn — ils ont amené la barque à la rive
-  - guetter
-    - *ex.* múra y'í bɛ́lɛn — le rhume te guette
-  - s'approcher doucement
-    - *ex.* à y'í bɛ́lɛn  k'í sìgi kɔ́ fɛ̀: — il est venu discrètement s'asseoir au fond
+    - *ex.* ù yé  kúrun bɛ́lɛn
+      — *ils ont amené la barque à la rive*
+- guetter
+    - *ex.* múra y'í bɛ́lɛn
+      — *le rhume te guette*
+- s'approcher doucement
+    - *ex.* à y'í bɛ́lɛn  k'í sìgi kɔ́ fɛ̀:
+      — *il est venu discrètement s'asseoir au fond*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

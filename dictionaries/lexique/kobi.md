@@ -4,7 +4,7 @@ title: "kobi — kobi, kòbi, kɔ́bi"
 description: "Forme écrite kobi : kobi, kòbi, kɔ́bi (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,20 +23,23 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - bureau
-    - *ex.* baradenyakobi — Bureau de placement.
+    - *ex.* baradenyakobi
+      — *Bureau de placement.*
 
 ## kòbi
 
 *bamadaba (bm)*
 
 - (n) coït
-    - *ex.* kòbi kɛ́ — s'unir, s'accoupler
+    - *ex.* kòbi kɛ́
+      — *s'unir, s'accoupler*
 
 ## kòbi
 
 *bamadaba (bm)*
 
 - (v vt) baiser
-    - *ex.* mùso kòbi — s'unir à une femme
+    - *ex.* mùso kòbi
+      — *s'unir à une femme*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

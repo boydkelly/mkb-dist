@@ -4,7 +4,7 @@ title: "dànfara"
 description: "Entrée du lexique (julakan, bamadaba) : dànfara, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - différence
-    - *ex.* lemuru ani lemuru kumu danfara ye juman ye ? — Quelle est la différence entre une orange et un citron ?
+    - *ex.* lemuru ani lemuru kumu danfara ye juman ye ?
+      — *Quelle est la différence entre une orange et un citron ?*
     - *cf. syn.* ɲɔgɔn, faranfasi
 
 ## dànfara
@@ -28,13 +29,14 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) séparation
-  - différence
+- différence
 
 ## dànfara
 
 *bamadaba (bm)*
 
 - (v vt) distinguer
-    - *ex.* á'yé  ù kɔ́rɔ dànfara ! — distinguez bien leur sens !
+    - *ex.* á'yé  ù kɔ́rɔ dànfara !
+      — *distinguez bien leur sens !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "garange"
 description: "Entrée du lexique (julakan) : garange, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - cordonnier
-    - *ex.* garange le bɛ se k'i ya samara ladinɛ. — C'est le cordonnier qui peut réparer ta chaussure.
+    - *ex.* garange le bɛ se k'i ya samara ladinɛ.
+      — *C'est le cordonnier qui peut réparer ta chaussure.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

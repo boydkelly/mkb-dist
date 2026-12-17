@@ -4,7 +4,7 @@ title: "tɔntɔn — tɔntɔn, tɔ́ntɔn"
 description: "Forme écrite tɔntɔn : tɔntɔn, tɔ́ntɔn (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) contracter les muscles
-    - *ex.* mùso ká kán k'í tɔ́n-tɔ́n  kà dén dɛ̀mɛ — la maman doit pousser pour aider l'enfant(à naître)
+    - *ex.* mùso ká kán k'í tɔ́n-tɔ́n  kà dén dɛ̀mɛ
+      — *la maman doit pousser pour aider l'enfant(à naître)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

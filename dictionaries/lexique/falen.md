@@ -4,7 +4,7 @@ title: "falen — fàlen, fálen, fɛ́lɛn"
 description: "Forme écrite falen : fàlen, fálen, fɛ́lɛn (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) monnaie
-    - *ex.* fàlen tɛ́ ń fɛ̀ — je n'ai pas de monnaie
+    - *ex.* fàlen tɛ́ ń fɛ̀
+      — *je n'ai pas de monnaie*
 
 ## fàlen
 
@@ -42,6 +43,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) dénouer
-  - déplier
+- déplier
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

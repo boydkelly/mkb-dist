@@ -4,7 +4,7 @@ title: "cɔri — córi, cɔri, cɔ̀ri, cɔ́ri"
 description: "Forme écrite cɔri : córi, cɔri, cɔ̀ri, cɔ́ri (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,27 +25,31 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - serrer
-    - *ex.* a ka den cɔri. — Il a serré l'enfant.
+    - *ex.* a ka den cɔri.
+      — *Il a serré l'enfant.*
 
 ## cɔ̀ri
 
 *youssouf (dyu)*
 
 - serrer
-    - *ex.* à k’a den cɔri — Il a serré l’enfant
+    - *ex.* à k’a den cɔri
+      — *Il a serré l’enfant*
 
 ## cɔ̀ri
 
 *coulibaly (dyu)*
 
 - serrer
-    - *ex.* a ka den cɔri — Il a serré l'enfant
+    - *ex.* a ka den cɔri
+      — *Il a serré l'enfant*
 
 ## cɔ́ri
 
 *bamadaba (bm)*
 
 - (onomat) assurément
-    - *ex.* ń tìgɛra  é lá  cɔ́ri ! — je n'ai plus confiance en toi du tout !
+    - *ex.* ń tìgɛra  é lá  cɔ́ri !
+      — *je n'ai plus confiance en toi du tout !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "wariko"
 description: "Entrée du lexique (julakan) : wariko, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - affaire d'argent
-    - *ex.* wariko kɔni ka gwɛlɛ denmisɛnw fɛ. — Les problèmes d'argent sont certes difficiles pour les jeunes.
+    - *ex.* wariko kɔni ka gwɛlɛ denmisɛnw fɛ.
+      — *Les problèmes d'argent sont certes difficiles pour les jeunes.*
     - *cf.* wári
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

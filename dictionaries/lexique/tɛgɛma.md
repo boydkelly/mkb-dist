@@ -4,7 +4,7 @@ title: "tɛ́gɛma"
 description: "Entrée du lexique (bamadaba) : tɛ́gɛma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) main
-    - *ex.* à tɛ́gɛma ká gɛ̀lɛn — il est avare
-    - *ex.* à tɛ́gɛma ká ɲì — il est habile de ses mains
+    - *ex.* à tɛ́gɛma ká gɛ̀lɛn
+      — *il est avare*
+    - *ex.* à tɛ́gɛma ká ɲì
+      — *il est habile de ses mains*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

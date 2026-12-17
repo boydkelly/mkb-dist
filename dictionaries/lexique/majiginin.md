@@ -4,7 +4,7 @@ title: "majiginin;"
 description: "Entrée du lexique (julakan) : majiginin;, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - humble; courtois; soumis
-    - *ex.* Mɔgɔ min majiginin bɛ, a t’a yɛrɛ bonya, a bɛ mɔgɔw bonya. — Celui qui est humble ne s'élève pas mais élève ceux qui l'entourent.
+    - *ex.* Mɔgɔ min majiginin bɛ, a t’a yɛrɛ bonya, a bɛ mɔgɔw bonya.
+      — *Celui qui est humble ne s'élève pas mais élève ceux qui l'entourent.*
     - *cf. syn.* majigilen
     - *cf.* màjigi
 

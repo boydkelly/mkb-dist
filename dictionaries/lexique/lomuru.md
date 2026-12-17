@@ -4,7 +4,7 @@ title: "lomuru — lemuru, lomuru, lèmuru, lòmuru"
 description: "Forme écrite lomuru : lemuru, lomuru, lèmuru, lòmuru (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,24 +24,31 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - agrume, orange
-    - *ex.* lomuruji ka di dɛ! — Le jus d'orange est déliciusese!
-    - *ex.* lomuruba — pamplemousse
-    - *ex.* lomuru kumu — citron
+    - *ex.* lomuruji ka di dɛ!
+      — *Le jus d'orange est déliciusese!*
+    - *ex.* lomuruba
+      — *pamplemousse*
+    - *ex.* lomuru kumu
+      — *citron*
 
 ## lòmuru
 
 *youssouf (dyu)*
 
 - agrume, orange
-    - *ex.* lomuruba — Orange
-    - *ex.* lomuru kumu — Citron
+    - *ex.* lomuruba
+      — *Orange*
+    - *ex.* lomuru kumu
+      — *Citron*
 
 ## lòmuru
 
 *coulibaly (dyu)*
 
 - agrume, orange
-    - *ex.* lomuruba — orange
-    - *ex.* lomuru kumu — citron
+    - *ex.* lomuruba
+      — *orange*
+    - *ex.* lomuru kumu
+      — *citron*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

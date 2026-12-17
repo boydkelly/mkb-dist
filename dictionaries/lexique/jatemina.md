@@ -4,7 +4,7 @@ title: "jatemina — jatemina, jateminɛ, jàtemina"
 description: "Forme écrite jatemina : jatemina, jateminɛ, jàtemina (julakan, youssouf, coulibaly ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,22 +23,26 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - (v) calculer, analyser
-    - *ex.* a bena koɲa jatemina. — Il va analyser la situation.
+    - *ex.* a bena koɲa jatemina.
+      — *Il va analyser la situation.*
 - (n) formule, calcul
-    - *ex.* jateminew — comptes
+    - *ex.* jateminew
+      — *comptes*
 
 ## jàtemina
 
 *youssouf (dyu)*
 
 - calculer, analyser
-    - *ex.* a bɛ konya jatemina — Il analyse la situation.
+    - *ex.* a bɛ konya jatemina
+      — *Il analyse la situation.*
 
 ## jàtemina
 
 *coulibaly (dyu)*
 
 - calculer, analyser
-    - *ex.* a be konya jatemina — Il analyse la situation
+    - *ex.* a be konya jatemina
+      — *Il analyse la situation*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

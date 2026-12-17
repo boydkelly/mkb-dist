@@ -4,7 +4,7 @@ title: "dùgujɛ"
 description: "Entrée du lexique (bamadaba) : dùgujɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,9 +21,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) aube
-  - lendemain matin
-  - lendemain
-    - *ex.* ò dùgujɛ, sú fɛ̀.. — le lendemain soir
-    - *ex.* ù bɛ́ táa  syɔ̀ bɔ́  dón ní  dùgujɛ — ils vont tous les jours cueillir les haricots
+- lendemain matin
+- lendemain
+    - *ex.* ò dùgujɛ, sú fɛ̀..
+      — *le lendemain soir*
+    - *ex.* ù bɛ́ táa  syɔ̀ bɔ́  dón ní  dùgujɛ
+      — *ils vont tous les jours cueillir les haricots*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲamaku — nyamaku, ɲamaku, ɲámaku"
 description: "Forme écrite ɲamaku : nyamaku, ɲamaku, ɲámaku (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,14 +24,15 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - gingembre
-    - *ex.* n'i bɛ fɛ ka ɲamakuji fɛ, fɔlɔ, i bɛ ɲamaku san k'a ko. — Si tu veux faire le jus de gingembre, tu dois acheter et laver le gingembre.
+    - *ex.* n'i bɛ fɛ ka ɲamakuji fɛ, fɔlɔ, i bɛ ɲamaku san k'a ko.
+      — *Si tu veux faire le jus de gingembre, tu dois acheter et laver le gingembre.*
 
 ## ɲámaku
 
 *bamadaba (bm)*
 
 - (n) gingembre
-  - maniguette
+- maniguette
     - *cf. syn.* ɲámakuforoko
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fɔ́gɔbɛfɔgɔbɛ"
 description: "Entrée du lexique (bamadaba) : fɔ́gɔbɛfɔgɔbɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) se faufiler
-    - *ex.* dénmisɛnnin b'ú fɔ́gɔbɛfɔgɔbɛ  jàma ná  k'ù sìgi — les petits enfants se faufilent dans la foule et s'installent au premier rang
+    - *ex.* dénmisɛnnin b'ú fɔ́gɔbɛfɔgɔbɛ  jàma ná  k'ù sìgi
+      — *les petits enfants se faufilent dans la foule et s'installent au premier rang*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

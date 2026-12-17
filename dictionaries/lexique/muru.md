@@ -4,7 +4,7 @@ title: "muru — muru, mùru, múru"
 description: "Forme écrite muru : muru, mùru, múru (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,24 +23,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - couteau
-    - *ex.* Hausaw bɛ u ta muru da bɔ la. — Les haoussa aiguisent le fil de leur couteaux.
-    - *ex.* muruda — trace du couteau
+    - *ex.* Hausaw bɛ u ta muru da bɔ la.
+      — *Les haoussa aiguisent le fil de leur couteaux.*
+    - *ex.* muruda
+      — *trace du couteau*
 
 ## mùru
 
 *youssouf (dyu)*
 
 - couteau
-    - *ex.* hausaw bɛ o ya muru dabɔ la — Les haoussas aiguisent le fil de leur couteau.
-    - *ex.* muruda — Trace du couteau
+    - *ex.* hausaw bɛ o ya muru dabɔ la
+      — *Les haoussas aiguisent le fil de leur couteau.*
+    - *ex.* muruda
+      — *Trace du couteau*
 
 ## mùru
 
 *coulibaly (dyu)*
 
 - couteau
-    - *ex.* Hausaw be u ta muru da bɔla — Les haoussa aiguisent le fil de leur couteaux
-    - *ex.* muruda — trace du couteau
+    - *ex.* Hausaw be u ta muru da bɔla
+      — *Les haoussa aiguisent le fil de leur couteaux*
+    - *ex.* muruda
+      — *trace du couteau*
 
 ## mùru
 
@@ -53,7 +59,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) bafouiller
-  - être dissonant
+- être dissonant
 
 ## múru
 

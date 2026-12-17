@@ -4,7 +4,7 @@ title: "siya — si, sii, siya, síya"
 description: "Forme écrite siya : si, sii, siya, síya (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,29 +24,33 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - semence, decendence, éthnie
-    - *ex.* tigasi — semence d'arachide
-    - *ex.* n siya ye manden ye. — Je suis d'ethnie mandingue.
+    - *ex.* tigasi
+      — *semence d'arachide*
+    - *ex.* n siya ye manden ye.
+      — *Je suis d'ethnie mandingue.*
 
 ## síya
 
 *youssouf (dyu)*
 
 - race, caste, ethnie
-    - *ex.* n siya ye bamanan ye — je suis d’ethnie bambara.
+    - *ex.* n siya ye bamanan ye
+      — *je suis d’ethnie bambara.*
 
 ## síya
 
 *coulibaly (dyu)*
 
 - race, caste, ethnie
-    - *ex.* n siya ye Bamanan ye — Je suis d'ethnie bambara
+    - *ex.* n siya ye Bamanan ye
+      — *Je suis d'ethnie bambara*
 
 ## síya
 
 *bamadaba (bm)*
 
 - (n) ethnie
-  - sorte
+- sorte
     - *cf. syn.* sí
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

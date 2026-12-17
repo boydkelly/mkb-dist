@@ -4,7 +4,7 @@ title: "ɲɛnamini — ɲɛnamini, ɲɛ́namini"
 description: "Forme écrite ɲɛnamini : ɲɛnamini, ɲɛ́namini (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) étourdissement
-    - *ex.* à ɲɛ́namini bɔ́ra  à lá — il n'a plus de vertiges, il est sorti de son ivresse
+    - *ex.* à ɲɛ́namini bɔ́ra  à lá
+      — *il n'a plus de vertiges, il est sorti de son ivresse*
 
 ## ɲɛ́namini
 

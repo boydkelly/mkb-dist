@@ -4,7 +4,7 @@ title: "gala — gala, gwàla, gàla"
 description: "Forme écrite gala : gala, gwàla, gàla (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,28 +23,31 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - bazin
-    - *ex.* galalafani — pagne bazin
+    - *ex.* galalafani
+      — *pagne bazin*
 
 ## gàla
 
 *youssouf (dyu)*
 
 - indigot
-    - *ex.* galalafani — Pagne en indigo
+    - *ex.* galalafani
+      — *Pagne en indigo*
 
 ## gàla
 
 *coulibaly (dyu)*
 
 - indigo
-    - *ex.* galalafani — pagne en indigo
+    - *ex.* galalafani
+      — *pagne en indigo*
 
 ## gàla
 
 *bamadaba (bm)*
 
 - (n) affût en haut d'un arbre
-  - sente de gibier
+- sente de gibier
 
 ## gàla
 
@@ -57,7 +60,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) indigo
-    - *ex.* fìni dòn  gàla lá — teindre à l'indigo
+    - *ex.* fìni dòn  gàla lá
+      — *teindre à l'indigo*
     - *cf.* gàlajiri
 
 ## gàla
@@ -65,6 +69,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) être sans acquéreur
-    - *ex.* ń'í y'í bàn  cɛ̀ ó cɛ̀ rɔ́, í bɛ́ gàla — si tu refuses tous les partis, tu resteras vieille fille
+    - *ex.* ń'í y'í bàn  cɛ̀ ó cɛ̀ rɔ́, í bɛ́ gàla
+      — *si tu refuses tous les partis, tu resteras vieille fille*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

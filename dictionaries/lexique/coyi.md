@@ -4,7 +4,7 @@ title: "cóyi"
 description: "Entrée du lexique (bamadaba) : cóyi, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adv) subitement
-    - *ex.* à bòlila cóyi ! — il s'est enfui rapidement
+    - *ex.* à bòlila cóyi !
+      — *il s'est enfui rapidement*
     - *ex.* à yé  cóyi kɛ́
 
 ## cóyi
@@ -28,7 +29,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) fuite subite
-    - *ex.* à bòlila cóyi ! — il s'est enfui rapidement
+    - *ex.* à bòlila cóyi !
+      — *il s'est enfui rapidement*
     - *ex.* à yé cóyi kɛ́
 
 ## cóyi

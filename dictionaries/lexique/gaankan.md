@@ -4,7 +4,7 @@ title: "gaankan — gàankan, gànga, gàngan, kànkan"
 description: "Forme écrite gaankan : gàankan, gànga, gàngan, kànkan (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) pendre
-    - *ex.* fìnikola bɛ́  fìni gàankan  jùru lá — la laveuse pend le linge sur la corde
-  - dresser pour barrer
-    - *ex.* ɲɛ́nɛ gàankan  dá lá ! — dresse le secco devant l'ouverture de la porte !
+    - *ex.* fìnikola bɛ́  fìni gàankan  jùru lá
+      — *la laveuse pend le linge sur la corde*
+- dresser pour barrer
+    - *ex.* ɲɛ́nɛ gàankan  dá lá !
+      — *dresse le secco devant l'ouverture de la porte !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

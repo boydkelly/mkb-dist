@@ -4,7 +4,7 @@ title: "sɛ́gɛnin"
 description: "Entrée du lexique (julakan, bamadaba) : sɛ́gɛnin, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - fatiqué
-    - *ex.* an tun sɛgɛnin bɛ kojugu ! — Nous étions très fatiguées !
+    - *ex.* an tun sɛgɛnin bɛ kojugu !
+      — *Nous étions très fatiguées !*
     - *cf.* sɛ̀gɛ
 
 ## sɛ́gɛnin

@@ -4,7 +4,7 @@ title: "cɛya — cɛya, cɛ̀ya"
 description: "Forme écrite cɛya : cɛya, cɛ̀ya (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,9 +35,10 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) qualité d'homme
-  - condition de mari
-  - virilité
-  - sexe de l'homme
-    - *ex.* tɛ́ sé  cɛ̀ya lá — il est impuissant
+- condition de mari
+- virilité
+- sexe de l'homme
+    - *ex.* tɛ́ sé  cɛ̀ya lá
+      — *il est impuissant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dun — dun, dùn, dún"
 description: "Forme écrite dun : dun, dùn, dún (julakan, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (vs.) profond
-    - *ex.* kɔlon ka dun dɛ! — Le puits est vraiment profond!
+    - *ex.* kɔlon ka dun dɛ!
+      — *Le puits est vraiment profond!*
 
 ## dun
 
@@ -37,15 +38,18 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (vq) profond
-    - *ex.* à ɲɛ́dingɛ ká dùn — il a les yeux caves
+    - *ex.* à ɲɛ́dingɛ ká dùn
+      — *il a les yeux caves*
 
 ## dùn
 
 *bamadaba (bm)*
 
 - (prt) TOP CNTR
-    - *ex.* é dùn má táa  mùn ná ? — pourquoi donc tu n'es pas parti, toi ?
-    - *ex.* dònso nìn tɛ́  cí kɛ́, à tɛ́ sògosɔngɔ mìnɛ, à bá dùn bɛ́ ɲíni  kà kɔ̀rɔ — ce chasseur ne cultive pas, ne demande rien pour son gibier ;quant à sa mère, elle prend de l'âge
+    - *ex.* é dùn má táa  mùn ná ?
+      — *pourquoi donc tu n'es pas parti, toi ?*
+    - *ex.* dònso nìn tɛ́  cí kɛ́, à tɛ́ sògosɔngɔ mìnɛ, à bá dùn bɛ́ ɲíni  kà kɔ̀rɔ
+      — *ce chasseur ne cultive pas, ne demande rien pour son gibier ;quant à sa mère, elle prend de l'âge*
 
 ## dùn
 
@@ -64,8 +68,9 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) manger
-  - dépenser
-  - rouler qn
-    - *ex.* í yé  né dún — tu m'as roulé, tu m'as eu (sur le prix, le salaire ...)
+- dépenser
+- rouler qn
+    - *ex.* í yé  né dún
+      — *tu m'as roulé, tu m'as eu (sur le prix, le salaire ...)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

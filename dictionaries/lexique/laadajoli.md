@@ -4,7 +4,7 @@ title: "laadajoli — laadabasi, laadajoli"
 description: "Forme écrite laadajoli : laadabasi, laadajoli (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - Menstrues
-    - *ex.* laadatɛmɛ — règles irrégulières
+    - *ex.* laadatɛmɛ
+      — *règles irrégulières*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

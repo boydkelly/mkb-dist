@@ -4,7 +4,7 @@ title: "filen — filen, flén, fìlen, fílen"
 description: "Forme écrite filen : filen, flén, fìlen, fílen (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,13 +24,15 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - flûte
-    - *ex.* a ka filen fiyɛ — Il a joué à la flûte.
+    - *ex.* a ka filen fiyɛ
+      — *Il a joué à la flûte.*
 
 ## fílen
 
 *bamadaba (bm)*
 
 - (n) calebasse demi-sphérique
-    - *ex.* bàra tílancɛ yé  fílen yé — une demi-calebasse est une "filen"
+    - *ex.* bàra tílancɛ yé  fílen yé
+      — *une demi-calebasse est une "filen"*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

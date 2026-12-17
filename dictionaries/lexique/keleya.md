@@ -4,7 +4,7 @@ title: "keleya — celeya, cèle ya, keleya, kèleya, kéleya"
 description: "Forme écrite keleya : celeya, cèle ya, keleya, kèleya, kéleya (youssouf, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,15 +25,18 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - jalousie
-    - *ex.* keleya bɛ muso nin na kojugu — Cette femme est très jalouse
-    - *ex.* muso keleyatɔ ya jusubanan tɛ kɛnɛya — Une femme jalouse souffre de blessures internes
+    - *ex.* keleya bɛ muso nin na kojugu
+      — *Cette femme est très jalouse*
+    - *ex.* muso keleyatɔ ya jusubanan tɛ kɛnɛya
+      — *Une femme jalouse souffre de blessures internes*
 
 ## keleya
 
 *sante (bm)*
 
 - Jalousie
-    - *ex.* keleyatɔ — jaloux
+    - *ex.* keleyatɔ
+      — *jaloux*
     - *cf. syn.* sinaya
 
 ## kèleya

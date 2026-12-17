@@ -4,7 +4,7 @@ title: "kɔ́fɛla"
 description: "Entrée du lexique (bamadaba) : kɔ́fɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) arrière
-  - derrière
-    - *ex.* dén dɔ́ bɛ́ nà  ù kɔ́fɛla kàn — certains bébés naissent par le siège...
+- derrière
+    - *ex.* dén dɔ́ bɛ́ nà  ù kɔ́fɛla kàn
+      — *certains bébés naissent par le siège...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

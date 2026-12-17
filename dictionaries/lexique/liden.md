@@ -4,7 +4,7 @@ title: "liden — liden, líden"
 description: "Forme écrite liden : liden, líden (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,8 +22,10 @@ x-dicts: [julakan, youssouf]
 *julakan (dyu)*
 
 - abeille
-    - *ex.* lidenw ka ca foro nin kɔnɔ. — Il y a beaucoup d'abeilles dans ce champ.
-    - *ex.* basa bɛ se liden na — Le margouillat est plus fort que l'abeille.
+    - *ex.* lidenw ka ca foro nin kɔnɔ.
+      — *Il y a beaucoup d'abeilles dans ce champ.*
+    - *ex.* basa bɛ se liden na
+      — *Le margouillat est plus fort que l'abeille.*
 
 ## líden
 

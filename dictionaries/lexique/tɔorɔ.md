@@ -4,7 +4,7 @@ title: "tɔorɔ"
 description: "Entrée du lexique (sante) : tɔorɔ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [sante]
 *sante (bm)*
 
 - faire souffrir, de la peine à.., embêter
-    - *ex.* tɔorɔ tɛ ! — ça va !
+    - *ex.* tɔorɔ tɛ !
+      — *ça va !*
 - souffrance, mal...
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

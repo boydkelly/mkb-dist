@@ -4,7 +4,7 @@ title: "waleɲuman"
 description: "Entrée du lexique (julakan) : waleɲuman, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - bonne action
-    - *ex.* a tɛ waleɲuman lɔn. — Il n'est pas reconnaissant.
+    - *ex.* a tɛ waleɲuman lɔn.
+      — *Il n'est pas reconnaissant.*
     - *cf. syn.* koɲuman
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

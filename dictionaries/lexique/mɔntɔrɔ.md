@@ -4,7 +4,7 @@ title: "mɔntɔrɔ"
 description: "Entrée du lexique (julakan) : mɔntɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - montre
-    - *ex.* mɔntɔrɔ sɔngo ka ca de! — Le prix de la montre est élevé!
+    - *ex.* mɔntɔrɔ sɔngo ka ca de!
+      — *Le prix de la montre est élevé!*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

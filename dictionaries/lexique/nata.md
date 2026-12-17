@@ -4,7 +4,7 @@ title: "nàta"
 description: "Entrée du lexique (bamadaba) : nàta, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,15 +20,18 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) cupidité
-    - *ex.* kàrisa nàta ká bòn — un tel est très cupide
+    - *ex.* kàrisa nàta ká bòn
+      — *un tel est très cupide*
 
 ## nàta
 
 *bamadaba (bm)*
 
 - (v vi) désirer
-    - *ex.* à bɛ́ nàta  wári lá — l'argent ! il ne cherche que ça !
-    - *ex.* fàantan fìla lá tériya, ù sí tɛ́ nàta  sí nɔ̀ fɛ̀ — (dicton)quand deux pauvres sont amis, aucun des deux n'envie l'autre
+    - *ex.* à bɛ́ nàta  wári lá
+      — *l'argent ! il ne cherche que ça !*
+    - *ex.* fàantan fìla lá tériya, ù sí tɛ́ nàta  sí nɔ̀ fɛ̀
+      — *(dicton)quand deux pauvres sont amis, aucun des deux n'envie l'autre*
 
 ## nàta
 

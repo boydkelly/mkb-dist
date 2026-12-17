@@ -4,7 +4,7 @@ title: "saya — saya, sàya"
 description: "Forme écrite saya : saya, sàya (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - mort
-    - *ex.* saya tɛ fɛn ɲuman ye. — La mort n'est pas une bonne chose.
+    - *ex.* saya tɛ fɛn ɲuman ye.
+      — *La mort n'est pas une bonne chose.*
 
 ## sàya
 
 *youssouf (dyu)*
 
 - mort
-    - *ex.* saya tɛ fen nyuman ye — La mort n’est pas une bonne chose.
+    - *ex.* saya tɛ fen nyuman ye
+      — *La mort n’est pas une bonne chose.*
 
 ## sàya
 
 *coulibaly (dyu)*
 
 - mort
-    - *ex.* saya tɛ fen nyuman ye — La mort n'est pas une bonne chose
+    - *ex.* saya tɛ fen nyuman ye
+      — *La mort n'est pas une bonne chose*
 
 ## saya
 

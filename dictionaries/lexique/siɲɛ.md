@@ -4,7 +4,7 @@ title: "siɲɛ — shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sì�
 description: "Forme écrite siɲɛ : shyɛ́n, sinyɛ, sinyɛn, siɲɛ, syán, syɛ́n, sán, sìɲɛ, síyɛn, síɲɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -31,15 +31,19 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - fois
-    - *ex.* siɲɛ gwɛre — un autre fois.
-    - *ex.* n taga ra Baamako siɲɛ kelen — Je ne suis allé qu'une seule fois à Bamako.
+    - *ex.* siɲɛ gwɛre
+      — *un autre fois.*
+    - *ex.* n taga ra Baamako siɲɛ kelen
+      — *Je ne suis allé qu'une seule fois à Bamako.*
 
 ## síɲɛ
 
 *bamadaba (bm)*
 
 - (v vt) sarcler
-    - *ex.* ŋɔ́ni yé  né syɛ́n — les épines m'ont égratigné
-    - *ex.* mùso bɛ́  jɛ́gɛfara syɛ́n — la femme écaille le poisson
+    - *ex.* ŋɔ́ni yé  né syɛ́n
+      — *les épines m'ont égratigné*
+    - *ex.* mùso bɛ́  jɛ́gɛfara syɛ́n
+      — *la femme écaille le poisson*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

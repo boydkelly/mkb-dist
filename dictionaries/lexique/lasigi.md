@@ -4,7 +4,7 @@ title: "lasigi — lasigi, lásigi, lásìgi"
 description: "Forme écrite lasigi : lasigi, lásigi, lásìgi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,24 +23,30 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - faire asseoir, retraiter
-    - *ex.* a ka den lasigi dɛbɛ kan. — Il a fait asseoir l'enfant sur la natte.
-    - *ex.* n'i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k'i lasigi. — Quand tu travailles jusqu'à soixante ans, on doit te retraiter.
+    - *ex.* a ka den lasigi dɛbɛ kan.
+      — *Il a fait asseoir l'enfant sur la natte.*
+    - *ex.* n'i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k'i lasigi.
+      — *Quand tu travailles jusqu'à soixante ans, on doit te retraiter.*
 
 ## lásigi
 
 *youssouf (dyu)*
 
 - faire asseoir, retraiter
-    - *ex.* a ka den lasigi dɛbɛ kan — Il a fait asseoir l’enfant sur la natte.
-    - *ex.* n’i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k’i lasigi — Quand tu travailles jusqu'à soixante ans, on doiut te retraiter.
+    - *ex.* a ka den lasigi dɛbɛ kan
+      — *Il a fait asseoir l’enfant sur la natte.*
+    - *ex.* n’i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k’i lasigi
+      — *Quand tu travailles jusqu'à soixante ans, on doiut te retraiter.*
 
 ## lásigi
 
 *coulibaly (dyu)*
 
 - faire asseoir, retraiter
-    - *ex.* a ka den lasigi dɛbɛ kan — Il a fait asseoir l'enfant sur la natte
-    - *ex.* n'i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k'i lasigi — Quand tu travailles jusqu'à soixante ans, on doit te retraiter
+    - *ex.* a ka den lasigi dɛbɛ kan
+      — *Il a fait asseoir l'enfant sur la natte*
+    - *ex.* n'i ka baara kɛ fɔ sanji bi wɔɔrɔ, o ka kan k'i lasigi
+      — *Quand tu travailles jusqu'à soixante ans, on doit te retraiter*
 
 ## lasigi
 

@@ -4,7 +4,7 @@ title: "kɔnɔma — kɔnɔma, kɔnɔman, kɔ́nɔma"
 description: "Forme écrite kɔnɔma : kɔnɔma, kɔnɔman, kɔ́nɔma (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,21 +24,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - enceinte
-    - *ex.* a bɛ kɔnɔma, a kɔnɔman lo. — elle est enceinte.
+    - *ex.* a bɛ kɔnɔma, a kɔnɔman lo.
+      — *elle est enceinte.*
 
 ## kɔ́nɔma
 
 *youssouf (dyu)*
 
 - enceinte
-    - *ex.* a kɔnɔma le — Elle est enceinte.
+    - *ex.* a kɔnɔma le
+      — *Elle est enceinte.*
 
 ## kɔ́nɔma
 
 *coulibaly (dyu)*
 
 - enceinte
-    - *ex.* a be kɔnɔma / a kɔnɔma lo — elle est enceinte
+    - *ex.* a be kɔnɔma / a kɔnɔma lo
+      — *elle est enceinte*
 
 ## kɔnɔma
 
@@ -51,14 +54,15 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj) enceinte
-    - *ex.* ɲínɛ kɔ́nɔma bɛ́, jàkuma kɔ́nɔma bɛ́, dɔ́ dén bɛ́ kɛ́  kà dɔ́ bálo — d'une souris pleine, d'une chatte pleine, les petits de l'une feront vivre ceux de l'autre (prov)
-  - formé
+    - *ex.* ɲínɛ kɔ́nɔma bɛ́, jàkuma kɔ́nɔma bɛ́, dɔ́ dén bɛ́ kɛ́  kà dɔ́ bálo
+      — *d'une souris pleine, d'une chatte pleine, les petits de l'une feront vivre ceux de l'autre (prov)*
+- formé
 
 ## kɔ́nɔma
 
 *bamadaba (bm)*
 
 - (v vt) engrosser
-  - épier
+- épier
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

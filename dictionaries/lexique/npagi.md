@@ -4,7 +4,7 @@ title: "npagi — npàgi, npàgon, pàgi, pàgon"
 description: "Forme écrite npagi : npàgi, npàgon, pàgi, pàgon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) faire tomber d'un coup
-  - s'asseoir néglegemment
-  - affaler
+- s'asseoir néglegemment
+- affaler
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

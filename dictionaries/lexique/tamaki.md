@@ -4,7 +4,7 @@ title: "tamaki — tamaki, tàmaki, tànbaki"
 description: "Forme écrite tamaki : tamaki, tàmaki, tànbaki (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,29 +23,34 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - craindre
-    - *ex.* n tɛ tamaki mɔgɔ si la. — Je ne crains personne.
+    - *ex.* n tɛ tamaki mɔgɔ si la.
+      — *Je ne crains personne.*
 
 ## tàmaki
 
 *youssouf (dyu)*
 
 - craindre
-    - *ex.* n tɛ tamaki mɔgɔ si la — Je ne crains personne
-    - *ex.* tamakiya — Crainte
+    - *ex.* n tɛ tamaki mɔgɔ si la
+      — *Je ne crains personne*
+    - *ex.* tamakiya
+      — *Crainte*
 
 ## tàmaki
 
 *coulibaly (dyu)*
 
 - craindre
-    - *ex.* n tɛ tamaki mɔgɔ si la — Je ne crains personne
+    - *ex.* n tɛ tamaki mɔgɔ si la
+      — *Je ne crains personne*
 
 ## tàmaki
 
 *bamadaba (bm)*
 
 - (n) hésitation
-    - *ex.* tàmaki t'á lá — il n'y a pas à hésiter
+    - *ex.* tàmaki t'á lá
+      — *il n'y a pas à hésiter*
 
 ## tàmaki
 

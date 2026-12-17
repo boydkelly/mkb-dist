@@ -4,7 +4,7 @@ title: "muguɲɛmuguɲɛ — múguɲɛmuguɲɛ, múuɲɛmuuɲɛ"
 description: "Forme écrite muguɲɛmuguɲɛ : múguɲɛmuguɲɛ, múuɲɛmuuɲɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (onomat) d'aise
-    - *ex.* à yɛ́lɛla múguɲɛmuguɲɛ ! — il en a ri de contentement (cadeau reçu)
+    - *ex.* à yɛ́lɛla múguɲɛmuguɲɛ !
+      — *il en a ri de contentement (cadeau reçu)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

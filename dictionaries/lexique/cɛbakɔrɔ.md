@@ -4,7 +4,7 @@ title: "cɛbakɔrɔ — cɛbakɔrɔ, cɛ̀bakɔrɔ"
 description: "Forme écrite cɛbakɔrɔ : cɛbakɔrɔ, cɛ̀bakɔrɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,8 +30,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) homme mûr
-    - *ex.* cɛ̀bakɔrɔ mìnɛnan yé  mùso yé mɛ̀nɛ ! : — pour prendre un homme, rien de tel qu'une femme !
-  - homme courageux
-  - circoncis
+    - *ex.* cɛ̀bakɔrɔ mìnɛnan yé  mùso yé mɛ̀nɛ ! :
+      — *pour prendre un homme, rien de tel qu'une femme !*
+- homme courageux
+- circoncis
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

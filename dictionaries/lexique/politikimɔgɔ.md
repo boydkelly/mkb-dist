@@ -4,7 +4,7 @@ title: "politikimɔgɔ"
 description: "Entrée du lexique (julakan) : politikimɔgɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - politicien
-    - *ex.* politikimɔgɔw tɛ se k'an bɔ nɔgɔ la. — Les politiciens ne peuvent pas nous sortir de la misère.
+    - *ex.* politikimɔgɔw tɛ se k'an bɔ nɔgɔ la.
+      — *Les politiciens ne peuvent pas nous sortir de la misère.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

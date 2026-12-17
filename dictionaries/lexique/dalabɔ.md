@@ -4,7 +4,7 @@ title: "dalabɔ — dalabɔ, darabɔ, dálabɔ"
 description: "Forme écrite dalabɔ : dalabɔ, darabɔ, dálabɔ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - provoquer qqn
-    - *ex.* i kana Musa dalabɔ, a ma kɛnɛ — Ne provoque pas Moussa, il ne se porte pas bien.
-    - *ex.* dalabɔli ka d’i ye kojugu — Tu aimes trop la provocation.
+    - *ex.* i kana Musa dalabɔ, a ma kɛnɛ
+      — *Ne provoque pas Moussa, il ne se porte pas bien.*
+    - *ex.* dalabɔli ka d’i ye kojugu
+      — *Tu aimes trop la provocation.*
 
 ## dálabɔ
 

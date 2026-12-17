@@ -4,7 +4,7 @@ title: "kunna — kunna, kùnna"
 description: "Forme écrite kunna : kunna, kùnna (youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,28 +22,36 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - chanve
-    - *ex.* kunnandi — Chanceux
-    - *ex.* kunnangbo — Malchanceux
-    - *ex.* mɔgɔ min kunna ka di ye kunnandi ye — Celui qui a de la chance est chanceux.
+    - *ex.* kunnandi
+      — *Chanceux*
+    - *ex.* kunnangbo
+      — *Malchanceux*
+    - *ex.* mɔgɔ min kunna ka di ye kunnandi ye
+      — *Celui qui a de la chance est chanceux.*
 
 ## kùnna
 
 *bamadaba (bm)*
 
 - (n) santé
-    - *ex.* à kùnna ká kɛ́nɛ — il est vif
-  - chance
-    - *ex.* í kùnna ká dí — tu as de la chance
+    - *ex.* à kùnna ká kɛ́nɛ
+      — *il est vif*
+- chance
+    - *ex.* í kùnna ká dí
+      — *tu as de la chance*
 
 ## kùnna
 
 *bamadaba (bm)*
 
 - (pp) au dessus
-    - *ex.* à bɛ́ fógon  jí kùnna — il flotte sur l'eau
-  - au sujet de
-    - *ex.* dùnu ìn bɛ́ fɔ́  hɛ́rɛ kùnna — on joue de ce tambour dans les heureuses circonstances
-  - à la tête de
-    - *ex.* à sìgitɔ fílɛ  dùgu kùnna — le voilà qu'on l'installe à la tête du village
+    - *ex.* à bɛ́ fógon  jí kùnna
+      — *il flotte sur l'eau*
+- au sujet de
+    - *ex.* dùnu ìn bɛ́ fɔ́  hɛ́rɛ kùnna
+      — *on joue de ce tambour dans les heureuses circonstances*
+- à la tête de
+    - *ex.* à sìgitɔ fílɛ  dùgu kùnna
+      — *le voilà qu'on l'installe à la tête du village*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

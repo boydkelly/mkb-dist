@@ -4,7 +4,7 @@ title: "kunsigi — kunsigi, kùnsi, kùnsigi"
 description: "Forme écrite kunsigi : kunsigi, kùnsi, kùnsigi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - cheveu
-    - *ex.* a taga ra a ya kunsigi tigɛ. — Il est allé se faire couper les cheveux.
+    - *ex.* a taga ra a ya kunsigi tigɛ.
+      — *Il est allé se faire couper les cheveux.*
 
 ## kùnsigi
 
 *youssouf (dyu)*
 
 - cheveu
-    - *ex.* a taga la a kunsigi tigɛ — Il est allé se faire couper les cheveux.
+    - *ex.* a taga la a kunsigi tigɛ
+      — *Il est allé se faire couper les cheveux.*
 
 ## kunsigi
 
 *coulibaly (dyu)*
 
 - cheveu
-    - *ex.* a taara a ta kunsigi tigɛ — Il est allé se faire couper les cheveux
+    - *ex.* a taara a ta kunsigi tigɛ
+      — *Il est allé se faire couper les cheveux*
 
 ## kunsigi
 

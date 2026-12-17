@@ -4,7 +4,7 @@ title: "cɛbɔ — cɛbɔ, cɛ̀bɔ, cɛ́bɔ"
 description: "Forme écrite cɛbɔ : cɛbɔ, cɛ̀bɔ, cɛ́bɔ (youssouf, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - (s’) éloigner
-    - *ex.* a ye denminsɛnw cɛbɔ tasuma na — Eloignez les enfants du feu.
-    - *ex.* Musa k’i cɛbɔ kɛlɛkɛyɔrɔ la dɔɔnin — Moussa s’est un peu éloigné du lieu de la bagarre.
+    - *ex.* a ye denminsɛnw cɛbɔ tasuma na
+      — *Eloignez les enfants du feu.*
+    - *ex.* Musa k’i cɛbɔ kɛlɛkɛyɔrɔ la dɔɔnin
+      — *Moussa s’est un peu éloigné du lieu de la bagarre.*
 
 ## cɛbɔ
 
@@ -39,14 +41,14 @@ x-dicts: [youssouf, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) recrutement de militaires
-  - appel aux armes
+- appel aux armes
 
 ## cɛ́bɔ
 
 *bamadaba (bm)*
 
 - (v vt) équilibrer une charge
-  - creuser le milieu de
+- creuser le milieu de
     - *cf. syn.* bòolo
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

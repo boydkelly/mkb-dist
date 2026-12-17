@@ -4,7 +4,7 @@ title: "janto — jànto, jàntó"
 description: "Forme écrite janto : jànto, jàntó (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,10 +22,14 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - prendre soin, faire attention
-    - *ex.* i bɛna n janto denw la. — Je vais m’occuper des enfants.
-    - *ex.* i janto a la. — Prends en soins.
-    - *ex.* i janto kɔnɔnin na. — Prends soin de l'oiseau.
-    - *ex.* i janto i yɛrɛ la, bana juguw caya la dugubaw la. — Prends soin de toi, il y a beaucoup de mauvaises maladies qui circulent.
+    - *ex.* i bɛna n janto denw la.
+      — *Je vais m’occuper des enfants.*
+    - *ex.* i janto a la.
+      — *Prends en soins.*
+    - *ex.* i janto kɔnɔnin na.
+      — *Prends soin de l'oiseau.*
+    - *ex.* i janto i yɛrɛ la, bana juguw caya la dugubaw la.
+      — *Prends soin de toi, il y a beaucoup de mauvaises maladies qui circulent.*
     - *cf.* kɔrɔsi, mara, latanga
 
 ## jàntó

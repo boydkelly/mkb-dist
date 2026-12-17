@@ -4,7 +4,7 @@ title: "lɔnbaliya"
 description: "Entrée du lexique (julakan) : lɔnbaliya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - l'ignorance
-    - *ex.* lɔni ani lɔnibaliya o tɛ kelen ye. — La connaissance et l'ignorance sont deux choses différentes.
+    - *ex.* lɔni ani lɔnibaliya o tɛ kelen ye.
+      — *La connaissance et l'ignorance sont deux choses différentes.*
     - *cf.* lɔ́n
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

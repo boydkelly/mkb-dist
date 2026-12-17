@@ -4,7 +4,7 @@ title: "surundu — surundu, sùrundu, sùruntu, súrundu, súuru"
 description: "Forme écrite surundu : surundu, sùrundu, sùruntu, súrundu, súuru (youssouf, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,23 +25,27 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - faire couler (un liquide) en inclinant le contenant
-    - *ex.* i bɛ te surundu vɛri kɔnɔ — Fais couler le thé dans le verre.
+    - *ex.* i bɛ te surundu vɛri kɔnɔ
+      — *Fais couler le thé dans le verre.*
 
 ## sùrundu
 
 *bamadaba (bm)*
 
 - (v vt) faire glisser
-  - faire un noeud coulant
-    - *ex.* ù yé  jùru sùruntu  sònyalikɛla bólo lá — ils ont attaché les mains du voleur
+- faire un noeud coulant
+    - *ex.* ù yé  jùru sùruntu  sònyalikɛla bólo lá
+      — *ils ont attaché les mains du voleur*
 
 ## súrundu
 
 *bamadaba (bm)*
 
 - (v vt) siffler avec mépris
-    - *ex.* ń'í yé né súrundu  nìn kɔ́... — si tu me fais encore ça ...! (sifflement)
-    - *ex.* á má ɲɔ́gɔn súuru — vous ne vous êtes pas disputés
+    - *ex.* ń'í yé né súrundu  nìn kɔ́...
+      — *si tu me fais encore ça ...! (sifflement)*
+    - *ex.* á má ɲɔ́gɔn súuru
+      — *vous ne vous êtes pas disputés*
 
 ## súrundu
 

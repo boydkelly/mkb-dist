@@ -4,7 +4,7 @@ title: "julaya — julaya, jùlaya"
 description: "Forme écrite julaya : julaya, jùlaya (julakan, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,17 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - commerce
-    - *ex.* n ka julaya kɛ wari sɔrɔ — J'ai fait du commerce pour gagner de l'argent.
-  - le fait d'être jula
+    - *ex.* n ka julaya kɛ wari sɔrɔ
+      — *J'ai fait du commerce pour gagner de l'argent.*
+- le fait d'être jula
 
 ## julaya
 
 *coulibaly (dyu)*
 
 - commerce
-    - *ex.* n ka julaya kɛ wari sɔrɔ — J'ai fait du commerce pour gagner de l'argent
+    - *ex.* n ka julaya kɛ wari sɔrɔ
+      — *J'ai fait du commerce pour gagner de l'argent*
 
 ## jùlaya
 

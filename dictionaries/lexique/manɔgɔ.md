@@ -1,33 +1,43 @@
 ---
 type: Lexeme
-title: "mànɔgɔ"
-description: "Entrée du lexique (bamadaba) : mànɔgɔ, 2 sens."
+title: "manɔgɔ — manɔgɔ, mànɔgɔ"
+description: "Forme écrite manɔgɔ : manɔgɔ, mànɔgɔ (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
-x-lang: bm
-x-langs: [bm]
+  - dyu
+x-langs: [bm, dyu]
 x-form: "manɔgɔ"
 x-form-loose: "manogo"
-x-surfaces: ["mànɔgɔ"]
-x-dicts: [bamadaba]
+x-surfaces:
+  - "manɔgɔ"
+  - "mànɔgɔ"
+x-dicts: [julakan, bamadaba]
 ---
+
+## mànɔgɔ
+
+*julakan (dyu)*
+
+- (n) silure
+    - *ex.* Ji min ye bɔ ra manɔgɔ da o le suman.
+      — *L’eau qui sort de la gueule du silure est fraiche.*
 
 ## mànɔgɔ
 
 *bamadaba (bm)*
 
 - (n) silure
-  - silure
+- silure
 
 ## mànɔgɔ
 
 *bamadaba (bm)*
 
 - (v vt) gâter
-  - médire
+- médire
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

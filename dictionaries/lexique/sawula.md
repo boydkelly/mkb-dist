@@ -4,7 +4,7 @@ title: "sawula — sawula, sáwula"
 description: "Forme écrite sawula : sawula, sáwula (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - forme, aspect
-    - *ex.* a sawula dafa la. — Sa forme est pleine. / Elle est en pleine forme.
+    - *ex.* a sawula dafa la.
+      — *Sa forme est pleine. / Elle est en pleine forme.*
 
 ## sáwula
 
 *youssouf (dyu)*
 
 - forme, aspect
-    - *ex.* a sawula dafa la — Sa forme est pleine. ;  Elle est en pleine forme.
+    - *ex.* a sawula dafa la
+      — *Sa forme est pleine. ;  Elle est en pleine forme.*
 
 ## sáwula
 
 *coulibaly (dyu)*
 
 - forme, aspect
-    - *ex.* a sawula dafala — Sa forme est pleine / Elle est en pleine forme.
+    - *ex.* a sawula dafala
+      — *Sa forme est pleine / Elle est en pleine forme.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

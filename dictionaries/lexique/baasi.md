@@ -4,7 +4,7 @@ title: "baasi — baasi, báasi"
 description: "Forme écrite baasi : baasi, báasi (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,23 +22,29 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - ennuis, chose grave.
-    - *ex.* n ma se ka taga bi. baasi tɛ, sini i bɛna taga. — Je n’ai pas pu partir aujourd’hui. Ce n’est pas grave, demain tu partiras.
-    - *ex.* domunifenw sɔngɔ yɛlɛ la, o kɛ la baasi ye. — Le prix des denrées alimentaires a augmenté, c’est grave.
+    - *ex.* n ma se ka taga bi. baasi tɛ, sini i bɛna taga.
+      — *Je n’ai pas pu partir aujourd’hui. Ce n’est pas grave, demain tu partiras.*
+    - *ex.* domunifenw sɔngɔ yɛlɛ la, o kɛ la baasi ye.
+      — *Le prix des denrées alimentaires a augmenté, c’est grave.*
 
 ## baasi
 
 *sante (bm)*
 
 - mal, inconvénient
-    - *ex.* baasima — affaire causant du tort
+    - *ex.* baasima
+      — *affaire causant du tort*
 
 ## báasi
 
 *bamadaba (bm)*
 
 - (n) mal
-    - *ex.* báasi tɛ́ — d'accord, c'est entendu
-    - *ex.* ò tɛ́  báasi yé — il n'y a pas d'inconvénient
-    - *ex.* ní  à má kɛ́  báasi yé  á bólo — si vous n'y voyez pas d'inconvénient
+    - *ex.* báasi tɛ́
+      — *d'accord, c'est entendu*
+    - *ex.* ò tɛ́  báasi yé
+      — *il n'y a pas d'inconvénient*
+    - *ex.* ní  à má kɛ́  báasi yé  á bólo
+      — *si vous n'y voyez pas d'inconvénient*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

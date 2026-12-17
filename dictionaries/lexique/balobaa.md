@@ -4,7 +4,7 @@ title: "balobaa — bálo baga, bálobaa"
 description: "Forme écrite balobaa : bálo baga, bálobaa (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) celui qui donne la vie
-    - *ex.* É dè yé  òlu bɛ́ɛ bálobaga yé — c'est  toi qui donne la vie à chaque créature ( Né 9, 6)
+    - *ex.* É dè yé  òlu bɛ́ɛ bálobaga yé
+      — *c'est  toi qui donne la vie à chaque créature ( Né 9, 6)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

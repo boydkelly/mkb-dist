@@ -4,7 +4,7 @@ title: "subagaya — sú baa ya, súbagaya"
 description: "Forme écrite subagaya : sú baa ya, súbagaya (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n.) sorcellerie
-    - *ex.* mɔgɔ min ma subagaya la, subaga tɛ se o tigi la. — Le sorcier n'a pas de pouvoir à celui qui ne croit pas à la sorcellerie.
+    - *ex.* mɔgɔ min ma subagaya la, subaga tɛ se o tigi la.
+      — *Le sorcier n'a pas de pouvoir à celui qui ne croit pas à la sorcellerie.*
     - *cf. syn.* jinamoriya, suya
 
 ## súbagaya

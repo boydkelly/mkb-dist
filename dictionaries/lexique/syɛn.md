@@ -4,7 +4,7 @@ title: "syɛn — shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲ�
 description: "Forme écrite syɛn : shyɛ̀n, shyɛ́n, syɛ̀n, syɛ́n, sìɲɛ, síɲɛ, síɲɛn, sɛ́n (bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,14 +29,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) miel pur
-    - *ex.* wàa dɔ́ yé  dén yé, wàa dɔ́ yé  nkàmo yé, wàa dɔ́ yé  ɛ́n yé — certaines alvéoles sont (remplies de) couvain,certaines sont (remplies de) pollen, certaines sont (remplies de) miel
+    - *ex.* wàa dɔ́ yé  dén yé, wàa dɔ́ yé  nkàmo yé, wàa dɔ́ yé  ɛ́n yé
+      — *certaines alvéoles sont (remplies de) couvain,certaines sont (remplies de) pollen, certaines sont (remplies de) miel*
 
 ## syɛ̀n
 
 *bamadaba (bm)*
 
 - (v vt) remplir de miel
-    - *ex.* dí syɛ̀nnen — la ruche est remplie de miel
+    - *ex.* dí syɛ̀nnen
+      — *la ruche est remplie de miel*
     - *ex.* ŋúnu syɛ̀nnen dòn
 
 ## syɛ̀n
@@ -44,7 +46,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) lutte
-    - *ex.* shyɛ̀n bɔ́ — faire la lutte, lutter
+    - *ex.* shyɛ̀n bɔ́
+      — *faire la lutte, lutter*
     - *ex.* shyɛ̀n tà
     - *cf. syn.* báari
 

@@ -4,7 +4,7 @@ title: "ɲɛnatigɛ — ɲɛ́natigɛ, ɲɛ́natìgɛ"
 description: "Forme écrite ɲɛnatigɛ : ɲɛ́natigɛ, ɲɛ́natìgɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,8 +29,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi/vr) devenir raisonnable
-    - *ex.* à tùn má ɲɛ́natigɛ kósɛbɛ — il n'avait pas tout à fait l'âge de raison
-  - reprendre ses sens
-    - *ex.* wúli k'í ɲɛ́natigɛ ! — lève-toi, reprends tes esprits !
+    - *ex.* à tùn má ɲɛ́natigɛ kósɛbɛ
+      — *il n'avait pas tout à fait l'âge de raison*
+- reprendre ses sens
+    - *ex.* wúli k'í ɲɛ́natigɛ !
+      — *lève-toi, reprends tes esprits !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

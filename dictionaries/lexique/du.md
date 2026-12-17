@@ -4,7 +4,7 @@ title: "du — du, dù, dùn, dú"
 description: "Forme écrite du : du, dù, dùn, dú (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,23 +24,26 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - famille, cour
-    - *ex.* du tigi — chef de famille
-    - *ex.* fa du — domicile du père
-    - *ex.* du kɛnɛ — cour intérieure
+    - *ex.* du tigi
+      — *chef de famille*
+    - *ex.* fa du
+      — *domicile du père*
+    - *ex.* du kɛnɛ
+      — *cour intérieure*
 
 ## dù
 
 *bamadaba (bm)*
 
 - (v) courber
-  - être feint
-  - cailler
+- être feint
+- cailler
 
 ## dú
 
 *bamadaba (bm)*
 
 - (n) maison
-  - maisonnée
+- maisonnée
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

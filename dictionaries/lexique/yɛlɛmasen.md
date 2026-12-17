@@ -4,7 +4,7 @@ title: "yɛ̀lɛmasen"
 description: "Entrée du lexique (bamadaba) : yɛ̀lɛmasen, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) changement de rythme
-    - *ex.* kà yɛ̀lɛmasen ɲúman dòn fúnankɛnin kɔ́rɔ — proposer aux adolescents de bons changments de comportement (LD p.5)
+    - *ex.* kà yɛ̀lɛmasen ɲúman dòn fúnankɛnin kɔ́rɔ
+      — *proposer aux adolescents de bons changments de comportement (LD p.5)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

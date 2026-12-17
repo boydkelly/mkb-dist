@@ -4,7 +4,7 @@ title: "donso — donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ"
 description: "Forme écrite donso : donso, doso, dozo, dònso, dònsɔcɛ, dɔnsɔcɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,27 +26,36 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - chasseur
-    - *ex.* donso bɛ taga kongo kɔnɔ ka sogo faga. — Le chasseur va en brousse pour tuer l'animal.
-    - *ex.* donsoya ka gwɛlɛ. — La chasse est difficile.
-    - *ex.* donsocɛ tɛ siran. — Le chasseur n'a pas peur.
+    - *ex.* donso bɛ taga kongo kɔnɔ ka sogo faga.
+      — *Le chasseur va en brousse pour tuer l'animal.*
+    - *ex.* donsoya ka gwɛlɛ.
+      — *La chasse est difficile.*
+    - *ex.* donsocɛ tɛ siran.
+      — *Le chasseur n'a pas peur.*
 
 ## dònso
 
 *youssouf (dyu)*
 
 - chasseur
-    - *ex.* donsow bɛ sogo faga lon o lon. — Les chasseurs tuent un animal chaque jour.
-    - *ex.* donsoya ka gbɛlɛ. — La chasse est difficile.
-    - *ex.* donsocɛ tɛ siran. — Le chasseur n’a pas peur.
+    - *ex.* donsow bɛ sogo faga lon o lon.
+      — *Les chasseurs tuent un animal chaque jour.*
+    - *ex.* donsoya ka gbɛlɛ.
+      — *La chasse est difficile.*
+    - *ex.* donsocɛ tɛ siran.
+      — *Le chasseur n’a pas peur.*
 
 ## dònso
 
 *coulibaly (dyu)*
 
 - chasseur
-    - *ex.* donso be taa kongo kɔnɔ ka sogo faga — Le chasseur va en brousse pour tuer l'animal
-    - *ex.* donsoya ka gbɛlɛ — La chasse est difficile
-    - *ex.* donsocɛ tɛ siran — Le chasseur n'a pas peur
+    - *ex.* donso be taa kongo kɔnɔ ka sogo faga
+      — *Le chasseur va en brousse pour tuer l'animal*
+    - *ex.* donsoya ka gbɛlɛ
+      — *La chasse est difficile*
+    - *ex.* donsocɛ tɛ siran
+      — *Le chasseur n'a pas peur*
 
 ## dònso
 

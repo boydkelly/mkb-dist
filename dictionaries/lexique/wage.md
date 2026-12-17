@@ -4,7 +4,7 @@ title: "wàge"
 description: "Entrée du lexique (bamadaba) : wàge, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) annonce publique
-    - *ex.* ní  sà y'í cín, ò wàge tɛ́ dá — si le serpent te pique, on n'en fait pas une annonce publique
+    - *ex.* ní  sà y'í cín, ò wàge tɛ́ dá
+      — *si le serpent te pique, on n'en fait pas une annonce publique*
     - *cf. syn.* wélewele
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

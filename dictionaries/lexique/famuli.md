@@ -4,7 +4,7 @@ title: "famuli — famuli, famuliya"
 description: "Forme écrite famuli : famuli, famuliya (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - compréhension
-    - *ex.* mɔgɔ hakiliman bɛ famuli ɲinina. — L'homme sage cherche la compréhension.
+    - *ex.* mɔgɔ hakiliman bɛ famuli ɲinina.
+      — *L'homme sage cherche la compréhension.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "wárawarawara"
 description: "Entrée du lexique (bamadaba) : wárawarawara, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (onomat) clair
-    - *ex.* ń'á y'á sɔ̀rɔ : dòlo jɛ́len wárawarawara dòn, ù b'á fɔ́ kó : dòlo ká dí — alors si l'étoile (du matin) est très brillante,ils disent  : 'l'étoile est favorable' (pour faire la circoncision)
+    - *ex.* ń'á y'á sɔ̀rɔ : dòlo jɛ́len wárawarawara dòn, ù b'á fɔ́ kó : dòlo ká dí
+      — *alors si l'étoile (du matin) est très brillante,ils disent  : 'l'étoile est favorable' (pour faire la circoncision)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

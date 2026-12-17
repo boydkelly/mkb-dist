@@ -4,7 +4,7 @@ title: "badenya — badenya, bádenya"
 description: "Forme écrite badenya : badenya, bádenya (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - fraternité, amitié intime
-    - *ex.* Badenyakɛlɛ bɛ sisi bɔ, nka a tɛ mana. — Une dispute entre frères fait de la fumée mais ne s'enflamme pas.
+    - *ex.* Badenyakɛlɛ bɛ sisi bɔ, nka a tɛ mana.
+      — *Une dispute entre frères fait de la fumée mais ne s'enflamme pas.*
     - *cf.* báden
 
 ## bádenya
@@ -50,9 +51,11 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) fraternité
-    - *ex.* bádenya ká dí — les enfants de la même mère s'aiment bien
-  - amour familial
-    - *ex.* bádenya tíɲɛna — l'entente fraternelle a disparu
-  - entente
+    - *ex.* bádenya ká dí
+      — *les enfants de la même mère s'aiment bien*
+- amour familial
+    - *ex.* bádenya tíɲɛna
+      — *l'entente fraternelle a disparu*
+- entente
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

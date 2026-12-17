@@ -4,7 +4,7 @@ title: "sula — sula, sura, sòla, sùla, sùra"
 description: "Forme écrite sula : sula, sura, sòla, sùla, sùra (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - singe
-    - *ex.* Sulaw tɛ ɲɔgɔn kɔnɔ kabakariyɔrɔ ra. — Les singes ne s'attendent pas pour commencer à manger le maïs.
-    - *ex.* Ala ka sula lɔn kojugukɛbaga ye, k’a to a kana yeri kɛ su fɛ. — Dieu sait que le singe est mauvais, c’est pourquoi il ne lui a pas permis de voir la nuit.
+    - *ex.* Sulaw tɛ ɲɔgɔn kɔnɔ kabakariyɔrɔ ra.
+      — *Les singes ne s'attendent pas pour commencer à manger le maïs.*
+    - *ex.* Ala ka sula lɔn kojugukɛbaga ye, k’a to a kana yeri kɛ su fɛ.
+      — *Dieu sait que le singe est mauvais, c’est pourquoi il ne lui a pas permis de voir la nuit.*
 
 ## sùla
 

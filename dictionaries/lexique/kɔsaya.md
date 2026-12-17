@@ -4,7 +4,7 @@ title: "kɔ́saya"
 description: "Entrée du lexique (bamadaba) : kɔ́saya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) être récent
-  - tarder
+- tarder
     - *ex.* Múruja sìgi kɔ́sayara / sàɲɔ bɛ́ kɔ́saya kà mɔ̀
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "balibali — balibali, bálibali"
 description: "Forme écrite balibali : balibali, bálibali (julakan, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - excessivement
-    - *ex.* to gwanna balibali — Le to est excessivement chaud.
+    - *ex.* to gwanna balibali
+      — *Le to est excessivement chaud.*
     - *cf. syn.* kojugu
 
 ## bálibali
@@ -30,7 +31,8 @@ x-dicts: [julakan, coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - excessivement
-    - *ex.* to gbanna balibali — Le to est excessivement chaud
+    - *ex.* to gbanna balibali
+      — *Le to est excessivement chaud*
 
 ## bálibali
 

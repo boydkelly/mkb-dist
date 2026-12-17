@@ -4,7 +4,7 @@ title: "nimaaninya — nìmaaninya, nìmɔgɔ nin ya"
 description: "Forme écrite nimaaninya : nìmaaninya, nìmɔgɔ nin ya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) relations de plaisanterie
-    - *ex.* nìmaaninya yé  cógo fìla yé  án fɛ̀ : í kɔ̀rɔkɛ mùso...í mùso dɔ́gɔnin ò cɛ̀man fàra  mùsoman kàn — la (relation de parenté dite) 'nimaaninya'existe chez nous de deux façons : (entre toi et) les femmes de tes frères aînés, (de plus, entre toi et) les cadets ou les cadettes de ta femme
+    - *ex.* nìmaaninya yé  cógo fìla yé  án fɛ̀ : í kɔ̀rɔkɛ mùso...í mùso dɔ́gɔnin ò cɛ̀man fàra  mùsoman kàn
+      — *la (relation de parenté dite) 'nimaaninya'existe chez nous de deux façons : (entre toi et) les femmes de tes frères aînés, (de plus, entre toi et) les cadets ou les cadettes de ta femme*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

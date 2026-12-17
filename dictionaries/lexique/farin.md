@@ -4,7 +4,7 @@ title: "fárin"
 description: "Entrée du lexique (julakan, bamadaba) : fárin, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,20 +20,26 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (vs.) célèbre
-    - *ex.* Bamori tun ye donso farin ye. — Bamori était un chasseur célèbre.
-  - sévère / méchant
-    - *ex.* nɛnɛ ka farin. — Le froid est sévère.
+    - *ex.* Bamori tun ye donso farin ye.
+      — *Bamori était un chasseur célèbre.*
+- sévère / méchant
+    - *ex.* nɛnɛ ka farin.
+      — *Le froid est sévère.*
 
 ## fárin
 
 *bamadaba (bm)*
 
 - (vq/adj) fort
-    - *ex.* tìle mán fárin bì — le soleil n'est pas brûlant aujourd'hui
-    - *ex.* fòronto ká fárin — le piment pique
-  - courageux
-    - *ex.* nìn dònso ká fárin — ce chasseur est brave (il fait face)
-  - brutal
-    - *ex.* wáajuli tùn ká fárin — le sermon était sévère
+    - *ex.* tìle mán fárin bì
+      — *le soleil n'est pas brûlant aujourd'hui*
+    - *ex.* fòronto ká fárin
+      — *le piment pique*
+- courageux
+    - *ex.* nìn dònso ká fárin
+      — *ce chasseur est brave (il fait face)*
+- brutal
+    - *ex.* wáajuli tùn ká fárin
+      — *le sermon était sévère*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

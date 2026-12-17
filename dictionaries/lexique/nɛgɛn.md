@@ -4,7 +4,7 @@ title: "nɛgɛn — nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn"
 description: "Forme écrite nɛgɛn : nɛgɛ, nɛgɛn, nɛ̀gɛ, nɛ̀gɛn, nɛ́gɛn (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,28 +26,31 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - flatter
-    - *ex.* a ka den nɛgɛn. — Il a flatté l'enfant.
+    - *ex.* a ka den nɛgɛn.
+      — *Il a flatté l'enfant.*
 
 ## nɛ̀gɛn
 
 *youssouf (dyu)*
 
 - flatter
-    - *ex.* a ka den nɛgɛ — Il a flatté l’enfant.
+    - *ex.* a ka den nɛgɛ
+      — *Il a flatté l’enfant.*
 
 ## nɛ̀gɛn
 
 *coulibaly (dyu)*
 
 - flatter
-    - *ex.* a ka den nɛgɛn — Il a flatté l'enfant
+    - *ex.* a ka den nɛgɛn
+      — *Il a flatté l'enfant*
 
 ## nɛ́gɛn
 
 *bamadaba (bm)*
 
 - (v vt) flatter
-  - rouler qn
+- rouler qn
 
 ## nɛ́gɛn
 

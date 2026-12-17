@@ -4,7 +4,7 @@ title: "saga — saga, sàga"
 description: "Forme écrite saga : saga, sàga (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,24 +22,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - mouton
-    - *ex.* sagajigi — bélier
-    - *ex.* sagamuso, sagadenin, sagaden — brebis, agneau
+    - *ex.* sagajigi
+      — *bélier*
+    - *ex.* sagamuso, sagadenin, sagaden
+      — *brebis, agneau*
 
 ## sàga
 
 *youssouf (dyu)*
 
 - mouton
-    - *ex.* sagajigi — Bélier
-    - *ex.* sagamuso, sagadenin — Brebis, agneau
+    - *ex.* sagajigi
+      — *Bélier*
+    - *ex.* sagamuso, sagadenin
+      — *Brebis, agneau*
 
 ## sàga
 
 *coulibaly (dyu)*
 
 - mouton
-    - *ex.* sagajigi — bélier
-    - *ex.* sagamuso, sagadenin — brebis, agneau
+    - *ex.* sagajigi
+      — *bélier*
+    - *ex.* sagamuso, sagadenin
+      — *brebis, agneau*
 
 ## sàga
 

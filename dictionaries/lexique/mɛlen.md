@@ -4,7 +4,7 @@ title: "mɛlen — mɛ̀len, mɛ̀ɛn"
 description: "Forme écrite mɛlen : mɛ̀len, mɛ̀ɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (prn) quoi
-    - *ex.* mɛ̀len b'á lá ? — qu'est-ce qu'il a ? (maladie)
+    - *ex.* mɛ̀len b'á lá ?
+      — *qu'est-ce qu'il a ? (maladie)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "gwɛlɛ — gbɛlɛ, gwɛlɛ, gwɛrɛn, gwɛ̀lɛ"
 description: "Forme écrite gwɛlɛ : gbɛlɛ, gwɛlɛ, gwɛrɛn, gwɛ̀lɛ (julakan, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,12 +25,17 @@ x-dicts: [julakan, sante]
 *julakan (dyu)*
 
 - (vs.) dur
-    - *ex.* nɛgɛ ka gwɛlɛ. — Le fer est dur.
-    - *ex.* Yiriden gwɛrɛn bɛ se ka ben yiriden mɔnin ɲa. — Le fruit vert peut tomber avant le fruit mûr.
-  - difficile
-    - *ex.* a ka gwɛlɛ dɛ! a man nɔgɔ! — C'est très difficile! Ce n'est pas facile!
-    - *ex.* julakan man gwɛlɛ. — La langue dioula n'est pas difficile.
-    - *ex.* Musa ko musokow ye kow gwɛlɛman ye. — Moussa dit que les 'affaires de femmes' sont difficiles.
+    - *ex.* nɛgɛ ka gwɛlɛ.
+      — *Le fer est dur.*
+    - *ex.* Yiriden gwɛrɛn bɛ se ka ben yiriden mɔnin ɲa.
+      — *Le fruit vert peut tomber avant le fruit mûr.*
+- difficile
+    - *ex.* a ka gwɛlɛ dɛ! a man nɔgɔ!
+      — *C'est très difficile! Ce n'est pas facile!*
+    - *ex.* julakan man gwɛlɛ.
+      — *La langue dioula n'est pas difficile.*
+    - *ex.* Musa ko musokow ye kow gwɛlɛman ye.
+      — *Moussa dit que les 'affaires de femmes' sont difficiles.*
     - *cf.* gbɛman
 
 ## gwɛlɛ

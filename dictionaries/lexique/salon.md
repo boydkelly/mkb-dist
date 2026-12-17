@@ -4,7 +4,7 @@ title: "salon — salon, sálon, sánwo"
 description: "Forme écrite salon : salon, sálon, sánwo (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - l'année passée
-    - *ex.* salon diyara Musa fɛ. — L'année passée a été bénéfique pour Moussa.
+    - *ex.* salon diyara Musa fɛ.
+      — *L'année passée a été bénéfique pour Moussa.*
     - *cf.* ɲinan
 
 ## sálon
@@ -31,21 +32,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - l’année passée
-    - *ex.* salon diya la Musa fɛ — L’année passée a été bénéfique pour Moussa.
+    - *ex.* salon diya la Musa fɛ
+      — *L’année passée a été bénéfique pour Moussa.*
 
 ## sálon
 
 *coulibaly (dyu)*
 
 - l'année passée
-    - *ex.* salon diyara Musa fɛ — L'année passée a été bénéfique pour Moussa
+    - *ex.* salon diyara Musa fɛ
+      — *L'année passée a été bénéfique pour Moussa*
 
 ## salon
 
 *sante (bm)*
 
 - l’an dernier
-    - *ex.* salonnasini — il y a deux ans
+    - *ex.* salonnasini
+      — *il y a deux ans*
 
 ## sálon
 

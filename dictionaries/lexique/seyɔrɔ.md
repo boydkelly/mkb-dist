@@ -4,7 +4,7 @@ title: "seyɔrɔ"
 description: "Entrée du lexique (julakan) : seyɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - destination
-    - *ex.* A bori la ka bɔ janko a bɛ se a seyɔrɔ la jonan. — Il est sorti vite pour qu'il arrive à sa destination tôt.
+    - *ex.* A bori la ka bɔ janko a bɛ se a seyɔrɔ la jonan.
+      — *Il est sorti vite pour qu'il arrive à sa destination tôt.*
     - *cf.* yɔ́rɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

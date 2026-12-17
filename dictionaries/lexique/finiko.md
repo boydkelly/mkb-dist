@@ -4,7 +4,7 @@ title: "finiko — finiko, fìniko"
 description: "Forme écrite finiko : finiko, fìniko (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,8 +28,10 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) lessive
-    - *ex.* à bɛ́  fìniko lá — elle fait la lessive
-  - règles
-    - *ex.* à bɛ́  fìniko lá — elle a ses règles
+    - *ex.* à bɛ́  fìniko lá
+      — *elle fait la lessive*
+- règles
+    - *ex.* à bɛ́  fìniko lá
+      — *elle a ses règles*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kannakolon — kannakolon, kán nan kolon, kánnakolon"
 description: "Forme écrite kannakolon : kannakolon, kán nan kolon, kánnakolon (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj/n) torse nu
-  - pauvre
-  - impuissant
+- pauvre
+- impuissant
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

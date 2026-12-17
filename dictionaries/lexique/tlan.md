@@ -4,7 +4,7 @@ title: "tlá(n)"
 description: "Entrée du lexique (coulibaly) : tlá(n), 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,14 +20,20 @@ x-dicts: [coulibaly]
 *coulibaly (dyu)*
 
 - partager, distribuer
-    - *ex.* facɛ ka jɛgɛ tla a denw cɛ — Le père a partagé le poisson entre ses enfants
-    - *ex.* mɛtiri ka liburuw tla denw na — Le maître a distribué les livres aux enfants
-  - diviser
-    - *ex.* tan ni looru tla saba — Divise quinze par trois
-    - *ex.* tlali kɛra ka ban — Le partage était déjà fait
-  - demi
-    - *ex.* n k kalo fla ni tlan kɛ yan — J'ai passé deux mois et demi ici
-  - finir
-    - *ex.* a tlala domunikɛ la — Il a fini de manger
+    - *ex.* facɛ ka jɛgɛ tla a denw cɛ
+      — *Le père a partagé le poisson entre ses enfants*
+    - *ex.* mɛtiri ka liburuw tla denw na
+      — *Le maître a distribué les livres aux enfants*
+- diviser
+    - *ex.* tan ni looru tla saba
+      — *Divise quinze par trois*
+    - *ex.* tlali kɛra ka ban
+      — *Le partage était déjà fait*
+- demi
+    - *ex.* n k kalo fla ni tlan kɛ yan
+      — *J'ai passé deux mois et demi ici*
+- finir
+    - *ex.* a tlala domunikɛ la
+      — *Il a fini de manger*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

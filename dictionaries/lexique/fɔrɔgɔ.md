@@ -4,7 +4,7 @@ title: "fɔrɔgɔ — fɔrɔgɔ, fɔ̀rɔgɔ"
 description: "Forme écrite fɔrɔgɔ : fɔrɔgɔ, fɔ̀rɔgɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,9 +23,11 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - couverture
-    - *ex.* lɛtɛrɛ fɔrɔgɔ feerela butiki la. — Les enveloppes se vendent dans la boutique.
-  - poussière
-    - *ex.* fɔɲɔ bɛ fɔrɔgɔ lawili. — Le vent souleve la poussière.
+    - *ex.* lɛtɛrɛ fɔrɔgɔ feerela butiki la.
+      — *Les enveloppes se vendent dans la boutique.*
+- poussière
+    - *ex.* fɔɲɔ bɛ fɔrɔgɔ lawili.
+      — *Le vent souleve la poussière.*
     - *cf. syn.* buguri
 
 ## fɔ̀rɔgɔ
@@ -33,13 +35,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - poussière
-    - *ex.* fɔnyɔ bɛ fɔrɔgɔ lawili — Le vent fait soulever la poussière.
+    - *ex.* fɔnyɔ bɛ fɔrɔgɔ lawili
+      — *Le vent fait soulever la poussière.*
 
 ## fɔ̀rɔgɔ
 
 *coulibaly (dyu)*
 
 - poussière
-    - *ex.* fɔnyɔ be fɔrɔgɔ lawili — Le vent fait soulever la poussière
+    - *ex.* fɔnyɔ be fɔrɔgɔ lawili
+      — *Le vent fait soulever la poussière*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

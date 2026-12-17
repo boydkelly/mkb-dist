@@ -4,7 +4,7 @@ title: "kulukulu — kulukulu, kúlukulu"
 description: "Forme écrite kulukulu : kulukulu, kúlukulu (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -46,7 +46,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) mortier
-  - grenier
+- grenier
     - *cf. syn.* mùnɛ
 
 ## kúlukulu

@@ -4,7 +4,7 @@ title: "diyabɔ — diyabɔ, díyabɔ"
 description: "Forme écrite diyabɔ : diyabɔ, díyabɔ (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - jouir de, profiter de
-    - *ex.* à ka ya waritigiya diyabɔ — Il a profité de sa fortune.
-    - *ex.* à kamelentɔ le sa la, à ma dunuya diyabɔ. — Il est mort jeune, il n’a pas joui de la vie.
+    - *ex.* à ka ya waritigiya diyabɔ
+      — *Il a profité de sa fortune.*
+    - *ex.* à kamelentɔ le sa la, à ma dunuya diyabɔ.
+      — *Il est mort jeune, il n’a pas joui de la vie.*
 
 ## díyabɔ
 

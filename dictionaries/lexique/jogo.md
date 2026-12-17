@@ -4,7 +4,7 @@ title: "jogo — jógo, júgo"
 description: "Forme écrite jogo : jógo, júgo (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - comportement
-    - *ex.* Amidu jogo man ɲi, o kosɔn teri tɛ a fɛ. — Amidu n'a pas d'amis à cause de son mauvais comportement.
-    - *ex.* Madu n’a dɔgɔcɛw jogo ye kelen ye. — Madou et ses peitis frères ont le même comportement.
+    - *ex.* Amidu jogo man ɲi, o kosɔn teri tɛ a fɛ.
+      — *Amidu n'a pas d'amis à cause de son mauvais comportement.*
+    - *ex.* Madu n’a dɔgɔcɛw jogo ye kelen ye.
+      — *Madou et ses peitis frères ont le même comportement.*
 
 ## jógo
 
@@ -36,6 +38,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) caractère
-    - *ex.* jógo b'á lá — il se conduit mal
+    - *ex.* jógo b'á lá
+      — *il se conduit mal*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

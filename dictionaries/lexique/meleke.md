@@ -4,7 +4,7 @@ title: "meleke — meleke, méleke"
 description: "Forme écrite meleke : meleke, méleke (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -40,9 +40,11 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v) entourer
-    - *ex.* fìni méleke  bólo lá — bander le bras(enrouler la bande autour du bras)
+    - *ex.* fìni méleke  bólo lá
+      — *bander le bras(enrouler la bande autour du bras)*
     - *ex.* bólo méleke  fìni ná
-  - faire un détour
-    - *ex.* í tílen  síra mà, kàna táa méleke  síra wɛ́rɛ fɛ̀ — prends directement cette route, ne fais pas de détour par un autre chemin
+- faire un détour
+    - *ex.* í tílen  síra mà, kàna táa méleke  síra wɛ́rɛ fɛ̀
+      — *prends directement cette route, ne fais pas de détour par un autre chemin*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tama — tama, taman, tàma, tàman, táma"
 description: "Forme écrite tama : tama, taman, tàma, tàman, táma (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,14 +25,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - un franc
-    - *ex.* tama kelen — un franc
+    - *ex.* tama kelen
+      — *un franc*
 
 ## táma
 
 *youssouf (dyu)*
 
 - un franc
-    - *ex.* tama kelen — Un franc
+    - *ex.* tama kelen
+      — *Un franc*
 
 ## tàma
 
@@ -45,7 +47,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *coulibaly (dyu)*
 
 - un franc
-    - *ex.* tama kelen — un franc
+    - *ex.* tama kelen
+      — *un franc*
 
 ## tama
 

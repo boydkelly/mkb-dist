@@ -4,7 +4,7 @@ title: "karon — kàron, nkàlo, nkàlon, nkàron, nkàson, nkàyon"
 description: "Forme écrite karon : kàron, nkàlo, nkàlon, nkàron, nkàson, nkàyon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,6 +26,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) devenir fibreux
-  - être dur à avaler
+- être dur à avaler
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kasi — kasi, kàsi, kási"
 description: "Forme écrite kasi : kasi, kàsi, kási (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,30 +23,39 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (v) pleurer
-    - *ex.* a bɛ kasi sisan. — Il pleure maintenant.
-    - *ex.* a b'a bamuso (la) kasi. — Il fait pleurer sa mère.
+    - *ex.* a bɛ kasi sisan.
+      — *Il pleure maintenant.*
+    - *ex.* a b'a bamuso (la) kasi.
+      — *Il fait pleurer sa mère.*
 - (n) pleurs
-    - *ex.* a ya kasi ka ca. — Il pleure beaucoup.
+    - *ex.* a ya kasi ka ca.
+      — *Il pleure beaucoup.*
 
 ## kási
 
 *youssouf (dyu)*
 
 - pleurer
-    - *ex.* a bɛ kasi sisan — Il pleure maintenant.
-    - *ex.* a b’a bamuso (la) kasi — Il fait pleurer sa mère.
-  - pleurs
-    - *ex.* a ya kasi ka ca — il pleure beaucoup.
+    - *ex.* a bɛ kasi sisan
+      — *Il pleure maintenant.*
+    - *ex.* a b’a bamuso (la) kasi
+      — *Il fait pleurer sa mère.*
+- pleurs
+    - *ex.* a ya kasi ka ca
+      — *il pleure beaucoup.*
 
 ## kasi
 
 *coulibaly (dyu)*
 
 - pleurer
-    - *ex.* a be kasi sisan — Il pleure maintenant
-    - *ex.* a b'a bamuso (la) kasi — Il fait pleurer sa mère
-  - pleurs
-    - *ex.* a ta kasi ka ca — Il pleure beaucoup
+    - *ex.* a be kasi sisan
+      — *Il pleure maintenant*
+    - *ex.* a b'a bamuso (la) kasi
+      — *Il fait pleurer sa mère*
+- pleurs
+    - *ex.* a ta kasi ka ca
+      — *Il pleure beaucoup*
 
 ## kàsi
 
@@ -59,10 +68,11 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) pleurer
-  - crier
-  - sonner
-  - chanter
-    - *ex.* dòno kàsira — le coq a chanté
-  - fermenter
+- crier
+- sonner
+- chanter
+    - *ex.* dòno kàsira
+      — *le coq a chanté*
+- fermenter
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

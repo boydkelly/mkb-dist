@@ -9,7 +9,7 @@ tags: []
 description: "Julakan Karan"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-12T16:53:43Z"
+  at: "2026-12-15T14:22:45Z"
 x-lang: "fr"
 x-category: "Language"
 x-term: ["pronouns","possession-alienable","possession-inalienable","noun-determiners","noun-articles","noun-demonstrative","noun-adjectives","verb-be-identity","noun-numbers","verb-be","tense-habitual","noun-nominalization","tense-progressive","aspect-eventual","tense-past","tense-imperfect","circumstantials-location","circumstantials-time","imperative","interrogative","subordination","comparative-superiority","comparative-equality","reported-speech"]

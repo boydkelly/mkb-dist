@@ -4,7 +4,7 @@ title: "masaya — màsaya, másaya"
 description: "Forme écrite masaya : màsaya, másaya (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,17 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) puissance royale
-    - *ex.* Ála y'á tó  à ká màsaya lá... — Dieu dans sa toute puissance ...
-  - royaume
+    - *ex.* Ála y'á tó  à ká màsaya lá...
+      — *Dieu dans sa toute puissance ...*
+- royaume
 
 ## màsaya
 
 *bamadaba (bm)*
 
 - (v vt) orner
-    - *ex.* kɔ̀nɔ sí bɛ́  à màsaya — les plumes de l'oiseau font sa gloire (prov)(les enfants font la fierté des parents)
+    - *ex.* kɔ̀nɔ sí bɛ́  à màsaya
+      — *les plumes de l'oiseau font sa gloire (prov)(les enfants font la fierté des parents)*
 
 ## másaya
 

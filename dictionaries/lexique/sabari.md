@@ -4,7 +4,7 @@ title: "sabari — sabali, sabari, sábari"
 description: "Forme écrite sabari : sabali, sabari, sábari (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,10 +23,13 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - pardon, excuse(z) moi
-    - *ex.* sabari, n teri, n ɲinɛna a kɔ ! — Excuse moi, mon ami, j'ai oublié ça !
-  - s'il te, vous plait, je te / vous en prie.
-    - *ex.* n kɔrɔcɛ, sabari, yafa n ma o ! — Grand frère, s'il te plaît, pardonne-moi !
-  - se soumettre
-    - *ex.* i ka kan k'i sabari i cɛ kɔrɔ. — Tu dois te soumettre à ton mari.
+    - *ex.* sabari, n teri, n ɲinɛna a kɔ !
+      — *Excuse moi, mon ami, j'ai oublié ça !*
+- s'il te, vous plait, je te / vous en prie.
+    - *ex.* n kɔrɔcɛ, sabari, yafa n ma o !
+      — *Grand frère, s'il te plaît, pardonne-moi !*
+- se soumettre
+    - *ex.* i ka kan k'i sabari i cɛ kɔrɔ.
+      — *Tu dois te soumettre à ton mari.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

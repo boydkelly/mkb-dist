@@ -4,7 +4,7 @@ title: "sɔnkɔrɔ — sɔnkɔrɔ, sɔ̀nkɔrɔ"
 description: "Forme écrite sɔnkɔrɔ : sɔnkɔrɔ, sɔ̀nkɔrɔ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,15 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n) vieille habitude
-    - *ex.* Dugumɛnɛnin sɔnkɔrɔ ye kinin ye. — Piquer, est une vieille habitude de la fourmi.
+    - *ex.* Dugumɛnɛnin sɔnkɔrɔ ye kinin ye.
+      — *Piquer, est une vieille habitude de la fourmi.*
 
 ## sɔ̀nkɔrɔ
 
 *bamadaba (bm)*
 
 - (n) vieille habitude
-    - *ex.* dùgumɛnɛ sɔ̀nkɔrɔ yé  cínni yé : (pró) — la vieille habitude de la fourmi est de piquer
+    - *ex.* dùgumɛnɛ sɔ̀nkɔrɔ yé  cínni yé : (pró)
+      — *la vieille habitude de la fourmi est de piquer*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "toli — toli, tori, tòli, tòri, tóli"
 description: "Forme écrite toli : toli, tori, tòli, tòri, tóli (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,27 +25,36 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - pourrir
-    - *ex.* wɔsɔw bɛ toli suma kɔnɔ. — Les patates pourrissent à l'humidité.
-    - *ex.* wɔsɔw bɛ toli sumaya la. — Les patates pourrissent lentement.
-    - *ex.* a bɛɛ tolila, baranda ani bananku. — Tout a pourri, les bananes et le manioc.
+    - *ex.* wɔsɔw bɛ toli suma kɔnɔ.
+      — *Les patates pourrissent à l'humidité.*
+    - *ex.* wɔsɔw bɛ toli sumaya la.
+      — *Les patates pourrissent lentement.*
+    - *ex.* a bɛɛ tolila, baranda ani bananku.
+      — *Tout a pourri, les bananes et le manioc.*
 
 ## tòli
 
 *youssouf (dyu)*
 
 - pourrir
-    - *ex.* kuw bɛ toli sumaya la — Les ignames pourrissent a l‘humidité.
-    - *ex.* bɛɛ toli la, baranda ani bananku — Tout a pourri, les bananes et le manioc.
-    - *ex.* den tolinin le — C’est un enfant gâté (pourri).
+    - *ex.* kuw bɛ toli sumaya la
+      — *Les ignames pourrissent a l‘humidité.*
+    - *ex.* bɛɛ toli la, baranda ani bananku
+      — *Tout a pourri, les bananes et le manioc.*
+    - *ex.* den tolinin le
+      — *C’est un enfant gâté (pourri).*
 
 ## tòli
 
 *coulibaly (dyu)*
 
 - pourrir
-    - *ex.* kuw be toli sumaya la — Les igames pourrissent à l'humidité
-    - *ex.* a bɛɛ tolila, baranda ani bananku — Tout a pourri, les bananes et le manioc
-    - *ex.* den tolilen lo — C'est un enfant gâté (Pourri)
+    - *ex.* kuw be toli sumaya la
+      — *Les igames pourrissent à l'humidité*
+    - *ex.* a bɛɛ tolila, baranda ani bananku
+      — *Tout a pourri, les bananes et le manioc*
+    - *ex.* den tolilen lo
+      — *C'est un enfant gâté (Pourri)*
 
 ## toli
 
@@ -59,22 +68,25 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj) décomposé
-    - *ex.* jítoli — eau polluée
+    - *ex.* jítoli
+      — *eau polluée*
 
 ## tòli
 
 *bamadaba (bm)*
 
 - (n) fermentation
-    - *ex.* dà dònna  tòli lá — on a fait fermenter les graines d'oseille
+    - *ex.* dà dònna  tòli lá
+      — *on a fait fermenter les graines d'oseille*
 
 ## tòli
 
 *bamadaba (bm)*
 
 - (v vi) gâter
-    - *ex.* sù tòlila, à kása bɔ́ra — le cadavre se décompose, il sent
-  - s'infecter
+    - *ex.* sù tòlila, à kása bɔ́ra
+      — *le cadavre se décompose, il sent*
+- s'infecter
 
 ## tóli
 

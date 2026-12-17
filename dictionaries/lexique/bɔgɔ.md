@@ -4,7 +4,7 @@ title: "bɔgɔ — bwà, bɔgɔ, bɔ̀gɔ"
 description: "Forme écrite bɔgɔ : bwà, bɔgɔ, bɔ̀gɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,30 +24,35 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - boue, terre
-    - *ex.* bɔgɔlaman ye bɔgɔ min na. — Terreuse, c'est ce qui contient la terre.
+    - *ex.* bɔgɔlaman ye bɔgɔ min na.
+      — *Terreuse, c'est ce qui contient la terre.*
 
 ## bɔ̀gɔ
 
 *youssouf (dyu)*
 
 - boue, terre
-    - *ex.* bɔgɔbon ka ca an ya dugu la — Il y a beaucoup de maison en terre dans notre village.
+    - *ex.* bɔgɔbon ka ca an ya dugu la
+      — *Il y a beaucoup de maison en terre dans notre village.*
 
 ## bɔ̀gɔ
 
 *coulibaly (dyu)*
 
 - boue, terre
-    - *ex.* bɔgɔlaman ye bɔgɔ min na — Terreuse, c'est ce qui contient la terre
+    - *ex.* bɔgɔlaman ye bɔgɔ min na
+      — *Terreuse, c'est ce qui contient la terre*
 
 ## bɔ̀gɔ
 
 *bamadaba (bm)*
 
 - (n) terre
-  - boue
-  - mortier
-    - *ex.* à bɛ́ sé  bɔ̀gɔ lá — c'est un bon maçon
-    - *ex.* í ká kìsɛ tɛ́  bɔ̀gɔ dún — tu es un bon tireur
+- boue
+- mortier
+    - *ex.* à bɛ́ sé  bɔ̀gɔ lá
+      — *c'est un bon maçon*
+    - *ex.* í ká kìsɛ tɛ́  bɔ̀gɔ dún
+      — *tu es un bon tireur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

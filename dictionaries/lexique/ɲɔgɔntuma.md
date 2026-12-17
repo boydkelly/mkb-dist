@@ -4,7 +4,7 @@ title: "ɲɔgɔntuma — ɲwàn tuma, ɲɔ̀gɔntuma, ɲɔ̀ɔn tuma"
 description: "Forme écrite ɲɔgɔntuma : ɲwàn tuma, ɲɔ̀gɔntuma, ɲɔ̀ɔn tuma (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,6 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) à pareil moment
-    - *ex.* síni ɲɔ̀gɔntuma — demain à la même heure
+    - *ex.* síni ɲɔ̀gɔntuma
+      — *demain à la même heure*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

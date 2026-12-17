@@ -4,7 +4,7 @@ title: "dɔrɔmɛ — dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null"
 description: "Forme écrite dɔrɔmɛ : dɔrɔmɛ, dɔ̀rɔmɛ, dɔ́rɔmɛ, null (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - cinq francs
-    - *ex.* malo dɔrɔmɛ mugan ta d’a ma. — Donne-lui du riz pour cent francs.
+    - *ex.* malo dɔrɔmɛ mugan ta d’a ma.
+      — *Donne-lui du riz pour cent francs.*
     - *cf. syn.* darasi
 
 ## dɔ́rɔmɛ

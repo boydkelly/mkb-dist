@@ -4,7 +4,7 @@ title: "banbaanciya — bàn baga nci ya, bànbaanciya"
 description: "Forme écrite banbaanciya : bàn baga nci ya, bànbaanciya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) mauvais vouloir
-    - *ex.* ù yé bànbaganciya kɛ́ à lá sènɲɛ cáman — que de fois, ils lui furent rebelles (Ps 78, 40) ... s'opposèrent à lui
+    - *ex.* ù yé bànbaganciya kɛ́ à lá sènɲɛ cáman
+      — *que de fois, ils lui furent rebelles (Ps 78, 40) ... s'opposèrent à lui*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

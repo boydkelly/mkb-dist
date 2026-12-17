@@ -4,7 +4,7 @@ title: "kalo — kalo, karo, kharo, kàlo, kálo"
 description: "Forme écrite kalo : kalo, karo, kharo, kàlo, kálo (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,44 +25,54 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - lune
-  - mois
-    - *ex.* ni kalo sala, n bɛ taga so. — Quand le mois sera fini, je partirai au village.
-    - *ex.* ne bɛ taga nin kalo tere mugan ni looru. — Je partirai le 25 de ce mois.
+- mois
+    - *ex.* ni kalo sala, n bɛ taga so.
+      — *Quand le mois sera fini, je partirai au village.*
+    - *ex.* ne bɛ taga nin kalo tere mugan ni looru.
+      — *Je partirai le 25 de ce mois.*
 
 ## kàlo
 
 *youssouf (dyu)*
 
 - lune
-  - mois
-    - *ex.* ni kalo sa la, n bɛna taga so. — Quand le mois sera fini, je partirai au village.
-    - *ex.* n bɛna taga kalo nin tere mugan ni looru la — Je partirai le 25 de ce mois.
+- mois
+    - *ex.* ni kalo sa la, n bɛna taga so.
+      — *Quand le mois sera fini, je partirai au village.*
+    - *ex.* n bɛna taga kalo nin tere mugan ni looru la
+      — *Je partirai le 25 de ce mois.*
 
 ## kàlo
 
 *coulibaly (dyu)*
 
 - lune
-  - mois
-    - *ex.* ni kalo sala, n be taa so — Quand le mois sera fini, je partirai au village
-    - *ex.* ne be taga nin kalo tle mugan ni looru — Je partirai le 25 de ce mois
+- mois
+    - *ex.* ni kalo sala, n be taa so
+      — *Quand le mois sera fini, je partirai au village*
+    - *ex.* ne be taga nin kalo tle mugan ni looru
+      — *Je partirai le 25 de ce mois*
 
 ## kalo
 
 *sante (bm)*
 
 - lune, mois lunaire
-    - *ex.* kalo kura — mois prochain
+    - *ex.* kalo kura
+      — *mois prochain*
 
 ## kálo
 
 *bamadaba (bm)*
 
 - (n) lune
-    - *ex.* kálo dònna  sú rɔ́ — la lune est dans l'ombre
-  - mois
-    - *ex.* kálo kúra — le mois prochain
-  - règles
-    - *ex.* à yé  kálo bìla — elle n'a pas eu ses règles
+    - *ex.* kálo dònna  sú rɔ́
+      — *la lune est dans l'ombre*
+- mois
+    - *ex.* kálo kúra
+      — *le mois prochain*
+- règles
+    - *ex.* à yé  kálo bìla
+      — *elle n'a pas eu ses règles*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

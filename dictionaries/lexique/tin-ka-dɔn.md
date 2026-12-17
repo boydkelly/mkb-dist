@@ -4,7 +4,7 @@ title: "tìn-kà-dɔ́n"
 description: "Entrée du lexique (bamadaba) : tìn-kà-dɔ́n, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) regret
-    - *ex.* né ká kɛ́len bɛ́ɛ tìn-kà-dɔ́n bɛ́ ń ná — je regrette tout ce que j'ai fait
+    - *ex.* né ká kɛ́len bɛ́ɛ tìn-kà-dɔ́n bɛ́ ń ná
+      — *je regrette tout ce que j'ai fait*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

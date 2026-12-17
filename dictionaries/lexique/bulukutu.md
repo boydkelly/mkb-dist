@@ -4,7 +4,7 @@ title: "búlukutu"
 description: "Entrée du lexique (bamadaba) : búlukutu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

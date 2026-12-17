@@ -4,7 +4,7 @@ title: "ɲɛgɛnɛ — nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ"
 description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,22 +26,26 @@ x-dicts: [julakan, sante, bamadaba]
 
 - (n) urine
 - (v) uriner
-    - *ex.* ɲɛgɛnɛ tɛ kɛ yan. — Interdit d'uriner ici.
-    - *ex.* den ka ɲɛgɛnɛ kɛ a yɛrɛ la. — L'enfant a uriné sur lui-même.
+    - *ex.* ɲɛgɛnɛ tɛ kɛ yan.
+      — *Interdit d'uriner ici.*
+    - *ex.* den ka ɲɛgɛnɛ kɛ a yɛrɛ la.
+      — *L'enfant a uriné sur lui-même.*
 
 ## ɲɛgɛnɛ
 
 *sante (bm)*
 
 - Urine
-    - *ex.* ɲɛgɛnɛ kɛ — ɲɛkɛnɛ kɛ = uriner
+    - *ex.* ɲɛgɛnɛ kɛ
+      — *ɲɛkɛnɛ kɛ = uriner*
 
 ## ɲɛ́gɛnɛ
 
 *bamadaba (bm)*
 
 - (n) urine
-    - *ex.* ɲɛ́gɛnɛ kɛ́ — uriner, pisser
+    - *ex.* ɲɛ́gɛnɛ kɛ́
+      — *uriner, pisser*
     - *cf. syn.* súgunɛ, súgunɛ kɛ́, báwuli
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

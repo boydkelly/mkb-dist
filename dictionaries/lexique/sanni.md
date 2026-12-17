@@ -4,7 +4,7 @@ title: "sànni"
 description: "Entrée du lexique (bamadaba) : sànni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) achat
-    - *ex.* sànni kɛ́'ń tɛ́ án fɛ̀ fɔ́lɔ — la traite (des arachides) n' a pas encore commencé chez nous
+    - *ex.* sànni kɛ́'ń tɛ́ án fɛ̀ fɔ́lɔ
+      — *la traite (des arachides) n' a pas encore commencé chez nous*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

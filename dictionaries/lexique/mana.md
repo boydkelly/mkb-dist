@@ -4,7 +4,7 @@ title: "mana — mana, màna, mànan, máa, mán', mána"
 description: "Forme écrite mana : mana, màna, mànan, máa, mán', mána (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - si
-    - *ex.* n mana a sɔrɔ, a bena diya n ye. — Si je le trouve, je serai content.
+    - *ex.* n mana a sɔrɔ, a bena diya n ye.
+      — *Si je le trouve, je serai content.*
     - *cf. syn.* ni
 
 ## mána
@@ -34,14 +35,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - si
-    - *ex.* n mana a sɔrɔ, a bɛna diya n ye — Si je le trouve, je serai content
+    - *ex.* n mana a sɔrɔ, a bɛna diya n ye
+      — *Si je le trouve, je serai content*
 
 ## mána
 
 *coulibaly (dyu)*
 
 - si
-    - *ex.* n mana a sɔrɔ, a bena diya n ye — Si je le trouve, je serai content
+    - *ex.* n mana a sɔrɔ, a bena diya n ye
+      — *Si je le trouve, je serai content*
 
 ## màna
 
@@ -55,7 +58,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) roche noire
-  - falaise rocheuse
+- falaise rocheuse
 
 ## màna
 
@@ -68,18 +71,22 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) latex
-    - *ex.* mána bɛ́  gɛ̀yin ná — il y a du latex dans la (liane) "gɛ̀yin"
-  - substance élastique
-  - résistance
-    - *ex.* né màmuso mána tìgɛlen dòn — ma grand'mère est à bout de forces
-  - substance brillante
+    - *ex.* mána bɛ́  gɛ̀yin ná
+      — *il y a du latex dans la (liane) "gɛ̀yin"*
+- substance élastique
+- résistance
+    - *ex.* né màmuso mána tìgɛlen dòn
+      — *ma grand'mère est à bout de forces*
+- substance brillante
 
 ## mána
 
 *bamadaba (bm)*
 
 - (pm) COND AFF
-    - *ex.* à máa nà, né wéle — quand il sera venu, appelle-moi !  quand il viendra, appelle-moi ! s'il vient, appelle-moi !
-    - *ex.* ò máa kɛ́... — si cela se produit, quand cela aura eu lieu, ensuite ...
+    - *ex.* à máa nà, né wéle
+      — *quand il sera venu, appelle-moi !  quand il viendra, appelle-moi ! s'il vient, appelle-moi !*
+    - *ex.* ò máa kɛ́...
+      — *si cela se produit, quand cela aura eu lieu, ensuite ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

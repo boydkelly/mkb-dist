@@ -4,7 +4,7 @@ title: "jáasi"
 description: "Entrée du lexique (bamadaba) : jáasi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire dépérir
-    - *ex.* kɔ́nɔganko bɛ́  mɔ̀gɔ jáasi — les soucis font maigrir les gens
-  - ruiner
-  - mépriser
+    - *ex.* kɔ́nɔganko bɛ́  mɔ̀gɔ jáasi
+      — *les soucis font maigrir les gens*
+- ruiner
+- mépriser
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

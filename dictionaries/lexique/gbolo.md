@@ -4,7 +4,7 @@ title: "gbolo — gbolo, gbòlo"
 description: "Forme écrite gbolo : gbolo, gbòlo (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,15 +22,17 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - peau
-  - tapis
-    - *ex.* seligbolo — Tapis de prière
+- tapis
+    - *ex.* seligbolo
+      — *Tapis de prière*
 
 ## gbòlo
 
 *coulibaly (dyu)*
 
 - peau
-  - tapis
-    - *ex.* seligbolo — tapis de prière
+- tapis
+    - *ex.* seligbolo
+      — *tapis de prière*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

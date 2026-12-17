@@ -4,7 +4,7 @@ title: "kɔmi — kɔmi, kɔ́mi"
 description: "Forme écrite kɔmi : kɔmi, kɔ́mi (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (conj) comme
-    - *ex.* a bɛ kɔmi a man kɛnɛ. — On dirait qu'il est malade.
-    - *ex.* a sen flɛ kɔmi sama sen. — Regarde sa jambe, elle ressemble à celle d'un éléphant.
+    - *ex.* a bɛ kɔmi a man kɛnɛ.
+      — *On dirait qu'il est malade.*
+    - *ex.* a sen flɛ kɔmi sama sen.
+      — *Regarde sa jambe, elle ressemble à celle d'un éléphant.*
     - *cf. syn.* i na fɔ, i ko
 
 ## kɔ́mi
@@ -32,23 +34,29 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - comme
-    - *ex.* a bɛ kɔmi a ma kɛnɛ — On dirait qu’il est malade.
-    - *ex.* a sen flɛ kɔmi sama sen — Regarde sa jambe, elle ressemble à celle d’un éléphant.
+    - *ex.* a bɛ kɔmi a ma kɛnɛ
+      — *On dirait qu’il est malade.*
+    - *ex.* a sen flɛ kɔmi sama sen
+      — *Regarde sa jambe, elle ressemble à celle d’un éléphant.*
 
 ## kɔ́mi
 
 *coulibaly (dyu)*
 
 - comme
-    - *ex.* a be kɔmi a man kɛnɛ — On dirait qu'il est malade
-    - *ex.* a sen flɛ kɔmi sama sen — Regarde sa jambe, elle ressemble à celle d'un éléphant
+    - *ex.* a be kɔmi a man kɛnɛ
+      — *On dirait qu'il est malade*
+    - *ex.* a sen flɛ kɔmi sama sen
+      — *Regarde sa jambe, elle ressemble à celle d'un éléphant*
 
 ## kɔ́mi
 
 *bamadaba (bm)*
 
 - (v vt) branler
-    - *ex.* ɲɛ́ kɔ́mi — ciller,cligner des yeux
-    - *ex.* kùn kɔ́mi — branler la tête
+    - *ex.* ɲɛ́ kɔ́mi
+      — *ciller,cligner des yeux*
+    - *ex.* kùn kɔ́mi
+      — *branler la tête*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

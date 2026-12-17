@@ -4,7 +4,7 @@ title: "pelu — pelu, pélu"
 description: "Forme écrite pelu : pelu, pélu (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,6 +28,7 @@ x-dicts: [youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) couper
-    - *ex.* sògo kóloma bɛ́ pélu — la viande avec des os se coupe (ainsi)
+    - *ex.* sògo kóloma bɛ́ pélu
+      — *la viande avec des os se coupe (ainsi)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

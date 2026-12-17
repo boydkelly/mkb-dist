@@ -4,7 +4,7 @@ title: "lafen — lafen, láfen"
 description: "Forme écrite lafen : lafen, láfen (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - couchette, lit
-    - *ex.* a ka lafenkura san a ya furuko kosɔn. — Il a acheté un nouveau lit pour son mariage.
+    - *ex.* a ka lafenkura san a ya furuko kosɔn.
+      — *Il a acheté un nouveau lit pour son mariage.*
 
 ## láfen
 
 *youssouf (dyu)*
 
 - couchette, lit
-    - *ex.* a ka lafen kura san a ya furuko kɔsɔn — Il a acheté un nouveau lit pour son mariage.
+    - *ex.* a ka lafen kura san a ya furuko kɔsɔn
+      — *Il a acheté un nouveau lit pour son mariage.*
 
 ## láfen
 
 *coulibaly (dyu)*
 
 - couchette, lit
-    - *ex.* a ka lafenkura san a ta furuko kɔsɔn — Il a acheté un nouveau lit pour son mariage
+    - *ex.* a ka lafenkura san a ta furuko kɔsɔn
+      — *Il a acheté un nouveau lit pour son mariage*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "fàantanya"
 description: "Entrée du lexique (bamadaba) : fàantanya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pauvreté
-    - *ex.* fàantanya bònyana  cógo ó cógo... — si grande que soit la pauvreté ...
+    - *ex.* fàantanya bònyana  cógo ó cógo...
+      — *si grande que soit la pauvreté ...*
 
 ## fàantanya
 

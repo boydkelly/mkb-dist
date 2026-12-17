@@ -4,7 +4,7 @@ title: "kùrumankɔ"
 description: "Entrée du lexique (bamadaba) : kùrumankɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) revenir en arrière
-    - *ex.* ń'í yé  tɛ̀nɛ tíɲɛ, í bɛ́ kùrumankɔ  ò rɔ́ — si tu enfreins l'interdit, tu régresses
+    - *ex.* ń'í yé  tɛ̀nɛ tíɲɛ, í bɛ́ kùrumankɔ  ò rɔ́
+      — *si tu enfreins l'interdit, tu régresses*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

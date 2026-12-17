@@ -4,7 +4,7 @@ title: "nyace — nyace, nyàce"
 description: "Forme écrite nyace : nyace, nyàce (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - utilité
-    - *ex.* nyace bɛ fen bɛɛ la — Chaque chose a une utilité.
+    - *ex.* nyace bɛ fen bɛɛ la
+      — *Chaque chose a une utilité.*
 
 ## nyàce
 
 *coulibaly (dyu)*
 
 - utilité
-    - *ex.* nyace be fen bɛɛ la — Chaque chose a une utilité
+    - *ex.* nyace be fen bɛɛ la
+      — *Chaque chose a une utilité*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

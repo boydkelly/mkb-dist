@@ -4,7 +4,7 @@ title: "buguri — buguri, bùgirin, bùguri"
 description: "Forme écrite buguri : buguri, bùgirin, bùguri (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - poussière
-    - *ex.* fɔɲɔ bɛ buguri lawili. — Le vent fait soulever la poussière.
+    - *ex.* fɔɲɔ bɛ buguri lawili.
+      — *Le vent fait soulever la poussière.*
     - *cf. syn.* fɔrɔgɔ
 
 ## bùguri
@@ -49,7 +50,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) cendre
-  - géomancie
-    - *ex.* à bɛ́  bùguri dá — il est devin
+- géomancie
+    - *ex.* à bɛ́  bùguri dá
+      — *il est devin*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

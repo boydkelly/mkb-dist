@@ -4,7 +4,7 @@ title: "jaabi — jaabi, jàabi, jáabi, láabi"
 description: "Forme écrite jaabi : jaabi, jàabi, jáabi, láabi (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (v) répondre
-    - *ex.* i bena jaabi cogo di ? — Comment vas-tu lui répondre ?
-    - *ex.* Musa jaabi. — Réponds à Moussa.
+    - *ex.* i bena jaabi cogo di ?
+      — *Comment vas-tu lui répondre ?*
+    - *ex.* Musa jaabi.
+      — *Réponds à Moussa.*
 
 ## jáabi
 
@@ -38,7 +40,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - répondre
-    - *ex.* Musa jaabi. — Réponds à Moussa.
+    - *ex.* Musa jaabi.
+      — *Réponds à Moussa.*
 
 ## jáabi
 
@@ -51,7 +54,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - répondre
-    - *ex.* Musa jaabi — Réponds à Moussa
+    - *ex.* Musa jaabi
+      — *Réponds à Moussa*
 
 ## jáabi
 
@@ -65,7 +69,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) répondre
-    - *ex.* à yé  à bá jáabi kó — il a répondu à sa mère que ...
+    - *ex.* à yé  à bá jáabi kó
+      — *il a répondu à sa mère que ...*
     - *cf. syn.* láminɛ, dáláminɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

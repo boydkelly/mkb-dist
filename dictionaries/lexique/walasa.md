@@ -4,7 +4,7 @@ title: "walasa — walasa, walisa, wáasa, wálasa, wálisa"
 description: "Forme écrite walasa : walasa, walisa, wáasa, wálasa, wálisa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - afin que… pour que…
-    - *ex.* a kɛ joona walasa an ye taga. — Fais vite afin que nous partions.
+    - *ex.* a kɛ joona walasa an ye taga.
+      — *Fais vite afin que nous partions.*
     - *cf. syn.* janko
 
 ## wálasa
@@ -33,20 +34,23 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - afin que... pour que…
-    - *ex.* a kɛ joonan walasa an ye taga — Fais-vite afin que nous partions.
+    - *ex.* a kɛ joonan walasa an ye taga
+      — *Fais-vite afin que nous partions.*
 
 ## wálasa
 
 *coulibaly (dyu)*
 
 - afin que… pour que…
-    - *ex.* a kɛ joona walasa an ye taga — Fais vite afin que nous partions
+    - *ex.* a kɛ joona walasa an ye taga
+      — *Fais vite afin que nous partions*
 
 ## wálasa
 
 *bamadaba (bm)*
 
 - (conj) pour que
-    - *ex.* wálasa  í kàna ɲìnɛ  ò kɔ́... — pour que tu ne l'oublies pas ...
+    - *ex.* wálasa  í kàna ɲìnɛ  ò kɔ́...
+      — *pour que tu ne l'oublies pas ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

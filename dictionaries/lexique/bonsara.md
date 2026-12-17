@@ -4,7 +4,7 @@ title: "bonsara — bonsara, bónsara"
 description: "Forme écrite bonsara : bonsara, bónsara (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - loyer
-    - *ex.* kalo o kalo, Musa n’a ya lutigi bɛ kɛlɛ bonsarako la — Chaque mois, Moussa et le propriétaire de cour se disputent à cause du loyer.
+    - *ex.* kalo o kalo, Musa n’a ya lutigi bɛ kɛlɛ bonsarako la
+      — *Chaque mois, Moussa et le propriétaire de cour se disputent à cause du loyer.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

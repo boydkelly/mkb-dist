@@ -4,7 +4,7 @@ title: "hɔrɔn — hɔrɔn, hɔ́rɔn"
 description: "Forme écrite hɔrɔn : hɔrɔn, hɔ́rɔn (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,9 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - homme libre, noble
-    - *ex.* hɔrɔnya — liberté, noblesse
-  - liberté
+    - *ex.* hɔrɔnya
+      — *liberté, noblesse*
+- liberté
     - *cf.* hɔrɔnya
 
 ## hɔ́rɔn
@@ -32,27 +33,30 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - homme libre, noble
-    - *ex.* hɔrɔnya — Liberté, noblesse
+    - *ex.* hɔrɔnya
+      — *Liberté, noblesse*
 
 ## hɔ́rɔn
 
 *coulibaly (dyu)*
 
 - homme libre, noble
-    - *ex.* hɔrɔnya — liberté, noblesse
+    - *ex.* hɔrɔnya
+      — *liberté, noblesse*
 
 ## hɔrɔn
 
 *sante (bm)*
 
 - personne libre, honnête, polie, loyale
-    - *ex.* hɔrɔnya — liberté, indépendance, noblesse, honnêteté
+    - *ex.* hɔrɔnya
+      — *liberté, indépendance, noblesse, honnêteté*
 
 ## hɔ́rɔn
 
 *bamadaba (bm)*
 
 - (adj/n) homme libre
-  - personne honnête
+- personne honnête
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

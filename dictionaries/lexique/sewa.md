@@ -4,7 +4,7 @@ title: "sewa — sawa, sewa, sàwa, sèwa"
 description: "Forme écrite sewa : sawa, sewa, sàwa, sèwa (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,13 +24,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - être content
-    - *ex.* a sewanin le bi — Il est content aujourd’hui.
+    - *ex.* a sewanin le bi
+      — *Il est content aujourd’hui.*
 
 ## sèwa
 
 *coulibaly (dyu)*
 
 - être content
-    - *ex.* a sewanin lo bi — Il est content aujourd'hui
+    - *ex.* a sewanin lo bi
+      — *Il est content aujourd'hui*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

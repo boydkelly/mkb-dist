@@ -4,7 +4,7 @@ title: "kunasini — kunasini, kúnasini"
 description: "Forme écrite kunasini : kunasini, kúnasini (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - avant-hier
-    - *ex.* kunasini kɔfɛ — un jour avant hier
+    - *ex.* kunasini kɔfɛ
+      — *un jour avant hier*
 
 ## kúnasini
 

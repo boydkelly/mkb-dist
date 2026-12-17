@@ -4,7 +4,7 @@ title: "nɛni — neni, nɛni, nɛnin, nɛ̀ni"
 description: "Forme écrite nɛni : neni, nɛni, nɛnin, nɛ̀ni (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -25,24 +25,31 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - insulter
-    - *ex.* Mɔgɔ, n’i worora, i bɛ nɛni, i bɛ kɔrɔfɔ. — Homme, si tu nais, tu seras insulté, tu seras critiqué.
-    - *ex.* Musa kumantɔ a ka mɔgɔw nɛni. — Musa a insulté des gens en parlant.
-    - *ex.* i ma cɛ gwansan nin nɛni mun kosɔn ? — Pourquoi n'as-tu pas insulté ce vaurien ?
+    - *ex.* Mɔgɔ, n’i worora, i bɛ nɛni, i bɛ kɔrɔfɔ.
+      — *Homme, si tu nais, tu seras insulté, tu seras critiqué.*
+    - *ex.* Musa kumantɔ a ka mɔgɔw nɛni.
+      — *Musa a insulté des gens en parlant.*
+    - *ex.* i ma cɛ gwansan nin nɛni mun kosɔn ?
+      — *Pourquoi n'as-tu pas insulté ce vaurien ?*
 
 ## nɛ̀ni
 
 *youssouf (dyu)*
 
 - insulter
-    - *ex.* i ma cɛ gbansan nin nɛni mun kosɔn? — Pourquoi n’as-tu pas insulté ce vaurien?
-    - *ex.* nɛnili — Insulte
+    - *ex.* i ma cɛ gbansan nin nɛni mun kosɔn?
+      — *Pourquoi n’as-tu pas insulté ce vaurien?*
+    - *ex.* nɛnili
+      — *Insulte*
 
 ## nɛ̀ni
 
 *coulibaly (dyu)*
 
 - insulter
-    - *ex.* i ma cɛ gbansan nin nɛni mun kɔsɔn ? — Pourquoi n'as-tu pas insulté ce vaurien ?
-    - *ex.* nɛnili — insulte
+    - *ex.* i ma cɛ gbansan nin nɛni mun kɔsɔn ?
+      — *Pourquoi n'as-tu pas insulté ce vaurien ?*
+    - *ex.* nɛnili
+      — *insulte*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

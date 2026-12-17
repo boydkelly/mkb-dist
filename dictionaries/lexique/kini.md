@@ -4,7 +4,7 @@ title: "kini — kini, kinin, kíni, kínin"
 description: "Forme écrite kini : kini, kinin, kíni, kínin (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,12 +24,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - riz préparé
-    - *ex.* wagati dɔw, Adam bɛ kini ni tennan domun — Par moment, Adam mange le riz avec sauce graine.
+    - *ex.* wagati dɔw, Adam bɛ kini ni tennan domun
+      — *Par moment, Adam mange le riz avec sauce graine.*
     - *cf. syn.* malo
-  - droite
-    - *ex.* kinin fɛ, kininbolo — à droite, main droite
-    - *ex.* i bɛ sira ta kinibolo fɛ — prends la route à droite
-    - *ex.* n ya bon bɛ kinibolo fɛ. — Ma maison est à droite.
+- droite
+    - *ex.* kinin fɛ, kininbolo
+      — *à droite, main droite*
+    - *ex.* i bɛ sira ta kinibolo fɛ
+      — *prends la route à droite*
+    - *ex.* n ya bon bɛ kinibolo fɛ.
+      — *Ma maison est à droite.*
     - *cf. syn.* bere
 
 ## kíni
@@ -43,8 +47,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - droite
-    - *ex.* kininfɛ, kinibolo — À droite, main droite
-    - *ex.* n ya bon bɛ kininbolo fɛ — Ma maison est à droite.
+    - *ex.* kininfɛ, kinibolo
+      — *À droite, main droite*
+    - *ex.* n ya bon bɛ kininbolo fɛ
+      — *Ma maison est à droite.*
 
 ## kíni
 

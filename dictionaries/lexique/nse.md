@@ -4,7 +4,7 @@ title: "nse — nse, nsè, nsé, nsɛ́, únse"
 description: "Forme écrite nse : nse, nsè, nsé, nsɛ́, únse (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - salutation féminine
-    - *ex.* in ni sɔgɔma ! nse hɛrɛ sira ? — Bonjour ! As-tu bien passé la nuit ?
+    - *ex.* in ni sɔgɔma ! nse hɛrɛ sira ?
+      — *Bonjour ! As-tu bien passé la nuit ?*
     - *cf. syn.* nbà
 
 ## nsè
@@ -33,14 +34,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - salutation féminine
-    - *ex.* i ni sɔgɔma! nse hɛrɛ sira? — Bonjour! As-tu bien passé la nuit?
+    - *ex.* i ni sɔgɔma! nse hɛrɛ sira?
+      — *Bonjour! As-tu bien passé la nuit?*
 
 ## nsè
 
 *coulibaly (dyu)*
 
 - salutation féminine
-    - *ex.* in ni sɔgɔma ! nse hɛrɛ sira ? — Bonjour ! As-tu bien passé la nuit ?
+    - *ex.* in ni sɔgɔma ! nse hɛrɛ sira ?
+      — *Bonjour ! As-tu bien passé la nuit ?*
 
 ## nsè
 

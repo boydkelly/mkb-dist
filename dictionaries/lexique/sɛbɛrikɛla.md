@@ -4,7 +4,7 @@ title: "sɛbɛrikɛla — sɛbɛlikɛla, sɛbɛrikɛla"
 description: "Forme écrite sɛbɛrikɛla : sɛbɛlikɛla, sɛbɛrikɛla (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - écrivain
-    - *ex.* a kɛ la zurunali sɛbɛrikɛla ye. — Il est devenu journaliste.
+    - *ex.* a kɛ la zurunali sɛbɛrikɛla ye.
+      — *Il est devenu journaliste.*
     - *cf.* sɛ́bɛ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

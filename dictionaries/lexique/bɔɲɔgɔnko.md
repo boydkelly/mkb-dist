@@ -4,7 +4,7 @@ title: "bɔɲɔgɔnko — bɔ́ ɲɔɔn ko, bɔ́ɲɔgɔnko"
 description: "Forme écrite bɔɲɔgɔnko : bɔ́ ɲɔɔn ko, bɔ́ɲɔgɔnko (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) pareil
-    - *ex.* ò bɔ́ɲɔɔnko tɛ́ — il n'y en a pas de pareil
+    - *ex.* ò bɔ́ɲɔɔnko tɛ́
+      — *il n'y en a pas de pareil*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

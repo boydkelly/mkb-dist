@@ -4,7 +4,7 @@ title: "k'a masɔrɔ"
 description: "Entrée du lexique (julakan) : k'a masɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - parce que
-    - *ex.* an tun tɛ se ka taga k'a masɔrɔ an tun ma wele. — On ne pouvait pas aller parce qu'on n'était pas invité.
+    - *ex.* an tun tɛ se ka taga k'a masɔrɔ an tun ma wele.
+      — *On ne pouvait pas aller parce qu'on n'était pas invité.*
     - *cf. syn.* sabu
     - *cf.* katuguni, kosɔn, màsɔrɔ
 

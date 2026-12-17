@@ -4,7 +4,7 @@ title: "muɲu — munyu, muɲu, mùɲu"
 description: "Forme écrite muɲu : munyu, muɲu, mùɲu (julakan, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,10 +30,13 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v) supporter
-    - *ex.* án ká kán  kà dími ìn mùɲu — nous devons supporter cette souffrance
-  - patienter
-    - *ex.* í mùɲu dɔ́ɔnin ! — patiente un peu !
-    - *ex.* à b'í mùɲu  à kɔ́rɔ — il le supporte, il patiente à son égard
+    - *ex.* án ká kán  kà dími ìn mùɲu
+      — *nous devons supporter cette souffrance*
+- patienter
+    - *ex.* í mùɲu dɔ́ɔnin !
+      — *patiente un peu !*
+    - *ex.* à b'í mùɲu  à kɔ́rɔ
+      — *il le supporte, il patiente à son égard*
 
 ## mùɲu
 

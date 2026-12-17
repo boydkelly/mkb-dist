@@ -4,7 +4,7 @@ title: "tilan — tila, tilan, tilán, tla, tlan"
 description: "Forme écrite tilan : tila, tilan, tilán, tla, tlan (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -25,21 +25,31 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - partager, distribuer
-    - *ex.* Birahima ka sogo tilan mɔgɔw la. — Birahima a partagé la viande entre les gens.
-    - *ex.* facɛ ka jɛgɛ tilan a denw cɛ. — Le père a partagé le poisson entre ses enfants.
-    - *ex.* mɛtiri ka liburuw tila denw na. — Le maître a distribué les livres aux enfants.
+    - *ex.* Birahima ka sogo tilan mɔgɔw la.
+      — *Birahima a partagé la viande entre les gens.*
+    - *ex.* facɛ ka jɛgɛ tilan a denw cɛ.
+      — *Le père a partagé le poisson entre ses enfants.*
+    - *ex.* mɛtiri ka liburuw tila denw na.
+      — *Le maître a distribué les livres aux enfants.*
     - *cf.* faranfasi
-  - diviser
-    - *ex.* tan ni looru tilan saba. — Divise quinze par trois.
-    - *ex.* tilali kɛra ka ban — Le partage était déjà fait.
-  - demi
-    - *ex.* n ka kalo fila ni tilan kɛ yan. — J'ai passé deux mois et demi ici.
-  - finir
-    - *ex.* n tila la balon tan na. — J'ai fini de jouer au ballon.
-    - *ex.* a tila la ka nan yiran k’a ji don. — Ella a fini de frire et a ajouté de l'eau.
-    - *ex.* o tilanin domuni na… — Après avoir fini de manger…
-  - échapper
-    - *ex.* Soncɛ tila la polisiw la — Le voleur a échappé aux policiers
+- diviser
+    - *ex.* tan ni looru tilan saba.
+      — *Divise quinze par trois.*
+    - *ex.* tilali kɛra ka ban
+      — *Le partage était déjà fait.*
+- demi
+    - *ex.* n ka kalo fila ni tilan kɛ yan.
+      — *J'ai passé deux mois et demi ici.*
+- finir
+    - *ex.* n tila la balon tan na.
+      — *J'ai fini de jouer au ballon.*
+    - *ex.* a tila la ka nan yiran k’a ji don.
+      — *Ella a fini de frire et a ajouté de l'eau.*
+    - *ex.* o tilanin domuni na…
+      — *Après avoir fini de manger…*
+- échapper
+    - *ex.* Soncɛ tila la polisiw la
+      — *Le voleur a échappé aux policiers*
     - *cf. syn.* dafa, ban
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

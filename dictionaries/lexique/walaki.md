@@ -4,7 +4,7 @@ title: "walaki — walaki, wálaki, wálanki, wóloki"
 description: "Forme écrite walaki : walaki, wálaki, wálanki, wóloki (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,12 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - écorcer, dépouiller, érafler
-    - *ex.* muru ye m’bolo walaki — le couteau m’a éraflé la main ;
-    - *ex.* walakili — éraflure ;
-    - *ex.* kɔnɔ walaki — coliques sèches
+    - *ex.* muru ye m’bolo walaki
+      — *le couteau m’a éraflé la main ;*
+    - *ex.* walakili
+      — *éraflure ;*
+    - *ex.* kɔnɔ walaki
+      — *coliques sèches*
 - retourner, renverser
 
 ## wálaki
@@ -34,7 +37,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v) se retourner
-  - faire un saut
-  - écorcher
+- faire un saut
+- écorcher
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "syɛkilifara — shyɛ̀ kili fara, shɛ̀ kili fara, syɛ̀kilifara, s�
 description: "Forme écrite syɛkilifara : shyɛ̀ kili fara, shɛ̀ kili fara, syɛ̀kilifara, sɛ̀ kili fara (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,6 +25,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) coquille d'oeuf de poule
-    - *ex.* í sèn tɛ́  syɛ̀kilifara cì — tu n'es bon à rien (tu n'es même pas capable de briser une coquille d'oeuf avec ton pied)
+    - *ex.* í sèn tɛ́  syɛ̀kilifara cì
+      — *tu n'es bon à rien (tu n'es même pas capable de briser une coquille d'oeuf avec ton pied)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

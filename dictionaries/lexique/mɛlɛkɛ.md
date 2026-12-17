@@ -4,7 +4,7 @@ title: "mɛlɛkɛ — mɛlɛkɛ, mɛ̀lɛkɛ"
 description: "Forme écrite mɛlɛkɛ : mɛlɛkɛ, mɛ̀lɛkɛ (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,6 +35,7 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (n) ange
-    - *ex.* kàrisa mɛ̀lɛkɛ ká gɛ̀lɛn — un tel ne réussit pas dans la vie
+    - *ex.* kàrisa mɛ̀lɛkɛ ká gɛ̀lɛn
+      — *un tel ne réussit pas dans la vie*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

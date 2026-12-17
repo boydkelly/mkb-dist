@@ -4,7 +4,7 @@ title: "npo — npó, pó"
 description: "Forme écrite npo : npó, pó (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) trou de secours
-    - *ex.* npo cì — s'évader (casser la pellicule de terre)
-    - *ex.* à bòlila  kà bɔ́ kàso lá  kà npó cì fɔ́ Dákari — il s'est évadé de la prison et s'est enfui jusqu'à Dakar
+    - *ex.* npo cì
+      — *s'évader (casser la pellicule de terre)*
+    - *ex.* à bòlila  kà bɔ́ kàso lá  kà npó cì fɔ́ Dákari
+      — *il s'est évadé de la prison et s'est enfui jusqu'à Dakar*
     - *cf. syn.* ló
 
 ## npó

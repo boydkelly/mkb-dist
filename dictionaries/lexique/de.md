@@ -4,7 +4,7 @@ title: "de — dè, jè"
 description: "Forme écrite de : dè, jè (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (prt) FOC
-    - *ex.* ò dè ká ɲì ! — c'est ça qui est bien !
-    - *ex.* ò sé bɛ́  né yé dè ? — est-ce que par hasard j'en ai le pouvoir ?
-    - *ex.* í má  dɔ́ wɛ́rɛ yé dè ? — tu n'as vraiment rien vu de plus ?
+    - *ex.* ò dè ká ɲì !
+      — *c'est ça qui est bien !*
+    - *ex.* ò sé bɛ́  né yé dè ?
+      — *est-ce que par hasard j'en ai le pouvoir ?*
+    - *ex.* í má  dɔ́ wɛ́rɛ yé dè ?
+      — *tu n'as vraiment rien vu de plus ?*
 
 ## dè
 

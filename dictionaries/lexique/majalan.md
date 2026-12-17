@@ -4,7 +4,7 @@ title: "màjálan"
 description: "Entrée du lexique (bamadaba) : màjálan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) fragile
-    - *ex.* dìro, jíri màjalan dòn, à kári ká dí — le "diro" est un arbuste fragile, il se casse facilement
+    - *ex.* dìro, jíri màjalan dòn, à kári ká dí
+      — *le "diro" est un arbuste fragile, il se casse facilement*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

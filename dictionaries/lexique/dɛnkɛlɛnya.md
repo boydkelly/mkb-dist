@@ -4,7 +4,7 @@ title: "dɛnkɛlɛnya — dànkaniya, dɛ̀nkɛlɛnya"
 description: "Forme écrite dɛnkɛlɛnya : dànkaniya, dɛ̀nkɛlɛnya (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) renoncer à
-    - *ex.* k'ì dɛ̀nkɛlɛnya  Ála lá — s'en remettre à Dieu
+    - *ex.* k'ì dɛ̀nkɛlɛnya  Ála lá
+      — *s'en remettre à Dieu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

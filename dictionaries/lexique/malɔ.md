@@ -4,7 +4,7 @@ title: "malɔ — mala, malɔ, málɔ"
 description: "Forme écrite malɔ : mala, malɔ, málɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,20 +24,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - prêter
-    - *ex.* i toro malɔ. — Prêtes ton oreille (Écoutes).
+    - *ex.* i toro malɔ.
+      — *Prêtes ton oreille (Écoutes).*
 
 ## málɔ
 
 *youssouf (dyu)*
 
 - prêter
-    - *ex.* i toro malɔ — Prête ton oreille (Ecoutes)
+    - *ex.* i toro malɔ
+      — *Prête ton oreille (Ecoutes)*
 
 ## málɔ
 
 *coulibaly (dyu)*
 
 - prêter
-    - *ex.* i tlo malɔ — Prêtes ton oreille (Écoutes)
+    - *ex.* i tlo malɔ
+      — *Prêtes ton oreille (Écoutes)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

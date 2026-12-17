@@ -4,7 +4,7 @@ title: "fitiriwale — fitiriwale, fítiriwale"
 description: "Forme écrite fitiriwale : fitiriwale, fítiriwale (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Ingrat
-    - *ex.* fitiriwaleya — ingratitude, être ingrat envers quelqu'un
+    - *ex.* fitiriwaleya
+      — *ingratitude, être ingrat envers quelqu'un*
 
 ## fítiriwale
 

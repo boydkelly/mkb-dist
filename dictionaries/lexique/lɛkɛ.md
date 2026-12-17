@@ -4,7 +4,7 @@ title: "lɛkɛ"
 description: "Entrée du lexique (julakan) : lɛkɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - sandale en caoutchou
-    - *ex.* N ya lɛkɛ tigɛla. — Ma sandale est coupée.
+    - *ex.* N ya lɛkɛ tigɛla.
+      — *Ma sandale est coupée.*
     - *cf. syn.* samara
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bafilabɛn — bá fla bɛn, báfilabɛn"
 description: "Forme écrite bafilabɛn : bá fla bɛn, báfilabɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

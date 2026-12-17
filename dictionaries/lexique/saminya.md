@@ -4,7 +4,7 @@ title: "saminya — saminya, sàminya"
 description: "Forme écrite saminya : saminya, sàminya (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - saison des pluies
-    - *ex.* ni saminya don na, yɔrɔ bɛ suma — Si la saison des pluies arrive, il y a l’humidité;  la fraicheur.
+    - *ex.* ni saminya don na, yɔrɔ bɛ suma
+      — *Si la saison des pluies arrive, il y a l’humidité;  la fraicheur.*
 
 ## sàminya
 
 *coulibaly (dyu)*
 
 - saison des pluies
-    - *ex.* ni saminya doona, yɔrɔ be suma — Si la saison des pluies arrive, il y a l'humidité /la fraîcheur
+    - *ex.* ni saminya doona, yɔrɔ be suma
+      — *Si la saison des pluies arrive, il y a l'humidité /la fraîcheur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dénbatigiya"
 description: "Entrée du lexique (bamadaba) : dénbatigiya, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) devenir mère
-    - *ex.* dútigi bálimamuso bɛ́ɛ dénbatigiyara sáni ù kà fúru — toutes les soeurs du chef de famille ont eu des enfants avant d'être mariées (kb 11/05 p.9)
+    - *ex.* dútigi bálimamuso bɛ́ɛ dénbatigiyara sáni ù kà fúru
+      — *toutes les soeurs du chef de famille ont eu des enfants avant d'être mariées (kb 11/05 p.9)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

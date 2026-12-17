@@ -4,7 +4,7 @@ title: "kɔnɔboli — kɔnɔboli, kɔ́nɔboli"
 description: "Forme écrite kɔnɔboli : kɔnɔboli, kɔ́nɔboli (youssouf, coulibaly, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - diarrhée
-    - *ex.* kɔnɔboli b’a la — Il a la diarrhée.
+    - *ex.* kɔnɔboli b’a la
+      — *Il a la diarrhée.*
 
 ## kɔnɔboli
 
 *coulibaly (dyu)*
 
 - diarrhée
-    - *ex.* kɔnɔboli b'a la — il a la diarrhée
+    - *ex.* kɔnɔboli b'a la
+      — *il a la diarrhée*
 
 ## kɔnɔboli
 
 *sante (bm)*
 
 - Diarrhée
-    - *ex.* kɔnɔboli ani fɔonɔ — diarrhée et vomissement
+    - *ex.* kɔnɔboli ani fɔonɔ
+      — *diarrhée et vomissement*
 
 ## kɔ́nɔboli
 

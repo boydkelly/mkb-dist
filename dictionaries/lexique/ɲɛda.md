@@ -4,7 +4,7 @@ title: "ɲɛda — ɲɛda, ɲɛ́da"
 description: "Forme écrite ɲɛda : ɲɛda, ɲɛ́da (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - visage, face, figure
-    - *ex.* a ɲɛda cɛ ka jugu — sa face est vilaine
+    - *ex.* a ɲɛda cɛ ka jugu
+      — *sa face est vilaine*
 
 ## ɲɛ́da
 
@@ -36,6 +37,6 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vr) poser regard
-  - aller voir
+- aller voir
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

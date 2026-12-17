@@ -4,7 +4,7 @@ title: "garanga"
 description: "Entrée du lexique (sante) : garanga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - pou de corps
-    - *ex.* garangato — pouilleux
+    - *ex.* garangato
+      — *pouilleux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

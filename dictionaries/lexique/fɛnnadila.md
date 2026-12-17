@@ -4,7 +4,7 @@ title: "fɛnnadila — fɛ́n na dla, fɛ́nnadila"
 description: "Forme écrite fɛnnadila : fɛ́n na dla, fɛ́nnadila (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) récoltes
-    - *ex.* ní fóbɔnda séra, sáni  kà fénnadila sé... — quand vient la saison froide, avant de s'occuper des récoltes ...
+    - *ex.* ní fóbɔnda séra, sáni  kà fénnadila sé...
+      — *quand vient la saison froide, avant de s'occuper des récoltes ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

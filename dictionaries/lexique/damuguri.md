@@ -4,7 +4,7 @@ title: "damuguri — damuguri, dámuguri"
 description: "Forme écrite damuguri : damuguri, dámuguri (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,6 +28,6 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vr) mâchonner
-  - se rincer la bouche
+- se rincer la bouche
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

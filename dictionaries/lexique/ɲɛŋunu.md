@@ -4,7 +4,7 @@ title: "ɲɛ́ŋunu"
 description: "Entrée du lexique (bamadaba) : ɲɛ́ŋunu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) détournement des yeux
-    - *ex.* í ɲɛ́ŋunu bɔ́ — faire ce mouvement des yeux ...
+    - *ex.* í ɲɛ́ŋunu bɔ́
+      — *faire ce mouvement des yeux ...*
     - *ex.* í ɲɛ́ŋunu tìgɛ
 
 ## ɲɛ́ŋunu

@@ -4,7 +4,7 @@ title: "saalo — saalo, sàalo, sàlo"
 description: "Forme écrite saalo : saalo, sàalo, sàlo (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,11 +29,13 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) masser
-    - *ex.* fúrabɔla bɛ́ bànabaatɔ bólo sàalo — le guérisseur masse le bras du malade
-  - caresser
-  - pêcher
-    - *ex.* à yé  jílansaranin bɛ́ɛ sàalo — il a pêché (ainsi) tous les "nsara"
-  - balayer
+    - *ex.* fúrabɔla bɛ́ bànabaatɔ bólo sàalo
+      — *le guérisseur masse le bras du malade*
+- caresser
+- pêcher
+    - *ex.* à yé  jílansaranin bɛ́ɛ sàalo
+      — *il a pêché (ainsi) tous les "nsara"*
+- balayer
 
 ## sàalo
 

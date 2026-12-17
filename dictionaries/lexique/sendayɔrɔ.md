@@ -4,7 +4,7 @@ title: "sèndayɔrɔ"
 description: "Entrée du lexique (bamadaba) : sèndayɔrɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) marche
-    - *ex.* Mɔ̀gɔ bɛ́ yɛ̀lɛn sèndayɔrɔ wólonwula fɛ̀ kà dòn à kɔ́nɔ — on y accédait par sept marches (Ez 40, 22)
-    - *ex.* Sèndayɔrɔ ségin bɛ́ à yɛ̀lɛnyɛlɛnnan ná — son escalier a huit marches (Ez 40, 37)
+    - *ex.* Mɔ̀gɔ bɛ́ yɛ̀lɛn sèndayɔrɔ wólonwula fɛ̀ kà dòn à kɔ́nɔ
+      — *on y accédait par sept marches (Ez 40, 22)*
+    - *ex.* Sèndayɔrɔ ségin bɛ́ à yɛ̀lɛnyɛlɛnnan ná
+      — *son escalier a huit marches (Ez 40, 37)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

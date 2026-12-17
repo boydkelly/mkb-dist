@@ -4,7 +4,7 @@ title: "kàsabi"
 description: "Entrée du lexique (bamadaba) : kàsabi, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) quantité
-    - *ex.* wári kàsabi yé  jòli yé ? — à combien se monte le total de l'argent ?
+    - *ex.* wári kàsabi yé  jòli yé ?
+      — *à combien se monte le total de l'argent ?*
 
 ## kàsabi
 

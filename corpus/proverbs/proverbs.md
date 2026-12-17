@@ -4,7 +4,7 @@ title: Recueil de Proverbes Mandings
 description: A collection of traditional Dioula proverbs paired with French translations and meanings.
 generated:
   by: process:scripts/render-proverbs.mjs
-  at: "2026-12-04T06:44:25Z"
+  at: "2026-12-16T19:52:56Z"
 tags: [culture, proverbs, oral-tradition]
 ---
 
@@ -533,7 +533,7 @@ tags: [culture, proverbs, oral-tradition]
 ### 302-9 {#p302-9}
 
 > Dɔ ta sonzannin ye dɔ ta sama ye.\
-> | Un lapin chez certains vaut un éléphant chez d'autres.
+> | Un lièvre chez certains vaut un éléphant chez d'autres.
 
 ### 304-21 {#p304-21}
 
@@ -1117,7 +1117,7 @@ tags: [culture, proverbs, oral-tradition]
 
 ### others-4 {#pothers-4}
 
-> Ji min ye bɔ ra man nɔgɔ da o le suman.\
+> Ji min ye bɔ ra mannɔgɔ da o le suman.\
 > | L'eau qui sort de la gueule du silure est fraiche.
 
 ### 310-20 {#p310-20}
@@ -1938,7 +1938,7 @@ tags: [culture, proverbs, oral-tradition]
 ### 295-5 {#p295-5}
 
 > Mɔgɔ tɛ i ta samafagamugu cɛn sonzannin na.\
-> | On ne gaspille pas sa cartouche pour éléphant sur un lapin.
+> | On ne gaspille pas sa cartouche d'éléphant sur un lapin.
 
 ### 295-7 {#p295-7}
 

@@ -4,7 +4,7 @@ title: "sansara — sansara, sánsara"
 description: "Forme écrite sansara : sansara, sánsara (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - cage à volaille
-    - *ex.* sisɛ bɔ la sansara kɔnɔ. — La poule est sorti de la cage.
+    - *ex.* sisɛ bɔ la sansara kɔnɔ.
+      — *La poule est sorti de la cage.*
 
 ## sánsara
 
 *youssouf (dyu)*
 
 - cage a volaille
-    - *ex.* sisɛ bɔ la sansara kɔnɔ — La poule est sortie de la cage.
+    - *ex.* sisɛ bɔ la sansara kɔnɔ
+      — *La poule est sortie de la cage.*
 
 ## sánsara
 
 *coulibaly (dyu)*
 
 - cage à volaille
-    - *ex.* sisɛ bɔla sansara kɔnɔ — La poule est sorti de la cage
+    - *ex.* sisɛ bɔla sansara kɔnɔ
+      — *La poule est sorti de la cage*
 
 ## sánsara
 

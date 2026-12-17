@@ -4,7 +4,7 @@ title: "singa — singa, sánga, sìnga, sínga"
 description: "Forme écrite singa : singa, sánga, sìnga, sínga (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,11 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - emprunter
-    - *ex.* a bɛ liburu singa musa fɛ. — Il emprunte un livre à Moussa.
-  - prêter
-    - *ex.* a bɛ liburu singa musa ma. — Il prête un livre à Moussa.
+    - *ex.* a bɛ liburu singa musa fɛ.
+      — *Il emprunte un livre à Moussa.*
+- prêter
+    - *ex.* a bɛ liburu singa musa ma.
+      — *Il prête un livre à Moussa.*
     - *cf.* juru
 
 ## sìnga
@@ -34,22 +36,25 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - emprunter
-    - *ex.* a bɛ liburu singa Musa fɛ — Il emprunte un livre à Moussa.
+    - *ex.* a bɛ liburu singa Musa fɛ
+      — *Il emprunte un livre à Moussa.*
 
 ## sìnga
 
 *coulibaly (dyu)*
 
 - emprunter
-    - *ex.* a be liburu singa musa fɛ — Il emprunte un livre à Mousssa
+    - *ex.* a be liburu singa musa fɛ
+      — *Il emprunte un livre à Mousssa*
 
 ## sínga
 
 *bamadaba (bm)*
 
 - (v vt) prêter
-    - *ex.* í ká nɛ̀gɛso sínga  né mà — prête-moi ton vélo
-  - emprunter
+    - *ex.* í ká nɛ̀gɛso sínga  né mà
+      — *prête-moi ton vélo*
+- emprunter
 
 ## sínga
 

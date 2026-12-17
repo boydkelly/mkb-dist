@@ -4,7 +4,7 @@ title: "son — son, sòn"
 description: "Forme écrite son : son, sòn (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - (n) voleur
-    - *ex.* sonw nan na kunu su fɛ. — Les voleurs sont venus hier nuit.
+    - *ex.* sonw nan na kunu su fɛ.
+      — *Les voleurs sont venus hier nuit.*
 
 ## sòn
 

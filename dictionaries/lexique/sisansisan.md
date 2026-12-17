@@ -4,7 +4,7 @@ title: "sisansisan — sisansisan, sìsansisan, sísansisan"
 description: "Forme écrite sisansisan : sisansisan, sìsansisan, sísansisan (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - tout de suite
-    - *ex.* taga dɔkɔtɔrɔcɛ sisansisan ! — Va tout de suite voir le docteur !
+    - *ex.* taga dɔkɔtɔrɔcɛ sisansisan !
+      — *Va tout de suite voir le docteur !*
     - *cf.* sìsan
 
 ## sísansisan
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - tout de suite
-    - *ex.* taga dɔgɔtɔrɔcɛ wele sisansisan ! — Va tout de suite appeler le docteur !
+    - *ex.* taga dɔgɔtɔrɔcɛ wele sisansisan !
+      — *Va tout de suite appeler le docteur !*
 
 ## sìsansisan
 
 *coulibaly (dyu)*
 
 - tout de suite
-    - *ex.* taa dɔkɔtɔrɔcɛ sisansisan ! — Va tout de suite appeler le docteur !
+    - *ex.* taa dɔkɔtɔrɔcɛ sisansisan !
+      — *Va tout de suite appeler le docteur !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

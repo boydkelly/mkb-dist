@@ -4,7 +4,7 @@ title: "sìgilan"
 description: "Entrée du lexique (julakan, bamadaba) : sìgilan, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n.) chaise
-    - *ex.* Madu siginin bɛ sigilan kan. — Madou est assis sur la chaise.
+    - *ex.* Madu siginin bɛ sigilan kan.
+      — *Madou est assis sur la chaise.*
     - *cf.* sìgi
 
 ## sìgilan
@@ -28,6 +29,6 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) siège
-  - derrière
+- derrière
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

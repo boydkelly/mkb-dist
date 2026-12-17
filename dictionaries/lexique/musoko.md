@@ -4,7 +4,7 @@ title: "musoko — musoko, mùsoko"
 description: "Forme écrite musoko : musoko, mùsoko (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) amour charnel
-  - affaire de femme
-  - rut
+- affaire de femme
+- rut
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

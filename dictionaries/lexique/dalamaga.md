@@ -4,7 +4,7 @@ title: "dalamaga — dá la maa, dálamaga, dálamàga"
 description: "Forme écrite dalamaga : dá la maa, dálamaga, dálamàga (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,13 +23,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) rappel
-    - *ex.* kúma fɔ́lenkɔrɔ tɔ̀ yé  dálamaga yé — une chose convenue, il ne reste plus qu'à la rappeler  (dicton)
+    - *ex.* kúma fɔ́lenkɔrɔ tɔ̀ yé  dálamaga yé
+      — *une chose convenue, il ne reste plus qu'à la rappeler  (dicton)*
 
 ## dálamàga
 
 *bamadaba (bm)*
 
 - (v vt) parler
-  - manger
+- manger
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

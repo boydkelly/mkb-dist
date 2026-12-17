@@ -4,7 +4,7 @@ title: "kùnbìla"
 description: "Entrée du lexique (bamadaba) : kùnbìla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) lâcher le bout
-  - renoncer à faire
-    - *ex.* à yé  ó kíri kùnbila — il a renoncé à aller en justice pour cela
+- renoncer à faire
+    - *ex.* à yé  ó kíri kùnbila
+      — *il a renoncé à aller en justice pour cela*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

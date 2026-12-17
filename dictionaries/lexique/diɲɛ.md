@@ -4,7 +4,7 @@ title: "diɲɛ — diyɛn, diɲɛ, díyɛn, díɲɛ, dúnuɲɛ, dúɲa, jyɛ́n,
 description: "Forme écrite diɲɛ : diyɛn, diɲɛ, díyɛn, díɲɛ, dúnuɲɛ, dúɲa, jyɛ́n, jíɲɛ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -35,7 +35,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) monde
-    - *ex.* díɲɛ ná ! — jamais de la vie !
-    - *ex.* díyɛn látigɛ — traverser le monde, vivre
+    - *ex.* díɲɛ ná !
+      — *jamais de la vie !*
+    - *ex.* díyɛn látigɛ
+      — *traverser le monde, vivre*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

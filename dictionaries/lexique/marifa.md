@@ -4,7 +4,7 @@ title: "marifa — marfa, marifa, màrafa, màrfa, màrifa"
 description: "Forme écrite marifa : marfa, marifa, màrafa, màrfa, màrifa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,29 +25,34 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - fusil
-    - *ex.* donsocɛ ka sɔgɔ faga ni marfa ye. — Le chasseur a tué l'animal avec un fusil.
-    - *ex.* marifakisɛ — balle
+    - *ex.* donsocɛ ka sɔgɔ faga ni marfa ye.
+      — *Le chasseur a tué l'animal avec un fusil.*
+    - *ex.* marifakisɛ
+      — *balle*
 
 ## màrifa
 
 *youssouf (dyu)*
 
 - fusil
-    - *ex.* marifakisɛ — Balle
+    - *ex.* marifakisɛ
+      — *Balle*
 
 ## màrifa
 
 *coulibaly (dyu)*
 
 - fusil
-    - *ex.* marifakisɛ — balle
+    - *ex.* marifakisɛ
+      — *balle*
 
 ## màrifa
 
 *bamadaba (bm)*
 
 - (n) fusil
-    - *ex.* màrifa cì — tirer un coup de fusil
+    - *ex.* màrifa cì
+      — *tirer un coup de fusil*
     - *ex.* màrifa cáron
     - *ex.* màrifa gòsi
 

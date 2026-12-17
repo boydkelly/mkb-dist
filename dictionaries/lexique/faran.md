@@ -4,7 +4,7 @@ title: "faran — fara, fàran, fáran"
 description: "Forme écrite faran : fara, fàran, fáran (julakan, youssouf, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,19 +23,24 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - séparer
-    - *ex.* kabini n nan na, ne ni lagafiya faran na. — Depuis mon arrivé, je n'ai pas de repos.
+    - *ex.* kabini n nan na, ne ni lagafiya faran na.
+      — *Depuis mon arrivé, je n'ai pas de repos.*
 
 ## fáran
 
 *youssouf (dyu)*
 
 - déchirer
-    - *ex.* a ka fani fara — Il a déchiré le pagne.
-  - séparer
-    - *ex.* an fara la — Nous nous sommes séparés.
-    - *ex.* a bɛ don furucɛ ni furumuso cɛ k’o fara. — Il s’introduit entre l’époux et l’épouse pour les mettre en divorce.
-  - tourner
-    - *ex.* n fara la kinibolo fɛ — J’ai tourné à droite.
+    - *ex.* a ka fani fara
+      — *Il a déchiré le pagne.*
+- séparer
+    - *ex.* an fara la
+      — *Nous nous sommes séparés.*
+    - *ex.* a bɛ don furucɛ ni furumuso cɛ k’o fara.
+      — *Il s’introduit entre l’époux et l’épouse pour les mettre en divorce.*
+- tourner
+    - *ex.* n fara la kinibolo fɛ
+      — *J’ai tourné à droite.*
 
 ## fàran
 

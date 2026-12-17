@@ -4,7 +4,7 @@ title: "kurun — kurun, kùrun, kúnun, kúru(n), kúrun"
 description: "Forme écrite kurun : kurun, kùrun, kúnun, kúru(n), kúrun (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,40 +25,46 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - morceau, boule
-    - *ex.* sogo kurun — un moreaux de viande
-  - petit tabouret
-  - pirogue
+    - *ex.* sogo kurun
+      — *un moreaux de viande*
+- petit tabouret
+- pirogue
 
 ## kúrun
 
 *youssouf (dyu)*
 
 - pirogue
-  - petit tabouret
+- petit tabouret
 
 ## kúru(n)
 
 *coulibaly (dyu)*
 
 - morceau, boule
-    - *ex.* sogo kurun — un moreaux de viande
+    - *ex.* sogo kurun
+      — *un moreaux de viande*
 
 ## kúrun
 
 *coulibaly (dyu)*
 
 - pirogue
-  - petit tabouret
+- petit tabouret
 
 ## kùrun
 
 *bamadaba (bm)*
 
 - (vq/adj) en boule
-    - *ex.* bàla nú ká kùrun — le porc-épic a le nez en boule
-    - *ex.* túlokurun — oreille coupée (des chiens)
-    - *ex.* tɛ́gɛkurun — moignon (main sans doigts des lépreux)
-    - *ex.* dákurun — bouche courte (variété de "nana"  poisson, de"sòlo" perruche)
+    - *ex.* bàla nú ká kùrun
+      — *le porc-épic a le nez en boule*
+    - *ex.* túlokurun
+      — *oreille coupée (des chiens)*
+    - *ex.* tɛ́gɛkurun
+      — *moignon (main sans doigts des lépreux)*
+    - *ex.* dákurun
+      — *bouche courte (variété de "nana"  poisson, de"sòlo" perruche)*
 
 ## kúrun
 
@@ -71,7 +77,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) pirogue
-  - moyen de transport
-  - auge
+- moyen de transport
+- auge
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

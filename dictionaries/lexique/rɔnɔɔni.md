@@ -4,7 +4,7 @@ title: "rɔ́nɔɔni"
 description: "Entrée du lexique (bamadaba) : rɔ́nɔɔni, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) mélanger
-    - *ex.* kúma rɔ́nɔɔni — ne pas employer le bon mot, ne pas parler du sujet
+    - *ex.* kúma rɔ́nɔɔni
+      — *ne pas employer le bon mot, ne pas parler du sujet*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

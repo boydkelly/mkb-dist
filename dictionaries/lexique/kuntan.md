@@ -4,7 +4,7 @@ title: "kúntan"
 description: "Entrée du lexique (bamadaba) : kúntan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) anoure
-    - *ex.* ntòri yé  kúntan yé, nká  Ála b'á fìfa — (dicton) le crapaud n'a pas de queue, mais Dieu l'évente
+    - *ex.* ntòri yé  kúntan yé, nká  Ála b'á fìfa
+      — *(dicton) le crapaud n'a pas de queue, mais Dieu l'évente*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

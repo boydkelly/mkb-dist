@@ -4,7 +4,7 @@ title: "maafɛmaa — màafɛmaa, mɔ̀gɔ fɛ mɔgɔ"
 description: "Forme écrite maafɛmaa : màafɛmaa, mɔ̀gɔ fɛ mɔgɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) dépendant
-    - *ex.* màatigiba lában kɛ́ra màafɛmaa yé — le chef d'une grande famille a fini par vivre dans la famille d'autrui (chant)
+    - *ex.* màatigiba lában kɛ́ra màafɛmaa yé
+      — *le chef d'une grande famille a fini par vivre dans la famille d'autrui (chant)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

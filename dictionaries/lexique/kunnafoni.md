@@ -4,7 +4,7 @@ title: "kùnnafoni"
 description: "Entrée du lexique (bamadaba) : kùnnafoni, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) éclaircissement
-    - *ex.* ní  fàrigan mɛ́na  dén ná k'à sɔ̀rɔ  kùnnafoni jɔ́njɔn má sɔ̀rɔ  à lá... — si la fièvre perdure chez l'enfant et qu'un bon diagnostic n'a pu être fait ...
+    - *ex.* ní  fàrigan mɛ́na  dén ná k'à sɔ̀rɔ  kùnnafoni jɔ́njɔn má sɔ̀rɔ  à lá...
+      — *si la fièvre perdure chez l'enfant et qu'un bon diagnostic n'a pu être fait ...*
 
 ## kùnnafoni
 

@@ -4,7 +4,7 @@ title: "jàtigiya"
 description: "Entrée du lexique (bamadaba) : jàtigiya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) donner l'hospitalité
-    - *ex.* mɔ́gɔ sí má á játigiya á ká só kɔ́nɔ, síli káma (jg 19, 15) — personne ne les accueillit dans sa maison pour passer la nuit
+    - *ex.* mɔ́gɔ sí má á játigiya á ká só kɔ́nɔ, síli káma (jg 19, 15)
+      — *personne ne les accueillit dans sa maison pour passer la nuit*
 
 ## jàtigiya
 
 *bamadaba (bm)*
 
 - (n) condition de logeur
-  - lieu d'hébergement
-    - *ex.* bɛ́ɛ bɛ́ táa  í jàtigiya lá — chacun va chez son logeur
+- lieu d'hébergement
+    - *ex.* bɛ́ɛ bɛ́ táa  í jàtigiya lá
+      — *chacun va chez son logeur*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

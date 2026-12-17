@@ -4,7 +4,7 @@ title: "tuganin"
 description: "Entrée du lexique (julakan) : tuganin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,9 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (n) tourterelle
-    - *ex.* N’i ka tuganin ye a ka duga fa nɛni, a jatigicɛ ye kɔnɔsogolon le ye. — Si tu vois que la tourterelle insulte le vautour, c’est qu’elle a l’autruche comme tuteur.
-    - *ex.* Ni tuganin kɔnna ɲɔfiyɛbagaw ɲa, a bena dɔ kɛ sigi ra. — Si la tourterelle arrive avant les vanneuses il attendra longtemps.
+    - *ex.* N’i ka tuganin ye a ka duga fa nɛni, a jatigicɛ ye kɔnɔsogolon le ye.
+      — *Si tu vois que la tourterelle insulte le vautour, c’est qu’elle a l’autruche comme tuteur.*
+    - *ex.* Ni tuganin kɔnna ɲɔfiyɛbagaw ɲa, a bena dɔ kɛ sigi ra.
+      — *Si la tourterelle arrive avant les vanneuses il attendra longtemps.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

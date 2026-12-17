@@ -4,7 +4,7 @@ title: "búgayi"
 description: "Entrée du lexique (bamadaba) : búgayi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (onomat) en bouffées
-    - *ex.* tábadaa mìn  búgayi — fumer la pipe à grosses bouffées
-  - sans façon
+    - *ex.* tábadaa mìn  búgayi
+      — *fumer la pipe à grosses bouffées*
+- sans façon
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

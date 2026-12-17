@@ -4,7 +4,7 @@ title: "kabini — kabini, kàbini, kábini"
 description: "Forme écrite kabini : kabini, kàbini, kábini (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - depuis
-    - *ex.* n k'a kɔlɔsi kabini tuma jan. — Je l'ai constaté depuis longtemps.
-    - *ex.* kabini loon juman an ma ɲɔgɔn ye ? — Depuis quel jour nous ne sommes pas vus ?
+    - *ex.* n k'a kɔlɔsi kabini tuma jan.
+      — *Je l'ai constaté depuis longtemps.*
+    - *ex.* kabini loon juman an ma ɲɔgɔn ye ?
+      — *Depuis quel jour nous ne sommes pas vus ?*
     - *cf. syn.* ye nin ye
 
 ## kábini
@@ -32,16 +34,20 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - depuis
-    - *ex.* n k’a kɔrɔsi kabini tuma jan — Je l’ai constaté depuis longtemps.
-    - *ex.* kabini lon jumɛn an ma nyɔgɔn ye ? — Depuis quel jour nous ne nous sommes pas vus ?
+    - *ex.* n k’a kɔrɔsi kabini tuma jan
+      — *Je l’ai constaté depuis longtemps.*
+    - *ex.* kabini lon jumɛn an ma nyɔgɔn ye ?
+      — *Depuis quel jour nous ne nous sommes pas vus ?*
 
 ## kábini
 
 *coulibaly (dyu)*
 
 - depuis
-    - *ex.* n k'a kɔlɔsi kabini tuma jan — Je l'ai constaté depuis longtemps
-    - *ex.* kabini lon juman an ma nyɔgɔn ye ? — Depuis quel jour nous ne sommes pas vus ?
+    - *ex.* n k'a kɔlɔsi kabini tuma jan
+      — *Je l'ai constaté depuis longtemps*
+    - *ex.* kabini lon juman an ma nyɔgɔn ye ?
+      — *Depuis quel jour nous ne sommes pas vus ?*
 
 ## kàbini
 

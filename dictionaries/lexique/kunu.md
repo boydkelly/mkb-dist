@@ -4,7 +4,7 @@ title: "kunu — kunu, kunun, kùnu, kùnun, kúnu, kúnun"
 description: "Forme écrite kunu : kunu, kunun, kùnu, kùnun, kúnu, kúnun (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - hier
-    - *ex.* kunu, a ka samara san. — Hier, j'ai acheté des chaussures.
+    - *ex.* kunu, a ka samara san.
+      — *Hier, j'ai acheté des chaussures.*
 
 ## kúnu
 
@@ -39,7 +40,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - réveiller
-    - *ex.* n kunu na joonan sɔgɔma n muso fɛ — J’ai été réveillé très tôt le matin par ma femme.
+    - *ex.* n kunu na joonan sɔgɔma n muso fɛ
+      — *J’ai été réveillé très tôt le matin par ma femme.*
 
 ## kùnu
 
@@ -58,23 +60,27 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Avaler
-    - *ex.* a ye aspirini kunu — il a avalé une aspirine ;
-    - *ex.* n’ti se ka kunu — je ne puis l’avaler
+    - *ex.* a ye aspirini kunu
+      — *il a avalé une aspirine ;*
+    - *ex.* n’ti se ka kunu
+      — *je ne puis l’avaler*
 
 ## kùnu
 
 *bamadaba (bm)*
 
 - (v vt) engloutir
-    - *ex.* jí kɛ́, ń kà  dɔ́ɔnin kùnu — verse de l'eau, que j'en boive un peu
-    - *ex.* báji y'á kùnu — il s'est noyé dans le fleuve
+    - *ex.* jí kɛ́, ń kà  dɔ́ɔnin kùnu
+      — *verse de l'eau, que j'en boive un peu*
+    - *ex.* báji y'á kùnu
+      — *il s'est noyé dans le fleuve*
 
 ## kúnu
 
 *bamadaba (bm)*
 
 - (v vi) se réveiller
-  - ressusciter
+- ressusciter
 
 ## kúnu
 

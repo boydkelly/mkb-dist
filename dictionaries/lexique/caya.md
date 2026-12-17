@@ -4,7 +4,7 @@ title: "cáya"
 description: "Entrée du lexique (julakan, bamadaba) : cáya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,16 +20,17 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v) beaucoup
-    - *ex.* a cayara. — Il y en a beaucoup.
+    - *ex.* a cayara.
+      — *Il y en a beaucoup.*
 
 ## cáya
 
 *bamadaba (bm)*
 
 - (n) affluence
-  - quantité
-  - augmentation
-  - pluriel
+- quantité
+- augmentation
+- pluriel
 
 ## cáya
 
@@ -37,9 +38,11 @@ x-dicts: [julakan, bamadaba]
 
 - (v vt) multiplier
     - *cf. syn.* búgun, jíidi
-  - intensifier
-  - dépasser
-    - *ex.* í tá cáyara  à tá yé — ta part est  plus grande que la sienne
-    - *ex.* kó cáya — exagérer une affaire, se tracasser outre mesure
+- intensifier
+- dépasser
+    - *ex.* í tá cáyara  à tá yé
+      — *ta part est  plus grande que la sienne*
+    - *ex.* kó cáya
+      — *exagérer une affaire, se tracasser outre mesure*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

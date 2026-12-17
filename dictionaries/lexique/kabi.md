@@ -4,7 +4,7 @@ title: "kabi — kàb', kàbi, kàbii, kábi"
 description: "Forme écrite kabi : kàb', kàbi, kàbii, kábi (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (prep/conj) dès que
-    - *ex.* kàbi Fàlajɛ  fɔ́ Nɛ̀gɛla — depuis Falajɛ jusqu'à Négala
-    - *ex.* kàbi tùma ján — depuis longtemps
-    - *ex.* kàbi à y'á yé... — dès qu'il l'eût vu ...
+    - *ex.* kàbi Fàlajɛ  fɔ́ Nɛ̀gɛla
+      — *depuis Falajɛ jusqu'à Négala*
+    - *ex.* kàbi tùma ján
+      — *depuis longtemps*
+    - *ex.* kàbi à y'á yé...
+      — *dès qu'il l'eût vu ...*
     - *cf. syn.* kàbini
 
 ## kábi

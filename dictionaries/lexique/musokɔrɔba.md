@@ -4,7 +4,7 @@ title: "musokɔrɔba — musokɔrɔ, musokɔrɔba, mùsokɔrɔba"
 description: "Forme écrite musokɔrɔba : musokɔrɔ, musokɔrɔba, mùsokɔrɔba (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -43,11 +43,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - vieille femme
-    - *ex.* musokɔrɔnin — vieille femme (péjor.)
-    - *ex.* musokun — femme dynamique ;
-    - *ex.* musolanpɛrɛ — qui aime la compagnie des femmes ;
-    - *ex.* musoma — de sexe féminin ;
-    - *ex.* musomisɛn — jeune femme mariée
+    - *ex.* musokɔrɔnin
+      — *vieille femme (péjor.)*
+    - *ex.* musokun
+      — *femme dynamique ;*
+    - *ex.* musolanpɛrɛ
+      — *qui aime la compagnie des femmes ;*
+    - *ex.* musoma
+      — *de sexe féminin ;*
+    - *ex.* musomisɛn
+      — *jeune femme mariée*
 
 ## mùsokɔrɔba
 

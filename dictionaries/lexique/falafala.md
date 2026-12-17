@@ -4,7 +4,7 @@ title: "fálafala"
 description: "Entrée du lexique (bamadaba) : fálafala, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,17 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) plat et flexible
-    - *ex.* kólofalafala — omoplate, clavicule
-    - *ex.* nɛ̀gɛfalafala — fer blanc
+    - *ex.* kólofalafala
+      — *omoplate, clavicule*
+    - *ex.* nɛ̀gɛfalafala
+      — *fer blanc*
 
 ## fálafala
 
 *bamadaba (bm)*
 
 - (v vt) soulever
-    - *ex.* jí bɛ́ fálafala : — (le vent) fait  des vaguelettes
+    - *ex.* jí bɛ́ fálafala :
+      — *(le vent) fait  des vaguelettes*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

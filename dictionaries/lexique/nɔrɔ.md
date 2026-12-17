@@ -4,7 +4,7 @@ title: "nɔrɔ — nɔrɔ, nɔ́rɔ"
 description: "Forme écrite nɔrɔ : nɔrɔ, nɔ́rɔ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,27 +23,32 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - coller
-    - *ex.* a ya masirifɛnw nɔrɔnin bɛ danan na — Ses ornaments sont accrochés au mur.
+    - *ex.* a ya masirifɛnw nɔrɔnin bɛ danan na
+      — *Ses ornaments sont accrochés au mur.*
 
 ## nɔrɔ
 
 *sante (bm)*
 
 - Coller
-    - *ex.* ɲɛw bɛ nɔrɔ — les yeux sont collés
+    - *ex.* ɲɛw bɛ nɔrɔ
+      — *les yeux sont collés*
 
 ## nɔ́rɔ
 
 *bamadaba (bm)*
 
 - (v) coller
-    - *ex.* jòli yé  à kùnsi nɔ́rɔ  ɲɔ́gɔn ná — le sang a collé ses cheveux
-  - crépir
-    - *ex.* mùso yé  bón nɔ́rɔ ní  bɔ̀gɔfin yé — les femmes ont crépi la case avec de la glaise noire
-  - boucher
-  - s'attacher
-    - *ex.* wùlu bɛ́ nɔ́rɔ  à tìgi lá — le chien s'attache à son maître
-  - insister
+    - *ex.* jòli yé  à kùnsi nɔ́rɔ  ɲɔ́gɔn ná
+      — *le sang a collé ses cheveux*
+- crépir
+    - *ex.* mùso yé  bón nɔ́rɔ ní  bɔ̀gɔfin yé
+      — *les femmes ont crépi la case avec de la glaise noire*
+- boucher
+- s'attacher
+    - *ex.* wùlu bɛ́ nɔ́rɔ  à tìgi lá
+      — *le chien s'attache à son maître*
+- insister
 
 ## nɔ́rɔ
 

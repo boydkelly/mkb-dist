@@ -4,7 +4,7 @@ title: "danga — dagan, danga, dàgan, dànga, dágan, dánga"
 description: "Forme écrite danga : dagan, danga, dàgan, dànga, dágan, dánga (sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -32,8 +32,10 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (vq) malpropre
-    - *ex.* í ká dànga kójugu ! — tu es par trop sale !
-    - *ex.* mùso ìn ká dàgan — cette femme est malpropre
+    - *ex.* í ká dànga kójugu !
+      — *tu es par trop sale !*
+    - *ex.* mùso ìn ká dàgan
+      — *cette femme est malpropre*
 
 ## dánga
 

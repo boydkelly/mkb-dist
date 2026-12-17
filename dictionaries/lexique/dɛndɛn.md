@@ -4,7 +4,7 @@ title: "dɛndɛn — dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn"
 description: "Forme écrite dɛndɛn : dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - guetter
-    - *ex.* donsoncɛ k'a dɛndɛn ka marifa ci wara ra. — le chasseur s'est guetté pour tirer sur la fauve.
+    - *ex.* donsoncɛ k'a dɛndɛn ka marifa ci wara ra.
+      — *le chasseur s'est guetté pour tirer sur la fauve.*
     - *cf. syn.* dogo
 
 ## dɛ̀ndɛn

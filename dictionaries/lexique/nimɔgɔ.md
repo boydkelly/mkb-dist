@@ -4,7 +4,7 @@ title: "nimɔgɔ — nimaa, nimɔgɔ, nìmaa, nìmɔgɔ"
 description: "Forme écrite nimɔgɔ : nimaa, nimɔgɔ, nìmaa, nìmɔgɔ (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,8 +25,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - catégorie de parent par alliance
-    - *ex.* nimɔgɔkɛ (ou nimaakɛ) — époux de la sœur aînée ( ou frère cadet du mari)
-    - *ex.* nimɔgɔmuso (ou nimaamuso) — épouse du frère aîné (ou sœur cadette de l’épouse)
+    - *ex.* nimɔgɔkɛ (ou nimaakɛ)
+      — *époux de la sœur aînée ( ou frère cadet du mari)*
+    - *ex.* nimɔgɔmuso (ou nimaamuso)
+      — *épouse du frère aîné (ou sœur cadette de l’épouse)*
 
 ## nìmɔgɔ
 

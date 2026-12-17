@@ -4,7 +4,7 @@ title: "wo — wo, wò, wó"
 description: "Forme écrite wo : wo, wò, wó (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,15 +23,18 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - que c'est…
-    - *ex.* Orange wo, Moov wo, MTN wo, o bɛɛ sɔngɔ ka ca! — Que ce soit Orange, Moov ou MTN, leurs prix sont tous chers.
+    - *ex.* Orange wo, Moov wo, MTN wo, o bɛɛ sɔngɔ ka ca!
+      — *Que ce soit Orange, Moov ou MTN, leurs prix sont tous chers.*
 
 ## wò
 
 *julakan (dyu)*
 
 - trou
-    - *ex.* wo caaman b'i ya derekeba la. — Il y a beaucoup de trous dans ton boubou.
-    - *ex.* a ka wo bɔ data la. — Il a fait un trou dans le canari.
+    - *ex.* wo caaman b'i ya derekeba la.
+      — *Il y a beaucoup de trous dans ton boubou.*
+    - *ex.* a ka wo bɔ data la.
+      — *Il a fait un trou dans le canari.*
     - *cf. syn.* dinga
 
 ## wò
@@ -39,25 +42,32 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - trou (ouverture de part en part dans une surface ou un corps solide)
-    - *ex.* wo caman b’i ya dereke la — Il y a beaucoup de trous dans ton boubou.
-    - *ex.* a ka wo bɔ daga la — Il a fait un trou dans le canari.
+    - *ex.* wo caman b’i ya dereke la
+      — *Il y a beaucoup de trous dans ton boubou.*
+    - *ex.* a ka wo bɔ daga la
+      — *Il a fait un trou dans le canari.*
 
 ## wò
 
 *coulibaly (dyu)*
 
 - trou
-    - *ex.* wo caman b'i ta dereke la — Il y a beaucoup de trous dans ton boubou
-    - *ex.* a ka wo bɔ data la — Il a fait un trou dans le canari
+    - *ex.* wo caman b'i ta dereke la
+      — *Il y a beaucoup de trous dans ton boubou*
+    - *ex.* a ka wo bɔ data la
+      — *Il a fait un trou dans le canari*
 
 ## wo
 
 *sante (bm)*
 
 - trou, cavité, caverne, creux
-    - *ex.* tulo wo — cavité de l’oreille ;
-    - *ex.* woni — petit trou ;
-    - *ex.* woma — creux
+    - *ex.* tulo wo
+      — *cavité de l’oreille ;*
+    - *ex.* woni
+      — *petit trou ;*
+    - *ex.* woma
+      — *creux*
 - être troué
 
 ## wò
@@ -71,13 +81,15 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (conj) ou bien
-    - *ex.* à bɛ́ nà wó, à tɛ́ nà wó, ò bɛ́ɛ ká kán — qu'il vienne ou non, c'est pareil
+    - *ex.* à bɛ́ nà wó, à tɛ́ nà wó, ò bɛ́ɛ ká kán
+      — *qu'il vienne ou non, c'est pareil*
 
 ## wó
 
 *bamadaba (bm)*
 
 - (v vi) cesser
-    - *ex.* sán wóra — la pluie a cessé
+    - *ex.* sán wóra
+      — *la pluie a cessé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

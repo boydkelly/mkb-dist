@@ -4,7 +4,7 @@ title: "dɔbɔli — dɔbɔli, dɔ́bɔli"
 description: "Forme écrite dɔbɔli : dɔbɔli, dɔ́bɔli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - soustraction
-    - *ex.* n’i ka saba bɔ looru la, a bɛ to fila — Si tu soustrais trois de cinq, il reste deux.
+    - *ex.* n’i ka saba bɔ looru la, a bɛ to fila
+      — *Si tu soustrais trois de cinq, il reste deux.*
     - *cf.* kafɔli, sigiyɔrɔmani
 
 ## dɔ́bɔli

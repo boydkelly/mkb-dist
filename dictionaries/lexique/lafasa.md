@@ -4,7 +4,7 @@ title: "lafasa — lá pasa, láfasa"
 description: "Forme écrite lafasa : lá pasa, láfasa (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,8 +28,10 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) encourager
-    - *ex.* cíkɛla bɛ́ láfasa  cíbaraninfɔla fɛ̀ — les joueurs de "cibaranin" font les louanges des cultivateurs
-  - défendre
-    - *ex.* à tùn b'á fɛ̀ kà ń bùgɔ, nká, ń fà yé ń láfasa — il voulait me battre mais mon père a pris ma défense
+    - *ex.* cíkɛla bɛ́ láfasa  cíbaraninfɔla fɛ̀
+      — *les joueurs de "cibaranin" font les louanges des cultivateurs*
+- défendre
+    - *ex.* à tùn b'á fɛ̀ kà ń bùgɔ, nká, ń fà yé ń láfasa
+      — *il voulait me battre mais mon père a pris ma défense*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

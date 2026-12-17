@@ -4,7 +4,7 @@ title: "níkanden"
 description: "Entrée du lexique (bamadaba) : níkanden, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) enfant chéri
-    - *ex.* à wóloba níkanden dòn — c'est l'enfant préféré de sa mère (Ct 6, 9)
+    - *ex.* à wóloba níkanden dòn
+      — *c'est l'enfant préféré de sa mère (Ct 6, 9)*
     - *cf. syn.* dén màndi
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "ɲùmanya"
 description: "Entrée du lexique (julakan, bamadaba) : ɲùmanya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,7 +27,8 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) bonté
-  - bonne action
-    - *ex.* ń'í tùn yé  í fà ká ɲùmanya síra táama, nìn tùn tɛ́  í sɔ̀rɔ — si tu avais suivi le bon chemin de ton père, ça ne te serait pas arrivé
+- bonne action
+    - *ex.* ń'í tùn yé  í fà ká ɲùmanya síra táama, nìn tùn tɛ́  í sɔ̀rɔ
+      — *si tu avais suivi le bon chemin de ton père, ça ne te serait pas arrivé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

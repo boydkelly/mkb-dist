@@ -4,7 +4,7 @@ title: "bagabaga — bagabaga, bàgabaga, bágabaga"
 description: "Forme écrite bagabaga : bagabaga, bàgabaga, bágabaga (julakan, youssouf, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - (n) termite
-    - *ex.* Ala le bɛ ji di bagabaga ma, k’a ta so lɔ. — C'est Dieu qui donne l'eau aux termites pour construire leur maison.
+    - *ex.* Ala le bɛ ji di bagabaga ma, k’a ta so lɔ.
+      — *C'est Dieu qui donne l'eau aux termites pour construire leur maison.*
     - *cf. syn.* bibi, dugumɛnɛnin
 
 ## bàgabaga
@@ -31,7 +32,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - (v) effrayer
-    - *ex.* a ka denw bagabaga. — il a effrayé les enfants.
+    - *ex.* a ka denw bagabaga.
+      — *il a effrayé les enfants.*
     - *cf. syn.* jatigɛ, siran
 
 ## bágabaga
@@ -45,7 +47,8 @@ x-dicts: [julakan, youssouf, bamadaba]
 *youssouf (dyu)*
 
 - effrayer
-    - *ex.* i ka Musa bagabaga ni muru ye — Tu as effrayé Moussa avec un couteau.
+    - *ex.* i ka Musa bagabaga ni muru ye
+      — *Tu as effrayé Moussa avec un couteau.*
 
 ## bàgabaga
 
@@ -58,6 +61,7 @@ x-dicts: [julakan, youssouf, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) intimider
-    - *ex.* à jà bàgabagalen séra  né mà — il est venu me trouver tout affolé
+    - *ex.* à jà bàgabagalen séra  né mà
+      — *il est venu me trouver tout affolé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

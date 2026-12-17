@@ -4,7 +4,7 @@ title: "fari — fari, fàri"
 description: "Forme écrite fari : fari, fàri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - corps
-    - *ex.* n fari ma di. — Je ne me porte pas bien.
+    - *ex.* n fari ma di.
+      — *Je ne me porte pas bien.*
 
 ## fàri
 
@@ -41,19 +42,25 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Corps
-    - *ex.* farikolo — squelette
+    - *ex.* farikolo
+      — *squelette*
 
 ## fàri
 
 *bamadaba (bm)*
 
 - (n) corps
-    - *ex.* í yé  fàri sɔ̀rɔ — tu as ((re)pris du poids
-    - *ex.* à fàri ká kálan — il a la fièvre
-    - *ex.* ń fàri mán dí ń ná bì — je ne me sens pas bien aujourd'hui
-    - *ex.* à y'á fàri bìla — elle a maigri
-  - aspect extérieur
-    - *ex.* kóoro bɛ́  à mɔ̀yɔrɔ fàri dá — l'iguane de terre prend la couleur de son terroir (prov)
+    - *ex.* í yé  fàri sɔ̀rɔ
+      — *tu as ((re)pris du poids*
+    - *ex.* à fàri ká kálan
+      — *il a la fièvre*
+    - *ex.* ń fàri mán dí ń ná bì
+      — *je ne me sens pas bien aujourd'hui*
+    - *ex.* à y'á fàri bìla
+      — *elle a maigri*
+- aspect extérieur
+    - *ex.* kóoro bɛ́  à mɔ̀yɔrɔ fàri dá
+      — *l'iguane de terre prend la couleur de son terroir (prov)*
     - *cf. syn.* fàrila
 
 ## fàri

@@ -4,7 +4,7 @@ title: "kuru — kulu, kuru, kurun, kùru, kùrun, kúru, kúrun"
 description: "Forme écrite kuru : kulu, kuru, kurun, kùru, kùrun, kúru, kúrun (julakan, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,18 +27,22 @@ x-dicts: [julakan, youssouf, sante, bamadaba]
 *julakan (dyu)*
 
 - cuillière
-    - *ex.* kuruba — louche
-    - *ex.* kuru sɔgɔsɔgɔ — fourchette ou écumoire
-  - montagne
-    - *ex.* mɔgɔ dɔw yɛlɛla kuru kan. — des gens sont montés sur la montagne.
-  - piqure
+    - *ex.* kuruba
+      — *louche*
+    - *ex.* kuru sɔgɔsɔgɔ
+      — *fourchette ou écumoire*
+- montagne
+    - *ex.* mɔgɔ dɔw yɛlɛla kuru kan.
+      — *des gens sont montés sur la montagne.*
+- piqure
 
 ## kúru
 
 *youssouf (dyu)*
 
 - morceau, boule
-    - *ex.* sogo kurun — Un morceau de viande
+    - *ex.* sogo kurun
+      — *Un morceau de viande*
 
 ## kuru
 
@@ -51,27 +55,34 @@ x-dicts: [julakan, youssouf, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) bloc
-    - *ex.* kábakuru — bloc de pierre, une pierre
-  - kyste
-  - pierre ponce
-  - articulation
-    - *ex.* nɔ̀nkɔnkuru — l'articulation du coude, le coude
-  - noeud
-    - *ex.* kùru kɛ́  jùru lá — faire un noeud à une corde
-  - anxiété
-    - *ex.* sómɔgɔ kɔ̀ni sìgilen bɛ́ ní  ù kùru yé — les gens de la maison sont assis, anxieux (pendant l'accouchement)
-  - tare
-  - morceau
+    - *ex.* kábakuru
+      — *bloc de pierre, une pierre*
+- kyste
+- pierre ponce
+- articulation
+    - *ex.* nɔ̀nkɔnkuru
+      — *l'articulation du coude, le coude*
+- noeud
+    - *ex.* kùru kɛ́  jùru lá
+      — *faire un noeud à une corde*
+- anxiété
+    - *ex.* sómɔgɔ kɔ̀ni sìgilen bɛ́ ní  ù kùru yé
+      — *les gens de la maison sont assis, anxieux (pendant l'accouchement)*
+- tare
+- morceau
 
 ## kùru
 
 *bamadaba (bm)*
 
 - (v) plier
-    - *ex.* à y'á nɔ̀nkɔn kùru — il a plié le coude
-  - mettre en boule
-    - *ex.* sà y'í kùru — le serpent s'est lové
-  - répéter
-    - *ex.* ń tɛ́ kùru  à kàn — je ne reviens pas dessus, je ne le répète pas
+    - *ex.* à y'á nɔ̀nkɔn kùru
+      — *il a plié le coude*
+- mettre en boule
+    - *ex.* sà y'í kùru
+      — *le serpent s'est lové*
+- répéter
+    - *ex.* ń tɛ́ kùru  à kàn
+      — *je ne reviens pas dessus, je ne le répète pas*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

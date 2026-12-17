@@ -4,7 +4,7 @@ title: "bama — bàma, báma"
 description: "Forme écrite bama : bàma, báma (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) crocodile
-    - *ex.* jírikurun mɛ́ ó mɛ́  jí rɔ́, ò tɛ́ kɛ́ bàma yé — (prov) si longtemps que reste la bûche dans l'eau, elle ne devient pas crocodile
+    - *ex.* jírikurun mɛ́ ó mɛ́  jí rɔ́, ò tɛ́ kɛ́ bàma yé
+      — *(prov) si longtemps que reste la bûche dans l'eau, elle ne devient pas crocodile*
     - *cf. syn.* màri, jírɔbasa
 
 ## báma

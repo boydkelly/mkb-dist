@@ -4,7 +4,7 @@ title: "ladinɛ — ladinɛ, ladɛnɛ, làdinɛ, ládinɛ, ládnɛ"
 description: "Forme écrite ladinɛ : ladinɛ, ladɛnɛ, làdinɛ, ládinɛ, ládnɛ (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - fabriquer, réparer, préparer
-    - *ex.* dɛgɛ bɛ ladinɛ cogo di ? — Comment prépare-t-on le dégué ?
+    - *ex.* dɛgɛ bɛ ladinɛ cogo di ?
+      — *Comment prépare-t-on le dégué ?*
     - *cf. syn.* ladia, lalaga
 
 ## ládinɛ
@@ -34,6 +35,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) accomplir
-    - *ex.* kó ó kó, ní  ò bɛ́ kɛ́  sùko rɔ́, à y'ó ládinɛ k'ó ɲà — toutes les coutumes des funérailles, il les a bien accomplies
+    - *ex.* kó ó kó, ní  ò bɛ́ kɛ́  sùko rɔ́, à y'ó ládinɛ k'ó ɲà
+      — *toutes les coutumes des funérailles, il les a bien accomplies*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

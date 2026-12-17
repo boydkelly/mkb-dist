@@ -4,7 +4,7 @@ title: "kálamadá"
 description: "Entrée du lexique (bamadaba) : kálamadá, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) changer
-    - *ex.* né yé  báaratigi kálamada  kà táa  màa wɛ́rɛ fɛ̀ — j'ai quitté ce patron pour aller chez un autre
-  - changer de direction
+    - *ex.* né yé  báaratigi kálamada  kà táa  màa wɛ́rɛ fɛ̀
+      — *j'ai quitté ce patron pour aller chez un autre*
+- changer de direction
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tɛgɛrɛ — tɛgɛrɛ, tɛ́gɛrɛ"
 description: "Forme écrite tɛgɛrɛ : tɛgɛrɛ, tɛ́gɛrɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,35 +23,40 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - claquement des mains
-    - *ex.* jama bɛ tɛgɛrɛ fɔ a ye. — la foule applaudit leur accord.
+    - *ex.* jama bɛ tɛgɛrɛ fɔ a ye.
+      — *la foule applaudit leur accord.*
 
 ## tɛ́gɛrɛ
 
 *youssouf (dyu)*
 
 - claquement des mains
-    - *ex.* o bɛ tɛgɛrɛ fɔ k’i layɛlɛn — Ils applaudissent pour t’élire (t’éléver)
+    - *ex.* o bɛ tɛgɛrɛ fɔ k’i layɛlɛn
+      — *Ils applaudissent pour t’élire (t’éléver)*
 
 ## tɛ́gɛrɛ
 
 *coulibaly (dyu)*
 
 - claquement des mains
-    - *ex.* o be tɛgɛrɛ fɔ k'i layɛlɛn — Ils applaudissent pour t'élire
+    - *ex.* o be tɛgɛrɛ fɔ k'i layɛlɛn
+      — *Ils applaudissent pour t'élire*
 
 ## tɛgɛrɛ
 
 *sante (bm)*
 
 - Applaudissement
-    - *ex.* tɛgɛrɛ fɔ — battre le rythme
+    - *ex.* tɛgɛrɛ fɔ
+      — *battre le rythme*
 
 ## tɛ́gɛrɛ
 
 *bamadaba (bm)*
 
 - (n) applaudissement
-    - *ex.* tɛ́gɛrɛ fɔ́ — battre le rythme en frappant des mains, applaudir
-  - castagnettes
+    - *ex.* tɛ́gɛrɛ fɔ́
+      — *battre le rythme en frappant des mains, applaudir*
+- castagnettes
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dugulenya — dugulenya, dùgulenya"
 description: "Forme écrite dugulenya : dugulenya, dùgulenya (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - se familiariser
-    - *ex.* ni lonancɛ menna sigi la dugu kɔnɔ a bɛ dugulenya loon dɔ. — Quand un étranger reste longtemps dans le village, il va se familiariser un jour.
+    - *ex.* ni lonancɛ menna sigi la dugu kɔnɔ a bɛ dugulenya loon dɔ.
+      — *Quand un étranger reste longtemps dans le village, il va se familiariser un jour.*
 
 ## dùgulenya
 
 *youssouf (dyu)*
 
 - se familiariser
-    - *ex.* ni lonan mɛɛn na sigi la dugu kɔnɔ, a bɛ dugulenya lon dɔ — Quand un étranger reste longtemps dans le village, il va se familiariser un jour.
+    - *ex.* ni lonan mɛɛn na sigi la dugu kɔnɔ, a bɛ dugulenya lon dɔ
+      — *Quand un étranger reste longtemps dans le village, il va se familiariser un jour.*
 
 ## dùgulenya
 
 *coulibaly (dyu)*
 
 - se familiariser
-    - *ex.* ni lonancɛ menna sigi la dugu kɔnɔ a be dugulenya lon dɔ — Quand un étranger reste longtemps dans le village, il va se familiariser un jour
+    - *ex.* ni lonancɛ menna sigi la dugu kɔnɔ a be dugulenya lon dɔ
+      — *Quand un étranger reste longtemps dans le village, il va se familiariser un jour*
 
 ## dùgulenya
 
@@ -49,6 +52,6 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) acquérir droit de cité
-  - connaître les histoires du village
+- connaître les histoires du village
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

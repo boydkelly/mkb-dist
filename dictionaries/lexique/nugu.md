@@ -4,7 +4,7 @@ title: "nugu — nugu, nògo, nùgu, núgu"
 description: "Forme écrite nugu : nugu, nògo, nùgu, núgu (julakan, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,26 +30,31 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - Intestin
-    - *ex.* nuguba — côlon nugulantumu = ver intestinal
+    - *ex.* nuguba
+      — *côlon nugulantumu = ver intestinal*
 
 ## nùgu
 
 *bamadaba (bm)*
 
 - (n) tripe
-  - chambre à air
-  - gourmandise
-    - *ex.* à nùgu ká bòn — il est gourmand
-    - *ex.* dùgumasa tóra  à nùgu rɔ́ — sa gourmandise a perdu le roi
-  - moëlle
+- chambre à air
+- gourmandise
+    - *ex.* à nùgu ká bòn
+      — *il est gourmand*
+    - *ex.* dùgumasa tóra  à nùgu rɔ́
+      — *sa gourmandise a perdu le roi*
+- moëlle
 
 ## nùgu
 
 *bamadaba (bm)*
 
 - (vq) lisse
-    - *ex.* à ká nùgu — il est lisse
-    - *ex.* tùbabu kùnsigi ká nùgu — les cheveux des européens sont lisses
+    - *ex.* à ká nùgu
+      — *il est lisse*
+    - *ex.* tùbabu kùnsigi ká nùgu
+      — *les cheveux des européens sont lisses*
 
 ## nùgu
 

@@ -4,7 +4,7 @@ title: "síracɛtigɛ"
 description: "Entrée du lexique (bamadaba) : síracɛtigɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) croisement de route
-  - traversée de la route
-    - *ex.* síracɛtigɛ ká gɛ̀lɛn sísan, móbili ká cá ! — il est difficile de traverser la route en ce moment, il y a trop de voitures
+- traversée de la route
+    - *ex.* síracɛtigɛ ká gɛ̀lɛn sísan, móbili ká cá !
+      — *il est difficile de traverser la route en ce moment, il y a trop de voitures*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

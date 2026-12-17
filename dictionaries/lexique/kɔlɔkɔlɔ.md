@@ -4,7 +4,7 @@ title: "kɔlɔkɔlɔ — kɔ̀lɔkɔlɔ, kɔ́lɔkɔlɔ"
 description: "Forme écrite kɔlɔkɔlɔ : kɔ̀lɔkɔlɔ, kɔ́lɔkɔlɔ (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adv.p) peu
-    - *ex.* à mán kɔ̀lɔkɔlɔ ján — il n'est pas de petite taille  (= il est très grand)
+    - *ex.* à mán kɔ̀lɔkɔlɔ ján
+      — *il n'est pas de petite taille  (= il est très grand)*
 
 ## kɔ̀lɔkɔlɔ
 

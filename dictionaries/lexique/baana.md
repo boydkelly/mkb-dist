@@ -4,7 +4,7 @@ title: "baana — baana, bàana, báana"
 description: "Forme écrite baana : baana, bàana, báana (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (n.) personne riche
-  - doigt du milieu
+- doigt du milieu
 
 ## báana
 
@@ -36,7 +36,7 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *coulibaly (dyu)*
 
 - personne riche
-  - doigt du milieu
+- doigt du milieu
 
 ## bàana
 
@@ -44,6 +44,6 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 
 - (n) riche
     - *cf. syn.* fɛ́ntigi, bólotatigi, nàfolotigi
-  - bien habillé
+- bien habillé
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "jeli — jeli, jèli"
 description: "Forme écrite jeli : jeli, jèli (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,27 +22,36 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - griot
-    - *ex.* jelimɔgɔ — de la famille d'un griot
-    - *ex.* jelicɛ, jelimuso — griot, griotte
-    - *ex.* jeli bɛ hɔrɔn kɔ — Le griot suit le noble
+    - *ex.* jelimɔgɔ
+      — *de la famille d'un griot*
+    - *ex.* jelicɛ, jelimuso
+      — *griot, griotte*
+    - *ex.* jeli bɛ hɔrɔn kɔ
+      — *Le griot suit le noble*
 
 ## jèli
 
 *youssouf (dyu)*
 
 - griot
-    - *ex.* jelimɔgɔ — De la famille d’un griot.
-    - *ex.* jelicɛ, jelimuso — Griot, griotte
-    - *ex.* jeli bɛ hɔrɔn kɔ — Le griot suit le noble.
+    - *ex.* jelimɔgɔ
+      — *De la famille d’un griot.*
+    - *ex.* jelicɛ, jelimuso
+      — *Griot, griotte*
+    - *ex.* jeli bɛ hɔrɔn kɔ
+      — *Le griot suit le noble.*
 
 ## jèli
 
 *coulibaly (dyu)*
 
 - griot
-    - *ex.* jelimɔgɔ — de la famille d'un griot
-    - *ex.* jelicɛ, jelimuso — griot, griotte
-    - *ex.* jeli be hɔrɔn kɔ — Le griot suit le noble
+    - *ex.* jelimɔgɔ
+      — *de la famille d'un griot*
+    - *ex.* jelicɛ, jelimuso
+      — *griot, griotte*
+    - *ex.* jeli be hɔrɔn kɔ
+      — *Le griot suit le noble*
 
 ## jèli
 

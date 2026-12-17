@@ -4,7 +4,7 @@ title: "sɔni — sɔ̀ni, sɔ̀nin"
 description: "Forme écrite sɔni : sɔ̀ni, sɔ̀nin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) ongle
-    - *ex.* à bɛ́  kó bɛ́ɛ bìla  à sɔ̀ni kɔ́rɔ — il est très rancunier (il garde tout sous ses ongles)
-  - griffe
-  - serre
+    - *ex.* à bɛ́  kó bɛ́ɛ bìla  à sɔ̀ni kɔ́rɔ
+      — *il est très rancunier (il garde tout sous ses ongles)*
+- griffe
+- serre
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

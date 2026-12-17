@@ -4,7 +4,7 @@ title: "baa — baa, bà, bàa"
 description: "Forme écrite baa : baa, bà, bàa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,17 +23,22 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - terme de respect pour “papa”
-    - *ex.* baakôrô — l’aîné des pères
-    - *ex.* baancinin — cadet des pères
+    - *ex.* baakôrô
+      — *l’aîné des pères*
+    - *ex.* baancinin
+      — *cadet des pères*
 
 ## bàa
 
 *bamadaba (bm)*
 
 - (n) ajouté à un qualificatif, il sert à désigner ou interpeller un des "pères" de la grande famille
-    - *ex.* bàakɔrɔ — "papa âgé" (l'aîné des "pères")
-    - *ex.* bàancinin — "petit" papa (le cadet des oncles paternels)
-  - ajouté à un prénom d'homme, il sert à désigner ou interpeller un homme de la génération de votre père
-    - *ex.* bàa Ngòlo — "père" Ngolo
+    - *ex.* bàakɔrɔ
+      — *"papa âgé" (l'aîné des "pères")*
+    - *ex.* bàancinin
+      — *"petit" papa (le cadet des oncles paternels)*
+- ajouté à un prénom d'homme, il sert à désigner ou interpeller un homme de la génération de votre père
+    - *ex.* bàa Ngòlo
+      — *"père" Ngolo*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

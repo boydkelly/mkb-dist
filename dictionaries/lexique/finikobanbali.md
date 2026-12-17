@@ -4,7 +4,7 @@ title: "finikobanbali — finikobanbali, fìnikobanbali"
 description: "Forme écrite finikobanbali : finikobanbali, fìnikobanbali (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - polyménorrhée, métrorragie
-    - *ex.* tuma bɛɛ muso bɛ kalo lɔ — la femme est en menstruation continue
+    - *ex.* tuma bɛɛ muso bɛ kalo lɔ
+      — *la femme est en menstruation continue*
 
 ## fìnikobanbali
 

@@ -4,7 +4,7 @@ title: "nísɔn"
 description: "Entrée du lexique (bamadaba) : nísɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) caractère
-    - *ex.* à nísɔn ká dí — il est gai
+    - *ex.* à nísɔn ká dí
+      — *il est gai*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

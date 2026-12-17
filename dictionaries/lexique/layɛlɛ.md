@@ -4,7 +4,7 @@ title: "layɛlɛ — layɛlɛ, layɛlɛn, láyɛlɛ, láyɛlɛn"
 description: "Forme écrite layɛlɛ : layɛlɛ, layɛlɛn, láyɛlɛ, láyɛlɛn (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - faire monter
-    - *ex.* o bɛ tɛgɛrɛ fɔ k’i layɛlɛ — On applaudit pour te faire monter (te nommer).
+    - *ex.* o bɛ tɛgɛrɛ fɔ k’i layɛlɛ
+      — *On applaudit pour te faire monter (te nommer).*
 
 ## láyɛlɛ
 

@@ -4,7 +4,7 @@ title: "cɔ — cɔ, cɔ̀, cɔ́"
 description: "Forme écrite cɔ : cɔ, cɔ̀, cɔ́ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,12 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - exactement, justement
-    - *ex.* i yɛrɛ ka o lɔn cɔ ! — Toi-même tu le sais bien!
-    - *ex.* a bena cɔ. — Il viendra exactement
-    - *ex.* cɔ a kɛ la ten. — Exactement ça s'est produit comme cela.
+    - *ex.* i yɛrɛ ka o lɔn cɔ !
+      — *Toi-même tu le sais bien!*
+    - *ex.* a bena cɔ.
+      — *Il viendra exactement*
+    - *ex.* cɔ a kɛ la ten.
+      — *Exactement ça s'est produit comme cela.*
     - *cf. syn.* jaati, ale le, o lo
 
 ## cɔ̀
@@ -34,16 +37,20 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - exactement, justement
-    - *ex.* n kan bɛ ale le ma te cɔ — Justement, c’est de lui que je parle comme ça.
-    - *ex.* cɔ à kɛ la ten ne — Exactement, c’est comme cela que ça s’est produit.
+    - *ex.* n kan bɛ ale le ma te cɔ
+      — *Justement, c’est de lui que je parle comme ça.*
+    - *ex.* cɔ à kɛ la ten ne
+      — *Exactement, c’est comme cela que ça s’est produit.*
 
 ## cɔ̀
 
 *coulibaly (dyu)*
 
 - exactement, justement
-    - *ex.* a bena cɔ — Il viendra exactement
-    - *ex.* cɔ a kɛla ten — Exactement ça s'est produit comme cela
+    - *ex.* a bena cɔ
+      — *Il viendra exactement*
+    - *ex.* cɔ a kɛla ten
+      — *Exactement ça s'est produit comme cela*
 
 ## cɔ́
 

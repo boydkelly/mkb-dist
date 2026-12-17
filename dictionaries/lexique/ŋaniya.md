@@ -4,7 +4,7 @@ title: "ŋaniya — nganiya, ŋaniya, ŋàniya"
 description: "Forme écrite ŋaniya : nganiya, ŋaniya, ŋàniya (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,6 +24,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - désir, volonté, intention
-    - *ex.* Mɔgɔw ka ɲi ka kɛ ni ŋania ɲuman ye. — Il est bien que les gens agissent avec de bons mobiles.
+    - *ex.* Mɔgɔw ka ɲi ka kɛ ni ŋania ɲuman ye.
+      — *Il est bien que les gens agissent avec de bons mobiles.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

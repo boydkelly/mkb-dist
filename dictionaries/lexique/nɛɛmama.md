@@ -4,7 +4,7 @@ title: "nɛ́ɛmama"
 description: "Entrée du lexique (bamadaba) : nɛ́ɛmama, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) prospère
-    - *ex.* sáraka kɛ́ra  sábabu yé  kà yɔ́rɔ ìn kɛ́  yɔ́rɔ nɛ́ɛmama yé — le sacrifice offert a rendu cet endroit prospère
+    - *ex.* sáraka kɛ́ra  sábabu yé  kà yɔ́rɔ ìn kɛ́  yɔ́rɔ nɛ́ɛmama yé
+      — *le sacrifice offert a rendu cet endroit prospère*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

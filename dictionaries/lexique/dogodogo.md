@@ -4,7 +4,7 @@ title: "dogodogo — dògodogo, dógodogo"
 description: "Forme écrite dogodogo : dògodogo, dógodogo (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) (se) cacher
-    - *ex.* ɲɔ́gɔn dògodogo — garder un secret entrer entre nous
-    - *ex.* màa dògodogo  kó dɔ́ lá — parler d'une affaire à qn en secret
+    - *ex.* ɲɔ́gɔn dògodogo
+      — *garder un secret entrer entre nous*
+    - *ex.* màa dògodogo  kó dɔ́ lá
+      — *parler d'une affaire à qn en secret*
 
 ## dógodogo
 

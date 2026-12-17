@@ -4,7 +4,7 @@ title: "waraka — waraka, wálaka, wáraka"
 description: "Forme écrite waraka : waraka, wálaka, wáraka (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,11 +23,14 @@ x-dicts: [youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - mettre en piece
-    - *ex.* o ka mobili waraka — Ils ont mis le véhiculaire en pièce.
-  - deballer
-    - *ex.* Ali k’a ya doniw waraka — Ali a déballé ses bagages
-  - se mettre a poil
-    - *ex.* A k’a yɛrɛ waraka kɛlɛ kama — Il s’est mis à poil pour se battre.
+    - *ex.* o ka mobili waraka
+      — *Ils ont mis le véhiculaire en pièce.*
+- deballer
+    - *ex.* Ali k’a ya doniw waraka
+      — *Ali a déballé ses bagages*
+- se mettre a poil
+    - *ex.* A k’a yɛrɛ waraka kɛlɛ kama
+      — *Il s’est mis à poil pour se battre.*
 
 ## waraka
 
@@ -40,7 +43,7 @@ x-dicts: [youssouf, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) démonter
-  - déshabiller
-  - dépecer
+- déshabiller
+- dépecer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

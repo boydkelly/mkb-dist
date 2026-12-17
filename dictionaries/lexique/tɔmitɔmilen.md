@@ -4,7 +4,7 @@ title: "tɔmitɔmilen"
 description: "Entrée du lexique (julakan) : tɔmitɔmilen, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,6 +21,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - tacheté
-    - *ex.* misiw ɲa ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen. — Il y a plusieurs couleurs de bovins: les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi.
+    - *ex.* misiw ɲa ka ca: ɲa wulenlaman bɛ yen, ɲa finman, ɲa gwɛman, ɲɛgɛɲɛgɛlen ani tɔmitɔmilen fana bɛ yen.
+      — *Il y a plusieurs couleurs de bovins: les bruns, les noirs, les blancs, les multicolores, et les tachetés aussi.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

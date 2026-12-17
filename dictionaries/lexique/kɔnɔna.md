@@ -4,7 +4,7 @@ title: "kɔ́nɔna"
 description: "Entrée du lexique (bamadaba) : kɔ́nɔna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,10 +21,12 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) l'intérieur
-    - *ex.* dén bɛ́ lámaga  à bá kɔ́nɔna dè lá : — l'enfant remue à l'intérieur de sa mère
-  - durée
-    - *ex.* bángen kɔ́nɔna nɔ́ — pendant l'accouchement
-  - pensées
+    - *ex.* dén bɛ́ lámaga  à bá kɔ́nɔna dè lá :
+      — *l'enfant remue à l'intérieur de sa mère*
+- durée
+    - *ex.* bángen kɔ́nɔna nɔ́
+      — *pendant l'accouchement*
+- pensées
     - *cf. syn.* kɔ́nɔnako
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

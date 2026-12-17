@@ -4,7 +4,7 @@ title: "mangoya — mangoya, màngoya"
 description: "Forme écrite mangoya : mangoya, màngoya (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,13 +28,14 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) haine
-    - *ex.* à ká màngoya sìgira  dén kàn — elle s'est mise à détester l'enfant
+    - *ex.* à ká màngoya sìgira  dén kàn
+      — *elle s'est mise à détester l'enfant*
 
 ## màngoya
 
 *bamadaba (bm)*
 
 - (v vt) détester
-  - rendre antipathique
+- rendre antipathique
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

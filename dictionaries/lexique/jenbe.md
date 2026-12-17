@@ -4,7 +4,7 @@ title: "jenbe — jènbe, jùme, jùnbe"
 description: "Forme écrite jenbe : jènbe, jùme, jùnbe (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - tam-tam
-    - *ex.* Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le bɛ jenbe fɔ. — Ce n'est pas le tam-tam qui parle mais celui qui joue le tam-tam.
+    - *ex.* Jenbe tɛ a yɛrɛ fɔ, mɔgɔ le bɛ jenbe fɔ.
+      — *Ce n'est pas le tam-tam qui parle mais celui qui joue le tam-tam.*
     - *cf. syn.* dundun
 
 ## jènbe

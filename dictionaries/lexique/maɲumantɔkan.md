@@ -4,7 +4,7 @@ title: "màɲumantɔkan"
 description: "Entrée du lexique (bamadaba) : màɲumantɔkan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) supplication
-    - *ex.* "Jámannenyakan tɛ́! Màɲumantɔkan tɛ́! — ce ne sont ni des cris de victoire ni des cris de défaite (ex 32, 18)
-    - *ex.* à yé Dániyɛli wéle ní màɲumantɔkan yé — Il appela Daniel d'une voix affligée (Dn 6, 21)
+    - *ex.* "Jámannenyakan tɛ́! Màɲumantɔkan tɛ́!
+      — *ce ne sont ni des cris de victoire ni des cris de défaite (ex 32, 18)*
+    - *ex.* à yé Dániyɛli wéle ní màɲumantɔkan yé
+      — *Il appela Daniel d'une voix affligée (Dn 6, 21)*
     - *cf. syn.* màkaritɔkan
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

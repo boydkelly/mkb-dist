@@ -4,7 +4,7 @@ title: "mìsali"
 description: "Entrée du lexique (bamadaba) : mìsali, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) avis
-    - *ex.* án ká wáleya nìn tùn ká kán kà kɛ́ mìsali yé dáfɛdugu lá / ń ká mìsali lá — /à mon avis ..
+    - *ex.* án ká wáleya nìn tùn ká kán kà kɛ́ mìsali yé dáfɛdugu lá / ń ká mìsali lá
+      — */à mon avis ..*
 
 ## mìsali
 
 *bamadaba (bm)*
 
 - (v vt ?) croire
-  - baratiner
+- baratiner
     - *ex.* ń y'á mìsali kó Músa táara Bàmakɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

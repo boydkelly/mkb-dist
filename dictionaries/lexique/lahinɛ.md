@@ -4,7 +4,7 @@ title: "láhinɛ"
 description: "Entrée du lexique (bamadaba) : láhinɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,13 +21,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) rendre heureux
-    - *ex.* ò yɔ́rɔ yé  ù láhinɛ — cet endroit leur a plu
+    - *ex.* ò yɔ́rɔ yé  ù láhinɛ
+      — *cet endroit leur a plu*
 
 ## láhinɛ
 
 *bamadaba (bm)*
 
 - (v vt) secourir
-    - *ex.* à yé  mɔ̀gɔ jóginnen láhinɛ  k'à ládon  à bára — il a eu pitié du blessé et l'a accueilli chez lui
+    - *ex.* à yé  mɔ̀gɔ jóginnen láhinɛ  k'à ládon  à bára
+      — *il a eu pitié du blessé et l'a accueilli chez lui*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tóbili"
 description: "Entrée du lexique (julakan, bamadaba) : tóbili, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,9 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (n.) préparation
-    - *ex.* fɛti domuni tobili bɛ na ni baara caaman ye. — Le repas d'une fête exige beaucoup de préparation.
-  - cuisine
+    - *ex.* fɛti domuni tobili bɛ na ni baara caaman ye.
+      — *Le repas d'une fête exige beaucoup de préparation.*
+- cuisine
     - *cf. syn.* gwa
     - *cf.* tóbi
 
@@ -30,6 +31,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) cuisine
-    - *ex.* tóbili kɛ́ — faire la cuisine
+    - *ex.* tóbili kɛ́
+      — *faire la cuisine*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

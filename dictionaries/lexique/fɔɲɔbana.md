@@ -4,7 +4,7 @@ title: "fɔɲɔbana"
 description: "Entrée du lexique (julakan) : fɔɲɔbana, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - maladie contagieuse
-    - *ex.* feerelikɛla caaman tun tɛ baara kɛ coronavirus fɔɲɔbana kosɔn. — Beaucoup de commerçants ne travaillaient pas au cause du coronavirus.
+    - *ex.* feerelikɛla caaman tun tɛ baara kɛ coronavirus fɔɲɔbana kosɔn.
+      — *Beaucoup de commerçants ne travaillaient pas au cause du coronavirus.*
     - *cf. syn.* fiɲɛbana, banayɛlemata
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

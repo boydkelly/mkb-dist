@@ -4,7 +4,7 @@ title: "lakunu — lakunu, lá kunun, lá kùnun, lákunu, lákùnu"
 description: "Forme écrite lakunu : lakunu, lá kunun, lá kùnun, lákunu, lákùnu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,28 +25,32 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - réveiller
-    - *ex.* den lakunu. — Réveille l'enfant.
+    - *ex.* den lakunu.
+      — *Réveille l'enfant.*
 
 ## lákunu
 
 *youssouf (dyu)*
 
 - faire réveiller
-    - *ex.* den lakunu — Réveille l’enfant.
+    - *ex.* den lakunu
+      — *Réveille l’enfant.*
 
 ## lákunu
 
 *coulibaly (dyu)*
 
 - faire révailler
-    - *ex.* den lakunu — Réveille l'enfant
+    - *ex.* den lakunu
+      — *Réveille l'enfant*
 
 ## lákunu
 
 *bamadaba (bm)*
 
 - (v vt) ressusciter
-    - *ex.* í k'à lákunu ní  kílisi yé  ! — ressuscite-le avec des formules magiques !
+    - *ex.* í k'à lákunu ní  kílisi yé  !
+      — *ressuscite-le avec des formules magiques !*
 
 ## lákùnu
 

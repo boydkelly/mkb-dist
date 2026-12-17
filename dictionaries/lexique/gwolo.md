@@ -4,7 +4,7 @@ title: "gwolo — gbolo, gwòlo"
 description: "Forme écrite gwolo : gbolo, gwòlo (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,8 +22,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - peau
-    - *ex.* samaraw, bololabɔrɔw, kunkololabɔrɔw, gwolo bɛ kɛ ka nin bɛɛ ladinɛ. — chausseurs, sacs à main, chapeaux, tous sont fabriqués avec la cuire.
-  - tapis
-    - *ex.* seligwolo — tapis de prière
+    - *ex.* samaraw, bololabɔrɔw, kunkololabɔrɔw, gwolo bɛ kɛ ka nin bɛɛ ladinɛ.
+      — *chausseurs, sacs à main, chapeaux, tous sont fabriqués avec la cuire.*
+- tapis
+    - *ex.* seligwolo
+      — *tapis de prière*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "masuma — masuma, màsuma"
 description: "Forme écrite masuma : masuma, màsuma (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - calmer
-    - *ex.* a sigila k'a yɛrɛ masuma. — Il s'est assis pour se calmer.
+    - *ex.* a sigila k'a yɛrɛ masuma.
+      — *Il s'est assis pour se calmer.*
 
 ## màsuma
 
 *youssouf (dyu)*
 
 - calmer
-    - *ex.* a sigi la k’a yɛrɛ masuma — Il s’est assis pour se calmer.
+    - *ex.* a sigi la k’a yɛrɛ masuma
+      — *Il s’est assis pour se calmer.*
 
 ## màsuma
 
 *coulibaly (dyu)*
 
 - calmer
-    - *ex.* a sigila k'a yɛrɛ masuma — Il s'est assis pour se calmer
+    - *ex.* a sigila k'a yɛrɛ masuma
+      — *Il s'est assis pour se calmer*
 
 ## masuma
 
@@ -49,6 +52,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) apaiser
-    - *ex.* kàrisa màsumalen dòn — un tel est doux, paisible
+    - *ex.* kàrisa màsumalen dòn
+      — *un tel est doux, paisible*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

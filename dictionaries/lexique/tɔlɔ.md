@@ -4,7 +4,7 @@ title: "tɔlɔ — tlɔ̀, tùlɔ, tɔlɔ, tɔ̀lɔ"
 description: "Forme écrite tɔlɔ : tlɔ̀, tùlɔ, tɔlɔ, tɔ̀lɔ (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -37,6 +37,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) engraisser
-    - *ex.* dén màdiya b'á tɔ̀lɔ, nká  à t'á mɛ́ sì lá — gâter un enfant l'engraisse, mais ça ne le fait pas vivre longtemps
+    - *ex.* dén màdiya b'á tɔ̀lɔ, nká  à t'á mɛ́ sì lá
+      — *gâter un enfant l'engraisse, mais ça ne le fait pas vivre longtemps*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

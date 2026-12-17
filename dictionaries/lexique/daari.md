@@ -4,7 +4,7 @@ title: "daari — daari, dari, deeli, dáari"
 description: "Forme écrite daari : daari, dari, deeli, dáari (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,13 +24,20 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - prier, demander, mendier
-    - *ex.* a dari n ye. — Demandes lui pardon (de ma part)
-    - *ex.* i bɛ Ala daari n bɛ wari sɔrɔ! — Prie Dieu que je reçoive de l'argent !
-    - *ex.* n b'i daari, i bɛ sikɛrɛti kelen di n ma. — S'il te plaît, donne-moi une cigarette.
-    - *ex.* i b'a daari a b'a to an bɛ taga. — Demande lui de nous laisser partir.
-    - *ex.* an bɛ sira daari i fɛ. — Nous te demandons la route.
-    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ. — Je ne demande personne pour m'aider.
-    - *ex.* a b'a fɛ k'i deli. — Il veut te le demander.
+    - *ex.* a dari n ye.
+      — *Demandes lui pardon (de ma part)*
+    - *ex.* i bɛ Ala daari n bɛ wari sɔrɔ!
+      — *Prie Dieu que je reçoive de l'argent !*
+    - *ex.* n b'i daari, i bɛ sikɛrɛti kelen di n ma.
+      — *S'il te plaît, donne-moi une cigarette.*
+    - *ex.* i b'a daari a b'a to an bɛ taga.
+      — *Demande lui de nous laisser partir.*
+    - *ex.* an bɛ sira daari i fɛ.
+      — *Nous te demandons la route.*
+    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ.
+      — *Je ne demande personne pour m'aider.*
+    - *ex.* a b'a fɛ k'i deli.
+      — *Il veut te le demander.*
     - *cf. syn.* ɲiniga
 
 ## dáari
@@ -38,21 +45,31 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - prier, demander
-    - *ex.* Ala daari n ye wari sɔrɔ. — Prie Dieu que je reçoive de l’argent.
-    - *ex.* n b’i daari, sikɛrɛti kelen di n ma. — Je t’en prie, donne-moi une cigarette.
-    - *ex.* à daari, a y’a to an bɛ taga — Demande-lui de nous laisser partir.
-    - *ex.* an bɛ sira daari i fɛ — Nous te demandons la route.
-    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ — Je ne demande personne pour m’aider.
+    - *ex.* Ala daari n ye wari sɔrɔ.
+      — *Prie Dieu que je reçoive de l’argent.*
+    - *ex.* n b’i daari, sikɛrɛti kelen di n ma.
+      — *Je t’en prie, donne-moi une cigarette.*
+    - *ex.* à daari, a y’a to an bɛ taga
+      — *Demande-lui de nous laisser partir.*
+    - *ex.* an bɛ sira daari i fɛ
+      — *Nous te demandons la route.*
+    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ
+      — *Je ne demande personne pour m’aider.*
 
 ## dáari
 
 *coulibaly (dyu)*
 
 - prier, demander
-    - *ex.* i be Ala daari n be wari sɔrɔ! — Prie Dieu que je reçoive de l'argent !
-    - *ex.* n b'i daari, i be sigarɛti kelen di n ma — Je t'en prie, donne-moi une cigarette
-    - *ex.* i b'a daari a b'a to an be taga — Demande lui de nous laisser partir
-    - *ex.* an be sira daari i fɛ — Nous te demandons la route
-    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ — Je ne demande personne pour m'aider
+    - *ex.* i be Ala daari n be wari sɔrɔ!
+      — *Prie Dieu que je reçoive de l'argent !*
+    - *ex.* n b'i daari, i be sigarɛti kelen di n ma
+      — *Je t'en prie, donne-moi une cigarette*
+    - *ex.* i b'a daari a b'a to an be taga
+      — *Demande lui de nous laisser partir*
+    - *ex.* an be sira daari i fɛ
+      — *Nous te demandons la route*
+    - *ex.* n tɛ mɔgɔ si daari ka n dɛmɛ
+      — *Je ne demande personne pour m'aider*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

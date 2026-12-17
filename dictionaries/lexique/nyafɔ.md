@@ -4,7 +4,7 @@ title: "nyafɔ — nyafɔ, nyáfɔ"
 description: "Forme écrite nyafɔ : nyafɔ, nyáfɔ (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - expliquer
-    - *ex.* n bɛna cɛkɔrɔbaw ya kuman nyafɔ a ye; nyana — Je lui expliquerai les paroles des vieux.
+    - *ex.* n bɛna cɛkɔrɔbaw ya kuman nyafɔ a ye; nyana
+      — *Je lui expliquerai les paroles des vieux.*
 
 ## nyáfɔ
 
 *coulibaly (dyu)*
 
 - expliquer
-    - *ex.* n bena cɛkɔrɔbaw ta kuma nyafɔ a ye — Je lui expliquerai les paroles de vieux
+    - *ex.* n bena cɛkɔrɔbaw ta kuma nyafɔ a ye
+      — *Je lui expliquerai les paroles de vieux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

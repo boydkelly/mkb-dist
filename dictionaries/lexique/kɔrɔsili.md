@@ -4,7 +4,7 @@ title: "kɔrɔsili — kɔrɔsili, kɔrɔsiri, kɔ̀rɔsili, kɔ̀rɔsiri"
 description: "Forme écrite kɔrɔsili : kɔrɔsili, kɔrɔsiri, kɔ̀rɔsili, kɔ̀rɔsiri (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -25,6 +25,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - remarque
-    - *ex.* kɔrɔsili ka kan ka kɛ sisan kow la — On doit faire attention aux choses maintenant.
+    - *ex.* kɔrɔsili ka kan ka kɛ sisan kow la
+      — *On doit faire attention aux choses maintenant.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

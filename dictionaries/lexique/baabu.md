@@ -4,7 +4,7 @@ title: "báabu"
 description: "Entrée du lexique (bamadaba) : báabu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) causerie
-    - *ex.* án yé  báabu bɔ́ — nous avons bavardé  ù ye  baabu kɛ
+    - *ex.* án yé  báabu bɔ́
+      — *nous avons bavardé  ù ye  baabu kɛ*
     - *cf. syn.* bàro, másala
 
 ## báabu
@@ -28,6 +29,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) causer
-    - *ex.* án yé  dɔ́ báabu — nous avons bavardé un peu
+    - *ex.* án yé  dɔ́ báabu
+      — *nous avons bavardé un peu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sɛmɛ — nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ"
 description: "Forme écrite sɛmɛ : nsɔ́mi, nsɛ́mɛ, sɔ́mi, sɛmɛ, sɛ̀mɛ, sɛ́mɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,25 +27,32 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - appuyer, adosser contre
-    - *ex.* marifa sɛmɛna kogo la. — Le fusil a été posé contre le mur.
-    - *ex.* mɔgɔ t'i kɔ sɛmɛ ɲɔkala la. — Quelqu'un ne peut pas s'adosser à une tige de mil.
-    - *ex.* sɛmɛyiri — appui
+    - *ex.* marifa sɛmɛna kogo la.
+      — *Le fusil a été posé contre le mur.*
+    - *ex.* mɔgɔ t'i kɔ sɛmɛ ɲɔkala la.
+      — *Quelqu'un ne peut pas s'adosser à une tige de mil.*
+    - *ex.* sɛmɛyiri
+      — *appui*
 
 ## sɛ̀mɛ
 
 *youssouf (dyu)*
 
 - appuyer, adosser contre
-    - *ex.* marifa sɛmɛ na kogo la — Le fusil a été posé contre le mur.
-    - *ex.* sɛmɛyiri — Appui
+    - *ex.* marifa sɛmɛ na kogo la
+      — *Le fusil a été posé contre le mur.*
+    - *ex.* sɛmɛyiri
+      — *Appui*
 
 ## sɛ̀mɛ
 
 *coulibaly (dyu)*
 
 - appuyer, adosser contre
-    - *ex.* marifa sɛmɛna kogo la — Le fusil a été posé contre le mur
-    - *ex.* sɛmɛyiri — appui
+    - *ex.* marifa sɛmɛna kogo la
+      — *Le fusil a été posé contre le mur*
+    - *ex.* sɛmɛyiri
+      — *appui*
 
 ## sɛmɛ
 
@@ -76,7 +83,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) moelle
-  - force physique
-    - *ex.* dénmisɛnnin sɔ́mi má sé  báara mín kɛ́li yé, ń'í kó : à k'ò kɛ́, í b'á bàna — un travail qui dépasse les forces d'un enfant, si tu lui dis de le faire,tu vas le rendre malade
+- force physique
+    - *ex.* dénmisɛnnin sɔ́mi má sé  báara mín kɛ́li yé, ń'í kó : à k'ò kɛ́, í b'á bàna
+      — *un travail qui dépasse les forces d'un enfant, si tu lui dis de le faire,tu vas le rendre malade*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

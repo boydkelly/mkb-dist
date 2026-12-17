@@ -4,7 +4,7 @@ title: "foyi — foyi, fòyi"
 description: "Forme écrite foyi : foyi, fòyi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,21 +22,25 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - rien
-    - *ex.* a ma foyi fɔ. — Il n'a rien dit.
-    - *ex.* foyi tɛ kɛ ni kun t'a ra. — Rien ne se fait sans raison.
+    - *ex.* a ma foyi fɔ.
+      — *Il n'a rien dit.*
+    - *ex.* foyi tɛ kɛ ni kun t'a ra.
+      — *Rien ne se fait sans raison.*
 
 ## fòyi
 
 *youssouf (dyu)*
 
 - rien
-    - *ex.* a ma foyi fɔ — Il n’a rien dit.
+    - *ex.* a ma foyi fɔ
+      — *Il n’a rien dit.*
 
 ## fòyi
 
 *coulibaly (dyu)*
 
 - rien
-    - *ex.* a ma foyi fɔ — Il n'a rien dit
+    - *ex.* a ma foyi fɔ
+      — *Il n'a rien dit*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

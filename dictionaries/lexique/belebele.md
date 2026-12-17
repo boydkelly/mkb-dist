@@ -4,7 +4,7 @@ title: "belebele — belebele, bèlebele, bélebele"
 description: "Forme écrite belebele : belebele, bèlebele, bélebele (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - gros
-    - *ex.* a ka muso belebele furu. — Il a épousé une grosse femme.
-    - *ex.* i ka mobili belebele ye wa ? — As-tu vu une grosse voiture ?
+    - *ex.* a ka muso belebele furu.
+      — *Il a épousé une grosse femme.*
+    - *ex.* i ka mobili belebele ye wa ?
+      — *As-tu vu une grosse voiture ?*
     - *cf. syn.* -ba, bon, belebeleba
 
 ## bèlebele
@@ -32,16 +34,20 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - gros
-    - *ex.* à ka muso belebele furu — Il a épousé une grosse femme.
-    - *ex.* i ka mobili belebele ye wa ? — Est-ce-que tu as vu la grosse voiture?
+    - *ex.* à ka muso belebele furu
+      — *Il a épousé une grosse femme.*
+    - *ex.* i ka mobili belebele ye wa ?
+      — *Est-ce-que tu as vu la grosse voiture?*
 
 ## bèlebele
 
 *coulibaly (dyu)*
 
 - gros
-    - *ex.* a ka muso belebele furu — Il a épousé une grosse femme
-    - *ex.* i ka mobili belebele ye wa ? — Est-ce que tu as vu une grosse voiture ?
+    - *ex.* a ka muso belebele furu
+      — *Il a épousé une grosse femme*
+    - *ex.* i ka mobili belebele ye wa ?
+      — *Est-ce que tu as vu une grosse voiture ?*
 
 ## belebele
 
@@ -54,7 +60,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (adj) gros
-  - considérable
+- considérable
 
 ## bélebele
 

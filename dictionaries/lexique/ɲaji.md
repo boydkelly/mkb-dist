@@ -4,7 +4,7 @@ title: "ɲaji — nyaji, ɲaji, ɲáji"
 description: "Forme écrite ɲaji : nyaji, ɲaji, ɲáji (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,6 +24,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - larme
-    - *ex.* ɲaji bɛ bɔ tɔnɔ nɔ fɛ — les larmes coulent à cause de l'intérêt.
+    - *ex.* ɲaji bɛ bɔ tɔnɔ nɔ fɛ
+      — *les larmes coulent à cause de l'intérêt.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

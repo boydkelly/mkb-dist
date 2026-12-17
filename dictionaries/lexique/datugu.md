@@ -4,7 +4,7 @@ title: "datugu — datugu, dátugu"
 description: "Forme écrite datugu : datugu, dátugu (youssouf, coulibaly, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,23 @@ x-dicts: [youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - fermer
-    - *ex.* n’i t’a fɛ ka tiptop min, i bɛ buteli datugu. — Si tu ne veux pas boire du tip-top, ferme la bouteille.
+    - *ex.* n’i t’a fɛ ka tiptop min, i bɛ buteli datugu.
+      — *Si tu ne veux pas boire du tip-top, ferme la bouteille.*
 
 ## dátugu
 
 *coulibaly (dyu)*
 
 - fermer
-    - *ex.* n'i t'a fe ka tiptop min, i be butɛli datugu — Si tu ne veux pas boire de tip-top, ferme la bouteille
+    - *ex.* n'i t'a fe ka tiptop min, i be butɛli datugu
+      — *Si tu ne veux pas boire de tip-top, ferme la bouteille*
 
 ## dátugu
 
 *bamadaba (bm)*
 
 - (v vt) éteindre la radio
-  - couvrir
-  - réparer
+- couvrir
+- réparer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

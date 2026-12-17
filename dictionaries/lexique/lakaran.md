@@ -4,7 +4,7 @@ title: "lákaran"
 description: "Entrée du lexique (bamadaba) : lákaran, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) veiller sur
-  - réserver
-    - *ex.* nìn lákaranna  kàrisa yé — celui-ci est réservé pour un tel
-    - *ex.* í kàna  ò dùgukolo lákaran ń ná — ne me refuse pas ce terrain
+- réserver
+    - *ex.* nìn lákaranna  kàrisa yé
+      — *celui-ci est réservé pour un tel*
+    - *ex.* í kàna  ò dùgukolo lákaran ń ná
+      — *ne me refuse pas ce terrain*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

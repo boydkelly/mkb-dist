@@ -4,7 +4,7 @@ title: "sirakun — sirakun, sírakun"
 description: "Forme écrite sirakun : sirakun, sírakun (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,20 +29,22 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - fin d’une voie
-    - *ex.* sirakunbɛn — Carrefour
+    - *ex.* sirakunbɛn
+      — *Carrefour*
 
 ## sírakun
 
 *coulibaly (dyu)*
 
 - fin d'une voi
-    - *ex.* sirakunbɛn — carrefour
+    - *ex.* sirakunbɛn
+      — *carrefour*
 
 ## sírakun
 
 *bamadaba (bm)*
 
 - (n) chemin
-  - bout du chemin
+- bout du chemin
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dusukun — dusukun, dùsukun"
 description: "Forme écrite dusukun : dusukun, dùsukun (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,10 +29,14 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - cœur ; autres sens : courage, cœur, ardeur...
-    - *ex.* dusukundimi — maux de cœur
-    - *ex.* dusukunnakaliya — inflammation de l’œsophage, aigreurs
-    - *ex.* dusukunnata — sentiments, opinions
-    - *ex.* dusukuɲɛrɛyɛrɛ — palpitations cardiaques, grande perplexité
+    - *ex.* dusukundimi
+      — *maux de cœur*
+    - *ex.* dusukunnakaliya
+      — *inflammation de l’œsophage, aigreurs*
+    - *ex.* dusukunnata
+      — *sentiments, opinions*
+    - *ex.* dusukuɲɛrɛyɛrɛ
+      — *palpitations cardiaques, grande perplexité*
 - ORIGINE dusu = cœur
 
 ## dùsukun
@@ -40,9 +44,11 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) coeur
-    - *ex.* à dùsukun bɛ́ tán — son coeur bat très fort
-  - courage
-    - *ex.* dùsukun b'á lá — elle a du courage
-  - colère
+    - *ex.* à dùsukun bɛ́ tán
+      — *son coeur bat très fort*
+- courage
+    - *ex.* dùsukun b'á lá
+      — *elle a du courage*
+- colère
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

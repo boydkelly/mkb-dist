@@ -4,7 +4,7 @@ title: "nali — nalen, nali"
 description: "Forme écrite nali : nalen, nali (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - venue
-    - *ex.* lonaw nali diyara an ye. — la venue des étrangers nous plaît.
+    - *ex.* lonaw nali diyara an ye.
+      — *la venue des étrangers nous plaît.*
     - *cf.* na
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

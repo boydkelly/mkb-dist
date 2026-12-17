@@ -4,7 +4,7 @@ title: "goron — gòro, gòron"
 description: "Forme écrite goron : gòro, gòron (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,10 +22,13 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v) frotter
-    - *ex.* fìni gòron — bien frotter le linge
-  - rosser
-    - *ex.* màa gòron — rosser qn
-  - se précipiter
-    - *ex.* ù b'ú gòron  í kàn  kà kúlo — ils se précipitent sur toi en hurlant
+    - *ex.* fìni gòron
+      — *bien frotter le linge*
+- rosser
+    - *ex.* màa gòron
+      — *rosser qn*
+- se précipiter
+    - *ex.* ù b'ú gòron  í kàn  kà kúlo
+      — *ils se précipitent sur toi en hurlant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

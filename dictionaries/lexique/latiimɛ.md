@@ -4,7 +4,7 @@ title: "latiimɛ — lá timɛ, látiimɛ"
 description: "Forme écrite latiimɛ : lá timɛ, látiimɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) mener à bien
-    - *ex.* mɔ̀gɔ bɛ́  láyidu tà, Ála b'ó látiimɛ — les hommes font des promesses, Dieu les mène à bien
+    - *ex.* mɔ̀gɔ bɛ́  láyidu tà, Ála b'ó látiimɛ
+      — *les hommes font des promesses, Dieu les mène à bien*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

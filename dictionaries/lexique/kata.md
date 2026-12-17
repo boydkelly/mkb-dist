@@ -4,7 +4,7 @@ title: "kata — kàta, káta"
 description: "Forme écrite kata : kàta, káta (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) potasse
-    - *ex.* bùgurinjɛ bɛ́ kɛ́  kàta yé — la potasse se fabrique à partir de la cendre
+    - *ex.* bùgurinjɛ bɛ́ kɛ́  kàta yé
+      — *la potasse se fabrique à partir de la cendre*
 
 ## kàta
 

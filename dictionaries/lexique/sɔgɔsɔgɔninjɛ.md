@@ -4,7 +4,7 @@ title: "sɔgɔsɔgɔninjɛ — suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ,
 description: "Forme écrite sɔgɔsɔgɔninjɛ : suwasuwaninjɛ, swaswaninjɛ, sɔgɔsɔgɔninjɛ, sɔ̀gɔsɔgɔninjɛ (sante, bamadaba ; 2 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm

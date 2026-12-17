@@ -4,7 +4,7 @@ title: "kunun — kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun"
 description: "Forme écrite kunun : kunu, kunun, kùnu(n), kùnun, kúnu(n), kúnun (julakan, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -26,8 +26,10 @@ x-dicts: [julakan, coulibaly]
 *julakan (dyu)*
 
 - réveiller
-    - *ex.* n kununa joona sɔgɔma n muso fɛ. — J'ai été réveillé très tôt le matin par ma femme.
-    - *ex.* Sunɔgɔbagatɔ kunun ka di ni tugubaganci ye. — Le vrai dormeur est plus facile à réveiller que celui qui fait semblant.
+    - *ex.* n kununa joona sɔgɔma n muso fɛ.
+      — *J'ai été réveillé très tôt le matin par ma femme.*
+    - *ex.* Sunɔgɔbagatɔ kunun ka di ni tugubaganci ye.
+      — *Le vrai dormeur est plus facile à réveiller que celui qui fait semblant.*
 
 ## kùnun
 
@@ -40,7 +42,8 @@ x-dicts: [julakan, coulibaly]
 *coulibaly (dyu)*
 
 - réveiller
-    - *ex.* n kununa joona sɔgɔma n muso fɛ — J'ai été réveillé très tôt le matin par ma femme
+    - *ex.* n kununa joona sɔgɔma n muso fɛ
+      — *J'ai été réveillé très tôt le matin par ma femme*
 
 ## kùnu(n)
 

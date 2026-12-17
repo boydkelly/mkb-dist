@@ -4,7 +4,7 @@ title: "mɔnyɔnmɔnyɔn — mɔnyɔnmɔnyɔn, mɔ̀nyɔnmɔnyɔn"
 description: "Forme écrite mɔnyɔnmɔnyɔn : mɔnyɔnmɔnyɔn, mɔ̀nyɔnmɔnyɔn (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,17 +23,21 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - mettre en débris, en poussière
-    - *ex.* a ka fyɛ mɔnyɔnmɔnyɔn — Il a mis en débris la calebasse.
-  - cendre, résidus
-    - *ex.* sigarɛti mɔnyɔnmɔnyɔn bla fen — Cendrier
+    - *ex.* a ka fyɛ mɔnyɔnmɔnyɔn
+      — *Il a mis en débris la calebasse.*
+- cendre, résidus
+    - *ex.* sigarɛti mɔnyɔnmɔnyɔn bla fen
+      — *Cendrier*
 
 ## mɔ̀nyɔnmɔnyɔn
 
 *coulibaly (dyu)*
 
 - mettre en débris, en poussière
-    - *ex.* a ka fyɛ mɔnƴɔnmɔnyɔn — Il a mis en débris la calebasse
-  - cendre, résidus
-    - *ex.* sigarɛti mɔnyɔnmɔnyɔn bla fen — cendrier
+    - *ex.* a ka fyɛ mɔnƴɔnmɔnyɔn
+      — *Il a mis en débris la calebasse*
+- cendre, résidus
+    - *ex.* sigarɛti mɔnyɔnmɔnyɔn bla fen
+      — *cendrier*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

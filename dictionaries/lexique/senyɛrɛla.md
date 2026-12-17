@@ -4,7 +4,7 @@ title: "séńyɛ̀rɛlá"
 description: "Entrée du lexique (bamadaba) : séńyɛ̀rɛlá, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) maîtrise de soi
-  - continence
-    - *ex.* sényɛrɛla yé sída kùnbɛnnan fɔ́lɔ yé — la continence est la première prévention du sida (donniya 5/6 p.42)
-    - *ex.* mùso ká sényɛrɛla rùn ɲíninen dòn kósɛbɛ à jógoɲuman tɔ̀ lá — parmi les qualités de la femme on prisait spécialement sa vertu (kb 1/06 p.8)
+- continence
+    - *ex.* sényɛrɛla yé sída kùnbɛnnan fɔ́lɔ yé
+      — *la continence est la première prévention du sida (donniya 5/6 p.42)*
+    - *ex.* mùso ká sényɛrɛla rùn ɲíninen dòn kósɛbɛ à jógoɲuman tɔ̀ lá
+      — *parmi les qualités de la femme on prisait spécialement sa vertu (kb 1/06 p.8)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

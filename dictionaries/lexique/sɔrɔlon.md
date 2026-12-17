@@ -4,7 +4,7 @@ title: "sɔrɔlon — sɔrɔlon, sɔ̀rɔlon"
 description: "Forme écrite sɔrɔlon : sɔrɔlon, sɔ̀rɔlon (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,20 +23,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - jour de grâce
-    - *ex.* mɔgɔ t'i sɔrɔlon lɔn Ala fɛ. — On ne sait pas le jour de grâce par Dieu.
+    - *ex.* mɔgɔ t'i sɔrɔlon lɔn Ala fɛ.
+      — *On ne sait pas le jour de grâce par Dieu.*
 
 ## sɔ̀rɔlon
 
 *youssouf (dyu)*
 
 - jour de grâce
-    - *ex.* mɔgɔ t’i sɔrɔlon lɔn Ala fɛ — On ne sait pas le jour de grâce de Dieu
+    - *ex.* mɔgɔ t’i sɔrɔlon lɔn Ala fɛ
+      — *On ne sait pas le jour de grâce de Dieu*
 
 ## sɔ̀rɔlon
 
 *coulibaly (dyu)*
 
 - jour de grâce
-    - *ex.* mɔgɔ t'i sɔrɔlon lɔn Ala fɛ — On ne sait pas le jour de grâce par Dieu
+    - *ex.* mɔgɔ t'i sɔrɔlon lɔn Ala fɛ
+      — *On ne sait pas le jour de grâce par Dieu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

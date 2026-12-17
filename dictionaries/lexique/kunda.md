@@ -4,7 +4,7 @@ title: "kùnda"
 description: "Entrée du lexique (bamadaba) : kùnda, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,14 +20,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) se diriger
-    - *ex.* à b'á kùnda  Búmudo kàn — il se dirige vers Bumudo
+    - *ex.* à b'á kùnda  Búmudo kàn
+      — *il se dirige vers Bumudo*
 
 ## kùnda
 
 *bamadaba (bm)*
 
 - (n) groupe ethnique
-    - *ex.* cíbɔ kùnda ká cá ! — à chacun son groupe ethnique : les bambara, les peuls ...
+    - *ex.* cíbɔ kùnda ká cá !
+      — *à chacun son groupe ethnique : les bambara, les peuls ...*
     - *ex.* í y á béaucou dé gróupe d'én'áide póu lé cúlture
     - *ex.* bɛ́ɛ ń'í tá kùnda : bámana, fúla...
 

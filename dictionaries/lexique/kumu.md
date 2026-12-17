@@ -4,7 +4,7 @@ title: "kumu — kumu, kùmu, kùmun, kúmu"
 description: "Forme écrite kumu : kumu, kùmu, kùmun, kúmu (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,48 +24,66 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - acide, fermenter
-    - *ex.* lomuru nin kumunin lo. — Cette orange est acide.
-    - *ex.* na kumuna — la sauce a fermenté.
-    - *ex.* lomuru kumu ka kumu kojugu — le citron est trop acide.
-    - *ex.* nɔnɔ kumu — lait caillé
+    - *ex.* lomuru nin kumunin lo.
+      — *Cette orange est acide.*
+    - *ex.* na kumuna
+      — *la sauce a fermenté.*
+    - *ex.* lomuru kumu ka kumu kojugu
+      — *le citron est trop acide.*
+    - *ex.* nɔnɔ kumu
+      — *lait caillé*
 
 ## kùmu
 
 *youssouf (dyu)*
 
 - acide, fermenter
-    - *ex.* lemuru nin kumunin le — Cette orange est acide.
-    - *ex.* nan kumu na — La sauce a fermenté.
-    - *ex.* lemuru kumu — Citron
-    - *ex.* nɔnɔ kumu — Lait caillé
+    - *ex.* lemuru nin kumunin le
+      — *Cette orange est acide.*
+    - *ex.* nan kumu na
+      — *La sauce a fermenté.*
+    - *ex.* lemuru kumu
+      — *Citron*
+    - *ex.* nɔnɔ kumu
+      — *Lait caillé*
 
 ## kùmu
 
 *coulibaly (dyu)*
 
 - acide, fermenter
-    - *ex.* lomuru nin kumunin lo — Cette orange est acide
-    - *ex.* na kumuna — la sauce a fermenté
-    - *ex.* lomuru kumu — citron
-    - *ex.* nɔnɔ kumu — lait caillé
+    - *ex.* lomuru nin kumunin lo
+      — *Cette orange est acide*
+    - *ex.* na kumuna
+      — *la sauce a fermenté*
+    - *ex.* lomuru kumu
+      — *citron*
+    - *ex.* nɔnɔ kumu
+      — *lait caillé*
 
 ## kumu
 
 *sante (bm)*
 
 - aigre, acide, fermenté, moisir, faire aigrir.
-    - *ex.* lemuru ka kumu — les citrons sont acides ;
-    - *ex.* nɔnɔ kumu — lait aigre ;
-    - *ex.* nin jɛgɛ ka kumu — ce poisson est gâté ;
-    - *ex.* futeni bɛ nɔnɔ ni sogo kumu — la chaleur fait aigrir le lait et gâter la viande ;
-    - *ex.* kumuya — kumuleya = aigreur ;
+    - *ex.* lemuru ka kumu
+      — *les citrons sont acides ;*
+    - *ex.* nɔnɔ kumu
+      — *lait aigre ;*
+    - *ex.* nin jɛgɛ ka kumu
+      — *ce poisson est gâté ;*
+    - *ex.* futeni bɛ nɔnɔ ni sogo kumu
+      — *la chaleur fait aigrir le lait et gâter la viande ;*
+    - *ex.* kumuya
+      — *kumuleya = aigreur ;*
 
 ## kùmu
 
 *bamadaba (bm)*
 
 - (vq) aigre
-    - *ex.* à ká kùmu — c'est acide
+    - *ex.* à ká kùmu
+      — *c'est acide*
 
 ## kùmu
 
@@ -78,7 +96,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) décomposer
-  - être courbaturé
+- être courbaturé
 
 ## kùmu
 

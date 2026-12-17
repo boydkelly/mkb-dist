@@ -4,7 +4,7 @@ title: "kɔ́nɔnandiya"
 description: "Entrée du lexique (bamadaba) : kɔ́nɔnandiya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,6 +27,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vr) se réjouir
-    - *ex.* à táara bɔ́ ń yé  k'í kɔ́nɔnandiya  né kɔ́rɔ kósɛbɛ — il est venu me rendre visite, tout content de se trouver près de moi
+    - *ex.* à táara bɔ́ ń yé  k'í kɔ́nɔnandiya  né kɔ́rɔ kósɛbɛ
+      — *il est venu me rendre visite, tout content de se trouver près de moi*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -9,7 +9,7 @@ tags: []
 description: "Introductory Bambara Course"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-12T16:53:43Z"
+  at: "2026-12-15T14:22:45Z"
 x-lang: "en"
 x-category: "Language"
 x-term: ["tense-present","verb-reflexive","possession-alienable","verb-have","tense-past","emphasis","imperative","verb-serial","tense-imperfect","tense-future","tense-hypothetical","tense-conditional","tense-habitual","passive","noun-nominalization","comparative-superiority","noun-demonstrative"]

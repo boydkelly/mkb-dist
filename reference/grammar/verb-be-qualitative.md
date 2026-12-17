@@ -37,4 +37,5 @@ ka / man relient un sujet à un adjectif (état, qualité).
 
 ## Où c’est enseigné
 
+- [Qualificatif (ka / man)](../../corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md) — `corpus/cours/youssouf/2026-12-15_lecon_verbe_etre.md`
 - [QUALIFICATIF](../../corpus/cours/youssouf/seance_3.md) — `corpus/cours/youssouf/seance_3.md`

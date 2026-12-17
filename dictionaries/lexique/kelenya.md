@@ -4,7 +4,7 @@ title: "kélenya"
 description: "Entrée du lexique (julakan, bamadaba) : kélenya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,22 +20,25 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - unité
-    - *ex.* An bɛ koow kɛ kelenya la. — Nous agissons en unité.
+    - *ex.* An bɛ koow kɛ kelenya la.
+      — *Nous agissons en unité.*
 
 ## kélenya
 
 *bamadaba (bm)*
 
 - (n) unicité
-    - *ex.* né bɛ́  á cɛ́ lá yàn bì, júguman tɛ́, bádenyasira dòn, kélenyasira dòn — si je suis parmi vous aujourd'hui, ce n'est pas pour qc de grave, c'est parce que nous sommes des frères, une même communauté
-  - solitude
-  - singulier
+    - *ex.* né bɛ́  á cɛ́ lá yàn bì, júguman tɛ́, bádenyasira dòn, kélenyasira dòn
+      — *si je suis parmi vous aujourd'hui, ce n'est pas pour qc de grave, c'est parce que nous sommes des frères, une même communauté*
+- solitude
+- singulier
 
 ## kélenya
 
 *bamadaba (bm)*
 
 - (v vt) laisser seul
-    - *ex.* ń kélenyana — on m'a laissé seul
+    - *ex.* ń kélenyana
+      — *on m'a laissé seul*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

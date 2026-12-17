@@ -4,7 +4,7 @@ title: "dɛ — dɛ, dɛ́"
 description: "Forme écrite dɛ : dɛ, dɛ́ (julakan, youssouf, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,33 +23,42 @@ x-dicts: [julakan, youssouf, bamadaba]
 *julakan (dyu)*
 
 - (part. phr.) part. phr. dɛ
-    - *ex.* kana a kɛ dɛ ! — Ne le fais pas surtout !
-    - *ex.* n m'a domu dɛ ! — Je ne l'ai pas mangé, je te le jure !
-    - *ex.* i ka domuni kɛ dɛ ! — Tu as beaucoup mangé !
+    - *ex.* kana a kɛ dɛ !
+      — *Ne le fais pas surtout !*
+    - *ex.* n m'a domu dɛ !
+      — *Je ne l'ai pas mangé, je te le jure !*
+    - *ex.* i ka domuni kɛ dɛ !
+      — *Tu as beaucoup mangé !*
 
 ## dɛ́
 
 *youssouf (dyu)*
 
 - part. phr.
-    - *ex.* kana a kɛ dɛ́ ! — Ne le fais pas surtout !
-    - *ex.* n m’a domu dɛ ! — Je ne l’ai pas mangé, hein !
-    - *ex.* i ka domuni kɛ dɛ! — Tu as beaucoup mangé!
+    - *ex.* kana a kɛ dɛ́ !
+      — *Ne le fais pas surtout !*
+    - *ex.* n m’a domu dɛ !
+      — *Je ne l’ai pas mangé, hein !*
+    - *ex.* i ka domuni kɛ dɛ!
+      — *Tu as beaucoup mangé!*
 
 ## dɛ́
 
 *bamadaba (bm)*
 
 - (prt) certes
-    - *ex.* à ká jàn dɛ́ ! — il est très grand !
-    - *ex.* í tɛ́na táa dɛ́ ! — qu'est-ce qu'il est grand !
+    - *ex.* à ká jàn dɛ́ !
+      — *il est très grand !*
+    - *ex.* í tɛ́na táa dɛ́ !
+      — *qu'est-ce qu'il est grand !*
 
 ## dɛ́
 
 *bamadaba (bm)*
 
 - (prt) tiens
-    - *ex.* Ngòlo dɛ́ ! — tu sais, Ngolo !
+    - *ex.* Ngòlo dɛ́ !
+      — *tu sais, Ngolo !*
 
 ## dɛ́
 

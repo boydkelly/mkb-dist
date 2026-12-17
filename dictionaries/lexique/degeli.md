@@ -4,7 +4,7 @@ title: "dègeli"
 description: "Entrée du lexique (bamadaba) : dègeli, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) apprentissage
-  - exercice
-    - *ex.* gáfe ìn másalabolo ń'ú dègeli sínsinnen dòn kàlansen kàn — les développements et les exercices de ce livre s'appuient sur les leçons ...
+- exercice
+    - *ex.* gáfe ìn másalabolo ń'ú dègeli sínsinnen dòn kàlansen kàn
+      — *les développements et les exercices de ce livre s'appuient sur les leçons ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kóron"
 description: "Entrée du lexique (bamadaba) : kóron, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) coincer
-    - *ex.* dònso yé  sògo kóron — les chasseurs ont cerné l'antilope
-    - *ex.* màa kóronna  só kɔ́nɔ — les gens se sont entassés dans la maison
+    - *ex.* dònso yé  sògo kóron
+      — *les chasseurs ont cerné l'antilope*
+    - *ex.* màa kóronna  só kɔ́nɔ
+      — *les gens se sont entassés dans la maison*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "mɔ̀gɔntan"
 description: "Entrée du lexique (bamadaba) : mɔ̀gɔntan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) dépeuplé
-    - *ex.* Fɔ́ dúgu ká tíyɛn, ú mɔ́gɔntan ká kɛ́ — jusqu'à ce que les villes soient dévastées et dépeuplées (Is 6, 11)
+    - *ex.* Fɔ́ dúgu ká tíyɛn, ú mɔ́gɔntan ká kɛ́
+      — *jusqu'à ce que les villes soient dévastées et dépeuplées (Is 6, 11)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

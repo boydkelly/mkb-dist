@@ -4,7 +4,7 @@ title: "folo — folo, fòfo, fòlo, fòlofolo, fòndo, fònfo, fònfon, fólo"
 description: "Forme écrite folo : folo, fòfo, fòlo, fòlofolo, fòndo, fònfo, fònfon, fólo (sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Goitre
-    - *ex.* foolobara — vessie des animaux
+    - *ex.* foolobara
+      — *vessie des animaux*
 
 ## fòlo
 
@@ -47,6 +48,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) mal gouverner sa bouche
-    - *ex.* à sàtɔ, à fólola — en mourant, il a dit tout ce qu'il avait fait (il a déliré)
+    - *ex.* à sàtɔ, à fólola
+      — *en mourant, il a dit tout ce qu'il avait fait (il a déliré)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

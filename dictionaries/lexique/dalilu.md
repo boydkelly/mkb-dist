@@ -4,7 +4,7 @@ title: "dalilu — dalilu, dàlilu, dàlu"
 description: "Forme écrite dalilu : dalilu, dàlilu, dàlu (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,10 +30,12 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) raison
-  - manière de faire
-    - *ex.* nìn tɔ́nsigi dàlilu ká bòn — l'importance de cette réunion est grande
-  - droit
-  - puissance occulte
-    - *ex.* jɔ́n yé  dàlilu d'í mà  kà nìn kɛ́ ? — qui t'a donné le droit de le faire ?
+- manière de faire
+    - *ex.* nìn tɔ́nsigi dàlilu ká bòn
+      — *l'importance de cette réunion est grande*
+- droit
+- puissance occulte
+    - *ex.* jɔ́n yé  dàlilu d'í mà  kà nìn kɛ́ ?
+      — *qui t'a donné le droit de le faire ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

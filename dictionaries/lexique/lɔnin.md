@@ -4,7 +4,7 @@ title: "lɔnin"
 description: "Entrée du lexique (julakan) : lɔnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,11 +21,14 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - arrêté
-    - *ex.* Youssouf lɔnin bɛ Ali ya butiki kɔfɛ. — Yousouf est arrêté derrière la boutique d'Ali.
+    - *ex.* Youssouf lɔnin bɛ Ali ya butiki kɔfɛ.
+      — *Yousouf est arrêté derrière la boutique d'Ali.*
     - *cf.* lɔ̀
-  - être debout
-    - *ex.* kalandenninw lɔnin bɛ sigilan kan. — Des élèves sont debout sur les chaises.
-    - *ex.* Mɔgɔ lɔnnin ci ka di. — Il est plus facile d'envoyer en mission un homme qui est débout.
+- être debout
+    - *ex.* kalandenninw lɔnin bɛ sigilan kan.
+      — *Des élèves sont debout sur les chaises.*
+    - *ex.* Mɔgɔ lɔnnin ci ka di.
+      — *Il est plus facile d'envoyer en mission un homme qui est débout.*
     - *cf.* lɔ̀
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

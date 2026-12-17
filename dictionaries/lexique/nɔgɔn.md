@@ -4,7 +4,7 @@ title: "nɔgɔn"
 description: "Entrée du lexique (sante) : nɔgɔn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,9 @@ x-dicts: [sante]
 *sante (bm)*
 
 - en meilleure santé,bénigne
-    - *ex.* banabaatɔ ka nɔgɔn — le malade va mieux
-    - *ex.* a ka bana ka nɔgɔn — sa maladie n’est pas inquiétante
+    - *ex.* banabaatɔ ka nɔgɔn
+      — *le malade va mieux*
+    - *ex.* a ka bana ka nɔgɔn
+      — *sa maladie n’est pas inquiétante*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

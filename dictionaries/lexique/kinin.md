@@ -4,7 +4,7 @@ title: "kinin — kinin, kíni(n)"
 description: "Forme écrite kinin : kinin, kíni(n) (coulibaly, sante ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [coulibaly, sante]
 *coulibaly (dyu)*
 
 - droite
-    - *ex.* kininfɛ, kininbolo — à droite, main droite
-    - *ex.* n ta bon be kinibolo fɛ — Ma maison est à droite
+    - *ex.* kininfɛ, kininbolo
+      — *à droite, main droite*
+    - *ex.* n ta bon be kinibolo fɛ
+      — *Ma maison est à droite*
 
 ## kinin
 

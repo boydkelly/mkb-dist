@@ -4,7 +4,7 @@ title: "láɲɔ̀ngiri"
 description: "Entrée du lexique (bamadaba) : láɲɔ̀ngiri, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire agenouiller
-    - *ex.* à yé ɲàamɛ láɲɔngiri (gn 24, 11) — il fit agenouiller les chameaux
+    - *ex.* à yé ɲàamɛ láɲɔngiri (gn 24, 11)
+      — *il fit agenouiller les chameaux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

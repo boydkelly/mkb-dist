@@ -4,7 +4,7 @@ title: "ɲɛgɛn — nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn"
 description: "Forme écrite ɲɛgɛn : nyɛgɛn, ɲɛgɛn, ɲɛ̀gɛn, ɲɛ́gɛn (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,9 +25,12 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - douche, urinoir
-    - *ex.* ɲɛgɛn bɛ mini? — Ou sont les toilettes?
-    - *ex.* ɲɛgɛn yɔrɔ yira n na. — Montre-moi la toilette.
-    - *ex.* n bena ɲɛgɛnɛ kɛ. — Je vais uriner.
+    - *ex.* ɲɛgɛn bɛ mini?
+      — *Ou sont les toilettes?*
+    - *ex.* ɲɛgɛn yɔrɔ yira n na.
+      — *Montre-moi la toilette.*
+    - *ex.* n bena ɲɛgɛnɛ kɛ.
+      — *Je vais uriner.*
 
 ## ɲɛ̀gɛn
 

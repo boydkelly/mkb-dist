@@ -4,7 +4,7 @@ title: "bunaki — bunaki, bùnaki"
 description: "Forme écrite bunaki : bunaki, bùnaki (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - faire partir la peau, la pelure, les ongles...
-    - *ex.* ji gɔni y’a bolo bunaki — l’eau chaude a fait partir la peau de son bras
+    - *ex.* ji gɔni y’a bolo bunaki
+      — *l’eau chaude a fait partir la peau de son bras*
 - par frottement, pression ou brûlure...produire une enflure, une boursouflure, une écorchure.
 
 ## bùnaki

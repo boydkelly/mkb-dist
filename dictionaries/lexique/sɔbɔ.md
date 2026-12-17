@@ -4,7 +4,7 @@ title: "sɔ̀bɔ́"
 description: "Entrée du lexique (bamadaba) : sɔ̀bɔ́, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) éloigner
-    - *ex.* í sɔ̀bɔ ń ná ! — éloigne-toi de moi
+    - *ex.* í sɔ̀bɔ ń ná !
+      — *éloigne-toi de moi*
     - *cf. syn.* màbɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

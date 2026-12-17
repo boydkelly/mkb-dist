@@ -4,7 +4,7 @@ title: "wulu — wulu, wuru, wùlu, wúlu"
 description: "Forme écrite wulu : wulu, wuru, wùlu, wúlu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - chien
-    - *ex.* kongo wulu — loup
-    - *ex.* a ka n nɛni k'a fɔ ko n bɛ wulu le ye. — Il m'a insulté en disant que j'étais un chien.
+    - *ex.* kongo wulu
+      — *loup*
+    - *ex.* a ka n nɛni k'a fɔ ko n bɛ wulu le ye.
+      — *Il m'a insulté en disant que j'étais un chien.*
     - *cf.* wuluden
 
 ## wùlu
@@ -33,14 +35,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - chien
-    - *ex.* a ka n nɛni k’a fɔ ko n ye wulu le ye — Il m’a insulté en disant que j’étais un chien.
+    - *ex.* a ka n nɛni k’a fɔ ko n ye wulu le ye
+      — *Il m’a insulté en disant que j’étais un chien.*
 
 ## wùlu
 
 *coulibaly (dyu)*
 
 - chien
-    - *ex.* a ka n nɛni k'a fɔ ko n be wulu le ye — Il m'a insulté en disant que j'étais un chien
+    - *ex.* a ka n nɛni k'a fɔ ko n be wulu le ye
+      — *Il m'a insulté en disant que j'étais un chien*
 
 ## wulu
 
@@ -53,7 +57,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) canidé
-  - débauché
+- débauché
 
 ## wúlu
 

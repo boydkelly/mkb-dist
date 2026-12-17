@@ -4,7 +4,7 @@ title: "bolokurun — bolokurun, bólo kuru, bólokurun"
 description: "Forme écrite bolokurun : bolokurun, bólo kuru, bólokurun (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) donner un coup de poing à
-    - *ex.* né bólokurunna — on m'a donné un coup de poing
+    - *ex.* né bólokurunna
+      — *on m'a donné un coup de poing*
 
 ## bólokurun
 
@@ -37,7 +38,7 @@ x-dicts: [sante, bamadaba]
 
 - (n) moignon de main
     - *cf. syn.* tɛ́gɛkurun
-  - poing
-  - manchot
+- poing
+- manchot
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

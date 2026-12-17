@@ -4,7 +4,7 @@ title: "diyanyeko — díyanyeko, já n ye ko"
 description: "Forme écrite diyanyeko : díyanyeko, já n ye ko (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) amour
-    - *ex.* né díyanyeko bɛ́  kàrisa lá — un tel m'aime
+    - *ex.* né díyanyeko bɛ́  kàrisa lá
+      — *un tel m'aime*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

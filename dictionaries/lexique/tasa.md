@@ -4,7 +4,7 @@ title: "tasa — tasa, tása"
 description: "Forme écrite tasa : tasa, tása (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,24 +22,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - cuvette, bassine, assiette
-    - *ex.* muso ka ji yɛlɛma tasa la. — La femme a versé l'eau dans la cuvette.
-    - *ex.* a ka tasa bla tabali kan. — Elle a posé la cuvette sur la table.
+    - *ex.* muso ka ji yɛlɛma tasa la.
+      — *La femme a versé l'eau dans la cuvette.*
+    - *ex.* a ka tasa bla tabali kan.
+      — *Elle a posé la cuvette sur la table.*
 
 ## tása
 
 *youssouf (dyu)*
 
 - cuvette, bassine, assiette
-    - *ex.* muso ka ji yɛlɛma tasa la — La femme a versé l’eau dans la cuvette.
-    - *ex.* a ka tasa bla tabali kan — Elle a posé la cuvette sur la table.
+    - *ex.* muso ka ji yɛlɛma tasa la
+      — *La femme a versé l’eau dans la cuvette.*
+    - *ex.* a ka tasa bla tabali kan
+      — *Elle a posé la cuvette sur la table.*
 
 ## tása
 
 *coulibaly (dyu)*
 
 - cuvette, bassine, assiette
-    - *ex.* muso ka ji yɛlɛma tasa la — La femme a versé l'eau dans la cuvette
-    - *ex.* a ka tasa bla tabali kan — Elle a posé la cuvette sur la table
+    - *ex.* muso ka ji yɛlɛma tasa la
+      — *La femme a versé l'eau dans la cuvette*
+    - *ex.* a ka tasa bla tabali kan
+      — *Elle a posé la cuvette sur la table*
 
 ## tása
 

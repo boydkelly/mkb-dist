@@ -4,7 +4,7 @@ title: "bɔn — bɔn, bɔ̀n, bɔ́n"
 description: "Forme écrite bɔn : bɔn, bɔ̀n, bɔ́n (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (v.) renverser
-    - *ex.* a ka ji bɔn lukɔnɔ. — Il a renversé de l'eau dans la concession.
+    - *ex.* a ka ji bɔn lukɔnɔ.
+      — *Il a renversé de l'eau dans la concession.*
     - *cf.* yɛlɛma
 
 ## bɔ̀n
@@ -32,24 +33,28 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - verser
-    - *ex.* a ka ji bɔn lu kɔnɔ — Il a versé de l’eau dans la concession.
+    - *ex.* a ka ji bɔn lu kɔnɔ
+      — *Il a versé de l’eau dans la concession.*
 
 ## bɔ̀n
 
 *coulibaly (dyu)*
 
 - verser
-    - *ex.* a ka ji bɔn lu kɔnɔ — Il a versé de l'eau dans la concession
+    - *ex.* a ka ji bɔn lu kɔnɔ
+      — *Il a versé de l'eau dans la concession*
 
 ## bɔ̀n
 
 *bamadaba (bm)*
 
 - (v vt) verser
-    - *ex.* jí bɔ̀n  sù lá — faire des libations aux morts
-    - *ex.* dà dɔ́ bɔ̀nnen tɛ́, dà kà sà — une épouse décédée, on en trouve une autre
+    - *ex.* jí bɔ̀n  sù lá
+      — *faire des libations aux morts*
+    - *ex.* dà dɔ́ bɔ̀nnen tɛ́, dà kà sà
+      — *une épouse décédée, on en trouve une autre*
     - *ex.* même sí ón á fái tómbe dé gráine d'óseille, í én réste tóujou (pró)
-  - tomber
+- tomber
 
 ## bɔ̀n
 

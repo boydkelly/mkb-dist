@@ -4,7 +4,7 @@ title: "tatugu — tatugu, tátugu"
 description: "Forme écrite tatugu : tatugu, tátugu (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - allumage
-    - *ex.* tatugu kongo kɔnɔ o man ɲi. — Le feu de brousse n'est pas bon.
+    - *ex.* tatugu kongo kɔnɔ o man ɲi.
+      — *Le feu de brousse n'est pas bon.*
 
 ## tátugu
 
 *youssouf (dyu)*
 
 - allumage
-    - *ex.* tatugu kongo kɔnɔ o ma nyi — Le feu de brousse n’est pas bon.
+    - *ex.* tatugu kongo kɔnɔ o ma nyi
+      — *Le feu de brousse n’est pas bon.*
 
 ## tátugu
 
 *coulibaly (dyu)*
 
 - allumage
-    - *ex.* tatugu kongo kɔnɔ o man nyi — Le feu de brousse n'est pas bon
+    - *ex.* tatugu kongo kɔnɔ o man nyi
+      — *Le feu de brousse n'est pas bon*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

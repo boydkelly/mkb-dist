@@ -4,7 +4,7 @@ title: "kilisi — kilisi, kíisi, kílisi, kírisi"
 description: "Forme écrite kilisi : kilisi, kíisi, kílisi, kírisi (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,7 +30,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) formule magique
-    - *ex.* fúra ká sùrun kà kɛ́  tìɲɛ yé  kà tɛ̀mɛ  kílisi kàn — le remède a plus de chances d'être efficace que la formule magique
+    - *ex.* fúra ká sùrun kà kɛ́  tìɲɛ yé  kà tɛ̀mɛ  kílisi kàn
+      — *le remède a plus de chances d'être efficace que la formule magique*
 
 ## kílisi
 

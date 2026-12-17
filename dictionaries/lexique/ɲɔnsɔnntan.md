@@ -4,7 +4,7 @@ title: "ɲɔ̀nsɔnntan"
 description: "Entrée du lexique (bamadaba) : ɲɔ̀nsɔnntan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj) sans branches
-    - *ex.* sèbe yé  jíriba ɲɔ̀nsɔnntan yé — le rônier est un grand arbre sans branches
-  - sans famille
-  - sans doigts
+    - *ex.* sèbe yé  jíriba ɲɔ̀nsɔnntan yé
+      — *le rônier est un grand arbre sans branches*
+- sans famille
+- sans doigts
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "manamana — manamana, mànamana, mánamana, mɛ́nɛmɛnɛ"
 description: "Forme écrite manamana : manamana, mànamana, mánamana, mɛ́nɛmɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,28 +24,32 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - sans importance, banalité
-    - *ex.* n tɛ manamanako la. — Je ne suis pas dans une affaire banale.
+    - *ex.* n tɛ manamanako la.
+      — *Je ne suis pas dans une affaire banale.*
 
 ## mánamana
 
 *youssouf (dyu)*
 
 - sans importance, banalité
-    - *ex.* n tɛ manamanako la — Je ne suis pas dans une affaire banale.
+    - *ex.* n tɛ manamanako la
+      — *Je ne suis pas dans une affaire banale.*
 
 ## mánamana
 
 *coulibaly (dyu)*
 
 - sans importance, banalité
-    - *ex.* n tɛ manamanako la — Je ne suis pas dans une affaire banale
+    - *ex.* n tɛ manamanako la
+      — *Je ne suis pas dans une affaire banale*
 
 ## mànamana
 
 *bamadaba (bm)*
 
 - (n) peu important
-    - *ex.* í tɛ́ fára  mànamanakuma ná ! — arrête de dire des sottises !
+    - *ex.* í tɛ́ fára  mànamanakuma ná !
+      — *arrête de dire des sottises !*
 
 ## mànamana
 

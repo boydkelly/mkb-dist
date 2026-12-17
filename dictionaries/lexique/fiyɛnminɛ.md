@@ -4,7 +4,7 @@ title: "fiyɛnminɛ — fyɛ́n minɛ, fíyɛnminɛ, fíɲɛ minɛ"
 description: "Forme écrite fiyɛnminɛ : fyɛ́n minɛ, fíyɛnminɛ, fíɲɛ minɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,6 +25,6 @@ x-dicts: [bamadaba]
 
 - (n) **[fy]** — inspiration
     - *cf. syn.* fíyɛnforon, fíyɛnsama
-  - récréation
+- récréation
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "bangebaga"
 description: "Entrée du lexique (julakan) : bangebaga, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,7 +20,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - parent
-    - *ex.* i bangebagaw bɛ bɔ kodiwari wa? — Vos parents viennent-t-ils de la Côte d'Ivoire?
+    - *ex.* i bangebagaw bɛ bɔ kodiwari wa?
+      — *Vos parents viennent-t-ils de la Côte d'Ivoire?*
     - *cf.* bànge
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

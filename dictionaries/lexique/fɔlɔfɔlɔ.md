@@ -4,7 +4,7 @@ title: "fɔlɔfɔlɔ — fɔlɔfɔlɔ, fɔ́lɔfɔlɔ"
 description: "Forme écrite fɔlɔfɔlɔ : fɔlɔfɔlɔ, fɔ́lɔfɔlɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - autrefois, jadis
-    - *ex.* fɔlɔfɔlɔ mɔgɔw tun bɛ tagama sen na. — Autrefois les gens voyageaient à pied.
+    - *ex.* fɔlɔfɔlɔ mɔgɔw tun bɛ tagama sen na.
+      — *Autrefois les gens voyageaient à pied.*
     - *cf. syn.* wagati jan
 
 ## fɔ́lɔfɔlɔ
@@ -31,14 +32,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - autrefois, jadis
-    - *ex.* fɔlɔfɔlɔ mɔgɔw tun bɛ tagama sen na — Autrefois, les gens voyageaient à pied
+    - *ex.* fɔlɔfɔlɔ mɔgɔw tun bɛ tagama sen na
+      — *Autrefois, les gens voyageaient à pied*
 
 ## fɔ́lɔfɔlɔ
 
 *coulibaly (dyu)*
 
 - autrefois, jadis
-    - *ex.* fɔlɔfɔlɔ mɔgɔw tun be tagama sen na — Autrefois les gens voyageaient à pied
+    - *ex.* fɔlɔfɔlɔ mɔgɔw tun be tagama sen na
+      — *Autrefois les gens voyageaient à pied*
 
 ## fɔ́lɔfɔlɔ
 

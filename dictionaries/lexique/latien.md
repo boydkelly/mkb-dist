@@ -4,7 +4,7 @@ title: "latien — latien, latiɲɛ, látien"
 description: "Forme écrite latien : latien, latiɲɛ, látien (julakan, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,13 +23,15 @@ x-dicts: [julakan, coulibaly]
 *julakan (dyu)*
 
 - tenir droit, corriger
-    - *ex.* n bena i ya sɛbɛ latien. — Je vais corriger ton papier.
+    - *ex.* n bena i ya sɛbɛ latien.
+      — *Je vais corriger ton papier.*
 
 ## látien
 
 *coulibaly (dyu)*
 
 - tenir droit, corriger
-    - *ex.* n bena i ta sɛbɛ latien — Je vais corriger ton papier
+    - *ex.* n bena i ta sɛbɛ latien
+      — *Je vais corriger ton papier*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

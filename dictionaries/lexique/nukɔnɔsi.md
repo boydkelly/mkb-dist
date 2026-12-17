@@ -4,7 +4,7 @@ title: "nukɔnɔsi — núkɔnɔsi, nún kɔnɔ si"
 description: "Forme écrite nukɔnɔsi : núkɔnɔsi, nún kɔnɔ si (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) poil du nez
-  - personne très chère
-    - *ex.* dén yé  núkɔnɔsi yé, ń'í y'á bɔ̀, í ɲɛ́ji bɛ́ bɔ́ — l'enfant est un être très cher, si on te l'arrache, tu pleures
+- personne très chère
+    - *ex.* dén yé  núkɔnɔsi yé, ń'í y'á bɔ̀, í ɲɛ́ji bɛ́ bɔ́
+      — *l'enfant est un être très cher, si on te l'arrache, tu pleures*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

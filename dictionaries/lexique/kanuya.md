@@ -4,7 +4,7 @@ title: "kànuya"
 description: "Entrée du lexique (julakan, bamadaba) : kànuya, 3 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - amour
-    - *ex.* Ala ma fɛn dan min bɛ kanuya bɔ. — Dans tout ce que Dieu a créé rien ne vaut l’amour.
+    - *ex.* Ala ma fɛn dan min bɛ kanuya bɔ.
+      — *Dans tout ce que Dieu a créé rien ne vaut l’amour.*
     - *cf. syn.* dungɔ, jarabi
     - *cf.* kànu
 
@@ -29,13 +30,15 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) charité
-    - *ex.* à bá kànuya b'á lá kósɛbɛ — il aime beaucoup sa mère
+    - *ex.* à bá kànuya b'á lá kósɛbɛ
+      — *il aime beaucoup sa mère*
 
 ## kànuya
 
 *bamadaba (bm)*
 
 - (v vt) désirer vivement
-    - *ex.* ù y'á kànuya... — ils ont désiré vivement de ...
+    - *ex.* ù y'á kànuya...
+      — *ils ont désiré vivement de ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

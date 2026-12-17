@@ -4,7 +4,7 @@ title: "nɔgɔya — nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya"
 description: "Forme écrite nɔgɔya : nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,70 +25,88 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - (v) améliorer; aller mieux
-    - *ex.* a mɛɛn na kosɔbɛ, a ma nɔgɔya fɔlɔ. — ça dure depuis longtemps, ce n'est pas encore amélioré.
-    - *ex.* a nɔgɔyara dɔɔnin sisan. — Il va un peu mieux maintenant.
+    - *ex.* a mɛɛn na kosɔbɛ, a ma nɔgɔya fɔlɔ.
+      — *ça dure depuis longtemps, ce n'est pas encore amélioré.*
+    - *ex.* a nɔgɔyara dɔɔnin sisan.
+      — *Il va un peu mieux maintenant.*
 - (n) facilité, amélioration
-    - *ex.* Ala ka nɔgɔya kɛ ! — Bonne guérison !
+    - *ex.* Ala ka nɔgɔya kɛ !
+      — *Bonne guérison !*
 
 ## nɔ̀gɔya
 
 *youssouf (dyu)*
 
 - améliorer, aller mieux
-    - *ex.* a nɔgɔya la dɔɔnin sisan — Il va un peu mieux maintenant.
-    - *ex.* Ala ye nɔgɔya kɛ ! — Que Dieu te donne une bonne santé !
-    - *ex.* ka nɔgɔya kɛ ! — Meilleure santé !
+    - *ex.* a nɔgɔya la dɔɔnin sisan
+      — *Il va un peu mieux maintenant.*
+    - *ex.* Ala ye nɔgɔya kɛ !
+      — *Que Dieu te donne une bonne santé !*
+    - *ex.* ka nɔgɔya kɛ !
+      — *Meilleure santé !*
 
 ## nɔ̀gɔya
 
 *coulibaly (dyu)*
 
 - améliorer, aller mieux
-    - *ex.* a nɔgɔyara dɔɔnin sisan — Il va un peu mieux maintenant
-    - *ex.* Ala ka nɔgɔya kɛ ! — Que Dieu te donne une bonne santé !
-    - *ex.* ka nɔgɔya kɛ ! — Meilleur santé !
+    - *ex.* a nɔgɔyara dɔɔnin sisan
+      — *Il va un peu mieux maintenant*
+    - *ex.* Ala ka nɔgɔya kɛ !
+      — *Que Dieu te donne une bonne santé !*
+    - *ex.* ka nɔgɔya kɛ !
+      — *Meilleur santé !*
 
 ## nɔgɔya
 
 *sante (bm)*
 
 - amélioration
-    - *ex.* a ka bana nɔgɔyara — son état s’est amélioré
-    - *ex.* ka bana nɔgɔya — meilleure santé
+    - *ex.* a ka bana nɔgɔyara
+      — *son état s’est amélioré*
+    - *ex.* ka bana nɔgɔya
+      — *meilleure santé*
 
 ## nɔ̀gɔya
 
 *bamadaba (bm)*
 
 - (n) facilité
-  - amélioration
-    - *ex.* kà nɔ̀gɔya kɛ́ ! — meilleure santé !
-  - bon marché
+- amélioration
+    - *ex.* kà nɔ̀gɔya kɛ́ !
+      — *meilleure santé !*
+- bon marché
 
 ## nɔ̀gɔya
 
 *bamadaba (bm)*
 
 - (v vt) faciliter
-    - *ex.* kúrun bɛ́  bátigɛ nɔ̀gɔya — une barque facilite la traversée de la rivière
-  - améliorer
-    - *ex.* fúra b'á nɔ̀gɔya — le remède va apporter du mieux
-  - diminuer
+    - *ex.* kúrun bɛ́  bátigɛ nɔ̀gɔya
+      — *une barque facilite la traversée de la rivière*
+- améliorer
+    - *ex.* fúra b'á nɔ̀gɔya
+      — *le remède va apporter du mieux*
+- diminuer
 
 ## nɔ́gɔya
 
 *bamadaba (bm)*
 
 - (n) viscosité
-    - *ex.* mànɔgɔ fàri yé  nɔ́gɔya dàn yé : — le corps du silure est on ne peut plus gluant
+    - *ex.* mànɔgɔ fàri yé  nɔ́gɔya dàn yé :
+      — *le corps du silure est on ne peut plus gluant*
 
 ## nɔ́gɔya
 
 *bamadaba (bm)*
 
 - (v vt) rendre visqueux
-    - *ex.* ná nɔ́gɔyara — la sauce est devenue gluante
-    - *ex.* nɔ́gɔlan má  ná nɔ́bɔ,à má nɔ́gɔya bán — le mucilage n'a pas suffi, la sauce n'est pas encore visqueuse
-    - *ex.* ń'á nwáyana — s'il est souillé
+    - *ex.* ná nɔ́gɔyara
+      — *la sauce est devenue gluante*
+    - *ex.* nɔ́gɔlan má  ná nɔ́bɔ,à má nɔ́gɔya bán
+      — *le mucilage n'a pas suffi, la sauce n'est pas encore visqueuse*
+    - *ex.* ń'á nwáyana
+      — *s'il est souillé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

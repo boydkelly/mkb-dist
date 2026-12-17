@@ -4,7 +4,7 @@ title: "kɔrɔya — kɔrɔya, kɔ̀rɔya"
 description: "Forme écrite kɔrɔya : kɔrɔya, kɔ̀rɔya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -43,6 +43,7 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) vieillir
-    - *ex.* bàna y'á kɔ̀rɔya — la maladie l'a vieilli
+    - *ex.* bàna y'á kɔ̀rɔya
+      — *la maladie l'a vieilli*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

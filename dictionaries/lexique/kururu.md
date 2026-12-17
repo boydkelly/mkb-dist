@@ -4,7 +4,7 @@ title: "kururu — kururu, kúruru"
 description: "Forme écrite kururu : kururu, kúruru (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - en entier
-    - *ex.* i ka baara kɛ tere kururu wa ? — Est-ce que tu as travaillé toute la journée ?
+    - *ex.* i ka baara kɛ tere kururu wa ?
+      — *Est-ce que tu as travaillé toute la journée ?*
     - *cf.* dafa, yɛrɛ
 
 ## kúruru
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - en entier
-    - *ex.* i ka baara kɛ tere kuru wa ? — Est-ce que tu as travaillé toute la journée ?
+    - *ex.* i ka baara kɛ tere kuru wa ?
+      — *Est-ce que tu as travaillé toute la journée ?*
 
 ## kúruru
 
 *coulibaly (dyu)*
 
 - en entier
-    - *ex.* i ka baara kɛ tle kururu wa ? — Est-ce que tu as travaillé toute la journée ?
+    - *ex.* i ka baara kɛ tle kururu wa ?
+      — *Est-ce que tu as travaillé toute la journée ?*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

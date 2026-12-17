@@ -4,7 +4,7 @@ title: "yaada — yaada, yàada, yàda, yáada"
 description: "Forme écrite yaada : yaada, yàada, yàda, yáada (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,28 +24,31 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - être arrogant, orgueilleux
-    - *ex.* yaada b'a la. / a yaadalen lo. — Il est arrogant.
+    - *ex.* yaada b'a la. / a yaadalen lo.
+      — *Il est arrogant.*
 
 ## yáada
 
 *youssouf (dyu)*
 
 - être arrogant, orgueilleux
-    - *ex.* yaada b’a la. ; a yaadanin le — Il est arrogant.
+    - *ex.* yaada b’a la. ; a yaadanin le
+      — *Il est arrogant.*
 
 ## yáada
 
 *coulibaly (dyu)*
 
 - être arrogant, orgueilleux
-    - *ex.* yaada b'a la / a yaadalen lo. — Il est arrogant
+    - *ex.* yaada b'a la / a yaadalen lo.
+      — *Il est arrogant*
 
 ## yàada
 
 *bamadaba (bm)*
 
 - (v vi) être arrogant
-  - se vanter
+- se vanter
 
 ## yàada
 

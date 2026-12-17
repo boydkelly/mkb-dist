@@ -4,7 +4,7 @@ title: "salo"
 description: "Entrée du lexique (sante) : salo, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - passer doucement la main sur, caresser, frictionner, masser
-    - *ex.* a b’a bɔnci salo — il caresse sa barbe
+    - *ex.* a b’a bɔnci salo
+      — *il caresse sa barbe*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

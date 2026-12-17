@@ -4,7 +4,7 @@ title: "fɛ́ngɛkan"
 description: "Entrée du lexique (bamadaba) : fɛ́ngɛkan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) euphémisme
-    - *ex.* kúna fɛ́ngɛkan yé " bànaba" yé — une manière voilée de parler de la lèpre est de dire : "la grande maladie"
+    - *ex.* kúna fɛ́ngɛkan yé " bànaba" yé
+      — *une manière voilée de parler de la lèpre est de dire : "la grande maladie"*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kɔ́ɲɔbɔ́"
 description: "Entrée du lexique (bamadaba) : kɔ́ɲɔbɔ́, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire le mariage
-  - doter la mariée
-    - *ex.* ù y'á kɔ́ɲɔbɔ  wáa mùgan — (ses parents) l'ont dotée de 100.000 francs
+- doter la mariée
+    - *ex.* ù y'á kɔ́ɲɔbɔ  wáa mùgan
+      — *(ses parents) l'ont dotée de 100.000 francs*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

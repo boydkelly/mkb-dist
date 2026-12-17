@@ -4,7 +4,7 @@ title: "ca — c', ca, cá, cán, shya, shyá, syá"
 description: "Forme écrite ca : c', ca, cá, cán, shya, shyá, syá (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,36 +27,47 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (vs.) beaucoup / nombreux
-    - *ex.* mɔgɔw tun ka ca Abijan. — Il y avait beaucoup de gens à Abidjan.
-    - *ex.* sosow ka ca kɔda la kojugu. — Il y a trop de moustiques au bord du marigot.
-  - élevé
-    - *ex.* a sɔngo ka ca dɛ! — Le prix est vraiment élevé!
+    - *ex.* mɔgɔw tun ka ca Abijan.
+      — *Il y avait beaucoup de gens à Abidjan.*
+    - *ex.* sosow ka ca kɔda la kojugu.
+      — *Il y a trop de moustiques au bord du marigot.*
+- élevé
+    - *ex.* a sɔngo ka ca dɛ!
+      — *Le prix est vraiment élevé!*
 
 ## cá
 
 *youssouf (dyu)*
 
 - beaucoup
-    - *ex.* mɔgɔw tun ka ca Abijan — Il y avait beaucoup d’homme à Abidjan.
-    - *ex.* sosow ka ca kɔda la kojugu — Il y a trop de moustiques au bord du marigot.
-    - *ex.* à caya la — Ça augmenté (en quantité, en nombre…).
+    - *ex.* mɔgɔw tun ka ca Abijan
+      — *Il y avait beaucoup d’homme à Abidjan.*
+    - *ex.* sosow ka ca kɔda la kojugu
+      — *Il y a trop de moustiques au bord du marigot.*
+    - *ex.* à caya la
+      — *Ça augmenté (en quantité, en nombre…).*
 
 ## cá
 
 *coulibaly (dyu)*
 
 - beaucoup
-    - *ex.* mɔgɔw tun ka ca Abidjan — Il y avait beaucoup de gens à Abidjan
-    - *ex.* sosow ka ca kɔda la kojugu — Il y a trop de moustiques au bord du marigot
-    - *ex.* a cayara — Il y en a beaucoup
+    - *ex.* mɔgɔw tun ka ca Abidjan
+      — *Il y avait beaucoup de gens à Abidjan*
+    - *ex.* sosow ka ca kɔda la kojugu
+      — *Il y a trop de moustiques au bord du marigot*
+    - *ex.* a cayara
+      — *Il y en a beaucoup*
 
 ## cá
 
 *bamadaba (bm)*
 
 - (vq) abondant
-    - *ex.* à ká cá — il y en a trop
-  - fréquent
-    - *ex.* à ká cá  à lá — probablement
+    - *ex.* à ká cá
+      — *il y en a trop*
+- fréquent
+    - *ex.* à ká cá  à lá
+      — *probablement*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

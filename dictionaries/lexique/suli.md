@@ -4,7 +4,7 @@ title: "suli — sùli, sùuli"
 description: "Forme écrite suli : sùli, sùuli (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) pencher
-    - *ex.* nìn sàmasen sùlilen bɛ́  bíli kɔ́rɔ — ce gros poteau soutient le toit
+    - *ex.* nìn sàmasen sùlilen bɛ́  bíli kɔ́rɔ
+      — *ce gros poteau soutient le toit*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

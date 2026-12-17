@@ -4,7 +4,7 @@ title: "mɔɲɔmɔɲɔ — mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, m
 description: "Forme écrite mɔɲɔmɔɲɔ : mɔnyɔmɔnyɔ, mɔnyɔnmɔnyɔn, mɔɲɔnmɔɲɔn, mɔ̀ɲɔmɔɲɔ, mɔ́ɲɔmɔɲɔ (julakan, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,10 +26,12 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (v) mettre en débris, en poussière
-    - *ex.* a ka fiyɛ mɔɲɔmɔɲɔ. — Il a mis en débris la calebasse.
+    - *ex.* a ka fiyɛ mɔɲɔmɔɲɔ.
+      — *Il a mis en débris la calebasse.*
     - *cf. syn.* mɔɲɔnkɔ
 - (n) **mɔnɔngɔ** — cendre, résidus
-    - *ex.* sigarɛti mɔɲɔmɔɲɔ bla fɛn — cendrier
+    - *ex.* sigarɛti mɔɲɔmɔɲɔ bla fɛn
+      — *cendrier*
 
 ## mɔ́ɲɔmɔɲɔ
 

@@ -4,7 +4,7 @@ title: "imamu"
 description: "Entrée du lexique (youssouf) : imamu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -20,6 +20,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - imam
-    - *ex.* Ali ye an ya kin imamu ye — Ali est notre l’imam de notre quartier
+    - *ex.* Ali ye an ya kin imamu ye
+      — *Ali est notre l’imam de notre quartier*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

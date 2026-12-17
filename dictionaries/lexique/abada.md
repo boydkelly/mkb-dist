@@ -4,7 +4,7 @@ title: "abada — abada, ábada"
 description: "Forme écrite abada : abada, ábada (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - jamais
-    - *ex.* a tɛ koɲuman kɛ abada. — Il ne fait jamais quelque chose de bien.
+    - *ex.* a tɛ koɲuman kɛ abada.
+      — *Il ne fait jamais quelque chose de bien.*
     - *cf.* fewu
 
 ## ábada
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - jamais
-    - *ex.* à tɛ foli kɛ abada. — Il ne salue jamais.
+    - *ex.* à tɛ foli kɛ abada.
+      — *Il ne salue jamais.*
 
 ## ábada
 
 *coulibaly (dyu)*
 
 - jamais
-    - *ex.* a tɛ ko nyuman kɛ abada — Il ne fait jamais quelque chose de bien
+    - *ex.* a tɛ ko nyuman kɛ abada
+      — *Il ne fait jamais quelque chose de bien*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

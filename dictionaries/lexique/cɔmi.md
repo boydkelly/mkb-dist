@@ -4,7 +4,7 @@ title: "cɔ́mi"
 description: "Entrée du lexique (bamadaba) : cɔ́mi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) capturer
-    - *ex.* wùlu bɛ́ kúngosogo kása tà k'ò nɔ̀bɔ kà t'ó cɔ́mi... — le chien flaire l'odeur du gibier à la trace et le capture ... (donniya 5/6 p.68)
+    - *ex.* wùlu bɛ́ kúngosogo kása tà k'ò nɔ̀bɔ kà t'ó cɔ́mi...
+      — *le chien flaire l'odeur du gibier à la trace et le capture ... (donniya 5/6 p.68)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

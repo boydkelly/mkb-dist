@@ -4,7 +4,7 @@ title: "dogidogi — dogidogi, dógidogi"
 description: "Forme écrite dogidogi : dogidogi, dógidogi (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - masser légèrement
-    - *ex.* ka mɔgɔ fari dogidogi ka bana ɲini — palper le corps de quelqu’un pour trouver la maladie
+    - *ex.* ka mɔgɔ fari dogidogi ka bana ɲini
+      — *palper le corps de quelqu’un pour trouver la maladie*
 
 ## dógidogi
 

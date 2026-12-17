@@ -4,7 +4,7 @@ title: "dɔrɔgi — dɔrɔgi, null"
 description: "Forme écrite dɔrɔgi : dɔrɔgi, null (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,9 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - drogue
-    - *ex.* dɔrɔgimin — La consommation de la drogue
-    - *ex.* dɔrɔgiminla — Consommateur de drogue (drogué)
+    - *ex.* dɔrɔgimin
+      — *La consommation de la drogue*
+    - *ex.* dɔrɔgiminla
+      — *Consommateur de drogue (drogué)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

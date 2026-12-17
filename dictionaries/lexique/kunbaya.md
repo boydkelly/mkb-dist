@@ -4,7 +4,7 @@ title: "kùnbaya"
 description: "Entrée du lexique (bamadaba) : kùnbaya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) volume
-    - *ex.* ò kùnbaya ní  dɔ́gɔya tɛ́  dórɔsyɛko lá — pour l'initiation au fétiche du "do", peu importeque la poule soit grosse ou petite
+    - *ex.* ò kùnbaya ní  dɔ́gɔya tɛ́  dórɔsyɛko lá
+      — *pour l'initiation au fétiche du "do", peu importeque la poule soit grosse ou petite*
 
 ## kùnbaya
 

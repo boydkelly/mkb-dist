@@ -4,7 +4,7 @@ title: "kunbalan — kùnbalan, kùnbálan"
 description: "Forme écrite kunbalan : kùnbalan, kùnbálan (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,13 +22,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) tracas
-    - *ex.* à yé ń dòn  kùnbalan ná — il m'a mis dans le pétrin
+    - *ex.* à yé ń dòn  kùnbalan ná
+      — *il m'a mis dans le pétrin*
 
 ## kùnbálan
 
 *bamadaba (bm)*
 
 - (v vt) créer des ennuis
-    - *ex.* í kàna ń kùnbalan dɛ́ ! — ne m'enquiquine pas !
+    - *ex.* í kàna ń kùnbalan dɛ́ !
+      — *ne m'enquiquine pas !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

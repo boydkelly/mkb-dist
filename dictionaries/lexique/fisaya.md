@@ -4,7 +4,7 @@ title: "fisaya — fisaya, fìsaya"
 description: "Forme écrite fisaya : fisaya, fìsaya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,16 +22,20 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (vs.) améliorer
-    - *ex.* a fisayala. — Ça va mieux.
+    - *ex.* a fisayala.
+      — *Ça va mieux.*
 
 ## fisaya
 
 *sante (bm)*
 
 - améliorer, amélioration
-    - *ex.* a ka bana fisayara — sa maladie s’est améliorée
-    - *ex.* o ka fisa i ma ! — c’est mieux pour toi !
-    - *ex.* a ka fisa — ça va mieux
+    - *ex.* a ka bana fisayara
+      — *sa maladie s’est améliorée*
+    - *ex.* o ka fisa i ma !
+      — *c’est mieux pour toi !*
+    - *ex.* a ka fisa
+      — *ça va mieux*
 
 ## fìsaya
 
@@ -44,8 +48,10 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) améliorer
-    - *ex.* kà síni fìsaya  bì yé ! : — que ça aille mieux demain ! (à un malade)
-  - préférer
-    - *ex.* à y'á fìsaya  kà tó  dùgu kɔ́nɔ — il a préféré rester au village
+    - *ex.* kà síni fìsaya  bì yé ! :
+      — *que ça aille mieux demain ! (à un malade)*
+- préférer
+    - *ex.* à y'á fìsaya  kà tó  dùgu kɔ́nɔ
+      — *il a préféré rester au village*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

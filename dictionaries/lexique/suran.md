@@ -4,7 +4,7 @@ title: "súran"
 description: "Entrée du lexique (bamadaba) : súran, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) faire jaillir
-    - *ex.* à yé fárakolo cì kúngokolon kɔ́nɔ kà jí súran (kà bɔ́) — il a fendu les rochers dans le désert et fait jaillir de l'eau (Ps 78, 15)
+    - *ex.* à yé fárakolo cì kúngokolon kɔ́nɔ kà jí súran (kà bɔ́)
+      — *il a fendu les rochers dans le désert et fait jaillir de l'eau (Ps 78, 15)*
     - *cf. syn.* póyi ?
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

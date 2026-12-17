@@ -4,7 +4,7 @@ title: "nisɔdiyanin"
 description: "Entrée du lexique (julakan) : nisɔdiyanin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - content
-    - *ex.* Cɛ nin nisɔdiyanin tɛ kabini kunu. — Cet enfant n'est pas heureux depuis hier.
+    - *ex.* Cɛ nin nisɔdiyanin tɛ kabini kunu.
+      — *Cet enfant n'est pas heureux depuis hier.*
     - *cf.* nìsɔdiya
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

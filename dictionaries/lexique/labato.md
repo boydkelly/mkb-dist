@@ -4,7 +4,7 @@ title: "labato — lábato, lábàto"
 description: "Forme écrite labato : lábato, lábàto (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,13 +22,15 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - respecter, suivre
-    - *ex.* i bena sariyaw labato wa? — Est-ce que tu vas respecter les lois?
+    - *ex.* i bena sariyaw labato wa?
+      — *Est-ce que tu vas respecter les lois?*
 
 ## lábàto
 
 *bamadaba (bm)*
 
 - (v vt) accomplir une loi
-    - *ex.* ù bɛ́  fúru lábato — ils sont fidèles aux lois du mariage
+    - *ex.* ù bɛ́  fúru lábato
+      — *ils sont fidèles aux lois du mariage*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

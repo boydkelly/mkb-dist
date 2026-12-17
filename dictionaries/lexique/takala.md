@@ -4,7 +4,7 @@ title: "tákala"
 description: "Entrée du lexique (julakan, bamadaba) : tákala, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -27,6 +27,7 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (n) allumette
-    - *ex.* à ká tákala bìlen  jí rɔ́ — il est impuissant  (son allumette est tombée dans l'eau)
+    - *ex.* à ká tákala bìlen  jí rɔ́
+      — *il est impuissant  (son allumette est tombée dans l'eau)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

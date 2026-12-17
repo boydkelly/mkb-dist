@@ -4,7 +4,7 @@ title: "ladɔn — ládɔn, ládɔ̀n"
 description: "Forme écrite ladɔn : ládɔn, ládɔ̀n (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) rendre impotent
-    - *ex.* bàna y'á ládɔn — la maladie l'a rendu impotent
+    - *ex.* bàna y'á ládɔn
+      — *la maladie l'a rendu impotent*
     - *cf.* cí-déssu
 
 ## ládɔn

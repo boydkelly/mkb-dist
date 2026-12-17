@@ -4,7 +4,7 @@ title: "dasonyɛ — dá sòn ya, dásònyɛ"
 description: "Forme écrite dasonyɛ : dá sòn ya, dásònyɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) arracher un secret
-    - *ex.* ń b'í dá sònya  í k'à fɔ́ ń yé... — dis-moi le secret
-    - *ex.* ń bɛ́ ń dásonya... — je te révèle que ...
+    - *ex.* ń b'í dá sònya  í k'à fɔ́ ń yé...
+      — *dis-moi le secret*
+    - *ex.* ń bɛ́ ń dásonya...
+      — *je te révèle que ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

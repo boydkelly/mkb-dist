@@ -4,7 +4,7 @@ title: "ɲaga — ɲàga, ɲága, ɲáka"
 description: "Forme écrite ɲaga : ɲàga, ɲága, ɲáka (bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) résidu
-  - argent
+- argent
 
 ## ɲàga
 
@@ -37,7 +37,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) se réjouir
-    - *ex.* né ɲàgara  báarakɛla nɔ̀ ná — je fus content du travail des ouvriers
+    - *ex.* né ɲàgara  báarakɛla nɔ̀ ná
+      — *je fus content du travail des ouvriers*
 
 ## ɲága
 

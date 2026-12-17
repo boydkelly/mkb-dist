@@ -4,7 +4,7 @@ title: "dúfakɛla"
 description: "Entrée du lexique (bamadaba) : dúfakɛla, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) devin
-    - *ex.* ù bɛ́ dòn  dúfakɛla kàn — ils vont chez les devins
-  - consultant
-    - *ex.* fílɛlikɛla kó : ní  dúfakɛla nàna... — le devin dit :" s'il vient un consultant ..."
+    - *ex.* ù bɛ́ dòn  dúfakɛla kàn
+      — *ils vont chez les devins*
+- consultant
+    - *ex.* fílɛlikɛla kó : ní  dúfakɛla nàna...
+      — *le devin dit :" s'il vient un consultant ..."*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

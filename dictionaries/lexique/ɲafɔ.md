@@ -4,7 +4,7 @@ title: "ɲafɔ — nyafɔ, ɲáfɔ"
 description: "Forme écrite ɲafɔ : nyafɔ, ɲáfɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,9 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - expliquer
-    - *ex.* i n’a fɔ Aminata ka ɲanfɔ cogo min. — Comme Aminata l'a expliqué.
-    - *ex.* n bena cɛkɔrɔbaw ta kuma ɲafɔ a ye. — Je lui expliquerai les paroles du vieux.
+    - *ex.* i n’a fɔ Aminata ka ɲanfɔ cogo min.
+      — *Comme Aminata l'a expliqué.*
+    - *ex.* n bena cɛkɔrɔbaw ta kuma ɲafɔ a ye.
+      — *Je lui expliquerai les paroles du vieux.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

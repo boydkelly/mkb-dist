@@ -4,7 +4,7 @@ title: "jɔsi — jɔsi, jɔ̀si"
 description: "Forme écrite jɔsi : jɔsi, jɔ̀si (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - (v.) essuyer, frotter, nettoyer
-    - *ex.* a ka bon jɔsi. — Elle a nettoyé la maison. (essuyé les carreaux)
+    - *ex.* a ka bon jɔsi.
+      — *Elle a nettoyé la maison. (essuyé les carreaux)*
     - *cf.* mɔn, flan
 
 ## jɔ̀si
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - frotter
-    - *ex.* a ka bon jɔsi — Il a frotté (les carreaux) de la maison.
+    - *ex.* a ka bon jɔsi
+      — *Il a frotté (les carreaux) de la maison.*
 
 ## jɔ̀si
 
 *coulibaly (dyu)*
 
 - frotter
-    - *ex.* a ka bon jɔsi — Il a frotté (les carreaux) de la maison
+    - *ex.* a ka bon jɔsi
+      — *Il a frotté (les carreaux) de la maison*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

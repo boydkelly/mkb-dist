@@ -4,7 +4,7 @@ title: "kɔrɔtigɛ — kɔrɔtigɛ, kɔ́rɔtigɛ, kɔ́rɔtìgɛ"
 description: "Forme écrite kɔrɔtigɛ : kɔrɔtigɛ, kɔ́rɔtigɛ, kɔ́rɔtìgɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - critiquer, calomnier
-    - *ex.* mɔgɔ si m'i kɔrɔtigɛ yan. — Personne ici ne t'a calomnié.
+    - *ex.* mɔgɔ si m'i kɔrɔtigɛ yan.
+      — *Personne ici ne t'a calomnié.*
     - *cf. syn.* kɔrɔfɔ
 
 ## kɔ́rɔtigɛ
@@ -32,22 +33,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - critiquer, calomnier
-    - *ex.* mɔgɔ si m’i kɔrɔtigɛ yan — Personne ne t’a calomnié ici.
+    - *ex.* mɔgɔ si m’i kɔrɔtigɛ yan
+      — *Personne ne t’a calomnié ici.*
 
 ## kɔ́rɔtigɛ
 
 *coulibaly (dyu)*
 
 - critiquer, calomnier
-    - *ex.* mɔgɔ si m'i kɔrɔtigɛ yan — Personne ne t'a calomnié la
+    - *ex.* mɔgɔ si m'i kɔrɔtigɛ yan
+      — *Personne ne t'a calomnié la*
 
 ## kɔ́rɔtìgɛ
 
 *bamadaba (bm)*
 
 - (v vt) dénoncer
-  - mystifier
-  - détourner de droit chemin
-  - séduire
+- mystifier
+- détourner de droit chemin
+- séduire
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

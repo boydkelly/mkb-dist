@@ -4,7 +4,7 @@ title: "biri — biri, brì, brí, bìri, bíri"
 description: "Forme écrite biri : biri, brì, brí, bìri, bíri (sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -38,15 +38,16 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) **[br]** — tatouage
-  - verrue
-  - chéloide
+- verrue
+- chéloide
 
 ## bìri
 
 *bamadaba (bm)*
 
 - (v vt) tatouer
-    - *ex.* à bɛ́  k'à fɔ́n bìri — elle se fait un tatouage sur le front
+    - *ex.* à bɛ́  k'à fɔ́n bìri
+      — *elle se fait un tatouage sur le front*
 
 ## bíri
 
@@ -59,26 +60,32 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) traire
-    - *ex.* mìsi bíri — traire la vache
-    - *ex.* nùgu bíri — sortir les matières des tripes en les comprimant
+    - *ex.* mìsi bíri
+      — *traire la vache*
+    - *ex.* nùgu bíri
+      — *sortir les matières des tripes en les comprimant*
 
 ## bíri
 
 *bamadaba (bm)*
 
 - (v) **[br]** — courber
-  - se courber
-  - se cacher
-  - tomber face au sol
-    - *ex.* í dá  k'í bíri — se coucher sur le ventre
-  - mettre la face vers le sol
-  - renverser
-    - *ex.* fílen bíri — renverser la calebasse
-  - se jeter (sur - kàn)
-  - couvrir
-  - baisser
-    - *ex.* í bíri — courbe-toi, baisse-toi, penche-toi
-    - *ex.* í bíri  bóli kɔ́rɔ — être initié au fétiche
+- se courber
+- se cacher
+- tomber face au sol
+    - *ex.* í dá  k'í bíri
+      — *se coucher sur le ventre*
+- mettre la face vers le sol
+- renverser
+    - *ex.* fílen bíri
+      — *renverser la calebasse*
+- se jeter (sur - kàn)
+- couvrir
+- baisser
+    - *ex.* í bíri
+      — *courbe-toi, baisse-toi, penche-toi*
+    - *ex.* í bíri  bóli kɔ́rɔ
+      — *être initié au fétiche*
     - *ex.* í bólo bíri  ɲɔ́gɔn dá lá
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "dadon — dadon, dádòn"
 description: "Forme écrite dadon : dadon, dádòn (sante, bamadaba ; 2 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,8 +34,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) activer
-    - *ex.* tásuma dádon ! — attise le feu ! (concentre les braises !)
-  - prendre part
-  - concentrer
+    - *ex.* tásuma dádon !
+      — *attise le feu ! (concentre les braises !)*
+- prendre part
+- concentrer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

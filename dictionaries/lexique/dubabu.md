@@ -4,7 +4,7 @@ title: "dubabu — dùbabu, dùgawu"
 description: "Forme écrite dubabu : dùbabu, dùgawu (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) souhait
-    - *ex.* Ála k'í ká dùbabu mìnɛ ! — que Dieu accueille favorablement tes souhaits
+    - *ex.* Ála k'í ká dùbabu mìnɛ !
+      — *que Dieu accueille favorablement tes souhaits*
     - *cf. syn.* dùba, dùga, dùfa
 
 ## dùbabu
@@ -30,8 +31,11 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vi) bénir
-    - *ex.* dùbabu...kàn — bénir qc
-    - *ex.* mɔ̀npɛri dùbabura  búru kàn — le prêtre a béni le pain
-    - *ex.* dùbabu...yé — bénir qn
+    - *ex.* dùbabu...kàn
+      — *bénir qc*
+    - *ex.* mɔ̀npɛri dùbabura  búru kàn
+      — *le prêtre a béni le pain*
+    - *ex.* dùbabu...yé
+      — *bénir qn*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

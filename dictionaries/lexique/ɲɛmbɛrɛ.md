@@ -4,7 +4,7 @@ title: "ɲɛmbɛrɛ — ɲɛbɛrɛ, ɲɛmbɛrɛ"
 description: "Forme écrite ɲɛmbɛrɛ : ɲɛbɛrɛ, ɲɛmbɛrɛ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan]
 
 *julakan (dyu)*
 
-- caffard
-    - *ex.* Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma. — Le caffard n'est pas fou pour se permettre d'aller saluer le coq le matin.
+- cafard
+    - *ex.* Fa tɛ ɲɛbɛrɛ ra ko a bɛ taga dondo kɔrɔnin fo sɔgɔma.
+      — *Le cafard n'est pas fou pour se permettre d'aller saluer le coq le matin.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

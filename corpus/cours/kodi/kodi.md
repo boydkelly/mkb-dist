@@ -9,7 +9,7 @@ tags: ["jula","dioula","dyula","kodi","Leçons","lesson","abidjan","côte d'ivoi
 description: "Kodi notes pour l'apprentissage de la langue dioula"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-12T16:53:43Z"
+  at: "2026-12-15T14:22:45Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["phonology-vowels","phonology-consonants","tone"]

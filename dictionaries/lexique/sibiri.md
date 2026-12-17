@@ -4,7 +4,7 @@ title: "sibiri — sibiri, sibiridon, síbiri"
 description: "Forme écrite sibiri : sibiri, sibiridon, síbiri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - samedi
-    - *ex.* sibiri su ka di bɛɛ ye. — Tout le monde aime samedi soir.
+    - *ex.* sibiri su ka di bɛɛ ye.
+      — *Tout le monde aime samedi soir.*
 
 ## síbiri
 
 *youssouf (dyu)*
 
 - samedi
-    - *ex.* síbiri su ka di bɛɛ ye — Tout le monde aime samedi soir.
+    - *ex.* síbiri su ka di bɛɛ ye
+      — *Tout le monde aime samedi soir.*
 
 ## síbiri
 
 *coulibaly (dyu)*
 
 - samedi
-    - *ex.* sibiri su ka di bɛɛ ye — Tout le monde aime samedi soir
+    - *ex.* sibiri su ka di bɛɛ ye
+      — *Tout le monde aime samedi soir*
 
 ## sibiri
 

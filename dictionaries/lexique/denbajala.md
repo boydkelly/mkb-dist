@@ -4,7 +4,7 @@ title: "denbajala — denbajala, denbajalaya, dénbajala, dénbajalaya"
 description: "Forme écrite denbajala : denbajala, denbajalaya, dénbajala, dénbajalaya (youssouf, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,13 +24,14 @@ x-dicts: [youssouf, bamadaba]
 *youssouf (dyu)*
 
 - parainage
-    - *ex.* denbajalaya ta la ka di Musa ma — Le parainage a été donné a Moussa
+    - *ex.* denbajalaya ta la ka di Musa ma
+      — *Le parainage a été donné a Moussa*
 
 ## dénbajala
 
 *bamadaba (bm)*
 
 - (n) foulard étroit
-  - "marraine"
+- "marraine"
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

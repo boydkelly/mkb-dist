@@ -4,7 +4,7 @@ title: "cònkoncanka"
 description: "Entrée du lexique (bamadaba) : cònkoncanka, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,8 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) rendre infirme
-    - *ex.* bàna y'á cònkoncanka — la maladie l'a rendu infirme
-  - tituber
-    - *ex.* ù cònkoncankara, nká  ù má bìn — ils ont titubé mais ne sont pas tombés
+    - *ex.* bàna y'á cònkoncanka
+      — *la maladie l'a rendu infirme*
+- tituber
+    - *ex.* ù cònkoncankara, nká  ù má bìn
+      — *ils ont titubé mais ne sont pas tombés*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

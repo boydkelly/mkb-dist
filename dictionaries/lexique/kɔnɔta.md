@@ -4,7 +4,7 @@ title: "kɔ́nɔta"
 description: "Entrée du lexique (bamadaba) : kɔ́nɔta, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) avis
-    - *ex.* sí má  sí ɲìninka  í kɔ́nɔta lá — personne n'a demandé à l'autre son avis
+    - *ex.* sí má  sí ɲìninka  í kɔ́nɔta lá
+      — *personne n'a demandé à l'autre son avis*
     - *cf. syn.* kɔ́nɔnata
 
 ## kɔ́nɔta
@@ -29,6 +30,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) grossesse
-  - épiaison
+- épiaison
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

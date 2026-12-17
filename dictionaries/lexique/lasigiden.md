@@ -4,7 +4,7 @@ title: "lasigiden — lasigiden, làasigi den, làsigiden, lásigiden"
 description: "Forme écrite lasigiden : lasigiden, làasigi den, làsigiden, lásigiden (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,21 +24,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - ambassadeur
-    - *ex.* lasigidenso — ambassade
+    - *ex.* lasigidenso
+      — *ambassade*
 
 ## làsigiden
 
 *youssouf (dyu)*
 
 - ambassadeur
-    - *ex.* lasigidenso — Ambassade
+    - *ex.* lasigidenso
+      — *Ambassade*
 
 ## lásigiden
 
 *coulibaly (dyu)*
 
 - ambassadeur
-    - *ex.* lasigidenso — ambassade
+    - *ex.* lasigidenso
+      — *ambassade*
 
 ## làsigiden
 

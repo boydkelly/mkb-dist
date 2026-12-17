@@ -4,7 +4,7 @@ title: "tumu"
 description: "Entrée du lexique (julakan, sante) : tumu, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,15 +20,19 @@ x-dicts: [julakan, sante]
 *julakan (dyu)*
 
 - (n) vers
-    - *ex.* n tɛ deli ka tumu domu. — Je n'ai pas l'habitude de manger des vers.
+    - *ex.* n tɛ deli ka tumu domu.
+      — *Je n'ai pas l'habitude de manger des vers.*
 
 ## tumu
 
 *sante (bm)*
 
 - ver, chenille, larve, chrysalide
-    - *ex.* tumuforoko — cocon ;
-    - *ex.* kɔnɔna tumunin — ascaride, ver intestinal ;
-    - *ex.* tumuma — véreux
+    - *ex.* tumuforoko
+      — *cocon ;*
+    - *ex.* kɔnɔna tumunin
+      — *ascaride, ver intestinal ;*
+    - *ex.* tumuma
+      — *véreux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

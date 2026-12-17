@@ -4,7 +4,7 @@ title: "jìgiya"
 description: "Entrée du lexique (julakan, bamadaba) : jìgiya, 4 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -34,7 +34,8 @@ x-dicts: [julakan, bamadaba]
 *bamadaba (bm)*
 
 - (v vt) donner de l'espoir
-    - *ex.* nìn kúma yé  né jìgiya — cette parole m'a donné de l'espoir
+    - *ex.* nìn kúma yé  né jìgiya
+      — *cette parole m'a donné de l'espoir*
 
 ## jìgiya
 

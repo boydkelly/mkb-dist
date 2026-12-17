@@ -4,7 +4,7 @@ title: "jiminnɔgɔ — jiminlɔgɔ, jiminnɔgɔ, jimínnɔgɔ, jíminnɔgɔ"
 description: "Forme écrite jiminnɔgɔ : jiminlɔgɔ, jiminnɔgɔ, jimínnɔgɔ, jíminnɔgɔ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,21 +25,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - soif
-    - *ex.* jiminnɔgɔ bɛ n na. — J'ai soif.
+    - *ex.* jiminnɔgɔ bɛ n na.
+      — *J'ai soif.*
 
 ## jíminnɔgɔ
 
 *youssouf (dyu)*
 
 - soif
-    - *ex.* jiminnɔgɔ bɛ n na — J’ai soif.
+    - *ex.* jiminnɔgɔ bɛ n na
+      — *J’ai soif.*
 
 ## jimínnɔgɔ
 
 *coulibaly (dyu)*
 
 - soif
-    - *ex.* jiminnɔgɔ be n na — J'ai soif
+    - *ex.* jiminnɔgɔ be n na
+      — *J'ai soif*
 
 ## jíminnɔgɔ
 

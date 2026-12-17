@@ -4,7 +4,7 @@ title: "bisigi — bisigi, bìsigi"
 description: "Forme écrite bisigi : bisigi, bìsigi (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - image, représentation factice
-    - *ex.* ne ta bisigi la ! — à mon avis
-    - *ex.* a b’a bisigi ko, ne bɛ na — il imagine que je vais venir (il se trompe)
+    - *ex.* ne ta bisigi la !
+      — *à mon avis*
+    - *ex.* a b’a bisigi ko, ne bɛ na
+      — *il imagine que je vais venir (il se trompe)*
 - pensée, avis
 
 ## bìsigi
@@ -31,18 +33,21 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) représentation factice
-  - espèce
-  - pensée
-    - *ex.* né tá bìsigi lá — à mon avis
-    - *ex.* bìsigi bɛ́ féere, à tɛ́ dén — toute supposition n'est pas réalité (le soupçon fleurit, il ne fructifie pas) (prov)
-  - soupçon
+- espèce
+- pensée
+    - *ex.* né tá bìsigi lá
+      — *à mon avis*
+    - *ex.* bìsigi bɛ́ féere, à tɛ́ dén
+      — *toute supposition n'est pas réalité (le soupçon fleurit, il ne fructifie pas) (prov)*
+- soupçon
 
 ## bìsigi
 
 *bamadaba (bm)*
 
 - (v vt) supposer
-    - *ex.* à b'á bìsigi kó  né bɛ́ nà — il s'imagine que je vais venir  (il se trompe)
-  - suspecter
+    - *ex.* à b'á bìsigi kó  né bɛ́ nà
+      — *il s'imagine que je vais venir  (il se trompe)*
+- suspecter
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

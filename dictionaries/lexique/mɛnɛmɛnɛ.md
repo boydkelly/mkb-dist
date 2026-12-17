@@ -4,7 +4,7 @@ title: "mɛnɛmɛnɛ — mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ"
 description: "Forme écrite mɛnɛmɛnɛ : mɛnɛmɛnɛ, mɛ̀nɛmɛnɛ, mɛ́nɛmɛnɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,21 +24,24 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - briller
-    - *ex.* kalo bɛ mɛnɛmɛnena — La lune est en train de briller.
+    - *ex.* kalo bɛ mɛnɛmɛnena
+      — *La lune est en train de briller.*
 
 ## mɛ̀nɛmɛnɛ
 
 *youssouf (dyu)*
 
 - briller
-    - *ex.* kalo bɛ mɛnɛmɛnɛ na — La lune est en train de briller.
+    - *ex.* kalo bɛ mɛnɛmɛnɛ na
+      — *La lune est en train de briller.*
 
 ## mɛ̀nɛmɛnɛ
 
 *coulibaly (dyu)*
 
 - briller
-    - *ex.* kalo be mɛnɛmɛnena — La lune est en train de briller
+    - *ex.* kalo be mɛnɛmɛnena
+      — *La lune est en train de briller*
 
 ## mɛ́nɛmɛnɛ
 

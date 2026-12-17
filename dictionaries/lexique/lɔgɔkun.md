@@ -4,7 +4,7 @@ title: "lɔgɔkun — lɔgɔkun, lɔ́gɔkun"
 description: "Forme écrite lɔgɔkun : lɔgɔkun, lɔ́gɔkun (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,9 +23,12 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - semaine
-    - *ex.* lɔgɔkun tɛmɛni — la semaine passée.
-    - *ex.* lɔgɔkun labana — weekend
-    - *ex.* n bɛ taga lɔgɔfiyɛ lɔgɔkun o lɔgɔkun — Je vais au marché chaque semaine.
+    - *ex.* lɔgɔkun tɛmɛni
+      — *la semaine passée.*
+    - *ex.* lɔgɔkun labana
+      — *weekend*
+    - *ex.* n bɛ taga lɔgɔfiyɛ lɔgɔkun o lɔgɔkun
+      — *Je vais au marché chaque semaine.*
 
 ## lɔ́gɔkun
 

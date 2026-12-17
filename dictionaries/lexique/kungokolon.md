@@ -4,7 +4,7 @@ title: "kungokolon — kúngo kolo, kúngokolon"
 description: "Forme écrite kungokolon : kúngo kolo, kúngokolon (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) brousse éloignée
-    - *ex.* à bɛ́  kúngokolon táama — il parcourt la grande brousse
-    - *ex.* à táara  kúngokolon fàntan bántan — il est allé dans une brousse perdue (sans père ni mère)
+    - *ex.* à bɛ́  kúngokolon táama
+      — *il parcourt la grande brousse*
+    - *ex.* à táara  kúngokolon fàntan bántan
+      — *il est allé dans une brousse perdue (sans père ni mère)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "tìlerɔ"
 description: "Entrée du lexique (bamadaba) : tìlerɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) prendre le diner
-    - *ex.* à yé  án tìlerɔ ní  sàga kélen yé — il nous a offert un mouton pour le repas de midi
+    - *ex.* à yé  án tìlerɔ ní  sàga kélen yé
+      — *il nous a offert un mouton pour le repas de midi*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "toro — tolo, toro, tulo, tòro, tòto, tóro"
 description: "Forme écrite toro : tolo, toro, tulo, tòro, tòto, tóro (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,7 +26,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - oreille
-    - *ex.* n toro bɛ kɔnɔ dɔnkilikan na. — J'écoute l'oiseaux chanter.
+    - *ex.* n toro bɛ kɔnɔ dɔnkilikan na.
+      — *J'écoute l'oiseaux chanter.*
 
 ## tòro
 

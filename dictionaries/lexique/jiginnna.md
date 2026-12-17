@@ -4,7 +4,7 @@ title: "jìginnna"
 description: "Entrée du lexique (bamadaba) : jìginnna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) ressentiment
-    - *ex.* jìginnna t'í lá — je ne t'en veux pas
+    - *ex.* jìginnna t'í lá
+      — *je ne t'en veux pas*
     - *cf. syn.* jìginnako
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

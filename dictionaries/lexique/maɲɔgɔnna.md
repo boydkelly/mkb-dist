@@ -4,7 +4,7 @@ title: "màɲɔgɔnna"
 description: "Entrée du lexique (bamadaba) : màɲɔgɔnna, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) semblable
-    - *ex.* kà jùru kùnkanfɛn ní màɲɔgɔnna fàralen ɲɔ́gɔn kàn... — mais les ajouts de la dette et autres frais semblables ajoutés les uns sur les autres ... (kb 12/04 p.7)
+    - *ex.* kà jùru kùnkanfɛn ní màɲɔgɔnna fàralen ɲɔ́gɔn kàn...
+      — *mais les ajouts de la dette et autres frais semblables ajoutés les uns sur les autres ... (kb 12/04 p.7)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

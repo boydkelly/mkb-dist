@@ -4,7 +4,7 @@ title: "moyi — moyi, mòyi"
 description: "Forme écrite moyi : moyi, mòyi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - accoucher
-    - *ex.* a moyila dencɛ la. — Elle a accouché d'un garçon.
+    - *ex.* a moyila dencɛ la.
+      — *Elle a accouché d'un garçon.*
     - *cf. syn.* jigi, bange, wolo
 
 ## mòyi
@@ -30,13 +31,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - accoucher
-    - *ex.* a moyi la dencɛ la — Elle a accouché d’un garçonnet.
+    - *ex.* a moyi la dencɛ la
+      — *Elle a accouché d’un garçonnet.*
 
 ## mòyi
 
 *coulibaly (dyu)*
 
 - accoucher
-    - *ex.* a moyila dencɛ la — Elle a accouché d'un garçonnet
+    - *ex.* a moyila dencɛ la
+      — *Elle a accouché d'un garçonnet*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

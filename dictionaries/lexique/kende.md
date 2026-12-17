@@ -4,7 +4,7 @@ title: "kende — kende, kènde, nkène"
 description: "Forme écrite kende : kende, kènde, nkène (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - sorgho
-    - *ex.* kende ye ɲɔ suguya dɔ ye. a gwɛnin le. — Le sorgho est une variété de mil. Il est blanc.
+    - *ex.* kende ye ɲɔ suguya dɔ ye. a gwɛnin le.
+      — *Le sorgho est une variété de mil. Il est blanc.*
     - *cf. syn.* binbiri
     - *cf.* ɲɔ
 
@@ -32,14 +33,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - sorgho
-    - *ex.* kende ye nyɔ sifaya (suguya) dɔ ye. a gbɛnin le — Le sorgho est une variété de mil. Il est blanc.
+    - *ex.* kende ye nyɔ sifaya (suguya) dɔ ye. a gbɛnin le
+      — *Le sorgho est une variété de mil. Il est blanc.*
 
 ## kènde
 
 *coulibaly (dyu)*
 
 - sorgho
-    - *ex.* kende ye nyɔ sifaya dɔ ye a gbɛnin lo. — Le sorgho est une variété de mil Il est blanc.
+    - *ex.* kende ye nyɔ sifaya dɔ ye a gbɛnin lo.
+      — *Le sorgho est une variété de mil Il est blanc.*
 
 ## kènde
 

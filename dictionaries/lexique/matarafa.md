@@ -4,7 +4,7 @@ title: "màtarafa"
 description: "Entrée du lexique (bamadaba) : màtarafa, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) fréquenter
-    - *ex.* ń'í yé  sòn màtarafa, í nà kɛ́  sòn yé — si tu fréquentes un voleur, tu le deviendras
-  - accomplir scrupuleusement
+    - *ex.* ń'í yé  sòn màtarafa, í nà kɛ́  sòn yé
+      — *si tu fréquentes un voleur, tu le deviendras*
+- accomplir scrupuleusement
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

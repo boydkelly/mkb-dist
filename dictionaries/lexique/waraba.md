@@ -4,7 +4,7 @@ title: "wáraba"
 description: "Entrée du lexique (julakan, bamadaba) : wáraba, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - lion
-    - *ex.* Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna. — C’est qu’on dit près du cadavre du lion on ne peut pas dire cela près de son vivant.
+    - *ex.* Min bɛ fɔ waraba su kunna, o tɛ fɔ a ɲanaman kunna.
+      — *C’est qu’on dit près du cadavre du lion on ne peut pas dire cela près de son vivant.*
     - *cf. syn.* jara
     - *cf.* wára
 

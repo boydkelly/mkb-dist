@@ -4,7 +4,7 @@ title: "fala — fala, falatɔ, fàla, fála"
 description: "Forme écrite fala : fala, falatɔ, fàla, fála (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -30,13 +30,15 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) bas-fond
-    - *ex.* màlo bɛ́ sɛ̀nɛ  fàla lá — on cultive le riz dans les bas-fonds
+    - *ex.* màlo bɛ́ sɛ̀nɛ  fàla lá
+      — *on cultive le riz dans les bas-fonds*
 
 ## fála
 
 *bamadaba (bm)*
 
 - (n) orphelin
-    - *ex.* fála nàanibaa yé  síni dɔ́nbaa yé : (chán dé trómpe) — le consolateur de l'orphelin pense à l'avenir (à l'au-delà)
+    - *ex.* fála nàanibaa yé  síni dɔ́nbaa yé : (chán dé trómpe)
+      — *le consolateur de l'orphelin pense à l'avenir (à l'au-delà)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

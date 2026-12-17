@@ -4,7 +4,7 @@ title: "mu — mù, mùn"
 description: "Forme écrite mu : mù, mùn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) crépir
-    - *ex.* só mù ní  mìsibo yé — crépir la maison avec de la bouse de vache
-    - *ex.* túlu mù  màrifa lá — graisser le fusil
+    - *ex.* só mù ní  mìsibo yé
+      — *crépir la maison avec de la bouse de vache*
+    - *ex.* túlu mù  màrifa lá
+      — *graisser le fusil*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

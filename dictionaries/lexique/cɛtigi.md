@@ -4,7 +4,7 @@ title: "cɛ̀tigi"
 description: "Entrée du lexique (bamadaba) : cɛ̀tigi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,6 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) qui a un mari
-  - qui a une armée
+- qui a une armée
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "farikolo — farikolo, fàrikolo"
 description: "Forme écrite farikolo : farikolo, fàrikolo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,8 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) squelette
-  - corps
-    - *ex.* mín bɛ́  án fàrikolo lá, ń'í yé  kálo kɔ̀nɔntɔn kɛ́ ń'á yé...l'être) — que nous avons en notre corps, après neuf mois de compagnie ...
+- corps
+    - *ex.* mín bɛ́  án fàrikolo lá, ń'í yé  kálo kɔ̀nɔntɔn kɛ́ ń'á yé...l'être)
+      — *que nous avons en notre corps, après neuf mois de compagnie ...*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

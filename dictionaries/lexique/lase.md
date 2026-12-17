@@ -4,7 +4,7 @@ title: "lase — lase, láse"
 description: "Forme écrite lase : lase, láse (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,27 +22,30 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - transmettre, faire arriver
-    - *ex.* jeli bɛ yaala ka kuma lase mɔgɔw ma. — Le griot se promène pour annoncer la parole aux gens.
+    - *ex.* jeli bɛ yaala ka kuma lase mɔgɔw ma.
+      — *Le griot se promène pour annoncer la parole aux gens.*
 
 ## láse
 
 *youssouf (dyu)*
 
 - faire parvenir, annoncer
-    - *ex.* jeli bɛ yaala ka kuman lase mɔgɔw ma — Le griot se promène pour annoncer la parole aux gens.
+    - *ex.* jeli bɛ yaala ka kuman lase mɔgɔw ma
+      — *Le griot se promène pour annoncer la parole aux gens.*
 
 ## láse
 
 *coulibaly (dyu)*
 
 - faire parvenir, annoncer
-    - *ex.* jeli be yaala ka kuma lase mɔgɔw ma — Le griot se promène pour annoncer la parole aux gens
+    - *ex.* jeli be yaala ka kuma lase mɔgɔw ma
+      — *Le griot se promène pour annoncer la parole aux gens*
 
 ## láse
 
 *bamadaba (bm)*
 
 - (v vt) faire parvenir
-  - achever
+- achever
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

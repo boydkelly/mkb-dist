@@ -4,7 +4,7 @@ title: "súngurunnin"
 description: "Entrée du lexique (bamadaba) : súngurunnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,7 +20,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) jeune fille
-  - vierge
-    - *ex.* à má kɛ́  cɛ̀ fɛ̀, à bɛ́, à súngurunnin — elle est vierge
+- vierge
+    - *ex.* à má kɛ́  cɛ̀ fɛ̀, à bɛ́, à súngurunnin
+      — *elle est vierge*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

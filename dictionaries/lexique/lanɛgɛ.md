@@ -4,7 +4,7 @@ title: "lanɛgɛ — lanɛgɛ, lánɛgɛ"
 description: "Forme écrite lanɛgɛ : lanɛgɛ, lánɛgɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,20 +23,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - flatter
-    - *ex.* a ka den lanɛgɛ — Il a flatté l'enfant.
+    - *ex.* a ka den lanɛgɛ
+      — *Il a flatté l'enfant.*
 
 ## lánɛgɛ
 
 *youssouf (dyu)*
 
 - flatter
-    - *ex.* a ka den lanɛgɛ — Il a flatté l’enfant.
+    - *ex.* a ka den lanɛgɛ
+      — *Il a flatté l’enfant.*
 
 ## lánɛgɛ
 
 *coulibaly (dyu)*
 
 - flatter
-    - *ex.* a ka den lanɛgɛ — Il a flatté l'enfant
+    - *ex.* a ka den lanɛgɛ
+      — *Il a flatté l'enfant*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "nisɔndiya — nisɔndiya, nísɔndiya"
 description: "Forme écrite nisɔndiya : nisɔndiya, nísɔndiya (julakan, sante, bamadaba ; 4 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,10 +23,13 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (v) se jouir, être content
-    - *ex.* bɛɛ ka nisɔndiya o ka baara la. — Tous était content de leur travail.
+    - *ex.* bɛɛ ka nisɔndiya o ka baara la.
+      — *Tous était content de leur travail.*
 - (n) joie
-    - *ex.* an ka baara kɛ ni nisɔndiya ye — Travaillons avec joie.
-    - *ex.* denmisɛnw bɛ tulon kɛ nisɔndiya la. — Les enfants s'amusent dans la joie.
+    - *ex.* an ka baara kɛ ni nisɔndiya ye
+      — *Travaillons avec joie.*
+    - *ex.* denmisɛnw bɛ tulon kɛ nisɔndiya la.
+      — *Les enfants s'amusent dans la joie.*
     - *cf. syn.* sawa
 
 ## nisɔndiya
@@ -41,7 +44,8 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) bonne humeur
-    - *ex.* tùma bɛ́ɛ, á bɛ́  nísɔndiya lá — vous êtes toujours de bonne humeur
+    - *ex.* tùma bɛ́ɛ, á bɛ́  nísɔndiya lá
+      — *vous êtes toujours de bonne humeur*
 
 ## nísɔndiya
 

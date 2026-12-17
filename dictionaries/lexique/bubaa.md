@@ -4,7 +4,7 @@ title: "bubaa — bubaa, bágabaga, búbaa, búbaga"
 description: "Forme écrite bubaa : bubaa, bágabaga, búbaa, búbaga (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -36,7 +36,9 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) termite
-    - *ex.* búbaa bɛ́ ń sèn ná — j'ai des fourmis (termites) dans les jambes (expr)
-    - *ex.* búbaa kɛ̀rɛ lá, ù bɛ́ɛ búbaakisɛ — sur les flancs de la reine-termite c'est plein d'ouvriers (prov)
+    - *ex.* búbaa bɛ́ ń sèn ná
+      — *j'ai des fourmis (termites) dans les jambes (expr)*
+    - *ex.* búbaa kɛ̀rɛ lá, ù bɛ́ɛ búbaakisɛ
+      — *sur les flancs de la reine-termite c'est plein d'ouvriers (prov)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

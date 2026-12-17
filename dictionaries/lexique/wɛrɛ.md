@@ -4,7 +4,7 @@ title: "wɛrɛ — gbɛrɛ, gwɛrɛ, wɛrɛ, wɛ̀rɛ, wɛ́rɛ"
 description: "Forme écrite wɛrɛ : gbɛrɛ, gwɛrɛ, wɛrɛ, wɛ̀rɛ, wɛ́rɛ (julakan, youssouf, coulibaly, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,29 +26,33 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - autre
-    - *ex.* fan wɛrɛ fɛ — autrement
-    - *ex.* an bɛ loon wɛrɛ — à un autre jour
+    - *ex.* fan wɛrɛ fɛ
+      — *autrement*
+    - *ex.* an bɛ loon wɛrɛ
+      — *à un autre jour*
 
 ## wɛ́rɛ
 
 *youssouf (dyu)*
 
 - autre(=gbɛrɛ)
-    - *ex.* lon wɛrɛ — Un autre jour (prochainement)
+    - *ex.* lon wɛrɛ
+      — *Un autre jour (prochainement)*
 
 ## wɛ̀rɛ
 
 *coulibaly (dyu)*
 
 - autre
-    - *ex.* lon wɛrɛ — un autre jour (prochainement)
+    - *ex.* lon wɛrɛ
+      — *un autre jour (prochainement)*
 
 ## wɛ̀rɛ
 
 *bamadaba (bm)*
 
 - (n) parc
-  - campement des pasteurs
+- campement des pasteurs
 
 ## wɛ̀rɛ
 
@@ -61,8 +65,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (adj) autre
-    - *ex.* ò tɛ́  dɔ́ wɛ́rɛ yé  nìn kɔ́ — ce n'est rien d'autre que ceci
-    - *ex.* kálo wɛ́rɛ — le mois prochain, à la prochaine lune
+    - *ex.* ò tɛ́  dɔ́ wɛ́rɛ yé  nìn kɔ́
+      — *ce n'est rien d'autre que ceci*
+    - *ex.* kálo wɛ́rɛ
+      — *le mois prochain, à la prochaine lune*
 
 ## wɛ́rɛ
 

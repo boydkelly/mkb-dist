@@ -4,7 +4,7 @@ title: "bamuso — bamuso, bàmuso, bámuso"
 description: "Forme écrite bamuso : bamuso, bàmuso, bámuso (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - mère
-    - *ex.* a bamuso nan na. — Sa mère est venue.
+    - *ex.* a bamuso nan na.
+      — *Sa mère est venue.*
 
 ## bàmuso
 
@@ -48,6 +49,6 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) mère
-  - mère
+- mère
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

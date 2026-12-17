@@ -4,7 +4,7 @@ title: "pin-ni-pan — null, pin ni pan"
 description: "Forme écrite pin-ni-pan : null, pin ni pan (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,6 +22,7 @@ x-dicts: [youssouf]
 *youssouf (dyu)*
 
 - en vain
-    - *ex.* a ka pin ni pan kɛ ka wari sɔrɔ — Il a déployé ses efforts en vain pour gagner l’argent.
+    - *ex.* a ka pin ni pan kɛ ka wari sɔrɔ
+      — *Il a déployé ses efforts en vain pour gagner l’argent.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

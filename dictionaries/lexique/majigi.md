@@ -4,7 +4,7 @@ title: "majigi — majigi, màjigi"
 description: "Forme écrite majigi : majigi, màjigi (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -28,7 +28,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - abaisser, humilier
-    - *ex.* n’i k’i majigi Ala bɛna i layɛlɛ — Si tu t’abaisses Dieu t’elevera
+    - *ex.* n’i k’i majigi Ala bɛna i layɛlɛ
+      — *Si tu t’abaisses Dieu t’elevera*
 
 ## màjigi
 

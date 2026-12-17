@@ -4,7 +4,7 @@ title: "nii — ni, nii, nìi, ní(i), níi"
 description: "Forme écrite nii : ni, nii, nìi, ní(i), níi (julakan, youssouf, coulibaly ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - âme
-    - *ex.* Ala bɛ se ka ni bɔ an na. — Dieu peut nous enlever notre âme.
+    - *ex.* Ala bɛ se ka ni bɔ an na.
+      — *Dieu peut nous enlever notre âme.*
 
 ## nìi
 
@@ -44,7 +45,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *coulibaly (dyu)*
 
 - âme
-    - *ex.* Ala be se ka ni bɔ an na — Dieu peut nous enlever notre âme
+    - *ex.* Ala be se ka ni bɔ an na
+      — *Dieu peut nous enlever notre âme*
 
 ## nìi
 

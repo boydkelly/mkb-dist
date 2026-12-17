@@ -4,7 +4,7 @@ title: "wasa — wasa, wàsa"
 description: "Forme écrite wasa : wasa, wàsa (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,21 +22,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - satisfaire
-    - *ex.* a ya baara ka n wasa. — Son travail m'a satisfait.
+    - *ex.* a ya baara ka n wasa.
+      — *Son travail m'a satisfait.*
 
 ## wàsa
 
 *youssouf (dyu)*
 
 - satisfaire
-    - *ex.* a ya baara ka n wasa — Son travail m’a satisfait.
+    - *ex.* a ya baara ka n wasa
+      — *Son travail m’a satisfait.*
 
 ## wàsa
 
 *coulibaly (dyu)*
 
 - satisfaire
-    - *ex.* a ta baara ka n wasa — Son travail m'a satisfait
+    - *ex.* a ta baara ka n wasa
+      — *Son travail m'a satisfait*
 
 ## wasa
 
@@ -50,14 +53,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) rassasiement
-    - *ex.* òlu bɛ́  né wàsa bɔ́ — ils me suffiront amplement
-    - *ex.* wàsa dòn...lá — se contenter de ..., être satisfait de ...
+    - *ex.* òlu bɛ́  né wàsa bɔ́
+      — *ils me suffiront amplement*
+    - *ex.* wàsa dòn...lá
+      — *se contenter de ..., être satisfait de ...*
 
 ## wàsa
 
 *bamadaba (bm)*
 
 - (v vt) rassasier
-  - enrichir
+- enrichir
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

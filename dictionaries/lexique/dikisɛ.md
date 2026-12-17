@@ -4,7 +4,7 @@ title: "díkisɛ"
 description: "Entrée du lexique (bamadaba) : díkisɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) abeille
-    - *ex.* díkisɛ bɛ́ jáman  ò wáati lá — les abeilles sont excitées à cette époque
+    - *ex.* díkisɛ bɛ́ jáman  ò wáati lá
+      — *les abeilles sont excitées à cette époque*
     - *cf. syn.* díden
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

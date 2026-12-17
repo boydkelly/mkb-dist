@@ -4,7 +4,7 @@ title: "ɲininga — nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga"
 description: "Forme écrite ɲininga : nyininka, ɲiniga, ɲininga, ɲininka, ɲìninga (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -26,11 +26,16 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - interroger, questionner, demander
-    - *ex.* a ɲiniga. — Demande lui.
-    - *ex.* i yɛrɛ ɲininga. — Interroge toi-même.
-    - *ex.* a taga ra moriw ɲininka — il est allé interroger les marabouts.
-    - *ex.* a nan na Musa ɲininka ko nan na. — Il est venu interroger Moussa sur cette affaire.
-    - *ex.* a ka n ɲininka ni Musa bɛ yan. — Il m'a demandé si Moussa est la.
+    - *ex.* a ɲiniga.
+      — *Demande lui.*
+    - *ex.* i yɛrɛ ɲininga.
+      — *Interroge toi-même.*
+    - *ex.* a taga ra moriw ɲininka
+      — *il est allé interroger les marabouts.*
+    - *ex.* a nan na Musa ɲininka ko nan na.
+      — *Il est venu interroger Moussa sur cette affaire.*
+    - *ex.* a ka n ɲininka ni Musa bɛ yan.
+      — *Il m'a demandé si Moussa est la.*
     - *cf. syn.* dáari, seri
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "kámalenya"
 description: "Entrée du lexique (bamadaba) : kámalenya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,9 +20,10 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) jeunesse
-    - *ex.* màa tɛ́ sé kà  à ká kámalenya kɛ́  ń'á má  fìliko kélen kɛ́ — on ne peut passer sa jeunesse sans faire au moins une fredaine
-  - crânerie
-  - impudicité
+    - *ex.* màa tɛ́ sé kà  à ká kámalenya kɛ́  ń'á má  fìliko kélen kɛ́
+      — *on ne peut passer sa jeunesse sans faire au moins une fredaine*
+- crânerie
+- impudicité
 
 ## kámalenya
 

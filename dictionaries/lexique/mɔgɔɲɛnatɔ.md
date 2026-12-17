@@ -4,7 +4,7 @@ title: "mɔ̀gɔɲɛnatɔ"
 description: "Entrée du lexique (bamadaba) : mɔ̀gɔɲɛnatɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (adj/n) fanfaron
-  - personne maniérée
+- personne maniérée
     - *ex.* mɔ̀gɔɲɛna b'á lá, mɔ̀gɔɲɛnatɔ dòn
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

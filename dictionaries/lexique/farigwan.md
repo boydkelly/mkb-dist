@@ -4,7 +4,7 @@ title: "farigwan — fariguan, farigwan, fàrigwan"
 description: "Forme écrite farigwan : fariguan, farigwan, fàrigwan (julakan, sante ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, sante]
 *julakan (dyu)*
 
 - fièvre
-    - *ex.* farigwan b'a la. — Il a de la fièvre.
+    - *ex.* farigwan b'a la.
+      — *Il a de la fièvre.*
 
 ## farigwan
 

@@ -4,7 +4,7 @@ title: "gwasi — gbasi, gbisi, gbosi, gwàsi"
 description: "Forme écrite gwasi : gbasi, gbisi, gbosi, gwàsi (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,7 +24,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - frapper
-    - *ex.* a ka da gwasi. — Il a frappé à la porte.
+    - *ex.* a ka da gwasi.
+      — *Il a frappé à la porte.*
     - *cf. syn.* bugɔ, kɔkɔ
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

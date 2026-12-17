@@ -4,7 +4,7 @@ title: "sutura — sutura, sùtura"
 description: "Forme écrite sutura : sutura, sùtura (julakan, youssouf, coulibaly, sante ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,9 +22,11 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 *julakan (dyu)*
 
 - (v) protéger l'honneur
-    - *ex.* a kɛ Ala kosɔn ka n sutura. — Fais le à cause de Dieu pour me protéger.
-  - enterrer
-    - *ex.* o k'a sutura a tere fila ye nin ye. — Ils l'ont enterré, il y a deux jours.
+    - *ex.* a kɛ Ala kosɔn ka n sutura.
+      — *Fais le à cause de Dieu pour me protéger.*
+- enterrer
+    - *ex.* o k'a sutura a tere fila ye nin ye.
+      — *Ils l'ont enterré, il y a deux jours.*
 - (n) salle de toilettes
 
 ## sùtura
@@ -32,21 +34,26 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 *youssouf (dyu)*
 
 - protéger l’honneur
-    - *ex.* a kɛ Ala kosɔn ka n sutura — Fais-le à cause de Dieu pour me protéger.
-  - enterrer
-    - *ex.* o k’a sutura a tere fla yen in ye — Ils l’ont enterré, il y a deux jours de cela.
-  - salle de toilettes
-    - *ex.* suturayɔrɔ bɛ sɔrɔ yan wa ? — Est-ce qu’on peut avoir des toilettes ici ?
+    - *ex.* a kɛ Ala kosɔn ka n sutura
+      — *Fais-le à cause de Dieu pour me protéger.*
+- enterrer
+    - *ex.* o k’a sutura a tere fla yen in ye
+      — *Ils l’ont enterré, il y a deux jours de cela.*
+- salle de toilettes
+    - *ex.* suturayɔrɔ bɛ sɔrɔ yan wa ?
+      — *Est-ce qu’on peut avoir des toilettes ici ?*
 
 ## sùtura
 
 *coulibaly (dyu)*
 
 - protéger l'honneur
-    - *ex.* a kɛ Ala kosɔn ka n suruta — Fais le à cause de Dieu pour me protéger
-  - enterrer
-    - *ex.* o k'a sutura a tle fla ye nin ye — Ils l'ont enterré, il y a deux jours de cela
-  - salle de toilettes
+    - *ex.* a kɛ Ala kosɔn ka n suruta
+      — *Fais le à cause de Dieu pour me protéger*
+- enterrer
+    - *ex.* o k'a sutura a tle fla ye nin ye
+      — *Ils l'ont enterré, il y a deux jours de cela*
+- salle de toilettes
 
 ## sutura
 

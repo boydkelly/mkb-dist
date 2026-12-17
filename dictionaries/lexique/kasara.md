@@ -4,7 +4,7 @@ title: "kasara — kasara, kàsara"
 description: "Forme écrite kasara : kasara, kàsara (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,20 +22,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - accident
-    - *ex.* mobili kasara tun lo. — C'était un accident de voiture.
+    - *ex.* mobili kasara tun lo.
+      — *C'était un accident de voiture.*
 
 ## kàsara
 
 *youssouf (dyu)*
 
 - accident
-    - *ex.* mobili kasara tun le — C’était un accident de voiture.
+    - *ex.* mobili kasara tun le
+      — *C’était un accident de voiture.*
 
 ## kàsara
 
 *coulibaly (dyu)*
 
 - accident
-    - *ex.* mobili kasara tun lo — C'était un accident de voiture
+    - *ex.* mobili kasara tun lo
+      — *C'était un accident de voiture*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

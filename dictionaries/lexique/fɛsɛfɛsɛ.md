@@ -4,7 +4,7 @@ title: "fɛsɛfɛsɛ — fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛs�
 description: "Forme écrite fɛsɛfɛsɛ : fyɛ̀fyɛ, fɛsɛfɛsɛ, fɛ̀sɛfɛsɛ, fɛ́sɛfɛsɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (pas) du tout, jamais
-    - *ex.* sufɛ yaala man ɲi fɛsɛfɛsɛ. — Se promener dans la nuit n'est pas bon du tout.
+    - *ex.* sufɛ yaala man ɲi fɛsɛfɛsɛ.
+      — *Se promener dans la nuit n'est pas bon du tout.*
     - *cf. syn.* fiew
 
 ## fɛ̀sɛfɛsɛ
@@ -33,20 +34,23 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - (pas) du tout, jamais
-    - *ex.* sufɛyaala ma nyi fɛsɛfɛsɛ — Se promener dans la nuit n’est pas bon du tout.
+    - *ex.* sufɛyaala ma nyi fɛsɛfɛsɛ
+      — *Se promener dans la nuit n’est pas bon du tout.*
 
 ## fɛ̀sɛfɛsɛ
 
 *coulibaly (dyu)*
 
 - (pas) du tout, jamais
-    - *ex.* sufɛ yaala man nyi fɛsɛfɛsɛ — Se promener dans la nuit n'est pas bon du tout
+    - *ex.* sufɛ yaala man nyi fɛsɛfɛsɛ
+      — *Se promener dans la nuit n'est pas bon du tout*
 
 ## fɛ́sɛfɛsɛ
 
 *bamadaba (bm)*
 
 - (v vt) détailler
-    - *ex.* à bɛ́  kàlan kɛ́  k'à fɛ̀sɛfɛsɛ — il donne minutieusement son cours
+    - *ex.* à bɛ́  kàlan kɛ́  k'à fɛ̀sɛfɛsɛ
+      — *il donne minutieusement son cours*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

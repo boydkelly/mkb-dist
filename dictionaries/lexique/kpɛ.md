@@ -4,7 +4,7 @@ title: "kpɛ — kpɛ, kpɛ́"
 description: "Forme écrite kpɛ : kpɛ, kpɛ́ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,20 +23,23 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - bruit de cassure
-    - *ex.* a k'a kɛ kpɛ. — Il l'a cassé.
+    - *ex.* a k'a kɛ kpɛ.
+      — *Il l'a cassé.*
 
 ## kpɛ́
 
 *youssouf (dyu)*
 
 - bruit de cassure
-    - *ex.* a k’a kɛ kpɛ — Il l’a cassé
+    - *ex.* a k’a kɛ kpɛ
+      — *Il l’a cassé*
 
 ## kpɛ́
 
 *coulibaly (dyu)*
 
 - bruit de cassure
-    - *ex.* a k'a kɛ kpɛ — Il l'a cassé
+    - *ex.* a k'a kɛ kpɛ
+      — *Il l'a cassé*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

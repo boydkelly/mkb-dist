@@ -4,7 +4,7 @@ title: "bɔrɔ — bwɛ̀rɛ, bɔrɔ, bɔ̀rɔ, bɔ̀rɛ"
 description: "Forme écrite bɔrɔ : bwɛ̀rɛ, bɔrɔ, bɔ̀rɔ, bɔ̀rɛ (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - sac
-    - *ex.* garange bɛ sigi lɔgɔfɛba la ka samaraw ladine ani a bɛ bɔrɔw kalan fana. — Le cordonnier est au grand marché, il fabrique des chaussures et il coud aussi des sacs.
+    - *ex.* garange bɛ sigi lɔgɔfɛba la ka samaraw ladine ani a bɛ bɔrɔw kalan fana.
+      — *Le cordonnier est au grand marché, il fabrique des chaussures et il coud aussi des sacs.*
     - *cf. syn.* manan, saki
 
 ## bɔ̀rɔ
@@ -45,6 +46,6 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *bamadaba (bm)*
 
 - (n) **[bwɛrɛ]** — sac
-  - combinaison
+- combinaison
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

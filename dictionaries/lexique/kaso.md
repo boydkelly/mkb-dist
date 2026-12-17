@@ -4,7 +4,7 @@ title: "kaso — kaso, kasó, kàso"
 description: "Forme écrite kaso : kaso, kasó, kàso (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - prison
-    - *ex.* n i t’a fε ka kaso kε, i ma kan ka soɲali kε. — Si tu ne veux pas faire de la prison, il ne faut pas voler.
+    - *ex.* n i t’a fε ka kaso kε, i ma kan ka soɲali kε.
+      — *Si tu ne veux pas faire de la prison, il ne faut pas voler.*
 
 ## kàso
 

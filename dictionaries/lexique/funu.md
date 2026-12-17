@@ -4,7 +4,7 @@ title: "funu — funu, fùnu, fúnu, fúnun"
 description: "Forme écrite funu : funu, fùnu, fúnu, fúnun (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,47 +24,60 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - enfler, gonfler
-    - *ex.* a sen fununa. — Son pied a enflé.
-    - *ex.* mugu fununa — La farine a levé.
-  - se mettre en colère, être fâché.
-    - *ex.* Musa fununa. — Moussa s'est fâché
+    - *ex.* a sen fununa.
+      — *Son pied a enflé.*
+    - *ex.* mugu fununa
+      — *La farine a levé.*
+- se mettre en colère, être fâché.
+    - *ex.* Musa fununa.
+      — *Moussa s'est fâché*
 
 ## fúnu
 
 *youssouf (dyu)*
 
 - enfler, gonfler
-    - *ex.* a sen funu na — Son pied a enflé
-    - *ex.* mugu funu na — La farine a levé.
-  - se mettre en colère, être fâché
-    - *ex.* Musa funu na — Moussa s’est fâché (Moussa s’est mis en colère).
+    - *ex.* a sen funu na
+      — *Son pied a enflé*
+    - *ex.* mugu funu na
+      — *La farine a levé.*
+- se mettre en colère, être fâché
+    - *ex.* Musa funu na
+      — *Moussa s’est fâché (Moussa s’est mis en colère).*
 
 ## fùnu
 
 *coulibaly (dyu)*
 
 - enfler, gonfler
-    - *ex.* a sen fununa — Son pied a enflé
-    - *ex.* mugu fununa — La farine a levé
-  - se mettre en colère, être fâché
-    - *ex.* Musa fununa — Moussa s'est fâché (s'est mis en colère)
+    - *ex.* a sen fununa
+      — *Son pied a enflé*
+    - *ex.* mugu fununa
+      — *La farine a levé*
+- se mettre en colère, être fâché
+    - *ex.* Musa fununa
+      — *Moussa s'est fâché (s'est mis en colère)*
 
 ## fúnu
 
 *bamadaba (bm)*
 
 - (n) abcès
-    - *ex.* fúnu ncɔ̀nma — anthrax, furoncle (abcès à bourbillon)
-  - colère
-    - *ex.* funu man ɲi ! — il n'est pas bien de se mettre en colère
+    - *ex.* fúnu ncɔ̀nma
+      — *anthrax, furoncle (abcès à bourbillon)*
+- colère
+    - *ex.* funu man ɲi !
+      — *il n'est pas bien de se mettre en colère*
 
 ## fúnu
 
 *bamadaba (bm)*
 
 - (v vi) lever
-    - *ex.* à kɔ́nɔbara fúnuna — son ventre a grossi
-  - se fâcher
-    - *ex.* í kàna fúnu  né kɔ́rɔ ! — ne te fâche pas contre moi !
+    - *ex.* à kɔ́nɔbara fúnuna
+      — *son ventre a grossi*
+- se fâcher
+    - *ex.* í kàna fúnu  né kɔ́rɔ !
+      — *ne te fâche pas contre moi !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

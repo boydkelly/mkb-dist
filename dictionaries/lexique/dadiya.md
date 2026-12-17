@@ -4,7 +4,7 @@ title: "dadiya — dá ja, dádiya"
 description: "Forme écrite dadiya : dá ja, dádiya (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,16 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) bavardage
-  - aiguisage
+- aiguisage
 
 ## dádiya
 
 *bamadaba (bm)*
 
 - (v) aiguiser
-  - parler beaucoup
-    - *ex.* à yé  mùru dádiya — il a aiguisé le couteau
+- parler beaucoup
+    - *ex.* à yé  mùru dádiya
+      — *il a aiguisé le couteau*
 
 ## dádiya
 

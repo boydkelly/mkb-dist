@@ -4,7 +4,7 @@ title: "daraja — daraja, dáraja"
 description: "Forme écrite daraja : daraja, dáraja (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,24 +22,30 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - charisme, élevation, degré
-    - *ex.* dáraja bɛ awa la — Awa a du charisme.
-    - *ex.* cɛw bɛ musow ɲɛ ni daraja kelen ye tiɲɛ ko la. — Les hommes sont au-dessus des femmes d'un degré en matière d'héritage.
+    - *ex.* dáraja bɛ awa la
+      — *Awa a du charisme.*
+    - *ex.* cɛw bɛ musow ɲɛ ni daraja kelen ye tiɲɛ ko la.
+      — *Les hommes sont au-dessus des femmes d'un degré en matière d'héritage.*
 
 ## dáraja
 
 *youssouf (dyu)*
 
 - charisme, élévation, degré
-    - *ex.* daraja bɛ Awa la — Awa a du charisme
-    - *ex.* cɛw bɛ musow nyan ni daraja kelen ye cɛn ko la. — Les hommes sont au dessus ses femmes d’un degré en matière d’héritage.
+    - *ex.* daraja bɛ Awa la
+      — *Awa a du charisme*
+    - *ex.* cɛw bɛ musow nyan ni daraja kelen ye cɛn ko la.
+      — *Les hommes sont au dessus ses femmes d’un degré en matière d’héritage.*
 
 ## dáraja
 
 *coulibaly (dyu)*
 
 - charisme, élevation,dégré
-    - *ex.* dáraja be awa la — Awa a du charisme
-    - *ex.* cɛw be musow nyɛ ni daraja kelen ye cɛn ko la — Les hommes sont au-dessus des femmes d'un dégré en matière d'héritage
+    - *ex.* dáraja be awa la
+      — *Awa a du charisme*
+    - *ex.* cɛw be musow nyɛ ni daraja kelen ye cɛn ko la
+      — *Les hommes sont au-dessus des femmes d'un dégré en matière d'héritage*
 
 ## daraja
 

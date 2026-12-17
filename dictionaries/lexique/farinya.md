@@ -4,7 +4,7 @@ title: "fárinya"
 description: "Entrée du lexique (bamadaba) : fárinya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,16 +20,18 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) effet vigoureux
-  - courage
-    - *ex.* dònokɔrɔ kà ɲɛ́bilen, (cɛ̀)fárinya tɛ́ — que le coq ait l'oeil rouge, ce n'est pas de la vaillance (prov)
-  - brutalité
+- courage
+    - *ex.* dònokɔrɔ kà ɲɛ́bilen, (cɛ̀)fárinya tɛ́
+      — *que le coq ait l'oeil rouge, ce n'est pas de la vaillance (prov)*
+- brutalité
 
 ## fárinya
 
 *bamadaba (bm)*
 
 - (v vt) rendre piquant
-  - rendre courageux
-    - *ex.* dénmisɛn fárinyana — (les circoncis) ont été courageux
+- rendre courageux
+    - *ex.* dénmisɛn fárinyana
+      — *(les circoncis) ont été courageux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "filenkolonci — flén kolon ci, fílenkolonci"
 description: "Forme écrite filenkolonci : flén kolon ci, fílenkolonci (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) détruire complètement
-    - *ex.* ólu bɛ́na ná ká jámana fílenkolonci — ils viendront détruire ce pays (Ez 30, 11)
+    - *ex.* ólu bɛ́na ná ká jámana fílenkolonci
+      — *ils viendront détruire ce pays (Ez 30, 11)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

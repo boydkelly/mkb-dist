@@ -4,7 +4,7 @@ title: "bɛɛ le bɛ nin ye."
 description: "Entrée du lexique (julakan) : bɛɛ le bɛ nin ye., 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,10 +21,14 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (exp.) venir juste de…
-    - *ex.* a tagatɔ bɛɛ le bɛ nin ye. — Il vient de partir.
-    - *ex.* a segitɔ bɛɛ le bɛ nin ye. — Il vient de revenir.
-    - *ex.* Musa kununtɔ bɛɛ le bɛ nin ye. — Moussa vient de se réveiller.
-    - *ex.* a muso jigitɔ bɛɛ le bɛ nin ye. — Sa femme vient d'acoucher.
+    - *ex.* a tagatɔ bɛɛ le bɛ nin ye.
+      — *Il vient de partir.*
+    - *ex.* a segitɔ bɛɛ le bɛ nin ye.
+      — *Il vient de revenir.*
+    - *ex.* Musa kununtɔ bɛɛ le bɛ nin ye.
+      — *Moussa vient de se réveiller.*
+    - *ex.* a muso jigitɔ bɛɛ le bɛ nin ye.
+      — *Sa femme vient d'acoucher.*
     - *cf. syn.* sisan sisan
     - *cf.* bɛ́ɛ
 

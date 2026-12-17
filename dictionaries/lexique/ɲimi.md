@@ -4,7 +4,7 @@ title: "ɲimi — nyimi, ɲimi, ɲími"
 description: "Forme écrite ɲimi : nyimi, ɲimi, ɲími (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - mâcher, croquer
-    - *ex.* woroɲimi ka di cɛkɔrɔbaw ye. — Les vieux aiment mâcher la cola.
-    - *ex.* mɔgɔw bɛ kolo di wulu ma a ye a ɲimi. — Les gens donnent un os au chien pour qu'il le croque.
+    - *ex.* woroɲimi ka di cɛkɔrɔbaw ye.
+      — *Les vieux aiment mâcher la cola.*
+    - *ex.* mɔgɔw bɛ kolo di wulu ma a ye a ɲimi.
+      — *Les gens donnent un os au chien pour qu'il le croque.*
 
 ## ɲimi
 

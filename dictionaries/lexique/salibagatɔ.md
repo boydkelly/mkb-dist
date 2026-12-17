@@ -4,7 +4,7 @@ title: "salibagatɔ — salibagatɔ, sàlibagatɔ"
 description: "Forme écrite salibagatɔ : salibagatɔ, sàlibagatɔ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - paresseux
-    - *ex.* salibagatɔ tɛ baara fɛ. — Le paresseux n'aime pas travailler.
+    - *ex.* salibagatɔ tɛ baara fɛ.
+      — *Le paresseux n'aime pas travailler.*
     - *cf. syn.* fagobagatɔ
 
 ## sàlibagatɔ
@@ -31,13 +32,15 @@ x-dicts: [julakan, youssouf, coulibaly]
 *youssouf (dyu)*
 
 - paresseux
-    - *ex.* salibagatɔ tɛ baara fɛ — Le paresseux n’aime pas travailller.
+    - *ex.* salibagatɔ tɛ baara fɛ
+      — *Le paresseux n’aime pas travailller.*
 
 ## sàlibagatɔ
 
 *coulibaly (dyu)*
 
 - paresseux
-    - *ex.* salibagatɔ tɛ baara fɛ — Le paresseux n'aime pas travailler
+    - *ex.* salibagatɔ tɛ baara fɛ
+      — *Le paresseux n'aime pas travailler*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

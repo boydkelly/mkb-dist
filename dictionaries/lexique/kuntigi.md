@@ -4,7 +4,7 @@ title: "kuntigi — kuntigi, kùntigi"
 description: "Forme écrite kuntigi : kuntigi, kùntigi (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - (n.) patron, chef
-    - *ex.* ne bɛna sɛbɛw ci n kuntigi ma. — Je vais envoyer les documents à mon patron.
+    - *ex.* ne bɛna sɛbɛw ci n kuntigi ma.
+      — *Je vais envoyer les documents à mon patron.*
     - *cf. syn.* ɲamɔgɔ
 
 ## kuntigi
@@ -36,6 +37,7 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) meneur
-    - *ex.* kùn tɛ́ cì  kùntigi kɔ́ — on ne casse pas la tête de qn en son absence (prov)
+    - *ex.* kùn tɛ́ cì  kùntigi kɔ́
+      — *on ne casse pas la tête de qn en son absence (prov)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

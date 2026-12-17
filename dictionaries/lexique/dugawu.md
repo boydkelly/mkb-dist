@@ -4,7 +4,7 @@ title: "dugawu — dugawu, dùgawu"
 description: "Forme écrite dugawu : dugawu, dùgawu (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - bénédiction
-    - *ex.* Ala y’i ya dugawu jaabi. — Que Dieu exhausse tes vœux.
+    - *ex.* Ala y’i ya dugawu jaabi.
+      — *Que Dieu exhausse tes vœux.*
 
 ## dùgawu
 
 *coulibaly (dyu)*
 
 - bénédiction
-    - *ex.* Ala k'i ya dugawu jaabi — Que Dieu exhausse tes voeux
+    - *ex.* Ala k'i ya dugawu jaabi
+      — *Que Dieu exhausse tes voeux*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

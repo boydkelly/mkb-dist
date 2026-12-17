@@ -4,7 +4,7 @@ title: "nyun — nyun, nyún"
 description: "Forme écrite nyun : nyun, nyún (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,13 +22,15 @@ x-dicts: [youssouf, coulibaly]
 *youssouf (dyu)*
 
 - porter, charger sur la tête
-    - *ex.* Awa, taga muso nyun lɔgɔ la — Awa va aider la femme à charger le bois sur sa tête.
+    - *ex.* Awa, taga muso nyun lɔgɔ la
+      — *Awa va aider la femme à charger le bois sur sa tête.*
 
 ## nyún
 
 *coulibaly (dyu)*
 
 - porter, charger sur la tête
-    - *ex.* Awa, taa muso nyun lɔgɔ la — Awa, va aider la femme à charger le bois sur sa tête
+    - *ex.* Awa, taa muso nyun lɔgɔ la
+      — *Awa, va aider la femme à charger le bois sur sa tête*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

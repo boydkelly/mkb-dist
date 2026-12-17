@@ -4,7 +4,7 @@ title: "kɔbɔ — kɔbɔ, kɔ̀bɔ, kɔ́bɔ, kɔ́bɔ́"
 description: "Forme écrite kɔbɔ : kɔbɔ, kɔ̀bɔ, kɔ́bɔ, kɔ́bɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,7 +25,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - châtrer, castrer
-    - *ex.* a ka saga kɔbɔ. — Il a châtré le mouton.
+    - *ex.* a ka saga kɔbɔ.
+      — *Il a châtré le mouton.*
     - *cf.* mɔnɛ
 
 ## kɔ́bɔ
@@ -33,21 +34,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - châtrer, castrer
-    - *ex.* a ka saga kɔbɔ — Il a châtré le mouton.
+    - *ex.* a ka saga kɔbɔ
+      — *Il a châtré le mouton.*
 
 ## kɔ̀bɔ
 
 *coulibaly (dyu)*
 
 - châtrer, castrer
-    - *ex.* a ka saga kɔbɔ — Il a châtrn le mouton
+    - *ex.* a ka saga kɔbɔ
+      — *Il a châtrn le mouton*
 
 ## kɔbɔ
 
 *sante (bm)*
 
 - castrer
-    - *ex.* kɔbɔli — castration
+    - *ex.* kɔbɔli
+      — *castration*
 - hémorroïde
 
 ## kɔ́bɔ
@@ -55,7 +59,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) prolapsus anal
-  - castration
+- castration
 
 ## kɔ́bɔ́
 

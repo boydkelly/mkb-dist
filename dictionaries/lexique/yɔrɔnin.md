@@ -4,7 +4,7 @@ title: "yɔ́rɔnin"
 description: "Entrée du lexique (bamadaba) : yɔ́rɔnin, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) petit endroit
-  - moment même
+- moment même
     - *ex.* ò yɔ́rɔnin kélen
     - *ex.* sur le champ, tout de suite, aussitôt
 

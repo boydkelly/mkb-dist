@@ -4,7 +4,7 @@ title: "jintanya — jintanya, jíntanya"
 description: "Forme écrite jintanya : jintanya, jíntanya (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Déshydratation
-    - *ex.* farikolo jintanya — la déshydratation du corps
+    - *ex.* farikolo jintanya
+      — *la déshydratation du corps*
 
 ## jíntanya
 
@@ -35,6 +36,7 @@ x-dicts: [sante, bamadaba]
 *bamadaba (bm)*
 
 - (v vi) manquer d'eau
-    - *ex.* k'à tà  sálon ná  kà nà ɲìna ná, án jíntanyana kósɛbɛ — depuis l'an dernier jusqu'à cette année, nous avons manqué beaucoup d'eau
+    - *ex.* k'à tà  sálon ná  kà nà ɲìna ná, án jíntanyana kósɛbɛ
+      — *depuis l'an dernier jusqu'à cette année, nous avons manqué beaucoup d'eau*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

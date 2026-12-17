@@ -4,7 +4,7 @@ title: "dunanjigin — dnán jigin, dúnanjigin"
 description: "Forme écrite dunanjigin : dnán jigin, dúnanjigin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,6 +22,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) accueillir
-    - *ex.* ń bɛ́  ù dúnanjigin — je m'occupe d'eux (les présente ...)
+    - *ex.* ń bɛ́  ù dúnanjigin
+      — *je m'occupe d'eux (les présente ...)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

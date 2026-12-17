@@ -4,7 +4,7 @@ title: "sàgotigi"
 description: "Entrée du lexique (bamadaba) : sàgotigi, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) qui veut
-    - *ex.* - Ála sàgo, á sàgo !  - Sàgotigi yé  Ála yé ! — je m'en remets à Dieu et à vous - C'est Dieu qui réalise ! (dialogue courant à la fin d'une intervention dans un palabre ...)
+    - *ex.* - Ála sàgo, á sàgo !  - Sàgotigi yé  Ála yé !
+      — *je m'en remets à Dieu et à vous - C'est Dieu qui réalise ! (dialogue courant à la fin d'une intervention dans un palabre ...)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

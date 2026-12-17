@@ -4,7 +4,7 @@ title: "kùndòn"
 description: "Entrée du lexique (bamadaba) : kùndòn, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,7 @@ x-dicts: [bamadaba]
 
 - (v vt) remettre au centre
     - *cf. syn.* dádon
-  - introduire le bout de
-  - terminer
+- introduire le bout de
+- terminer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "sunkalo — sunkalo, súnkalo"
 description: "Forme écrite sunkalo : sunkalo, súnkalo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - mois de ramadan
-    - *ex.* sunkalomakɔnɔ — 8 ème mois, qui précède le ramadan
-    - *ex.* sunnakari — repas de fin de jeûne
+    - *ex.* sunkalomakɔnɔ
+      — *8 ème mois, qui précède le ramadan*
+    - *ex.* sunnakari
+      — *repas de fin de jeûne*
 
 ## súnkalo
 

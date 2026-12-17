@@ -4,7 +4,7 @@ title: "ɲɔgɔri — ɲwári, ɲɔ̀gɔri, ɲɔ́gɔri, ɲɔ́ɔri"
 description: "Forme écrite ɲɔgɔri : ɲwári, ɲɔ̀gɔri, ɲɔ́gɔri, ɲɔ́ɔri (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -25,13 +25,14 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) gâter
-  - salir
+- salir
 
 ## ɲɔ́gɔri
 
 *bamadaba (bm)*
 
 - (v vt) s'approcher à pas de loup
-    - *ex.* dònsokɛ yé  sògo ɲɔ́gɔri — le chasseur s'est approché doucement de l'antilope
+    - *ex.* dònsokɛ yé  sògo ɲɔ́gɔri
+      — *le chasseur s'est approché doucement de l'antilope*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

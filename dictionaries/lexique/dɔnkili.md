@@ -4,7 +4,7 @@ title: "dɔnkili — dɔnkili, dɔ̀nkili"
 description: "Forme écrite dɔnkili : dɔnkili, dɔ̀nkili (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,34 +23,44 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - (n) chant
-    - *ex.* i ya dɔnkili ka di n ye. — Ta chanson me plait.
+    - *ex.* i ya dɔnkili ka di n ye.
+      — *Ta chanson me plait.*
 - (v) chanter
-    - *ex.* a tɛ dɔnkili la. — Il ne chante pas.
-    - *ex.* a ka dɔnkili ɲuman la. — Il a chanté une chanson agréable.
+    - *ex.* a tɛ dɔnkili la.
+      — *Il ne chante pas.*
+    - *ex.* a ka dɔnkili ɲuman la.
+      — *Il a chanté une chanson agréable.*
 
 ## dɔ̀nkili
 
 *youssouf (dyu)*
 
 - chant
-    - *ex.* i ya dɔnkili ka di n ye. — Ta chanson me plait.
-    - *ex.* à bɛ dɔnkili la. — Il chante.
-    - *ex.* à ka dɔnkili duman la. — Il a chanté une chanson agréable.
+    - *ex.* i ya dɔnkili ka di n ye.
+      — *Ta chanson me plait.*
+    - *ex.* à bɛ dɔnkili la.
+      — *Il chante.*
+    - *ex.* à ka dɔnkili duman la.
+      — *Il a chanté une chanson agréable.*
 
 ## dɔ̀nkili
 
 *coulibaly (dyu)*
 
 - chant
-    - *ex.* i ta dɔnkili ka di n ye — Ta chanson me plait
-    - *ex.* a be dɔnkili la — Il chante
-    - *ex.* a ka dɔnkili duman la — Il a chanté une chanson agréable
+    - *ex.* i ta dɔnkili ka di n ye
+      — *Ta chanson me plait*
+    - *ex.* a be dɔnkili la
+      — *Il chante*
+    - *ex.* a ka dɔnkili duman la
+      — *Il a chanté une chanson agréable*
 
 ## dɔ̀nkili
 
 *bamadaba (bm)*
 
 - (n) chant
-    - *ex.* dɔ̀nkili dá — chanter
+    - *ex.* dɔ̀nkili dá
+      — *chanter*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

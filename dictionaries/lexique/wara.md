@@ -4,7 +4,7 @@ title: "wara — wara, wára"
 description: "Forme écrite wara : wara, wára (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,24 +29,26 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - fauve
-    - *ex.* waraba, waraninkala — lion, panthère
+    - *ex.* waraba, waraninkala
+      — *lion, panthère*
 
 ## wára
 
 *coulibaly (dyu)*
 
 - fauve
-    - *ex.* waraba, waraninkala — lion, panthère
+    - *ex.* waraba, waraninkala
+      — *lion, panthère*
 
 ## wára
 
 *bamadaba (bm)*
 
 - (n) fauve
-  - singe rouge
+- singe rouge
     - *cf. syn.* wárabilen
-  - fétiche sp
-  - homme vigoureux
+- fétiche sp
+- homme vigoureux
 
 ## wára
 

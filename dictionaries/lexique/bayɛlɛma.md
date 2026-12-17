@@ -4,7 +4,7 @@ title: "báyɛ̀lɛma"
 description: "Entrée du lexique (bamadaba) : báyɛ̀lɛma, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,8 +21,9 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (v vt) changer
-  - digérer
-  - traduire
-    - *ex.* ù yé  fàama ká kúma báyɛlɛma  bámanakan ná — ils ont traduit en bambara les paroles du chef d'arrondissement
+- digérer
+- traduire
+    - *ex.* ù yé  fàama ká kúma báyɛlɛma  bámanakan ná
+      — *ils ont traduit en bambara les paroles du chef d'arrondissement*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

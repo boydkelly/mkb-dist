@@ -4,7 +4,7 @@ title: "cɛsiri — cɛsiri, cɛ̀siri, cɛ́siri, cɛ́sìri"
 description: "Forme écrite cɛsiri : cɛsiri, cɛ̀siri, cɛ́siri, cɛ́sìri (julakan, youssouf, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -32,9 +32,11 @@ x-dicts: [julakan, youssouf, sante, bamadaba]
 *youssouf (dyu)*
 
 - s’efforcer de
-    - *ex.* Musa k’i cɛsiri ka baara tɔ kɛ — Moussa s’est efforcé de terminer le travail.
-  - se preparer en conséquence
-    - *ex.* musow k’i cɛsiri dɔn kama — Les femmes se sont préparées pour la danse
+    - *ex.* Musa k’i cɛsiri ka baara tɔ kɛ
+      — *Moussa s’est efforcé de terminer le travail.*
+- se preparer en conséquence
+    - *ex.* musow k’i cɛsiri dɔn kama
+      — *Les femmes se sont préparées pour la danse*
 
 ## cɛsiri
 

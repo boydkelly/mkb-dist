@@ -4,7 +4,7 @@ title: "cíkɛbali"
 description: "Entrée du lexique (bamadaba) : cíkɛbali, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,7 +21,8 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (ptcp) qui ne cultive pas
-  - n'est pas cultivé
-    - *ex.* cíkɛbali tɛ́  ɲɔ̀minɛcogo dɔ́n — qui ne cultive pas ne sait pas comment traiter le mil (dicton)
+- n'est pas cultivé
+    - *ex.* cíkɛbali tɛ́  ɲɔ̀minɛcogo dɔ́n
+      — *qui ne cultive pas ne sait pas comment traiter le mil (dicton)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

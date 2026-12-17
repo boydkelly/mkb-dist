@@ -4,7 +4,7 @@ title: "biɲɛ — biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bí�
 description: "Forme écrite biɲɛ : biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bíɲɛ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -29,7 +29,8 @@ x-dicts: [julakan, sante, bamadaba]
 *julakan (dyu)*
 
 - flèche, pointe
-    - *ex.* sukaro bana bɛ minw na, olu b’u yɛrɛ sɔgɔ ni biɲɛ. — Those with diabetes, se piquent avec une pointe.
+    - *ex.* sukaro bana bɛ minw na, olu b’u yɛrɛ sɔgɔ ni biɲɛ.
+      — *Those with diabetes, se piquent avec une pointe.*
 
 ## biɲɛ
 
@@ -48,6 +49,6 @@ x-dicts: [julakan, sante, bamadaba]
 *bamadaba (bm)*
 
 - (n) corne
-  - remède
+- remède
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

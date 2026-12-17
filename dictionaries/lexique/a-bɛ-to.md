@@ -4,7 +4,7 @@ title: "a bɛ to…"
 description: "Entrée du lexique (julakan) : a bɛ to…, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -21,7 +21,8 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - (exp.) avoir l'habitude
-    - *ex.* a bɛ to ka baro kɛ ni cosi mɔgɔ dow ye ninsɔndiya la. — Il a l'habitude de causer joyeusement avec les autres hommes au kiosque.
+    - *ex.* a bɛ to ka baro kɛ ni cosi mɔgɔ dow ye ninsɔndiya la.
+      — *Il a l'habitude de causer joyeusement avec les autres hommes au kiosque.*
     - *cf.* tó
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

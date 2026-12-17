@@ -4,7 +4,7 @@ title: "fàamuya"
 description: "Entrée du lexique (bamadaba) : fàamuya, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,13 +20,15 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) intelligence vive
-    - *ex.* fàamuya bɛ́  kàrisa lá — un tel est intelligent
+    - *ex.* fàamuya bɛ́  kàrisa lá
+      — *un tel est intelligent*
 
 ## fàamuya
 
 *bamadaba (bm)*
 
 - (v vt) comprendre
-    - *ex.* án kà  ɲɔ́gɔn fàamuya ! — comprenons-nous bien !
+    - *ex.* án kà  ɲɔ́gɔn fàamuya !
+      — *comprenons-nous bien !*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

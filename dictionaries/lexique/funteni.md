@@ -4,7 +4,7 @@ title: "funteni — funteni, fùnteni"
 description: "Forme écrite funteni : funteni, fùnteni (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - chaleur
-    - *ex.* funteni bɛ bi. — Il fait chaud aujourd'hui.
+    - *ex.* funteni bɛ bi.
+      — *Il fait chaud aujourd'hui.*
     - *cf. syn.* gwan, kala
 
 ## fùnteni
@@ -30,29 +31,34 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - chaleur
-    - *ex.* funteni bɛ y — Il fait chaud
+    - *ex.* funteni bɛ y
+      — *Il fait chaud*
 
 ## fùnteni
 
 *coulibaly (dyu)*
 
 - chaleur
-    - *ex.* funteni be y — Il fait chaud
+    - *ex.* funteni be y
+      — *Il fait chaud*
 
 ## funteni
 
 *sante (bm)*
 
 - Chaleur
-    - *ex.* funteni ka bo — la chaleur est forte
-    - *ex.* a funtenina ne fɛ — il s’est emporté contre moi
+    - *ex.* funteni ka bo
+      — *la chaleur est forte*
+    - *ex.* a funtenina ne fɛ
+      — *il s’est emporté contre moi*
 
 ## fùnteni
 
 *bamadaba (bm)*
 
 - (n) vapeur chaude
-    - *ex.* fùnteni ká bòn — il fait chaud, il fait lourd
+    - *ex.* fùnteni ká bòn
+      — *il fait chaud, il fait lourd*
 
 ## fùnteni
 

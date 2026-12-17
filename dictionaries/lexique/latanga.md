@@ -4,7 +4,7 @@ title: "latanga — latanga, látanga, látànga"
 description: "Forme écrite latanga : latanga, látanga, látànga (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - protéger
-    - *ex.* bɛɛ ka kan ka latanga baarasɔrɔbaliya fana ma. — Tous doivent être protégés contre le chômage.
+    - *ex.* bɛɛ ka kan ka latanga baarasɔrɔbaliya fana ma.
+      — *Tous doivent être protégés contre le chômage.*
     - *cf. syn.* mara, kɔrɔsi, janto
 
 ## látànga

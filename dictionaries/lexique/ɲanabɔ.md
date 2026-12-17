@@ -4,7 +4,7 @@ title: "ɲanabɔ — nyanabɔ, ɲanabɔ, ɲánabɔ"
 description: "Forme écrite ɲanabɔ : nyanabɔ, ɲanabɔ, ɲánabɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -24,6 +24,7 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - régler (une affaire)
-    - *ex.* an bena ɲɔgɔn ye ka ko nin ɲanabɔ. — Nous allons nous voir pour régler cette affaire.
+    - *ex.* an bena ɲɔgɔn ye ka ko nin ɲanabɔ.
+      — *Nous allons nous voir pour régler cette affaire.*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

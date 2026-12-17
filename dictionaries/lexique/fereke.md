@@ -4,7 +4,7 @@ title: "féreke"
 description: "Entrée du lexique (bamadaba) : féreke, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -20,15 +20,18 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) enchevêtrement
-    - *ex.* kùnsigi féreke bɔ́ — démêler les cheveux
+    - *ex.* kùnsigi féreke bɔ́
+      — *démêler les cheveux*
 
 ## féreke
 
 *bamadaba (bm)*
 
 - (v vt) embrouiller
-    - *ex.* à hákili férekera — il s'est troublé
-  - entraver
-    - *ex.* à yé  fàli sèn féreke — il a entravé le pied de l'âne
+    - *ex.* à hákili férekera
+      — *il s'est troublé*
+- entraver
+    - *ex.* à yé  fàli sèn féreke
+      — *il a entravé le pied de l'âne*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

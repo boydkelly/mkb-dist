@@ -4,7 +4,7 @@ title: "ɲɛfara — ɲɛfara, ɲɛ́fara"
 description: "Forme écrite ɲɛfara : ɲɛfara, ɲɛ́fara (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,14 +23,16 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Paupière
-    - *ex.* ɲɛfa — satisfaire (au premier coup d’œil !)
+    - *ex.* ɲɛfa
+      — *satisfaire (au premier coup d’œil !)*
 
 ## ɲɛ́fara
 
 *bamadaba (bm)*
 
 - (n) paupière
-    - *ex.* é fàantan ɲɛ́farajɛ ! — toi qui es pauvre comme Job !
+    - *ex.* é fàantan ɲɛ́farajɛ !
+      — *toi qui es pauvre comme Job !*
     - *cf. syn.* ɲɛ́wolo
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

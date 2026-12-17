@@ -4,7 +4,7 @@ title: "sago — sago, sàgo"
 description: "Forme écrite sago : sago, sàgo (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,19 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Volonté
-    - *ex.* sagokɛbaliya — désobéissance
+    - *ex.* sagokɛbaliya
+      — *désobéissance*
 
 ## sàgo
 
 *bamadaba (bm)*
 
 - (n) désir
-    - *ex.* à sàgo bɛ́  kà... — il veut ..., il compte ..., il pense ...; il projette de ...
-    - *ex.* à tó  né sàgo lá ! — laisse-moi faire comme je veux
-    - *ex.* dúden bɛ́ tó  dútigi sàgo kɔ́rɔ — les membres de la famille se soumettent à la volonté du chef de famille
+    - *ex.* à sàgo bɛ́  kà...
+      — *il veut ..., il compte ..., il pense ...; il projette de ...*
+    - *ex.* à tó  né sàgo lá !
+      — *laisse-moi faire comme je veux*
+    - *ex.* dúden bɛ́ tó  dútigi sàgo kɔ́rɔ
+      — *les membres de la famille se soumettent à la volonté du chef de famille*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -4,7 +4,7 @@ title: "saniya — saniya, sàniya, sániya"
 description: "Forme écrite saniya : saniya, sàniya, sániya (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,21 +23,24 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - rendre propre
-    - *ex.* an k'an yɛrɛ saniya kenɛya kosɔn. — Rendons nous propre pour la santé.
+    - *ex.* an k'an yɛrɛ saniya kenɛya kosɔn.
+      — *Rendons nous propre pour la santé.*
 
 ## sàniya
 
 *youssouf (dyu)*
 
 - rendre propre
-    - *ex.* an y’an yɛrɛ saniya kɛnɛya kosɔn — Rendons-nous propre pour la santé.
+    - *ex.* an y’an yɛrɛ saniya kɛnɛya kosɔn
+      — *Rendons-nous propre pour la santé.*
 
 ## sàniya
 
 *coulibaly (dyu)*
 
 - rendre propre
-    - *ex.* an k'an yɛrɛ saniya kenɛya kɔsɔn — Rendons nous propre pour la santé
+    - *ex.* an k'an yɛrɛ saniya kenɛya kɔsɔn
+      — *Rendons nous propre pour la santé*
 
 ## saniya
 

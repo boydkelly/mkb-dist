@@ -4,7 +4,7 @@ title: "muruti — muruti, múruti"
 description: "Forme écrite muruti : muruti, múruti (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,8 +22,10 @@ x-dicts: [julakan, bamadaba]
 *julakan (dyu)*
 
 - (vd) rébeller, révolter
-    - *ex.* muruti… ma — se rébeller contre…
-    - *ex.* a ka muruti a facɛ ma. — Il s'est rébeller contre son père.
+    - *ex.* muruti… ma
+      — *se rébeller contre…*
+    - *ex.* a ka muruti a facɛ ma.
+      — *Il s'est rébeller contre son père.*
 
 ## múruti
 
@@ -31,6 +33,6 @@ x-dicts: [julakan, bamadaba]
 
 - (v vi) se révolter
     - *cf. syn.* bàn
-  - apostasier
+- apostasier
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

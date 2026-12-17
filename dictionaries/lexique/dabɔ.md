@@ -4,7 +4,7 @@ title: "dabɔ — dabɔ, dábɔ"
 description: "Forme écrite dabɔ : dabɔ, dábɔ (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - commencer
-    - *ex.* a ka baara dabɔ. — il a commencé le travail.
+    - *ex.* a ka baara dabɔ.
+      — *il a commencé le travail.*
     - *cf. syn.* damina, dabɔ, fɔlɔ
 
 ## dábɔ
@@ -31,41 +32,49 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - commencer
-    - *ex.* à ka baara dabɔ — Il a commencé le travail
-    - *ex.* à ka n dabɔ sanni la — Il a été le premier à faire les achats chez moi.
-  - sévré un enfant (nourrisson)
-    - *ex.* à ka à den dábɔ sin na — elle a sévré son enfant
+    - *ex.* à ka baara dabɔ
+      — *Il a commencé le travail*
+    - *ex.* à ka n dabɔ sanni la
+      — *Il a été le premier à faire les achats chez moi.*
+- sévré un enfant (nourrisson)
+    - *ex.* à ka à den dábɔ sin na
+      — *elle a sévré son enfant*
 
 ## dábɔ
 
 *coulibaly (dyu)*
 
 - commencer
-    - *ex.* a ka baara dabɔ — il a commencé le travail
+    - *ex.* a ka baara dabɔ
+      — *il a commencé le travail*
 
 ## dábɔ
 
 *bamadaba (bm)*
 
 - (n) paroles
-    - *ex.* í dábɔ ká kúnan — tes paroles sont fielleuses
+    - *ex.* í dábɔ ká kúnan
+      — *tes paroles sont fielleuses*
 
 ## dábɔ
 
 *bamadaba (bm)*
 
 - (v vt) commencer
-    - *ex.* à y'á dábɔ  à káma — il l'a fait exprès
-    - *ex.* sɛ̀nɛ dábɔra — les travaux de culture ont commencé
+    - *ex.* à y'á dábɔ  à káma
+      — *il l'a fait exprès*
+    - *ex.* sɛ̀nɛ dábɔra
+      — *les travaux de culture ont commencé*
     - *cf. syn.* jùbɔ, dáminɛ
-  - dégager
-    - *ex.* síra dábɔ — dégager un chemin
-  - apparaître
-  - sevrer
-  - préparer intentionnellement
-  - permettre
-  - aiguiser
-  - ouvrir sur
-  - entamer
+- dégager
+    - *ex.* síra dábɔ
+      — *dégager un chemin*
+- apparaître
+- sevrer
+- préparer intentionnellement
+- permettre
+- aiguiser
+- ouvrir sur
+- entamer
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

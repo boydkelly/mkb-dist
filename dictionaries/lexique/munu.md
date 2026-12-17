@@ -4,7 +4,7 @@ title: "munu — mini, munu, míni, múnu"
 description: "Forme écrite munu : mini, munu, míni, múnu (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,10 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - tourner, tournoyer
-    - *ex.* i minina ka na. — Tu es retourné.
-    - *ex.* i bɛ mobili sen mini. — Tu fais tourner la roue de la voiture.
+    - *ex.* i minina ka na.
+      — *Tu es retourné.*
+    - *ex.* i bɛ mobili sen mini.
+      — *Tu fais tourner la roue de la voiture.*
 
 ## múnu
 

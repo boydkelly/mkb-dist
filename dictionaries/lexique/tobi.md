@@ -4,7 +4,7 @@ title: "tobi — tobi, tóbi, tɔ́bi"
 description: "Forme écrite tobi : tobi, tóbi, tɔ́bi (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *julakan (dyu)*
 
 - préparer la nourriture
-    - *ex.* a denmuso bena sɔgɔ tobi n ye. — Sa fille va me faire cuire des haricots.
-    - *ex.* n yɛrɛ le bɛ tobili kɛ loon o loon. — C'est moi-même qui fait la cuisine tous les jours.
+    - *ex.* a denmuso bena sɔgɔ tobi n ye.
+      — *Sa fille va me faire cuire des haricots.*
+    - *ex.* n yɛrɛ le bɛ tobili kɛ loon o loon.
+      — *C'est moi-même qui fait la cuisine tous les jours.*
     - *cf.* gwa
 
 ## tóbi
@@ -32,16 +34,20 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *youssouf (dyu)*
 
 - préparer (la cuisine), faire cuire
-    - *ex.* a demuso bɛna sɔsɔ tobi n ye — Sa fille va me faire cuire des haricots.
-    - *ex.* n yɛrɛ le bɛ tobili kɛ lon o lon — C’est moi-meme qui fait la cuisine tous les jours.
+    - *ex.* a demuso bɛna sɔsɔ tobi n ye
+      — *Sa fille va me faire cuire des haricots.*
+    - *ex.* n yɛrɛ le bɛ tobili kɛ lon o lon
+      — *C’est moi-meme qui fait la cuisine tous les jours.*
 
 ## tóbi
 
 *coulibaly (dyu)*
 
 - préparer (la cuisine), faire cuire
-    - *ex.* a denmuso bena sɔgɔ tobi n ye — Sa fille va me faire cuire des haricots
-    - *ex.* n yɛrɛ le be tobili kɛ lon o lon — C'est moi-même qui fait la cuisine tous les jours
+    - *ex.* a denmuso bena sɔgɔ tobi n ye
+      — *Sa fille va me faire cuire des haricots*
+    - *ex.* n yɛrɛ le be tobili kɛ lon o lon
+      — *C'est moi-même qui fait la cuisine tous les jours*
 
 ## tobi
 

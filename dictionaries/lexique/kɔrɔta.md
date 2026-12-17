@@ -4,7 +4,7 @@ title: "kɔrɔta — kɔrɔta, kɔ̀rɔta, kɔ́rɔtà"
 description: "Forme écrite kɔrɔta : kɔrɔta, kɔ̀rɔta, kɔ́rɔtà (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -24,31 +24,38 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - élever, soutenir, soulever
-    - *ex.* yiri kɔrɔtala — L'arbre est élevé.
-    - *ex.* n ka tabali kɔrɔta. — J'ai soulevé la table.
+    - *ex.* yiri kɔrɔtala
+      — *L'arbre est élevé.*
+    - *ex.* n ka tabali kɔrɔta.
+      — *J'ai soulevé la table.*
 
 ## kɔ̀rɔta
 
 *youssouf (dyu)*
 
 - élever, soutenir, soulever
-    - *ex.* yiri kɔrɔta la — L’arbre est élévé
-    - *ex.* n ka tabali kɔrɔta — J’ai soulevé la table.
+    - *ex.* yiri kɔrɔta la
+      — *L’arbre est élévé*
+    - *ex.* n ka tabali kɔrɔta
+      — *J’ai soulevé la table.*
 
 ## kɔ̀rɔta
 
 *coulibaly (dyu)*
 
 - élever, soutenir, soulever
-    - *ex.* yiri kɔrɔtala — L'arbre est élevé
-    - *ex.* n ka tabali kɔrɔta — J'ai soulevé la table
+    - *ex.* yiri kɔrɔtala
+      — *L'arbre est élevé*
+    - *ex.* n ka tabali kɔrɔta
+      — *J'ai soulevé la table*
 
 ## kɔ́rɔtà
 
 *bamadaba (bm)*
 
 - (v vt) soulever
-    - *ex.* à y'á kùn kɔ́rɔta — il a relevé la tête
-  - élever
+    - *ex.* à y'á kùn kɔ́rɔta
+      — *il a relevé la tête*
+- élever
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

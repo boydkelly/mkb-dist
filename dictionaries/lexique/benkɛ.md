@@ -4,7 +4,7 @@ title: "benkɛ"
 description: "Entrée du lexique (sante) : benkɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - oncle maternel
-    - *ex.* benkɛ de — beni de = cousin, cousine (enfant d’un oncle maternel)
+    - *ex.* benkɛ de
+      — *beni de = cousin, cousine (enfant d’un oncle maternel)*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

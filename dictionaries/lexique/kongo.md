@@ -4,7 +4,7 @@ title: "kongo — kongo, kóngo"
 description: "Forme écrite kongo : kongo, kóngo (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly]
 *julakan (dyu)*
 
 - brousse
-    - *ex.* N’i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ. — Si tu ne veux plus voir de gens, déménages en brousse.
+    - *ex.* N’i ta fɛ ka mɔgɔ ye, i bɛ yɛlɛma kongo kɔnɔ.
+      — *Si tu ne veux plus voir de gens, déménages en brousse.*
     - *cf. syn.* tu
 
 ## kóngo

@@ -4,7 +4,7 @@ title: "gerekete — gwérekese, gwérekete, gwérenkete, gélenkete, gérekese,
 description: "Forme écrite gerekete : gwérekese, gwérekete, gwérenkete, gélenkete, gérekese, gérekete (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -26,6 +26,7 @@ x-dicts: [bamadaba]
 *bamadaba (bm)*
 
 - (n) nu
-    - *ex.* ù sélitɔ, ù tɛ́ sé k'ù jɔ̀  dùgukolo gérekese kàn — quand ils font leur prière, ils ne peuvent la faire sur le sol nu
+    - *ex.* ù sélitɔ, ù tɛ́ sé k'ù jɔ̀  dùgukolo gérekese kàn
+      — *quand ils font leur prière, ils ne peuvent la faire sur le sol nu*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

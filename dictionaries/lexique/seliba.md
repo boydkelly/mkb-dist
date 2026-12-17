@@ -4,7 +4,7 @@ title: "seliba — seliba, séliba"
 description: "Forme écrite seliba : seliba, séliba (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,8 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *julakan (dyu)*
 
 - tabaski
-    - *ex.* seliba kɛra kunu. — Le tabaski a eu lieu hier.
+    - *ex.* seliba kɛra kunu.
+      — *Le tabaski a eu lieu hier.*
     - *cf.* séli
 
 ## séliba
@@ -30,14 +31,16 @@ x-dicts: [julakan, youssouf, coulibaly, bamadaba]
 *youssouf (dyu)*
 
 - tabaski
-    - *ex.* seliba kɛ la kunu — La tabaski a eu lieu hier.
+    - *ex.* seliba kɛ la kunu
+      — *La tabaski a eu lieu hier.*
 
 ## séliba
 
 *coulibaly (dyu)*
 
 - tabaski
-    - *ex.* seliba kɛra kunu — Le tabaski a eu lieu hier
+    - *ex.* seliba kɛra kunu
+      — *Le tabaski a eu lieu hier*
 
 ## séliba
 

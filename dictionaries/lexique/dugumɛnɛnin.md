@@ -4,7 +4,7 @@ title: "dugumɛnɛnin — dugumɛnɛ, dugumɛnɛnin"
 description: "Forme écrite dugumɛnɛnin : dugumɛnɛ, dugumɛnɛnin (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-12T23:05:27Z"
+  at: "2026-12-17T18:33:42Z"
 tags:
   - lexique
   - dyu
@@ -23,8 +23,10 @@ x-dicts: [julakan]
 *julakan (dyu)*
 
 - fourmi
-    - *ex.* dugumɛnɛ siman — fourmi ailé
-    - *ex.* dugumɛnɛnin sɔnkɔrɔ ye kinin ye. — Piquer, est une vieille habitude de la fourmi.
+    - *ex.* dugumɛnɛ siman
+      — *fourmi ailé*
+    - *ex.* dugumɛnɛnin sɔnkɔrɔ ye kinin ye.
+      — *Piquer, est une vieille habitude de la fourmi.*
     - *cf. syn.* bibi
     - *cf.* bagabaga
 
