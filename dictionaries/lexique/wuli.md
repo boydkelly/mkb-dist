@@ -4,7 +4,7 @@ title: "wuli — wili, wuli, wuri, wíli, wúli"
 description: "Forme écrite wuli : wili, wuli, wuri, wíli, wúli (julakan, sante, bamadaba ; 4 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

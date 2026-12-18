@@ -4,7 +4,7 @@ title: "tileku — ntíleku, ntíneku, tléku, tíleku"
 description: "Forme écrite tileku : ntíleku, ntíneku, tléku, tíleku (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

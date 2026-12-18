@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "denba — denba, dén ba ɲuman, dénba"
-description: "Forme écrite denba : denba, dén ba ɲuman, dénba (sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite denba : denba, dén ba ɲuman, dénba (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -22,15 +22,16 @@ x-dicts: [sante, bamadaba]
 
 *sante (bm)*
 
-- mère
+- mɛre
     - *ex.* denbajugu
-      — *mère qui néduque pas bien ses enfants, qui refuse de s’occuper de ceux des autres*
+      — *mɛre qui néduque pas bien ses enfants, qui refuse de s’occuper de ceux des autres*
     - *ex.* denbaya
       — *famille (enfants compris)*
     - *ex.* denbayatigi
       — *chef de famille nombreuse*
     - *ex.* denbo
       — *vaurien*
+- tante paternelle à qui est confié l’enfant
 
 ## dénba
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛbɛn — sɛbɛn, sɛ́bɛn"
-description: "Forme écrite sɛbɛn : sɛbɛn, sɛ́bɛn (sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite sɛbɛn : sɛbɛn, sɛ́bɛn (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [sante, bamadaba]
       — *feuille pour écrire*
     - *ex.* sɛbɛnniden
       — *lettre de l’alphabet*
+- amulette, gri-gri
 
 ## sɛ́bɛn
 

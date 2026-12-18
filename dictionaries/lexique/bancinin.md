@@ -4,7 +4,7 @@ title: "bancinin — bancinin, banincinin, báncinin"
 description: "Forme écrite bancinin : bancinin, banincinin, báncinin (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -23,8 +23,8 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - femme du frère cadet du père
-- jeune coépouse de la mère
-- sœur cadette de la mère
+- jeune coépouse de la mɛre
+- sœur cadette de la mɛre
 
 ## báncinin
 

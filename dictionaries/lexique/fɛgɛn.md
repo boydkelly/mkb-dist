@@ -4,7 +4,7 @@ title: "fɛgɛn — fyɛ́n, fíyɛn, fíɲɛ, fɛ́gɛn, fɛ́ngɛ"
 description: "Forme écrite fɛgɛn : fyɛ́n, fíyɛn, fíɲɛ, fɛ́gɛn, fɛ́ngɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

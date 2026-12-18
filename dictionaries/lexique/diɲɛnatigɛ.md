@@ -4,7 +4,7 @@ title: "diɲɛnatigɛ — díyɛn na tigɛ, díɲɛ la tigɛ, díɲɛnatigɛ, jy
 description: "Forme écrite diɲɛnatigɛ : díyɛn na tigɛ, díɲɛ la tigɛ, díɲɛnatigɛ, jyɛ́n la tigɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "na — dán, n', na, nan, nà, nàn, ná, nán"
-description: "Forme écrite na : dán, n', na, nan, nà, nàn, ná, nán (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 13 sens)."
+description: "Forme écrite na : dán, n', na, nan, nà, nàn, ná, nán (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 14 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -114,16 +114,17 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *sauce à la viande ou au poisson*
     - *ex.* na nogola
       — *sauce gluante (aux feuilles de haricots, etc...)*
-    - *ex.* na yan
-      — *vient ici ; - k’i ka na = on te dit de venir ;*
+    - *ex.* na yan = vient ici ; - k’i ka na
+      — *on te dit de venir ;*
     - *ex.* fiyen bɛ sanji na
       — *le vent amène la pluie ;*
-    - *ex.* nabà
-      — *nabaga = venant, qui arrive ;*
+    - *ex.* nabà = nabaga
+      — *venant, qui arrive ;*
     - *ex.* nali
       — *venue, arrivée ;*
     - *ex.* nabaliya
       — *le fait de ne pas venir ;*
+- venir, arriver, faire venir, occasionner...
 
 ## nà
 

@@ -4,7 +4,7 @@ title: "fɔlɔn — flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn"
 description: "Forme écrite fɔlɔn : flɔ̀, fɔ̀lɔ, fɔ̀lɔn, fɔ́lɔn (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

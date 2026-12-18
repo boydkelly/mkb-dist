@@ -4,7 +4,7 @@ title: "to — to, tò, tó"
 description: "Forme écrite to : to, tò, tó (julakan, youssouf, coulibaly, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

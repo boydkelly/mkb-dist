@@ -4,7 +4,7 @@ title: "dana — dana, danan, dána"
 description: "Forme écrite dana : dana, danan, dána (youssouf, sante, bamadaba ; 3 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

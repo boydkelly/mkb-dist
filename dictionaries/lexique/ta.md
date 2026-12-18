@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "ta — ta, tà, tá, tága, ya"
-description: "Forme écrite ta : ta, tà, tá, tága, ya (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 14 sens)."
+description: "Forme écrite ta : ta, tà, tá, tága, ya (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -125,12 +125,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 *sante (bm)*
 
-- Voir métadonnées
-
-## ta
-
-*sante (bm)*
-
 - possession, propriété, part...
     - *ex.* ne ta do
       — *c’est à moi, c’est mon bien*
@@ -138,8 +132,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *je pars ;*
     - *ex.* nin sira bi ta mini
       — *où va ce chemin*
-    - *ex.* taba
-      — *tabaga = partant*
+    - *ex.* taba = tabaga
+      — *partant*
     - *ex.* jon y’a ta
       — *qui l’a pris ;*
     - *ex.* tali

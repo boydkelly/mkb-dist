@@ -4,7 +4,7 @@ title: "blancɛ — blancɛ, blàncɛ, bláncɛ"
 description: "Forme écrite blancɛ : blancɛ, blàncɛ, bláncɛ (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

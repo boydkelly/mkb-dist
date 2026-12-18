@@ -4,7 +4,7 @@ title: "kisɛ — kisɛ, kìsɛ, kísɛ"
 description: "Forme écrite kisɛ : kisɛ, kìsɛ, kísɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

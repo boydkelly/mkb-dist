@@ -4,7 +4,7 @@ title: "tiɲɛ — ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛ
 description: "Forme écrite tiɲɛ : ciyɛ́n, càn, cìyɛn, cɛn, cɛ̀n, cɛ́n, tiɲɛ, tìyɛn, tìɲɛ, tíyɛn, tíɲɛ, tíɲɛn (julakan, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

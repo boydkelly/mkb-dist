@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "joli — joli, jolida, jori, jòli, jóli, jólida"
-description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite joli : joli, jolida, jori, jòli, jóli, jólida (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -100,7 +100,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *il a perdu beaucoup de sang*
     - *ex.* ne yɛrɛ joli don
       — *c’est mon propre fils*
-- autres sens :
 
 ## jòli
 

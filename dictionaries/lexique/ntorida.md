@@ -4,7 +4,7 @@ title: "ntorida — ntòrida, ntɔ̀ri da"
 description: "Forme écrite ntorida : ntòrida, ntɔ̀ri da (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

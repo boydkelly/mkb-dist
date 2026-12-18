@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "basi — basi, bàsi, bási"
-description: "Forme écrite basi : basi, bàsi, bási (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
+description: "Forme écrite basi : basi, bàsi, bási (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -74,6 +74,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
     - *ex.* a y’a ka bana basi
       — *il a soigné sa maladie*
 - fétiche en général, médicament ou poison
+- soigner
 
 ## bàsi
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "ɲɛ́taa"
-description: "Entrée du lexique (bamadaba) : ɲɛ́taa, 1 sens."
+title: "ɲɛtaa — kalamamɛnenfɛ, Ɲɛtaa, ɲɛ́taa"
+description: "Forme écrite ɲɛtaa : kalamamɛnenfɛ, Ɲɛtaa, ɲɛ́taa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -12,9 +12,18 @@ x-lang: bm
 x-langs: [bm]
 x-form: "ɲɛtaa"
 x-form-loose: "nyetaa"
-x-surfaces: ["ɲɛ́taa"]
-x-dicts: [bamadaba]
+x-surfaces:
+  - "kalamamɛnenfɛ"
+  - "Ɲɛtaa"
+  - "ɲɛ́taa"
+x-dicts: [sante, bamadaba]
 ---
+
+## Ɲɛtaa
+
+*sante (bm)*
+
+- Strabisme
 
 ## ɲɛ́taa
 

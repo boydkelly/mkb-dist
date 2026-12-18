@@ -4,7 +4,7 @@ title: "dɛndɛn — dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn"
 description: "Forme écrite dɛndɛn : dànda, dɛndɛ, dɛndɛn, dɛ̀ndɛn (julakan, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

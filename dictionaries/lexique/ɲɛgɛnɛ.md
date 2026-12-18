@@ -4,7 +4,7 @@ title: "ɲɛgɛnɛ — nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ"
 description: "Forme écrite ɲɛgɛnɛ : nyɛ́kɛnɛ, ɲɛgɛnɛ, ɲɛkɛnɛ, ɲɛ́gɛnɛ (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -36,8 +36,8 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - Urine
-    - *ex.* ɲɛgɛnɛ kɛ
-      — *ɲɛkɛnɛ kɛ = uriner*
+    - *ex.* ɲɛgɛnɛ kɛ = ɲɛkɛnɛ kɛ
+      — *uriner*
 
 ## ɲɛ́gɛnɛ
 

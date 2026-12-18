@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kun — kun, kù(n), kùn, kú, kún"
-description: "Forme écrite kun : kun, kù(n), kùn, kú, kún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 11 sens)."
+description: "Forme écrite kun : kun, kù(n), kùn, kú, kún (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -99,6 +99,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *rasage de tête*
     - *ex.* diyɛn kun tan ni nani
       — *les 4 points cardinaux*
+- bout
 
 ## kun
 

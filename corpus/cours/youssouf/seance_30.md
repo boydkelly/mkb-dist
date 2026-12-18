@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 30 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["noun-agent-suffixes"]
@@ -26,7 +26,7 @@ EXPLICATIONS DE QUELQUES NOTIONS GRAMMATICALES
 #### Traduire les phrases suivantes
 
 1. Ce monsieur aime le café sans sucre (non sucré)
-2. Coulibali mange du riz avec la sauce non salé quelques fois
+2. Coulibaly mange du riz avec la sauce non salé quelques fois
 3. Il y a beaucoup d’hommes dehors aujourd’hui
 4. Le malade n’est pas allé à l’hôpital aujourd’hui
 5. C’est un jeune homme sage
@@ -47,7 +47,7 @@ EXPLICATIONS DE QUELQUES NOTIONS GRAMMATICALES
 - **mobilinin** :: (petite voiture)
 - **bonin** :: (petite maison, maisonnet)
 
-- ɲinanin dɔ bɛ Coulibali ya bon na
+- ɲinanin dɔ bɛ Coulibaly ya bon na
 - a bɛ to ka a ya malo tobi daganin nin kɔnɔ lon bɛɛ
 - a ya foro bɛ dugunin dɔ la
 - a kuman na denin fɛ nka a m’a lamɛn
@@ -93,7 +93,7 @@ L’emploi de la structure grammaticale «Sujet+ verbe-(suffixe)nin+bɛ/tɛ »
 exprime généralement l’état de quelque chose ou de quelqu’un. Avec cette
 construction, on obtient des formes adjectivales en dioula.
 
-- Coulibali siginin bɛ sigilan kan
+- Coulibaly siginin bɛ sigilan kan
 - Youssouf lɔnin bɛ Ali ya butiki kɔfɛ
 - Barikon nin fanin bɛ
 - I muso sawanin bɛ bi, mun ko bɛ yi ?

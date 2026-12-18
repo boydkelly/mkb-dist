@@ -4,7 +4,7 @@ title: "lateren — latelen, látelen, láteren"
 description: "Forme écrite lateren : latelen, látelen, láteren (youssouf ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

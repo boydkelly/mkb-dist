@@ -9,7 +9,7 @@ tags: []
 description: "SEANCE 34 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---

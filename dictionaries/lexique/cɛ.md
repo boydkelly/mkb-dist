@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛ — cɛ, cɛɛ, cɛ̀, cɛ́, kɛ̀"
-description: "Forme écrite cɛ : cɛ, cɛɛ, cɛ̀, cɛ́, kɛ̀ (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
+description: "Forme écrite cɛ : cɛ, cɛɛ, cɛ̀, cɛ́, kɛ̀ (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -136,6 +136,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *veuvage de la femme ;*
     - *ex.* cɛtan
       — *veuve*
+- mari, mâle, homme courageux, héros
 
 ## cɛ̀
 

@@ -4,7 +4,7 @@ title: "nɔnɔ — nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ"
 description: "Forme écrite nɔnɔ : nɔnɔ, nɔ̀nɔ, nɔ̀ɔnɔ, nɔ́nɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -67,7 +67,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *miel clarifié ;*
     - *ex.* nɔnɔ simine
       — *lait caillé*
-- autres sens : lait d’animal
+- lait d’animal
 
 ## nɔ̀nɔ
 

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "dɔgɔya — dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette"
-description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite dɔgɔya : dwaya - i dɔgɔni, dwá ya, dɔgɔya, dɔ̀gɔya, dɔ́gɔya, jwá ya, ta cadette (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -55,6 +55,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - petitesse, étroitesse, diminution
+- amoindrir, humilier
 
 ## dɔ́gɔya
 

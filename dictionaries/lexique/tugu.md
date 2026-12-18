@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tugu — tugu, tuguni, tùgu, túgu, túguni"
-description: "Forme écrite tugu : tugu, tuguni, tùgu, túgu, túguni (youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite tugu : tugu, tuguni, tùgu, túgu, túguni (youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -68,9 +68,10 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
 
 *sante (bm)*
 
-- bras (autres sens : fermer, faire exprès, faire semblant de...)
+- bras
     - *ex.* a b’a tugu ka kasi
       — *elle fait semblant de pleurer*
+- fermer, faire exprès, faire semblant de...
 
 ## tùgu
 

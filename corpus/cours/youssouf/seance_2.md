@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 2 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -82,20 +82,20 @@ Objectif : Etablir le contact avec un inconnu.
 <!-- okf:dialogue -->
 
 - **Youssouf** : I ni sɔgɔma
-- **Coulibali** : N ba, i ni sɔgɔma
+- **Coulibaly** : N ba, i ni sɔgɔma
 - **Youssouf** : I ka kɛnɛ wa ?
-- **Coulibali** : hɔn-hɔn, n ka kɛnɛ, ile do ?
+- **Coulibaly** : hɔn-hɔn, n ka kɛnɛ, ile do ?
 - **Youssouf** : Ne ka kɛnɛ kosɔbɛ. Hakɛ to n balenmancɛ, i tɔgɔ ye di?
-- **Coulibali** : N tɔgɔ ye Coulibaly, ile do ?
+- **Coulibaly** : N tɔgɔ ye Coulibaly, ile do ?
 - **Youssouf** : Ne tɔgɔ ye Yusuf, i jamu ?
-- **Coulibali** : Ne jamu ye BOYD, ile do ?
+- **Coulibaly** : Ne jamu ye BOYD, ile do ?
 - **Youssouf** : Ne jamu ye DIARRA. I bɛ bɔ min ?
-- **Coulibali** : Ne bɛ bɔ… la, ile do ?
+- **Coulibaly** : Ne bɛ bɔ… la, ile do ?
 - **Youssouf** : Ne bɛ bɔ Kɔdiwari. I bɛ bɔ… mara jumɛn na?
-- **Coulibali** : N bɛ bɔ… mara la. Ile bɛ bɔ kɔdiwari mara jumɛn na?
+- **Coulibaly** : N bɛ bɔ… mara la. Ile bɛ bɔ kɔdiwari mara jumɛn na?
 - **Youssouf** : N bɛ bɔ « gbɛkɛ » mara la. Allah ye bi diya
-- **Coulibali** : Amina. K’an bɛ
-- **Youssouf** : K’an bɛ Coulibali
+- **Coulibaly** : Amina. K’an bɛ
+- **Youssouf** : K’an bɛ Coulibaly
 
 ### Exercice de substitution
 
@@ -159,7 +159,7 @@ Sous la forme négation,
 <!-- okf:dlist -->
 
 - **Question** :: I tɔgɔ ye Moussa wa?
-- **Reponse** :: ɔn-ɔn, n tɔgɔ tɛ Moussa, N tɔgɔ ye Coulibali
+- **Reponse** :: ɔn-ɔn, n tɔgɔ tɛ Moussa, N tɔgɔ ye Coulibaly
 
 Questions
 
@@ -172,7 +172,7 @@ Questions
 7. I bangebagaw bɛ bɔ Faransi wa ?
 
 1. ɔn-ɔn, n tɛ bɔ Mali la, n bɛ bɔ Canada.
-2. ɔn-ɔn, n tɔgɔ tɛ François, n tɔgɔ ye Coulibali.
+2. ɔn-ɔn, n tɔgɔ tɛ François, n tɔgɔ ye Coulibaly.
 3. ɔn-ɔn, n furumuso tɔgɔ tɛ Aicha.
 4. ɔn-ɔn, n denmuso jamu tɛ Sow, n denmuso jamu bɛ Awa.
 5. ɔn-ɔn, n ya kalanfa tɔgɔ tɛ Amadou, a tɔgɔ ye Yusuf.

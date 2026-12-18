@@ -4,7 +4,7 @@ title: "diyanyeko — díyanyeko, já n ye ko"
 description: "Forme écrite diyanyeko : díyanyeko, já n ye ko (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

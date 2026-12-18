@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 14 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["subordination","reported-speech"]
@@ -45,7 +45,7 @@ x-term: ["subordination","reported-speech"]
 ✓ Répondez à ces questions
 
 1. I bɛ mun kɛ lon bɛ sôgoma kasɔrɔ ka baara damina?
-2. N ka kan ka mun kɛ jango Coulibali bɛ sɔn ka coca cola min ?
+2. N ka kan ka mun kɛ jango Coulibaly bɛ sɔn ka coca cola min ?
 3. Muna adamaden dɔw tɛ seli (lanin tɛ Allako la) ?
 4. Mun kosɔn (muna) i ma sigi Abidjan ka baara kɛ?
 5. Yanni i bɛ julakan kalan ni ne ye, i tun bɛ julakan kalan mini ?
@@ -76,7 +76,7 @@ Examples
 
 Mettre ces phrases à la forme directe et non reporté
 
-1. Coulibali ko: Youssouf, an bena kalan kɛ lon jumɛn?
+1. Coulibaly ko: Youssouf, an bena kalan kɛ lon jumɛn?
 2. Youssouf ko: an ka kan ka taga Bouaké
 3. Alimata ko : kunu n tun ma kɛnɛ
 4. A dɔgɔcɛ ko: sanji ben na Abidjan bi

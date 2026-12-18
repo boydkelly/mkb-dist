@@ -47,7 +47,7 @@ Entrées portant une marque de ton, par dictionnaire — la liste des entrées n
 - [Vocabulaire Jula](../../dictionaries/coulibaly.md) `coulibaly` — 1 048 / 1 083 (96,8 %)
 - [Dictionnaire Mandenkan](../../dictionaries/youssouf.md) `youssouf` — 1 216 / 1 251 (97,2 %)
 
-Ne note pas les tons, hors liste : [Approche lexicale du corps souffrant en langue bambara](../../dictionaries/sante.md) `sante` — 1 / 1 817 (0,1 %).
+Ne note pas les tons, hors liste : [Approche lexicale du corps souffrant en langue bambara](../../dictionaries/sante.md) `sante` — 1 / 1 829 (0,1 %).
 
 ## Où c’est enseigné
 

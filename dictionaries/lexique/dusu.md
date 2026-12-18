@@ -4,7 +4,7 @@ title: "dusu — dusu, dùsu, jusu"
 description: "Forme écrite dusu : dusu, dùsu, jusu (youssouf, coulibaly, sante, bamadaba ; 5 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -39,10 +39,10 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - âme
-    - *ex.* dusu kasi
-      — *dusu tiɲɛ = vif mécontentement*
-    - *ex.* dusu suma
-      — *dusu salo = consolation*
+    - *ex.* dusu kasi = dusu tiɲɛ
+      — *vif mécontentement*
+    - *ex.* dusu suma = dusu salo
+      — *consolation*
     - *ex.* a dusu bɔra
       — *il s’est emporté*
     - *ex.* dusu baya

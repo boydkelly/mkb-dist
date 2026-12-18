@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baara — baara, báara"
-description: "Forme écrite baara : baara, báara (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
+description: "Forme écrite baara : baara, báara (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -80,6 +80,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - soigner
     - *ex.* jolida baara
       — *soigner une plaie*
+- travail, travailler
 
 ## báara
 

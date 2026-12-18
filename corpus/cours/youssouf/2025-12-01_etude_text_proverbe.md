@@ -9,7 +9,7 @@ tags: []
 description: "Étude de texte de proverbes dioula"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---

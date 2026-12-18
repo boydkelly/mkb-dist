@@ -4,7 +4,7 @@ title: "nkɛlɛnkɛyɛ — nkɛ̀lɛn kaya, nkɛ̀lɛnkɛyɛ"
 description: "Forme écrite nkɛlɛnkɛyɛ : nkɛ̀lɛn kaya, nkɛ̀lɛnkɛyɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

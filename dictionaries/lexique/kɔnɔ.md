@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔnɔ — kɔnɔ, kɔ̀nɔ, kɔ́nɔ"
-description: "Forme écrite kɔnɔ : kɔnɔ, kɔ̀nɔ, kɔ́nɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 15 sens)."
+description: "Forme écrite kɔnɔ : kɔnɔ, kɔ̀nɔ, kɔ́nɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 13 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -127,13 +127,14 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - ventre, panse
     - *ex.* n’kɔnɔ bɛ n’dimi
       — *j’ai mal au ventre*
-    - *ex.* a kɔnɔ kari la
-      — *a kɔnɔ boli la = il a eu la diarrhée*
+    - *ex.* a kɔnɔ kari la = a kɔnɔ boli la
+      — *il a eu la diarrhée*
     - *ex.* n’kɔnɔ jara
       — *je suis constipé*
     - *ex.* kɔnɔmaya
-      — *grossesse sesse (autres sens : grener)*
+      — *grossesse*
 - intérieur de l’homme, esprit, cœur, conscience, volonté
+- grossesse
 
 ## kɔ̀nɔ
 

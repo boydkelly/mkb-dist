@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "jo — jo, joo, jò, jó"
-description: "Forme écrite jo : jo, joo, jò, jó (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 12 sens)."
+description: "Forme écrite jo : jo, joo, jò, jó (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -68,9 +68,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 *sante (bm)*
 
-- Guérir ; autres sens : sorte de fétiche personnel, sans société d’initiation)
+- Guérir
     - *ex.* a fari jora
       — *il est guéri*
+- sorte de fétiche personnel, sans société d’initiation
 
 ## jò
 

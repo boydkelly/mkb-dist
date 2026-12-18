@@ -4,7 +4,7 @@ title: "ji — ji, jí"
 description: "Forme écrite ji : ji, jí (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -87,9 +87,9 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - eau, liquide
     - *ex.* ji suma
       — *eau fraîche ;*
-    - *ex.* ji goni
-      — *eau chaude ; latikɔlɔ = eau de cologne*
-- autres sens : hydramnios
+    - *ex.* ji goni = eau chaude ; latikɔlɔ
+      — *eau de cologne*
+- hydramnios
     - *cf. syn.* jidani
 
 ## jí

@@ -4,7 +4,7 @@ title: "ni — n', ni, ni(n), nì, ní, nín, ɲi, ɲì"
 description: "Forme écrite ni : n', ni, ni(n), nì, ní, nín, ɲi, ɲì (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -141,16 +141,16 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - âme
     - *ex.* a ni binna
       — *il est mort*
-    - *ex.* ni b’a la
-      — *a bɛ ni na = il est en vie ;*
-    - *ex.* a ni bɔra
-      — *ni ta la tun = il est mort*
+    - *ex.* ni b’a la = a bɛ ni na
+      — *il est en vie ;*
+    - *ex.* a ni bɔra = ni ta la tun
+      — *il est mort*
     - *ex.* ni makara
       — *agonie ;*
     - *ex.* ni songɔ
       — *impôt ;*
-    - *ex.* nima
-      — *ninama = nilama = ɲɛnɛma = vivant, animé*
+    - *ex.* nima = ninama = nilama = ɲɛnɛma
+      — *vivant, animé*
 - principe vital
 
 ## nì

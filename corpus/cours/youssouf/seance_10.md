@@ -9,7 +9,7 @@ tags: []
 description: "Cours de dioula séance 10"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["tense-imperfect","verb-be","verb-have","tense-habitual","aspect-eventual","tense-past"]
@@ -35,13 +35,13 @@ Ci-dessus les exemples de phrases construites avec « tun »
 **[examples]**
 <!-- okf:examples -->
 
-- **San timinin, n tun ye kelly ya lakolifa ye** :: L’année dernière, j’étais le Professeur de Coulibali
+- **San timinin, n tun ye kelly ya lakolifa ye** :: L’année dernière, j’étais le Professeur de Coulibaly
 - **Fɔlɔfɔlɔ, a tun ye sɛnɛnkɛla ye** :: Avant, il était cultivateur
 - **Kalo timinin, Youssouf tun ye n sigiɲɔgɔn ye** :: Le mois dernier, Youssouf était mon voisin
 - **Mahamane tun ye Alidou tericɛ ye** :: Mahamane était l’ami de Alidou
 - **Birahima tun ye saga feerela ye Bouake** :: Birahima était vendeur de mouton à Bouaké
 - **N tun tɛ Madou ya sofɛricɛ ye** :: Je n’étais pas le chauffeur de Madou
-- **Coulibali tun tɛ Youssouf tericɛ ye** :: Coulibaly n’était pas l’ami de Youssouf
+- **Coulibaly tun tɛ Youssouf tericɛ ye** :: Coulibaly n’était pas l’ami de Youssouf
 - **Kalo timinin, Kadi tun yɛ Moussa muso ye fɔlɔ** :: Le mois dernier, Kadi n’était pas encore la femme de Moussa
 - **San timinin, a facɛ tun tɛ minisiri ye** :: L’année dernière, son père n’était pas Ministre
 - **Cɛ nin tun tɛ an baarakɛɲɔgɔn ye** :: Ce monsieur n’était pas notre collegue/Collaborateur
@@ -56,7 +56,7 @@ Ci-dessus les exemples de phrases construites avec « tun »
 - **Bi sɔgɔma, Mahamane tun bɛ à ya baarakɛyɔɔrɔ la** :: Mahamane était à son lieu de travail
 - **Bi terefɛ, Birahima tun bɛ misiri la** :: Birahima était à la mosquée
 - **Kunu, n tun tɛ so kɔnɔ** :: Hier, je n’étais pas à la maison
-- **San timinin, Coulibali tun tɛ Kɔdiwari** :: L’année dernière, Coulibaly n’était pas en Côte d’Ivoire
+- **San timinin, Coulibaly tun tɛ Kɔdiwari** :: L’année dernière, Coulibaly n’était pas en Côte d’Ivoire
 - **Kalo timinin, Kadi tun tɛ ni a cɛ ye** :: Le mois dernier, Kadi n’était pas avec son mari
 - **San timinin, fen nin tun tɛ yan** :: L’année dernière, cette chose n’était pas ici
 - **Bi, Moussa tun tɛ baarakɛyɔɔrɔ la** :: Aujourd’hui, Moussa n’était pas au travail
@@ -71,7 +71,7 @@ Ci-dessus les exemples de phrases construites avec « tun »
 - **Mahamane tun ka nyi ni bɛɛ ye** :: Mahamane était gentil avec tout le monde
 - **Birahima tun cɛ ka nyi** :: Birahima était beau
 - **Fɔlɔfɔlɔ, a tun ma bon** :: Avant, il n’était pas gros
-- **San timinin, Coulibali tun ma jugu** :: L’année dernière, Coulibaly n’était pas méchant
+- **San timinin, Coulibaly tun ma jugu** :: L’année dernière, Coulibaly n’était pas méchant
 - **Kalo timinin, mangorow tun ma di** :: Le mois dernier, les mangues n’étaient pas douces
 - **San timinin, fen nin tun ma dɔgɔ** :: L’année dernière, cette chose n’était pas petite
 - **Kunu wulafɛ, Moussa tun ma kɛnɛ** :: Hier soir, Moussa n’était pas malade
@@ -109,7 +109,7 @@ Ci-dessus les exemples de phrases construites avec « tun »
 **[examples]**
 <!-- okf:examples -->
 
-- **Fɔlɔfɔlɔ, Coulibali tun bɛ dɔrɔ min** :: Avant, Coulibaly buvait de l’alcool (boisson alcoolisée)
+- **Fɔlɔfɔlɔ, Coulibaly tun bɛ dɔrɔ min** :: Avant, Coulibaly buvait de l’alcool (boisson alcoolisée)
 - **San timinin, Ali tun bɛ maro sɛnɛn** :: L’année dernière, Ali cultivait du riz
 - **Faransi, Youssouf tun bɛ lɛsogo domun** :: En France, Youssouf mangeait la viande de porc
 - **A teri tun tɛ mɔgɔ fo** :: Son ami ne saluait pas les gens/personne
@@ -124,7 +124,7 @@ Ci-dessus les exemples de phrases construites avec « tun »
 **[examples]**
 <!-- okf:examples -->
 
-- **Coulibali tun bɛ dɔrɔ min na** :: Avant, Coulibaly était en train de boire de l’alcool
+- **Coulibaly tun bɛ dɔrɔ min na** :: Avant, Coulibaly était en train de boire de l’alcool
 - **Ali tun bɛ maro sɛnɛn na** :: Ali était en train de cultiver du riz
 - **Youssouf tun bɛ lɛsogo domun na** :: Youssouf était en train de manger du porc
 - **A teri tun tɛ ji min na** :: Son ami n’était pas en train de boire de l’eau
@@ -138,7 +138,7 @@ Ci-dessus les exemples de phrases construites avec « tun »
 **[examples]**
 <!-- okf:examples -->
 
-- **Coulibali tun bena dɔrɔ min…** :: Coulibaly allait boire de l’alcool…
+- **Coulibaly tun bena dɔrɔ min…** :: Coulibaly allait boire de l’alcool…
 - **Ali tun bena maro sɛnɛn…** :: Ali allait cultiver du riz…
 - **Youssouf tun bena lɛsogo domun…** :: Youssouf allait manger du porc…
 - **A teri tun tɛna ji min…** :: Son ami n’allait pas boire de l’eau…

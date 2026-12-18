@@ -4,7 +4,7 @@ title: "daamu — daamu, dàamu"
 description: "Forme écrite daamu : daamu, dàamu (julakan, youssouf, coulibaly, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

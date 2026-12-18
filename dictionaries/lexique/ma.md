@@ -4,7 +4,7 @@ title: "ma — m', ma, mà, má, mán, mɔ̀"
 description: "Forme écrite ma : m', ma, mà, má, mán, mɔ̀ (julakan, youssouf, coulibaly, bamadaba ; 13 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

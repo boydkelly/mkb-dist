@@ -4,7 +4,7 @@ title: "kojugu — kojugu, kójugu"
 description: "Forme écrite kojugu : kojugu, kójugu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -57,7 +57,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *ce n’est pas grave*
     - *ex.* a bɛ dɔlɔ min kojugu
       — *il boit trop de bière de mil*
-- autres sens : affaire grave, évènement fâcheux...
+- affaire grave, évènement fâcheux...
 
 ## kójugu
 

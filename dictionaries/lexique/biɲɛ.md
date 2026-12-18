@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "biɲɛ — biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bíɲɛ"
-description: "Forme écrite biɲɛ : biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bíɲɛ (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite biɲɛ : biyɛ, biyɛn, biɛn, biɲɛ, byɛ́n, bìɲɛ, bíyɛn, bíɲɛ (julakan, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -37,6 +37,7 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - foie
+- seringue ; « aussi aiguille et un instrument pour se détresser »
 
 ## bíɲɛ
 

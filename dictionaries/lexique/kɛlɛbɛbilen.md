@@ -4,7 +4,7 @@ title: "kɛlɛbɛbilen — kwɛ̀lɛbɛ bilen, kwɛ̀lɛbɛ blen, kɛ̀lɛbɛ bl
 description: "Forme écrite kɛlɛbɛbilen : kwɛ̀lɛbɛ bilen, kwɛ̀lɛbɛ blen, kɛ̀lɛbɛ blen, kɛ̀lɛbɛbilen (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

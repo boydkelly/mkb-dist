@@ -4,7 +4,7 @@ title: "kalan — kalan, karan, kharan, kàla(n), kàlan, kála, kálan, kára"
 description: "Forme écrite kalan : kalan, karan, kharan, kàla(n), kàlan, kála, kálan, kára (julakan, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "fili — fili, flì, fìli, fíli"
 description: "Forme écrite fili : fili, flì, fìli, fíli (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -64,8 +64,8 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
       — *il a sacrifié sa vie même ;*
     - *ex.* i fili la
       — *tu t’es trompé ;*
-    - *ex.* a ye fili
-      — *a ye don fili la = il m’a trompé*
+    - *ex.* a ye fili = a ye don fili la
+      — *il m’a trompé*
 - tromper, égarer, illusionner, erreur.
 
 ## fìli

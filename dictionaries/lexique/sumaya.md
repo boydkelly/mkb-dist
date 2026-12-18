@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sumaya — suma, suman, sumaya, súmaya"
-description: "Forme écrite sumaya : suma, suman, sumaya, súmaya (julakan, sante, bamadaba ; 4 entrées, 6 sens)."
+description: "Forme écrite sumaya : suma, suman, sumaya, súmaya (julakan, sante, bamadaba ; 4 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -40,6 +40,7 @@ x-dicts: [julakan, sante, bamadaba]
 
 - fièvre paludéenne
 - syndromes fébriles .
+- fraîcheur, humidité, rafraîchir, refroidir
     - *cf. syn.* bagira, ɲunabi, farigan
 
 ## súmaya

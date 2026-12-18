@@ -4,7 +4,7 @@ title: "lasɛgin — lasɛgin, sɛgin"
 description: "Forme écrite lasɛgin : lasɛgin, sɛgin (sante ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - restituer, faire restituer
-    - *ex.* lasɛginli
-      — *sèginli = restitution*
+    - *ex.* lasɛginli = sɛginli
+      — *restitution*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

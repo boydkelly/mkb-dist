@@ -4,7 +4,7 @@ title: "laben"
 description: "Entrée du lexique (sante) : laben, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -24,8 +24,8 @@ x-dicts: [sante]
       — *prépare-toi à sortir ;*
     - *ex.* suma laben
       — *préparer la repas ;*
-    - *ex.* laben tiyoko
-      — *labèni = préparation, disposition*
+    - *ex.* laben tiyoko = labɛni
+      — *préparation, disposition*
 - aller à la rencontre de, recevoir.
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

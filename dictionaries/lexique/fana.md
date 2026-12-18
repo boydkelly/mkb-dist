@@ -4,7 +4,7 @@ title: "fana — fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ"
 description: "Forme écrite fana : fana, fàna, fána, fánan, fɔ́nɔ, fɛ́nɛ (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -67,7 +67,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
     - *ex.* fanaya kɛla
       — *dénonciateur, rapporteur*
 - donner l’hospitalité, nourrir , le gratifier d’un cadeau
-- autres sens : rapporteur, menteur, mouchard
+- rapporteur, menteur, mouchard
 
 ## fàna
 

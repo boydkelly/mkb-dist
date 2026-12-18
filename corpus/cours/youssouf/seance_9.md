@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 9 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["tense-past"]
@@ -29,11 +29,11 @@ Cette partie est consacrée à l’ensemble des points abordés lors des séance
 
 1. Qui est en train d’apprendre le Dioula ?
 2. Combien d’employés parlent Anglais ici ?
-3. Lequel des apprenants s’appelle Coulibali ?
+3. Lequel des apprenants s’appelle Coulibaly ?
 4. Où sont les jouets de Moussa ?
 5. Y’a-t-il des ressortissants de Bouaké dans cette Cour ?
 6. Quel est le nom de famille de ton ami ?
-7. Coulibali et Youssouf ont-ils des amis à Korhogo ?
+7. Coulibaly et Youssouf ont-ils des amis à Korhogo ?
 8. Tu seras à Abidjan la semaine prochaine ?
 9. Allez-vous travailler samedi prochain ?
 10. Que vas-tu faire cette nuit ?
@@ -60,21 +60,21 @@ Nous débutons cette nouvelle leçon par un dialogue introductif
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Coulibali** : I ni wula n badenmancɛ
+- **Coulibaly** : I ni wula n badenmancɛ
 - **Youssouf** : N ba, i ni wula
-- **Coulibali** : Hɛrɛ bɛ ?
+- **Coulibaly** : Hɛrɛ bɛ ?
 - **Youssouf** : Hɛrɛ, dɔ di wula fɛ
-- **Coulibali** : Juguman tɛ, wuladafoli le
+- **Coulibaly** : Juguman tɛ, wuladafoli le
 - **Youssouf** : Ah, i ni ce foli la. I bɛ taga la mini ?
-- **Coulibali** : N bɛ taga la n tericɛ fɛ. Ile do, I bena bɔ bi wa?
+- **Coulibaly** : N bɛ taga la n tericɛ fɛ. Ile do, I bena bɔ bi wa?
 - **Youssouf** : ɔn-ɔn, n tɛna bɔ bi, n muso ma kɛnɛ
-- **Coulibali** : Allah ye nɔgɔya kɛ
+- **Coulibaly** : Allah ye nɔgɔya kɛ
 - **Youssouf** : Amina. I bɔ la mini ten ?
-- **Coulibali** : N bɔ la n kɔrɔcɛ fɛ
+- **Coulibaly** : N bɔ la n kɔrɔcɛ fɛ
 - **Youssouf** : A ka kɛnɛ wa?
-- **Coulibali** : ɔn-hɔn, a ka kɛnɛ kosɔbɛ
+- **Coulibaly** : ɔn-hɔn, a ka kɛnɛ kosɔbɛ
 - **Youssouf** : An bɛ
-- **Coulibali** : An bɛ Youssouf
+- **Coulibaly** : An bɛ Youssouf
 
 Les deux phrases en gras sont des constructions au passé c’est-à-dire qu’elles renvoient aux actions déjà accomplies.
 L’accompli en Dioula de Côte d’Ivoire décrit les faits qui se sont déjà réalisés.

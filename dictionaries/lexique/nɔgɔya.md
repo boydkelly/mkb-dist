@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔgɔya — nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya"
-description: "Forme écrite nɔgɔya : nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
+description: "Forme écrite nɔgɔya : nwá ya, nɔgɔya, nɔ̀gɔya, nɔ́gɔya (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -66,6 +66,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *son état s’est amélioré*
     - *ex.* ka bana nɔgɔya
       — *meilleure santé*
+- facilité, bon marché (faire un bon prix.)
 
 ## nɔ̀gɔya
 

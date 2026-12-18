@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 31 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["noun-agent-suffixes"]
@@ -26,7 +26,7 @@ EXPLICATIONS DE QUELQUES NOTIONS GRAMMATICALES
 L’emploi de la structure grammaticale «Sujet+ verbe-(suffixe)nin+bɛ/tɛ » exprime généralement l’état de quelque chose ou de quelqu’un à l’instant présent.
 Avec cette construction, on obtient des formes adjectivales en dioula.
 
-- Coulibali siginin bɛ sigilan kan
+- Coulibaly siginin bɛ sigilan kan
 - Youssouf lɔnin be Ali ya butiki kɔfɛ
 - Barikon nin fanin bɛ
 - I muso sawanin be bi, mun ko bɛ yi ?
@@ -40,7 +40,7 @@ Avec cette construction, on obtient des formes adjectivales en dioula.
 
 Des spécialistes parlent de suffixe « resultatif ». Vous pouvez egalement entendre des locuteurs dioulaphones dire:
 
-- Coulibali siginin lo/le sigilan kan
+- Coulibaly siginin lo/le sigilan kan
 - Youssouf lɔnin lo/le Ali ya butiki kɔfɛ
 - I muso sawanin lo/le bi
 
@@ -68,7 +68,7 @@ Il peut avoir pour equivalent le suffixe « tɔ » dans le cas ou « le fait d�
 
 Participe présent introduisant une forme de simultaneité, de concomitance
 
-- Coulibali bɔtɔ bɛn na ni Moussa ye (En sortant, Coulibali a rencontré Moussa)
+- Coulibaly bɔtɔ bɛn na ni Moussa ye (En sortant, Coulibali a rencontré Moussa)
 - An nantɔ ka mangoro san sira la (Nous avons acheté des mangues en venant)
 - Moussa kumantɔ ka mɔgɔw nɛnin (En parlant, Moussa a insulté les gens)
 - Youssouf bena i ya telefɔni san, a dontɔ so kɔnɔ (Youssouf va acheter ton téléphone en rentrant à la maison)
@@ -83,7 +83,7 @@ Participe présent introduisant une forme de simultaneité, de concomitance
 
 - **a kɔsigitɔ ka bɔ lakoliso la, a bɛn na ni a ya badɛncɛ ye** :: En revenant de l’école, il a rencontré son frère
 - **fatɔ dow tɛ domuni torinin domu** :: Certains fous ne mangent pas la nourriture avariée
-- **Coulibali ya karamɔgɔ lanin bɛ lafɛn kan** :: Le professeur de  est couché sur le lit
+- **Coulibaly ya karamɔgɔ lanin bɛ lafɛn kan** :: Le professeur de  est couché sur le lit
 - **domuni sukarontan man di banabagatɔw ye** :: Les personnes malades n’aiment pas la nourriture sucré
 - **dɛsɛbagatɔw tɛ domuni kɛ siɲɛ saba tere kɔnɔ** :: Les demunis ne mangent pas trois fois par jour
 - **den nin ye dangatɔ ye, a tɛ mɔgɔ si bonya** :: Cet enfant est maudit, il ne respecte personne

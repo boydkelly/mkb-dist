@@ -4,7 +4,7 @@ title: "nkɔlɔbɛ — kwɛ̀lɛbɛ, kɔ̀lɔbɛ, kɛ̀lɛbɛ, nkwɔ̀lɔbɛ, nk
 description: "Forme écrite nkɔlɔbɛ : kwɛ̀lɛbɛ, kɔ̀lɔbɛ, kɛ̀lɛbɛ, nkwɔ̀lɔbɛ, nkɔ̀lɔbɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

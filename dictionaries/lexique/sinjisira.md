@@ -4,7 +4,7 @@ title: "sinjisira — sinjisira, sínjisira"
 description: "Forme écrite sinjisira : sinjisira, sínjisira (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -23,7 +23,7 @@ x-dicts: [sante, bamadaba]
 
 - Parenté
     - *ex.* sinjiya
-      — *parenté (entente entre enfants de la même mère)*
+      — *parenté (entente entre enfants de la même mɛre)*
 
 ## sínjisira
 

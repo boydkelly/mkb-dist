@@ -4,7 +4,7 @@ title: "baa — baa, bà, bàa"
 description: "Forme écrite baa : baa, bà, bàa (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -24,9 +24,9 @@ x-dicts: [sante, bamadaba]
 
 - terme de respect pour “papa”
     - *ex.* baakôrô
-      — *l’aîné des pères*
+      — *l’aîné des pɛres*
     - *ex.* baancinin
-      — *cadet des pères*
+      — *cadet des pɛres*
 
 ## bàa
 

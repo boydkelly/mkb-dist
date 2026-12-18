@@ -4,7 +4,7 @@ title: "nugu — nugu, nògo, nùgu, núgu"
 description: "Forme écrite nugu : nugu, nògo, nùgu, núgu (julakan, sante, bamadaba ; 9 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -31,7 +31,9 @@ x-dicts: [julakan, sante, bamadaba]
 
 - Intestin
     - *ex.* nuguba
-      — *côlon nugulantumu = ver intestinal*
+      — *côlon*
+    - *ex.* nugulantumu
+      — *ver intestinal*
 
 ## nùgu
 

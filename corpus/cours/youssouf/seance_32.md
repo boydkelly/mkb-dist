@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 32 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -45,7 +45,7 @@ x-category: "cours"
 
 - **A sunɔgɔ ka di** :: (il a une certaine facilité de s’endormir)
 - **Cɛ nin kasi ka di kojugu** :: (ce monsieur à une facilité de pleurer )
-- **Coulibali nyinan ka di** :: (Coulibaly oublie facilement)
+- **Coulibaly nyinan ka di** :: (Coulibaly oublie facilement)
 - **N ya lakɔlifa nɛgɛ ma di** :: (Il n’est pas facile de blaguer mon professeur)
 - **Adama kunun ma di** :: (il n’est pas facile de reveiller Adama)
 

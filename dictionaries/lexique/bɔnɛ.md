@@ -4,7 +4,7 @@ title: "bɔnɛ — bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ"
 description: "Forme écrite bɔnɛ : bono, bunɛ, bùnɛ, bɔnɛ, bɔ̀nɔ, bɔ̀nɛ (julakan, coulibaly, sante, bamadaba ; 5 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -44,8 +44,8 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - malheur, dépenses
-    - *ex.* mun/bɔnɛ bir’i kan ?
-      — *mun/bɔnɛ kèr’i la ? = mun/bɔnɛ y’i sɔrɔ ? = quel malheur t’est arrivé*
+    - *ex.* mun/bɔnɛ bir’i kan ? = mun/bɔnɛ kɛr’i la ? = mun/bɔnɛ y’i sɔrɔ ?
+      — *quel malheur t’est arrivé*
     - *ex.* karisa tɛ bɔnɛ
       — *un tel ne fait (jamais) de cadeau*
     - *ex.* bɔnɛtɔ

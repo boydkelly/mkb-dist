@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bu — bu, bù, bú"
-description: "Forme écrite bu : bu, bù, bú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
+description: "Forme écrite bu : bu, bù, bú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -72,7 +72,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 *sante (bm)*
 
-- chair sans os (autres sens : pulpe des fruits
+- chair sans os
+- pulpe des fruits
 
 ## bù
 

@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 39 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -26,7 +26,7 @@ KALANSEN BI SABA NI KƆNƆNTƆNAN
 
 - Ɲiningali min ka nɔgɔ kalanden bolo
 
-1. n tɔgɔ ye Coulibali.
+1. n tɔgɔ ye Coulibaly.
 2. n jamun ye Boyd.
 3. n bɛ baara kɛ lukɔnɔ.
 4. n ma furu.
@@ -65,7 +65,7 @@ A bɛ fɔ ko : « n’i b’a fɛ ka kɔn ɲanamini ma, i b’i sonsori ».
 
 ## NYININGALI NINUGU JAABI N TERICƐ
 
-1. Ni Coulibali man kɛnɛ, i bɛ sin ka taga min ?
+1. Ni Coulibaly man kɛnɛ, i bɛ sin ka taga min ?
 2. N’a man kɛnɛ, a bɛ taga min?
 3. N’i man kɛnɛ, i bɛ sigi so kɔnɔ wa ?
 4. N’a man kɛnɛ, a bɛ sin ka fla ta wa?
@@ -76,7 +76,7 @@ A bɛ fɔ ko : « n’i b’a fɛ ka kɔn ɲanamini ma, i b’i sonsori ».
 9. I be se ka banan daman daman tɔgɔ fɔ n ye wa?
 10. Afiriki jamananw (farafina) kɔnɔ, dɔgɔtɔrɔso ye banabagatɔ caman tagayɔrɔ ye wa ?
 
-1. Ni Coulibali man kɛne, a bɛ sin ka taa dɔgɔtɔrɔso la.
+1. Ni Coulibaly man kɛne, a bɛ sin ka taa dɔgɔtɔrɔso la.
 2. N’a man kɛnɛ, a bɛ sin ka taga dɔgɔtɔsoro la.
 3. Ni n man kɛnɛ, n tɛ sigi so kɔnɔ.
 4. N’a man kɛnɛ, a bɛ sin ka fla ta.

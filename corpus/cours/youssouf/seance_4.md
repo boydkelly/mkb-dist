@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 4 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["verb-have","verb-have-possession"]
@@ -147,7 +147,7 @@ Traduire ces phrases
 4. Gbakɛla bɛ i bolo wa?
 5. Den bɛ i bolo wa?
 6. Dencɛ joli bɛ mariyamu bolo?
-7. Coulibali n’a pas de montre
+7. Coulibaly n’a pas de montre
 8. Mobili tɛ Youssouf bolo
 9. Je n’ai pas d’agent
 10. Ce monsieur a beaucoup d’argent
@@ -187,7 +187,7 @@ Exprimer des sentiments, des envies ou des sensations ou une relation inaliénab
 2. De quoi as-tu envie ?
 3. Est-ce que vous avez froid ?
 4. Qui est-ce qui a faim ?
-5. Coulibali a sommeil ce matin
+5. Coulibaly a sommeil ce matin
 
 ### Exercice
 

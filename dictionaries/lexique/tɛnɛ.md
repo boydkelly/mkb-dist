@@ -4,7 +4,7 @@ title: "tɛnɛ — tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, 
 description: "Forme écrite tɛnɛ : tnɛ̀, tnɛ́, tìnɛ, tɛnɛ, tɛnɛn, tɛ̀nɛ, tɛ́nɛ, tɛ́nɛn (youssouf, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

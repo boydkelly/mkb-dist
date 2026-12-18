@@ -4,7 +4,7 @@ title: "tlen — tere, teren, tlen, tlèn, tlén, tère, téren"
 description: "Forme écrite tlen : tere, teren, tlen, tlèn, tlén, tère, téren (youssouf, coulibaly ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

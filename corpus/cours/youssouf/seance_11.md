@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 11 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["interrogative","imperative","subordination"]
@@ -25,14 +25,14 @@ x-term: ["interrogative","imperative","subordination"]
 
 <!-- okf:exercise -->
 
-1. Youssouf tun ye Coulibali ya lakolifa ye wa?
+1. Youssouf tun ye Coulibaly ya lakolifa ye wa?
 2. Moustapha tun ye jɔn ya sofɛricɛ ye Bouaké ?
 3. Madou ya mobili ye jumɛn ye?
 4. Mun ne tun bɛ a ya saki kɔnɔ ?
-5. Jɔn ne tun bɛ so kɔnɔ ni Coulibali ye kunu ?
+5. Jɔn ne tun bɛ so kɔnɔ ni Coulibaly ye kunu ?
 6. Salon, i tun bɛ Abidjan wa?
 7. Bi, i tun bɛ baarakɛyɔɔrɔ la wa?
-8. Fɔlɔfɔlɔ, Coulibali tun ka bon wa?
+8. Fɔlɔfɔlɔ, Coulibaly tun ka bon wa?
 9. I ya lakolifa tun ka nyi wa?
 10. San timinin, Bouaké tun ka di wa?
 11. A y agba tun ka di kosɔbɛ wa ?
@@ -51,7 +51,7 @@ x-term: ["interrogative","imperative","subordination"]
 24. Ni kɔngɔ tun bɛ i la, i tun bena mun domun ?
 25. Ni wari tun bɛ i bolo, i tun bena mun san nyina (cette année) ?
 26. I tun ka jɔn wele kunu?
-27. Lɔgɔkun timinin, Coulibali tun ka mun san lɔgɔfɛ la?
+27. Lɔgɔkun timinin, Coulibaly tun ka mun san lɔgɔfɛ la?
 28. Youssouf tun ka mun fɔ kunu ?
 29. Salon, i tun ka baara kɛ ni jɔn ye ?
 30. Tarata lon, an tun ka julakan kalan wa?

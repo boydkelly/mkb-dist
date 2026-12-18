@@ -4,7 +4,7 @@ title: "balima — balima, bá den ma, bádema, bádima, bálema, bálima, bára
 description: "Forme écrite balima : balima, bá den ma, bádema, bádima, bálema, bálima, bárama (julakan, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -56,6 +56,7 @@ x-dicts: [julakan, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - frère, sœur
+    - *ex.* baden, badenma (fils de la mɛre)
 
 ## bálima
 

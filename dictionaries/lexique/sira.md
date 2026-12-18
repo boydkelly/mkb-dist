@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sira — nsìra, sira, sìra, síra"
-description: "Forme écrite sira : nsìra, sira, sìra, síra (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 8 sens)."
+description: "Forme écrite sira : nsìra, sira, sìra, síra (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -69,6 +69,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - tabac
     - *ex.* sirabara
       — *tabatière*
+- route, le chemin
 
 ## sìra
 

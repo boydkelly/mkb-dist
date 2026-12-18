@@ -4,7 +4,7 @@ title: "syɛdenninntuguntugun — shyɛ̀denninntuguntugun, shɛ̀denninntuguntu
 description: "Forme écrite syɛdenninntuguntugun : shyɛ̀denninntuguntugun, shɛ̀denninntuguntugun, syɛ̀denninntuguntugun, sɛ̀denninntuguntugun (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

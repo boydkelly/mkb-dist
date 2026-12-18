@@ -4,7 +4,7 @@ title: "pasa"
 description: "Entrée du lexique (sante) : pasa, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -24,6 +24,6 @@ x-dicts: [sante]
       — *il a maigri*
     - *ex.* bana y’a pasa
       — *la maladie l’a fait maigrir*
-- autres sens : maigrir
+- maigrir
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

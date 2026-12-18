@@ -9,7 +9,7 @@ tags: []
 description: "Julakan Karan"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "Language"
 x-term: ["pronouns","possession-alienable","possession-inalienable","noun-determiners","noun-articles","noun-demonstrative","noun-adjectives","verb-be-identity","noun-numbers","verb-be","tense-habitual","noun-nominalization","tense-progressive","aspect-eventual","tense-past","tense-imperfect","circumstantials-location","circumstantials-time","imperative","interrogative","subordination","comparative-superiority","comparative-equality","reported-speech"]
@@ -1798,7 +1798,7 @@ Changer les phrases en discours reporté:
 
 1. Madu ko ko i ka mario san kunu wa?
 2. Siriki ko k’a ka wari di a dencɛ Amadu ma.
-3. N y sofɛricɛ ko ko mobili can na.
+3. N ya sofɛricɛ ko ko mobili can na.
 4. Musa muso ɲiniga ko sogo bɛ sɔrɔ lɔgɔ la wa?
 5. Penda ko k’a nan na a myɛn na.
 6. Sali ko k’a kɔnɔ bena bɔ sisan.

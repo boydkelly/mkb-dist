@@ -4,7 +4,7 @@ title: "nafen — nafen, nanfen, náfen, nánfen"
 description: "Forme écrite nafen : nafen, nanfen, náfen, nánfen (youssouf, coulibaly ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

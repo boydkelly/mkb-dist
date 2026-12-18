@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 6 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -68,12 +68,12 @@ Exemples suivis explications :
 
 | (1) Youssouf bɛ seli. | Youssouf prie |
 | --- | --- |
-| (2) Coulibali tɛ sogo domun | Coulibaly ne mange pas de viande |
+| (2) Coulibaly tɛ sogo domun | Coulibaly ne mange pas de viande |
 
 Dans le premier exemple, le message implicite que l’on veut véhiculer est : « Youssouf est musulman et il effectue ses prières quotidiennes comme tout bon musulman ».
 Et non : « Youssouf est en train de prier ».
 
-Dans le deuxième exemple, le message est beaucoup plus clair : Coulibali a pour totem la viande ou Coulibaly a arrêté de manger de la viande depuis un certain temps.
+Dans le deuxième exemple, le message est beaucoup plus clair : Coulibaly a pour totem la viande ou Coulibaly a arrêté de manger de la viande depuis un certain temps.
 
 Ci-dessous des circonstants utilisés lors des échanges nécessitant l’emploi de « l’Habituel »
 

@@ -4,7 +4,7 @@ title: "kɔ́sɔkɔsɔ"
 description: "Entrée du lexique (bamadaba) : kɔ́sɔkɔsɔ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

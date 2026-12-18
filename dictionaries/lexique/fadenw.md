@@ -4,7 +4,7 @@ title: "fadenw"
 description: "Entrée du lexique (sante) : fadenw, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -19,7 +19,7 @@ x-dicts: [sante]
 
 *sante (bm)*
 
-- enfants du même père mais de mère différente
+- enfants du même père mais de mɛre différente
     - *ex.* fadenya
       — *rivalité (entre demi-frères)*
 

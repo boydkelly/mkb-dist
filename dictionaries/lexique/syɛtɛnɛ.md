@@ -4,7 +4,7 @@ title: "syɛ̀tɛ̀nɛ"
 description: "Entrée du lexique (bamadaba) : syɛ̀tɛ̀nɛ, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛya — cɛya, cɛ̀ya"
-description: "Forme écrite cɛya : cɛya, cɛ̀ya (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite cɛya : cɛya, cɛ̀ya (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - qualité d’homme, bravoure
+- sexe de l’homme : verge, pénis – en terme poli
 
 ## cɛ̀ya
 

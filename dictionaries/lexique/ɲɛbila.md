@@ -4,7 +4,7 @@ title: "ɲɛbila — ɲɛ́ bla, ɲɛ́ blà, ɲɛ́bila, ɲɛ́bìla"
 description: "Forme écrite ɲɛbila : ɲɛ́ bla, ɲɛ́ blà, ɲɛ́bila, ɲɛ́bìla (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

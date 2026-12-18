@@ -4,7 +4,7 @@ title: "da — d', da, dà, dá, dán"
 description: "Forme écrite da : d', da, dà, dá, dán (julakan, youssouf, coulibaly, sante, bamadaba ; 15 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -125,8 +125,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - bouchesyphilis endémique
-    - *ex.* a da ka di
-      — *a da ka misen = a dalaka ka tya = c’est un bavard*
+    - *ex.* a da ka di = a da ka misen = a dalaka ka tya
+      — *c’est un bavard*
     - *cf. syn.* daɲɛ = dasumalen = syphilis endémique
 
 ## dà

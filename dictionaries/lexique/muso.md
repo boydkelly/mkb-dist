@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "muso — muso, mùso"
-description: "Forme écrite muso : muso, mùso (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
+description: "Forme écrite muso : muso, mùso (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -82,14 +82,15 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - femme
-    - *ex.* musoba
-      — *brave femme (sens noble) = maîtresse (sens péjoratif)*
+    - *ex.* musoba = brave femme (sens noble)
+      — *maîtresse (sens péjoratif)*
     - *ex.* musobakɔrɔ
       — *jeune femme qui a accompli toutes les coutumes spécialement celles qui suivent l’excision*
-    - *ex.* musocɛ
-      — *mari ; muso cɛ/ salen = veuve*
+    - *ex.* musocɛ = mari ; muso cɛ/ salen
+      — *veuve*
     - *ex.* musokɛlɛ
-      — *accouchement difficile avec mort de la mère*
+      — *accouchement difficile avec mort de la mɛre*
+- épouse
 
 ## mùso
 

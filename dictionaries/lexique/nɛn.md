@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɛn — nɛ, nɛn, nɛ̀n, nɛ́n"
-description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (julakan, youssouf, coulibaly, sante ; 5 entrées, 5 sens)."
+description: "Forme écrite nɛn : nɛ, nɛn, nɛ̀n, nɛ́n (julakan, youssouf, coulibaly, sante ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -55,5 +55,6 @@ x-dicts: [julakan, youssouf, coulibaly, sante]
 *sante (bm)*
 
 - langue
+- pus
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

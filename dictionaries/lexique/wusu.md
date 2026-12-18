@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "wusu — wusi, wusu, wúsu"
-description: "Forme écrite wusu : wusi, wusu, wúsu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite wusu : wusi, wusu, wúsu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -55,9 +55,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - mijoter à la vapeur
     - *ex.* disi wusu
       — *faire des inhalations*
-    - *ex.* wusule
-      — *wusile = amputé*
+    - *ex.* wusule = wusile
+      — *amputé*
 - amputer
+- ouvrir grands les yeux
 
 ## wúsu
 

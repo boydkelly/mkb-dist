@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "malo — malo, màlo"
-description: "Forme écrite malo : malo, màlo (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 9 sens)."
+description: "Forme écrite malo : malo, màlo (julakan, youssouf, coulibaly, sante, bamadaba ; 9 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -95,6 +95,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *grain de riz ;*
     - *ex.* malo zamɛ
       — *riz préparé au beurre et au poisson sec*
+- honte
 
 ## màlo
 

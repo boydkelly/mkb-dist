@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "faa — faa, faga"
-description: "Forme écrite faa : faa, faga (sante ; 1 entrées, 1 sens)."
+description: "Forme écrite faa : faa, faga (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -22,5 +22,6 @@ x-dicts: [sante]
 *sante (bm)*
 
 - tuer, éteindre
+- grande jarre
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

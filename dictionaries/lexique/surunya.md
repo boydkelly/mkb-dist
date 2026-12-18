@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "surunya — ortho, surunya, sùrunya"
-description: "Forme écrite surunya : ortho, surunya, sùrunya (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
+description: "Forme écrite surunya : ortho, surunya, sùrunya (julakan, sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -37,6 +37,7 @@ x-dicts: [julakan, sante, bamadaba]
       — *il est court de taille*
     - *ex.* a ka surun Segu la
       — *c’est près de Segou*
+- brève durée, proximité...
 
 ## sùrunya
 

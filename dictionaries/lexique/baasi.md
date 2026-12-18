@@ -4,7 +4,7 @@ title: "baasi — baasi, báasi"
 description: "Forme écrite baasi : baasi, báasi (youssouf, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -34,6 +34,8 @@ x-dicts: [youssouf, sante, bamadaba]
 - mal, inconvénient
     - *ex.* baasima
       — *affaire causant du tort*
+    - *ex.* baasi tɛ ; o tɛ baasi ye
+      — *d’accord ; c’est entendu ; il n’y a pas d’inconvénient*
 
 ## báasi
 

@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 5 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["noun-numbers"]
@@ -27,7 +27,7 @@ A travers cette révision, l’apprenant va approfondir ses connaissances concer
 
 <!-- okf:exercise -->
 
-1. Coulibali a beaucoup des moutons
+1. Coulibaly a beaucoup des moutons
 2. Je n’ai pas de chien à la maison
 3. L’être humain a combien de pieds ?
 4. Il y a combien de semaine dans le mois ?
@@ -39,7 +39,7 @@ A travers cette révision, l’apprenant va approfondir ses connaissances concer
 10. De quoi as-tu envie/Tu as envie de quoi ?
 11. Est-ce que vous avez froid ?
 12. Combien de personnes ont faim ici ?
-13. Coulibali a sommeil ce matin
+13. Coulibaly a sommeil ce matin
 14. Certaines personnes n’ont pas de cheveux
 15. Est-ce que le fils de ton professeur à des jouets ?
 16. Est-ce que le frère de Moussa à un cuisinier ?
@@ -62,13 +62,13 @@ Objectif : Maîtriser le système de calcul en Dioula
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Coulibali** : sisɛfan den joli bɛ segi kɔnɔ?
+- **Coulibaly** : sisɛfan den joli bɛ segi kɔnɔ?
 - **Youssouf** : sisɛfan den saba
-- **Coulibali** : joli bɛ sisɛkuru kɔnɔ?
+- **Coulibaly** : joli bɛ sisɛkuru kɔnɔ?
 - **Youssouf** : sisɛfanw ka ca, n ma da lɔn
-- **Coulibali** : sisɛfan den tan
+- **Coulibaly** : sisɛfan den tan
 - **Yusuf** : N tɛ se ka jatebɔ fɔ ka se tan
-- **Coulibali** : N bena i dege
+- **Coulibaly** : N bena i dege
 
 #### Traduction du dialogue
 
@@ -76,13 +76,13 @@ Objectif : Maîtriser le système de calcul en Dioula
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Coulibali** : Combien y a-t-il d’œufs dans la corbeille ?
+- **Coulibaly** : Combien y a-t-il d’œufs dans la corbeille ?
 - **Youssouf** : Trois œufs
-- **Coulibali** : combien y en a-t-il dans le poulailler ?
+- **Coulibaly** : combien y en a-t-il dans le poulailler ?
 - **Youssouf** : Il y en a beaucoup, je ne connais pas le nombre
-- **Coulibali** : Dix œufs
+- **Coulibaly** : Dix œufs
 - **Youssouf** : Je ne sais pas compter jusqu’à dix
-- **Coulibali** : Je vais t’apprendre
+- **Coulibaly** : Je vais t’apprendre
 
 <a id="traduction-du-dialogue"></a>
 **[glossary]**

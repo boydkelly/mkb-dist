@@ -4,7 +4,7 @@ title: "balo — balo, bàlo, bálo, bálon"
 description: "Forme écrite balo : balo, bàlo, bálo, bálon (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -83,8 +83,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *il lui a donné des vivres*
     - *ex.* a mɛɛnna balo la
       — *il a vécu longtemps*
-    - *ex.* balota
-      — *vivant, animé / balobali = non vivant, inanimé*
+    - *ex.* balota=vivant, animé / balobali
+      — *non vivant, inanimé*
     - *ex.* a ka balo kɔnɔ, muso b’a den balo ni sinji ye
       — *pendant sa vie la femme nourrit son enfant avec le lait du sein*
 - vivre, vie

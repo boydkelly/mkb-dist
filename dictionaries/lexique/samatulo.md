@@ -4,7 +4,7 @@ title: "samatulo — sàma tlo, sàmatulo"
 description: "Forme écrite samatulo : sàma tlo, sàmatulo (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

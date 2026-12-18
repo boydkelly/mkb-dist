@@ -4,7 +4,7 @@ title: "bɔnkan"
 description: "Entrée du lexique (sante) : bɔnkan, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "tiyɛn"
-description: "Entrée du lexique (sante) : tiyɛn, 3 sens."
+title: "tiyɛn — cɛn, tiyɛn, tiɲɛ"
+description: "Forme écrite tiyɛn : cɛn, tiyɛn, tiɲɛ (sante ; 1 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -12,7 +12,10 @@ x-lang: bm
 x-langs: [bm]
 x-form: "tiyɛn"
 x-form-loose: "tiyen"
-x-surfaces: ["tiyɛn"]
+x-surfaces:
+  - "cɛn"
+  - "tiyɛn"
+  - "tiɲɛ"
 x-dicts: [sante]
 ---
 
@@ -25,7 +28,6 @@ x-dicts: [sante]
       — *c’est vrai !*
     - *ex.* tiyɛn t’i bolo
       — *tu n’as pas raison*
-- raison VARIANTE(S)
-- : tiɲɛ, cɛn
+- raison
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "fiyɛrɛ"
-description: "Entrée du lexique (sante) : fiyɛrɛ, 1 sens."
+description: "Entrée du lexique (sante) : fiyɛrɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -21,5 +21,6 @@ x-dicts: [sante]
 *sante (bm)*
 
 - nouvelle peau après une blessure
+- éclat, fragment..
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

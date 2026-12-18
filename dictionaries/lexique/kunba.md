@@ -4,7 +4,7 @@ title: "kunba — kunba, kùnba"
 description: "Forme écrite kunba : kunba, kùnba (julakan, sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -31,8 +31,8 @@ x-dicts: [julakan, sante, bamadaba]
 *sante (bm)*
 
 - Gros
-    - *ex.* kunbaya
-      — *grosseur, faire grossira ka kunba = il est gros*
+    - *ex.* kunbaya = grosseur, faire grossira ka kunba
+      — *il est gros*
 
 ## kùnba
 

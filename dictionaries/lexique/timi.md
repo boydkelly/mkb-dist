@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "timi — timi, tími"
-description: "Forme écrite timi : timi, tími (julakan, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite timi : timi, tími (julakan, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -33,6 +33,7 @@ x-dicts: [julakan, sante, bamadaba]
 - doux au goût
     - *ex.* timiya
       — *douceur (au goût)*
+- gencive
 
 ## tími
 

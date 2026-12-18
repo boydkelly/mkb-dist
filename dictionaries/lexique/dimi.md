@@ -4,7 +4,7 @@ title: "dimi — dimi, dimiya, dìmi, dími, dímin"
 description: "Forme écrite dimi : dimi, dimiya, dìmi, dími, dímin (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -102,7 +102,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *se venger*
     - *ex.* dimi don
       — *éprouver de la rancœur*
-- autres sens : rancœur, amertume...
+- rancœur, amertume...
 
 ## dími
 

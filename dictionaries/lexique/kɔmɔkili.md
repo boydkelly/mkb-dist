@@ -4,7 +4,7 @@ title: "kɔmɔkili — kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkili, kɔ́mɔkìli"
 description: "Forme écrite kɔmɔkili : kɔmɔkili, kɔ̀mɔkili, kɔ́mɔkili, kɔ́mɔkìli (julakan, sante, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "baga — baga, bwà, bàa, bàga, bága"
-description: "Forme écrite baga : baga, bwà, bàa, bàga, bága (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
+description: "Forme écrite baga : baga, bwà, bàa, bàga, bága (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 14 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -80,6 +80,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - poison, venin
+- offenser, outrager
 
 ## bàga
 

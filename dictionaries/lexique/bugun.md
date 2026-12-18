@@ -4,7 +4,7 @@ title: "bugun — bugun, bùgu, bùgun, búgun, dúgun"
 description: "Forme écrite bugun : bugun, bùgu, bùgun, búgun, dúgun (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 18 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

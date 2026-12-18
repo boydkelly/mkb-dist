@@ -4,7 +4,7 @@ title: "kɛtɛkɛtɛ"
 description: "Entrée du lexique (sante) : kɛtɛkɛtɛ, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -21,6 +21,6 @@ x-dicts: [sante]
 *sante (bm)*
 
 - tousser d’une manière longue et continuelle
-- autre sens : coqueluche
+- coqueluche
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

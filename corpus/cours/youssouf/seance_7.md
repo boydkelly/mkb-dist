@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 7 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["tense-habitual","tense-progressive"]
@@ -32,7 +32,7 @@ Traduire les phrases suivantes :
 1. Je ne suis pas musulman, je bois l’alcool.
 2. L’ami de Siriki ne mange pas la viande de porc.
 3. Le petit frère de ma femme ne travaille pas samedi et dimanche.
-4. Coulibali apprend le dioula tous les samedis.
+4. Coulibaly apprend le dioula tous les samedis.
 5. Ali cultive du mil chaque année.
 6. La mère de mon ami cuisine très souvent.
 7. Les enfants jouent au foot tous les jours.
@@ -41,7 +41,7 @@ Traduire les phrases suivantes :
 1. n tɛ silama ye; n bɛ dɔrɔ min
 2. Siriki tericɛ tɛ lɛsɔgɔ domu
 3. n ya musuodɔgɔcɛ tɛ bara kɛ samedilon ne dimansilon
-4. Coulibali bɛ julakan karan samedi bɛɛ
+4. Coulibaly bɛ julakan karan samedi bɛɛ
 5. Ali bɛ ɲɔ sɛnɛ saan bɛɛ
 6. n tericɛ bamuso bɛ tobali kɛ tuma dɔw
 7. denminsenw bɛ balɔn tan lon bɛɛ
@@ -56,7 +56,7 @@ Proposez des réponses à ses questions
 1. Bagan jumɛn tɛ sogo domun ?
 2. Mɔgɔ jumɛn tɛ dɔrɔ min ?
 3. I bɛ sogo san jɔn fɛ/bolo lɔgɔfɛ la ?
-4. Coulibali bɛ zagamɛn domun wa ?
+4. Coulibaly bɛ zagamɛn domun wa ?
 5. Adamanden bɛ mun kɛ lon bɛɛ?
 6. Ile bɛ mun domun lon bɛɛ sɔgɔma ?
 7. Sanji bɛ ben tuman caman Buake wa ?

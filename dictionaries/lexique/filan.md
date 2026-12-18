@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "filan — filan, flán, fílan"
-description: "Forme écrite filan : filan, flán, fílan (sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite filan : filan, flán, fílan (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -29,6 +29,7 @@ x-dicts: [sante, bamadaba]
       — *classe d’âge, promotion*
     - *ex.* filanfilan
       — *indécision, perplexité, hésitation*
+- camarade du même âge, de même promotion
 
 ## fílan
 

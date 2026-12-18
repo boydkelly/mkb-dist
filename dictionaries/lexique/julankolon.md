@@ -4,7 +4,7 @@ title: "julankolon — julankolon, jù rɔn kolon, jùlankolon"
 description: "Forme écrite julankolon : julankolon, jù rɔn kolon, jùlankolon (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

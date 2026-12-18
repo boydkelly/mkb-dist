@@ -4,7 +4,7 @@ title: "cɛ̀jɛ̀kima"
 description: "Entrée du lexique (bamadaba) : cɛ̀jɛ̀kima, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

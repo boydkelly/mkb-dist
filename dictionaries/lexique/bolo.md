@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "bolo — bolo, bólo"
-description: "Forme écrite bolo : bolo, bólo (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
+description: "Forme écrite bolo : bolo, bólo (youssouf, coulibaly, sante, bamadaba ; 6 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -60,8 +60,9 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
       — *faire signe à quelqu'un*
     - *ex.* bolo da... da la
       — *mettre la main sur la bouche en signe de grande surprise*
-    - *ex.* fabolo
-      — *génération des pères - a bolo bi ji la = elle a ses règles*
+    - *ex.* fabolo = génération des pɛres - a bolo bi ji la
+      — *elle a ses règles*
+- branche généalogique
 
 ## bólo
 

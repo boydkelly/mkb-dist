@@ -4,7 +4,7 @@ title: "denjɔbaliya — denjɔbaliya, dénjɔbaliya"
 description: "Forme écrite denjɔbaliya : denjɔbaliya, dénjɔbaliya (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -22,7 +22,7 @@ x-dicts: [sante, bamadaba]
 
 *sante (bm)*
 
-- toutes les causes de mortalité infantile et juvénile survenant chez les enfants d’une même mère
+- toutes les causes de mortalité infantile et juvénile survenant chez les enfants d’une même mɛre
 
 ## dénjɔbaliya
 

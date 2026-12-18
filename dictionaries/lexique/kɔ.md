@@ -4,7 +4,7 @@ title: "kɔ — kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́"
 description: "Forme écrite kɔ : kwɔ, kwɔ̀, kwɔ́, kɔ, kɔɔ, kɔ̀, kɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -109,7 +109,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 
 - dos
     - *ex.* ba bɛ den bamu a kɔ la
-      — *la mère porte son enfant sur le dos*
+      — *la mɛre porte son enfant sur le dos*
     - *ex.* a kɔ b’a dimi
       — *il a mal au dos*
     - *ex.* i kɔ don

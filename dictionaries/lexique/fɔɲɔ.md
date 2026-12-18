@@ -4,7 +4,7 @@ title: "fɔɲɔ — fɔnyɔ, fɔɲɔ, fɔ́ɲɔ"
 description: "Forme écrite fɔɲɔ : fɔnyɔ, fɔɲɔ, fɔ́ɲɔ (julakan ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

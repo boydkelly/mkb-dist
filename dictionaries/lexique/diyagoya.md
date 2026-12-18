@@ -4,7 +4,7 @@ title: "diyagoya — dí ya ko ya, díyagoya, díyakoya, já ko ya, jágoya, já
 description: "Forme écrite diyagoya : dí ya ko ya, díyagoya, díyakoya, já ko ya, jágoya, jákoya (bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

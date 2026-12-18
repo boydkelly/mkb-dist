@@ -4,7 +4,7 @@ title: "kumu — kumu, kùmu, kùmun, kúmu"
 description: "Forme écrite kumu : kumu, kùmu, kùmun, kúmu (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -74,8 +74,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *ce poisson est gâté ;*
     - *ex.* futeni bɛ nɔnɔ ni sogo kumu
       — *la chaleur fait aigrir le lait et gâter la viande ;*
-    - *ex.* kumuya
-      — *kumuleya = aigreur ;*
+    - *ex.* kumuya = kumuleya
+      — *aigreur ;*
 
 ## kùmu
 

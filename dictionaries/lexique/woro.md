@@ -4,7 +4,7 @@ title: "woro — woro, wònton, wòro, wóro"
 description: "Forme écrite woro : woro, wònton, wòro, wóro (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

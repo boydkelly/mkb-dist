@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "san — san, sanji, sankolo, sàn, sànga, sán, sánkolo"
-description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 14 sens)."
+description: "Forme écrite san : san, sanji, sankolo, sàn, sànga, sán, sánkolo (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 15 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -119,6 +119,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - pluie
     - *ex.* san bɛ na
       — *la pluie vient*
+- haut, ciel...
 
 ## sàn
 

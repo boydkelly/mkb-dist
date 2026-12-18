@@ -4,7 +4,7 @@ title: "ɲigin — ɲigin, ɲígin, ɲúgu, ɲúgun"
 description: "Forme écrite ɲigin : ɲigin, ɲígin, ɲúgu, ɲúgun (sante, bamadaba ; 4 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

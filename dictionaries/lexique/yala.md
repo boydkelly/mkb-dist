@@ -4,7 +4,7 @@ title: "yala — yáa, yála, yálama, yáli, yálima"
 description: "Forme écrite yala : yáa, yála, yálama, yáli, yálima (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

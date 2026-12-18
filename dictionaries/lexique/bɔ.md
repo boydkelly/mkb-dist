@@ -4,7 +4,7 @@ title: "bɔ — bwɔ̀, bɔ, bɔ̀, bɔ́"
 description: "Forme écrite bɔ : bwɔ̀, bɔ, bɔ̀, bɔ́ (julakan, youssouf, coulibaly, sante, bamadaba ; 8 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -191,10 +191,10 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - ressembler
-    - *ex.* bɔ fɛ
-      — *ressembler, bɔ kan = se produire*
-    - *ex.* bɔ la
-      — *sortir ; - bɔ ye = rendre visite à*
+    - *ex.* bɔ fɛ = ressembler, bɔ kan
+      — *se produire*
+    - *ex.* bɔ la = sortir ; - bɔ ye
+      — *rendre visite à*
     - *ex.* a bɔra u ka foro la
       — *ils sont partis à leurs champs*
     - *ex.* u bɛ bɔ mɔgɔkɔrɔw bɛɛ la
@@ -205,6 +205,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *personne ne nous rend visite*
     - *ex.* tile bɔra
       — *le soleil est levé (il fait chaud)*
+    - *ex.* nin bɔra ne la fɔlɔ j’ai déjà eu ça (cette maladie)
     - *ex.* fini bɔ
       — *déshabiller*
 - sortir, rendre visite à.

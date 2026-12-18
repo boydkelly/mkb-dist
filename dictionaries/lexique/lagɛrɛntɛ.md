@@ -4,7 +4,7 @@ title: "lagɛrɛntɛ — lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ
 description: "Forme écrite lagɛrɛntɛ : lá gwɛ̀rɛntɛ, lágɛ̀rɛntɛ, rɔ́ gwɛ̀rɛntɛ, rɔ́ gɛ̀rɛntɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

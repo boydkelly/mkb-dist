@@ -4,7 +4,7 @@ title: "kan — kaan, kan, kàn, kán, kɛ́n"
 description: "Forme écrite kan : kaan, kan, kàn, kán, kɛ́n (julakan, youssouf, coulibaly, sante, bamadaba ; 16 entrées, 19 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -179,7 +179,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Cou
-- autres sens : langage
+- langage
 
 ## kàn
 

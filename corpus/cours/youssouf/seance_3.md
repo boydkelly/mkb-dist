@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 3 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["verb-be-locative","verb-be-identity","verb-be-qualitative"]
@@ -36,16 +36,16 @@ Veuillez trouver ci-dessous les différents contextes d’emploi :
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Youssouf** : I ni sɔgɔma Coulibali
-- **Coulibali** : N’ba, i ni sɔgɔma
+- **Youssouf** : I ni sɔgɔma Coulibaly
+- **Coulibaly** : N’ba, i ni sɔgɔma
 - **Youssouf** : Hɛrɛ bɛ?
-- **Coulibali** : Hɛrɛ, i bɛ mini ?
+- **Coulibaly** : Hɛrɛ, i bɛ mini ?
 - **Youssouf** : N bɛ so kɔnɔ
-- **Coulibali** : I bɛ so kɔnɔ ni jɔn ye?
+- **Coulibaly** : I bɛ so kɔnɔ ni jɔn ye?
 - **Youssouf** : N bɛ ni n ya sofɛricɛ ye so kɔnɔ. Ile do?
-- **Coulibali** : Ne bɛ ni n ya wulu ye
+- **Coulibaly** : Ne bɛ ni n ya wulu ye
 - **Youssouf** : Ayiwa, k’an bɛ
-- **Coulibali** : K’an bɛ Youssouf
+- **Coulibaly** : K’an bɛ Youssouf
 
 « bɛ » dans un contexte de localisation traduit le verbe être en dioula de Côte d’Ivoire.
 Sa forme negative est « tɛ »
@@ -55,7 +55,7 @@ Sa forme negative est « tɛ »
 - N bɛ baarakɛyɔrɔ la
 - Ali bɛ so kɔnɔ
 - Moussa bɛ a ya butiki kɔnɔ
-- Coulibali bɛ Bouaké
+- Coulibaly bɛ Bouaké
 - Youssouf bɛ Abidjan
 - A bɛ ni a muso ye Canada
 - Daresalam limamu bɛ misiri kɔnɔ
@@ -107,13 +107,13 @@ Il s’agit des différentes unités de la langue qui permettent de situer les �
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Coulibali** : I ni sɔgɔma, n balimancɛ
+- **Coulibaly** : I ni sɔgɔma, n balimancɛ
 - **Youssouf** : N’ba i ni sɔgɔma. Hɛrɛ bɛ ?
-- **Coulibali** : Hɛrɛ, hakɛto I tɔgɔ ye di?
+- **Coulibaly** : Hɛrɛ, hakɛto I tɔgɔ ye di?
 - **Youssouf** : N tɔgɔ ye Youssouf, ile do?
-- **Coulibali** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
+- **Coulibaly** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
 - **Youssouf** : Ne ye Moussa tericɛ ye. N bɛ bɔ Faransi, ile do?
-- **Coulibali** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
+- **Coulibaly** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
 - **Youssouf** : O bɛɛ bɛ Kɔdiwari yan
 
 Dans le contexte de la présentation, le verbe être est matérialisé par la forme discontinue « ye….ye ». La forme négative est « tɛ….ye »
@@ -128,7 +128,7 @@ Dans le contexte de la présentation, le verbe être est matérialisé par la fo
 6. Aminata ye gbakɛla ye
 7. Cɛ nin ye Assetou facɛ ye
 8. Barakissa ye Alidou muso ye
-9. Coulibali ye Youssouf ya kalanden ye
+9. Coulibaly ye Youssouf ya kalanden ye
 10. Birahima ye Minisiri ya sofɛricɛ ye
 
 Lire les formes négatives de ces phrases
@@ -171,13 +171,13 @@ Phrases à traduire
 **[dialogue]**
 <!-- okf:dialogue -->
 
-- **Coulibali** : I ni sɔgɔma, n balenmancɛ
+- **Coulibaly** : I ni sɔgɔma, n balenmancɛ
 - **Youssouf** : N’ba i ni sɔgɔma. Hɛrɛ bɛ ?
-- **Coulibali** : Hɛrɛ, hakɛto I tɔgɔ ye di?
+- **Coulibaly** : Hɛrɛ, hakɛto I tɔgɔ ye di?
 - **Youssouf** : N tɔgɔ ye Youssouf, ile do?
-- **Coulibali** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
+- **Coulibaly** : Ne tɔgɔ ye Coulibali. Ile ye jɔn tericɛ ye?
 - **Youssouf** : Ne ye Moussa tericɛ ye. N bɛ bɔ Faransi, ile do?
-- **Coulibali** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
+- **Coulibaly** : Ne bɛ bɔ kɔdiwari. I baarakɛɲɔgɔnw bɛ Faransi walima Kɔdiwari ?
 
 Dans le cadre de la description d’un objet, d’une personne ou de valeurs abstraites, le verbe être est marqué par « ka ».
 Sa forme négative est « ma »
@@ -186,7 +186,7 @@ Sa forme négative est « ma »
 
 1. Ali muso dɔgɔcɛ ka bon
 2. N ya lakɔlifa ka jan
-3. Coulibali ka ɲi kosɔbɛ
+3. Coulibaly ka ɲi kosɔbɛ
 4. Fanta cɛ ka jugu kojugu
 5. Alimata ya gba ka di dêh
 6. Legilisi ka surun a ya so la
@@ -223,7 +223,7 @@ Je me présente :
 8. L’Anglais est ma langue maternelle.
 
 1. A ni sɔgɔma
-2. N tɔgɔ ye Coulibali
+2. N tɔgɔ ye Coulibaly
 3. N be bɔ Canada.
 4. N ye ali facɛ ye.
 5. N facɛ be Abidjan

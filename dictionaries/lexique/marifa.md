@@ -4,7 +4,7 @@ title: "marifa — marfa, marifa, màrafa, màrfa, màrifa"
 description: "Forme écrite marifa : marfa, marifa, màrafa, màrfa, màrifa (julakan, youssouf, coulibaly, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

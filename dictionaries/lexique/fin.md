@@ -4,7 +4,7 @@ title: "fin — fin, fìn"
 description: "Forme écrite fin : fin, fìn (julakan, youssouf, coulibaly, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

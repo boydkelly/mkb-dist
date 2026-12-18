@@ -4,7 +4,7 @@ title: "dusukun — dusukun, dùsukun"
 description: "Forme écrite dusukun : dusukun, dùsukun (julakan, sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -28,7 +28,7 @@ x-dicts: [julakan, sante, bamadaba]
 
 *sante (bm)*
 
-- cœur ; autres sens : courage, cœur, ardeur...
+- cœur
     - *ex.* dusukundimi
       — *maux de cœur*
     - *ex.* dusukunnakaliya
@@ -37,7 +37,7 @@ x-dicts: [julakan, sante, bamadaba]
       — *sentiments, opinions*
     - *ex.* dusukuɲɛrɛyɛrɛ
       — *palpitations cardiaques, grande perplexité*
-- ORIGINE dusu = cœur
+- courage, cœur, ardeur...
 
 ## dùsukun
 

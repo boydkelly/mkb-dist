@@ -4,7 +4,7 @@ title: "ɲɛkelen — ɲɛkelen, ɲɛkelennin, ɲɛ́kelen"
 description: "Forme écrite ɲɛkelen : ɲɛkelen, ɲɛkelennin, ɲɛ́kelen (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "dɔgɔnin — dwá nin, dɔ́gɔnin, jwá nin"
 description: "Forme écrite dɔgɔnin : dwá nin, dɔ́gɔnin, jwá nin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

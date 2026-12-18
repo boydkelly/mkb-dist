@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "cɛmancɛ — cámancɛ, cɛmacɛ, cɛmancɛ, cɛ́mancɛ"
-description: "Forme écrite cɛmancɛ : cámancɛ, cɛmacɛ, cɛmancɛ, cɛ́mancɛ (sante, bamadaba ; 2 entrées, 3 sens)."
+description: "Forme écrite cɛmancɛ : cámancɛ, cɛmacɛ, cɛmancɛ, cɛ́mancɛ (sante, bamadaba ; 2 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -26,6 +26,7 @@ x-dicts: [sante, bamadaba]
 
 - tronc
 - milieu
+- maladie des petites entorses à la colonne vertébrale et au tronc
 
 ## cɛ́mancɛ
 

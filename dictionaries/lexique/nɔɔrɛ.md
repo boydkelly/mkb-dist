@@ -4,7 +4,7 @@ title: "nɔɔrɛ — nɔ̀ɔrɔ, nɔ̀ɔrɛ, nɔ́rɔdi, nɔ́ɔrɔ, nɔ́ɔrɛ"
 description: "Forme écrite nɔɔrɛ : nɔ̀ɔrɔ, nɔ̀ɔrɛ, nɔ́rɔdi, nɔ́ɔrɔ, nɔ́ɔrɛ (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

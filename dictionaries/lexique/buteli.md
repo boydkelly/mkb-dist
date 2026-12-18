@@ -4,7 +4,7 @@ title: "buteli — buteli, búteli"
 description: "Forme écrite buteli : buteli, búteli (julakan, youssouf ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

@@ -4,7 +4,7 @@ title: "fununbana"
 description: "Entrée du lexique (sante) : fununbana, 2 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -20,6 +20,7 @@ x-dicts: [sante]
 *sante (bm)*
 
 - œdèmes
+    - *ex.* fari bɛɛfunun
 - abcès
     - *cf. syn.* funun = farilafa = gonglé
 

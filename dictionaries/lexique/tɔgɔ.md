@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "tɔgɔ — twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ"
-description: "Forme écrite tɔgɔ : twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
+description: "Forme écrite tɔgɔ : twa, twà, twá, tɔgɔ, tɔ̀gɔ, tɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -73,6 +73,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *vrai nom ;*
     - *ex.* tɔgɔ tan
       — *sans nom*
+- nom, appellation, prénom, réputation
 
 ## tɔ̀gɔ
 

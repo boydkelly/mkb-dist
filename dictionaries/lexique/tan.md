@@ -4,7 +4,7 @@ title: "tan — ntàn, tan, tàn, tán"
 description: "Forme écrite tan : ntàn, tan, tàn, tán (julakan, youssouf, coulibaly, bamadaba ; 8 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

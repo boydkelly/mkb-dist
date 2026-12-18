@@ -4,7 +4,7 @@ title: "so — so, soo, sò, só"
 description: "Forme écrite so : so, soo, sò, só (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

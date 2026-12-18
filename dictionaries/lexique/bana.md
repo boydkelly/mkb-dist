@@ -4,7 +4,7 @@ title: "bana — bana, banan, bàana, bàna, bànan, bána, bánan, mána"
 description: "Forme écrite bana : bana, banan, bàana, bàna, bànan, bána, bánan, mána (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -74,14 +74,14 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - maladie
-    - *ex.* bana y’a sɔrɔ
-      — *bana y’a minɛ = bana bir’a kan = il est tombé malade*
-    - *ex.* bana ma kun a la
-      — *bana ma ɲa = il est mort*
+    - *ex.* bana y’a sɔrɔ = bana y’a minɛ = bana bir’a kan
+      — *il est tombé malade*
+    - *ex.* bana ma kun a la =bana ma ɲa
+      — *il est mort*
     - *ex.* a banalen
       — *il est malade*
-    - *ex.* bana y’a minɛ
-      — *bana y’a sɔrɔ = il est tombé malade*
+    - *ex.* bana y’a minɛ = bana y’a sɔrɔ
+      — *il est tombé malade*
     - *ex.* bana bi na kan
       — *il est tombé subitement malade*
     - *ex.* bana ma kun ala

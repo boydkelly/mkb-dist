@@ -4,7 +4,7 @@ title: "faamu — faamu, famu, fàamu"
 description: "Forme écrite faamu : faamu, famu, fàamu (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -50,8 +50,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Comprendre
-    - *ex.* aamuya
-      — *compréhension, intelligence vive - y’a famu = j’ai compris*
+    - *ex.* aamuya = compréhension, intelligence vive - y’a famu
+      — *j’ai compris*
 
 ## fàamu
 

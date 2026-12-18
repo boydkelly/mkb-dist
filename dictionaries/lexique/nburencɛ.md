@@ -4,7 +4,7 @@ title: "nburencɛ — nbrén cɛ, nbúrencɛ"
 description: "Forme écrite nburencɛ : nbrén cɛ, nbúrencɛ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

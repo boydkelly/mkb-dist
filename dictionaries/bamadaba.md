@@ -4,7 +4,7 @@ title: "Bambadaba - Dictionnaire électronique bambara-français"
 description: "Dictionnaire Bambara du Corpus bambara de référence"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 x-author: "Bailleul, Charles, Davydov, Artem, Erman, Anna, Maslinsky, Kirill, Méric, Jean-Jacques, Vydrin, Valentin"
 x-lang: bm
 x-langs: [bm, fr]

@@ -4,7 +4,7 @@ title: "rɔ — lɔ́, nɔ́, rɔ́"
 description: "Forme écrite rɔ : lɔ́, nɔ́, rɔ́ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

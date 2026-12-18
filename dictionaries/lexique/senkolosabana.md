@@ -4,7 +4,7 @@ title: "senkolosabana — senkolosabana, sensabana, sènkolosabana"
 description: "Forme écrite senkolosabana : senkolosabana, sensabana, sènkolosabana (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

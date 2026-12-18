@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "sɛgɛn — sɛgɛn, sɛngɛn, sɛ̀gɛn"
-description: "Forme écrite sɛgɛn : sɛgɛn, sɛngɛn, sɛ̀gɛn (sante, bamadaba ; 3 entrées, 3 sens)."
+description: "Forme écrite sɛgɛn : sɛgɛn, sɛngɛn, sɛ̀gɛn (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -32,8 +32,9 @@ x-dicts: [sante, bamadaba]
       — *un pauvre, miséreux*
     - *ex.* i ni sɛngɛn !
       — *salut ! ;*
-    - *ex.* sɛngɛn bɛ n’na
-      — *n’sèngènna = je suis fatigué, malheureux*
+    - *ex.* sɛngɛn bɛ n’na = n’sɛngɛnna
+      — *je suis fatigué, malheureux*
+- pauvreté, la misère
 
 ## sɛ̀gɛn
 

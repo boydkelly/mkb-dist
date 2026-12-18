@@ -4,7 +4,7 @@ title: "sɔsɔ — sɔsɔ, sɔ̀sɔ, sɔ́nsɔn, sɔ́sɔ"
 description: "Forme écrite sɔsɔ : sɔsɔ, sɔ̀sɔ, sɔ́nsɔn, sɔ́sɔ (julakan, youssouf, coulibaly, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

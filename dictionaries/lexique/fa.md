@@ -4,7 +4,7 @@ title: "fa — fa, faa, facɛ, fà, fàcɛ, fá"
 description: "Forme écrite fa : fa, faa, facɛ, fà, fàcɛ, fá (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -92,7 +92,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *oncle paternel (plus âgé que le père)*
     - *ex.* fa nincinin
       — *oncle paternel (plus jeune que le père)*
-- autres sens = père et tous les oncles paternels
+- père et tous les oncles paternels
 
 ## fà
 

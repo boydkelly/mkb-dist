@@ -4,7 +4,7 @@ title: "Approche lexicale du corps souffrant en langue bambara"
 description: "Approche lexicale du corps souffrant en langue bambara"
 generated:
   by: process:scripts/okf-dicts.sh
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 x-author: "Yannick Jaffré, Francis Segond"
 x-lang: bm
 x-langs: [bm, fr]
@@ -35,11 +35,14 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ala | ngala
 * Dieu (bénédictions....
-> *Exemple :* Ala k’i / dɛmɛ !\
-> | Ala maa i dèmèna ! = que Dieu t’aide !
+> *Exemple :* Ala k’i / dɛmɛ ! = Ala maa i dɛmɛna !\
+> | que Dieu t’aide !
 
 > *Exemple :* ni Ala sɔnna...\
 > | si Dieu veut !
+
+> *Exemple :* ne ni Ala cɛ !\
+> | je le jure devant Dieu (entre moi et Dieu)
 
 > *Exemple :* Ala sago, aw sago !\
 > | (volonté de Dieu... votre volonté) paroles de conclusion ou d’introduction dans les palabres... l’orateur s’en remet à l’auditoire
@@ -102,21 +105,21 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ba
 * bourbillon d’un furoncle.
- - autres sens : mère
+* mɛre
 
 ### baa
 * terme de respect pour “papa”
 > *Exemple :* baakôrô\
-> | l’aîné des pères
+> | l’aîné des pɛres
 
 > *Exemple :* baancinin\
-> | cadet des pères
+> | cadet des pɛres
 
 ### baara
 * soigner
- - autres sens : travail, travailler
 > *Exemple :* jolida baara\
 > | soigner une plaie
+* travail, travailler
 
 ### baarada
 * endroit où l’on travaille, service
@@ -133,6 +136,9 @@ tags: [dictionary, vocabulary, automated-export]
 * mal, inconvénient
 > *Exemple :* baasima\
 > | affaire causant du tort
+
+> *Exemple :* baasi tɛ ; o tɛ baasi ye\
+> | d’accord ; c’est entendu ; il n’y a pas d’inconvénient
 
 ### baba
 * papa
@@ -157,7 +163,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### baga
 * poison, venin
- - autres sens : offenser, outrager
+* offenser, outrager
 
 ### bagandɔkɔtɔrɔ
 * vétérinaire
@@ -180,7 +186,7 @@ tags: [dictionary, vocabulary, automated-export]
 * paludisme chronique
  - maladie de l’enfant
  - **Symptômes :** vomissement ; fièvre au long cours, hypersomnie, cheveux secs, selles mousseuses et ictère
- - **Causes :** c’est une maladie congénitale (l’enfant est contaminé dans le ventre de sa mère)
+ - **Causes :** c’est une maladie congénitale (l’enfant est contaminé dans le ventre de sa mɛre)
  - *cf. syn.* sumaya, misikolo, dusubi
 
 ### bagitɔ
@@ -200,7 +206,7 @@ tags: [dictionary, vocabulary, automated-export]
  - *cf. syn.* nparanca
 
 ### bakɔrɔ
-* vieille mère
+* vieille mɛre
  - la plus âgée des mères de la grande famille
 
 ### balaɲamakɔnɔdimi
@@ -218,6 +224,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### balima
 * frère, sœur
+> *Exemple :* baden, badenma (fils de la mɛre)\
+> | 
 
 ### balo
 * nourriture, vivre, subsistance
@@ -227,8 +235,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* a mɛɛnna balo la\
 > | il a vécu longtemps
 
-> *Exemple :* balota\
-> | vivant, animé / balobali = non vivant, inanimé
+> *Exemple :* balota=vivant, animé / balobali\
+> | non vivant, inanimé
 
 > *Exemple :* a ka balo kɔnɔ, muso b’a den balo ni sinji ye\
 > | pendant sa vie la femme nourrit son enfant avec le lait du sein
@@ -249,17 +257,17 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bana
 * maladie
-> *Exemple :* bana y’a sɔrɔ\
-> | bana y’a minɛ = bana bir’a kan = il est tombé malade
+> *Exemple :* bana y’a sɔrɔ = bana y’a minɛ = bana bir’a kan\
+> | il est tombé malade
 
-> *Exemple :* bana ma kun a la\
-> | bana ma ɲa = il est mort
+> *Exemple :* bana ma kun a la =bana ma ɲa\
+> | il est mort
 
 > *Exemple :* a banalen\
 > | il est malade
 
-> *Exemple :* bana y’a minɛ\
-> | bana y’a sɔrɔ = il est tombé malade
+> *Exemple :* bana y’a minɛ = bana y’a sɔrɔ\
+> | il est tombé malade
 
 > *Exemple :* bana bi na kan\
 > | il est tombé subitement malade
@@ -341,8 +349,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bancinin | banincinin
 * femme du frère cadet du père
-* jeune coépouse de la mère
-* sœur cadette de la mère
+* jeune coépouse de la mɛre
+* sœur cadette de la mɛre
 
 ### banda
 * Proéminent.
@@ -383,8 +391,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bangejoli
 * sang qui coule au moment des couches
-> *Exemple :* a ka bange banna\
-> | a ka bange jɔra = bange tigèr’a la = elle est dans la ménopause
+> *Exemple :* a ka bange banna = a ka bange jɔra = bange tigɛr’a la\
+> | elle est dans la ménopause
 
 ### bangejɔ
 * ménopause
@@ -476,7 +484,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* a y’a ka bana basi\
 > | il a soigné sa maladie
 * fétiche en général, médicament ou poison
- - autres sens :soigner
+* soigner
 
 ### basibonbanbali | basibon
 * polyménorrhée
@@ -540,8 +548,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### benkɛ
 * oncle maternel
-> *Exemple :* benkɛ de\
-> | beni de = cousin, cousine (enfant d’un oncle maternel)
+> *Exemple :* benkɛ de = beni de\
+> | cousin, cousine (enfant d’un oncle maternel)
 
 ### bɛdɛbɛdɛbɛdɛ
 * évoque une grande transpiration
@@ -550,7 +558,7 @@ tags: [dictionary, vocabulary, automated-export]
 * oncle maternel
 
 ### bɛɛnna
-* lieu d’origine de la mère
+* lieu d’origine de la mɛre
 
 ### bɛɛnni
 * neveu ou nièce
@@ -588,6 +596,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bibɔrɔnnaden
 * enfant nourri au biberon
+
+### bila a dan na
+* isoler, mettre à l’écart, mise en quarantaine
 > *Exemple :* banabagatɔ ka bila a dan na\
 > | le malade doit être isolé, mis à l’écart ou en quarantaine
 
@@ -624,8 +635,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### biɲɛ | biyɛn
 * foie
-* 
- - autres sens : seringue ; « aussi aiguille et un instrument pour se détresser »
+* seringue ; « aussi aiguille et un instrument pour se détresser »
 
 ### biɲɛdimi
 * maladie du foie
@@ -770,10 +780,9 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* bolo da... da la\
 > | mettre la main sur la bouche en signe de grande surprise
 
-> *Exemple :* fabolo\
-> | génération des pères - a bolo bi ji la = elle a ses règles
-* 
- - autres sens : branche généalogique
+> *Exemple :* fabolo = génération des pɛres - a bolo bi ji la\
+> | elle a ses règles
+* branche généalogique
 
 ### bolobɔ
 * permettre à quelqu'un de se reposer
@@ -893,6 +902,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bolongɔnikunba
 * pouce
+
+### bolongɔnisinlaban
+* auriculaire
 
 ### bolonɔn
 * maladie causée par les esprits, envoyée par les marabouts ou les féticheurs qui ont “travaillé” pour des gens contre leurs ennemis
@@ -1024,11 +1036,11 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bɔ
 * ressembler
-> *Exemple :* bɔ fɛ\
-> | ressembler, bɔ kan = se produire
+> *Exemple :* bɔ fɛ = ressembler, bɔ kan\
+> | se produire
 
-> *Exemple :* bɔ la\
-> | sortir ; - bɔ ye = rendre visite à
+> *Exemple :* bɔ la = sortir ; - bɔ ye\
+> | rendre visite à
 
 > *Exemple :* a bɔra u ka foro la\
 > | ils sont partis à leurs champs
@@ -1045,6 +1057,9 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* tile bɔra\
 > | le soleil est levé (il fait chaud)
 
+> *Exemple :* nin bɔra ne la fɔlɔ j’ai déjà eu ça (cette maladie)\
+> | 
+
 > *Exemple :* fini bɔ\
 > | déshabiller
 * sortir, rendre visite à.
@@ -1060,8 +1075,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### bɔnɛ | bunɛ | bono
 * malheur, dépenses
-> *Exemple :* mun/bɔnɛ bir’i kan ?\
-> | mun/bɔnɛ kèr’i la ? = mun/bɔnɛ y’i sɔrɔ ? = quel malheur t’est arrivé
+> *Exemple :* mun/bɔnɛ bir’i kan ? = mun/bɔnɛ kɛr’i la ? = mun/bɔnɛ y’i sɔrɔ ?\
+> | quel malheur t’est arrivé
 
 > *Exemple :* karisa tɛ bɔnɛ\
 > | un tel ne fait (jamais) de cadeau
@@ -1111,7 +1126,8 @@ tags: [dictionary, vocabulary, automated-export]
  - ulcération superficielle, d’origine le plus souvent traumatique
 
 ### bu
-* chair sans os (autres sens : pulpe des fruits
+* chair sans os
+* pulpe des fruits
 
 ### bubaa
 * fétiche protecteur auquel est confié l’enfant
@@ -1217,7 +1233,6 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### cɛ
 * homme
- - autres sens : mari, mâle, homme courageux, héros
 > *Exemple :* cɛ n’a muso\
 > | le mari et sa femme ;
 
@@ -1241,6 +1256,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* cɛtan\
 > | veuve
+* mari, mâle, homme courageux, héros
 
 ### cɛbakɔrɔ
 * adulte
@@ -1300,7 +1316,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### cɛmancɛ | cɛmacɛ
 * tronc
 * milieu
- - autres sens : maladie des petites entorses à la colonne vertébrale et au tronc
+* maladie des petites entorses à la colonne vertébrale et au tronc
 
 ### cɛmancɛrɔbana
 * faim
@@ -1355,7 +1371,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### cɛya
 * qualité d’homme, bravoure
- - autre sens = sexe de l’homme : verge, pénis – en terme poli
+* sexe de l’homme : verge, pénis – en terme poli
 
 ### cɛyadonbana
 * rétraction de la verge
@@ -1390,8 +1406,8 @@ tags: [dictionary, vocabulary, automated-export]
 ### da
 * bouchesyphilis endémique
  - **Symptômes :** se caractérisait par des ulcèrations périorificielles au contour blanchâtre, une hydarthrose paralysante, maladie très contagieuse
-> *Exemple :* a da ka di\
-> | a da ka misen = a dalaka ka tya = c’est un bavard
+> *Exemple :* a da ka di = a da ka misen = a dalaka ka tya\
+> | c’est un bavard
  - *cf. syn.* daɲɛ = dasumalen = syphilis endémique
 
 ### dabakalankɔyɔ
@@ -1403,8 +1419,7 @@ tags: [dictionary, vocabulary, automated-export]
 * ensorceler, maléfice, sortilège
 > *Exemple :* a ye u/ dabali\
 > | il les a ensorcelés
-* 
- - autres sens : moyen, procédé...
+* moyen, procédé...
 
 ### dabalibana
 * maladie de main d’homme
@@ -1534,7 +1549,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### damajalan
 * Blennorragie, urétérites
  - **Symptômes :** • dysurie, hématurie chez certains sujets, pyurie chez d’autres • signe de certitude : présence de pityriasis versicolor chez la jeune femme peut être responsable de stérilité aussi bien chez l’homme que la femme
- - **Causes :** marcher sur la trace des urines de l’âne surtout le type “balabilen” - avaler des cailloux avec les aliments, mais peut bien être de main d’homme - se transmet au cours des rapports sexuels, ou de la mère à l’enfant
+ - **Causes :** marcher sur la trace des urines de l’âne surtout le type “balabilen” - avaler des cailloux avec les aliments, mais peut bien être de main d’homme - se transmet au cours des rapports sexuels, ou de la mɛre à l’enfant
 * troubles urinaires aigus
 * hématurie
 
@@ -1664,10 +1679,9 @@ tags: [dictionary, vocabulary, automated-export]
 * fœtus.
 
 ### denba
-* mère
- - autre sens : tante paternelle à qui est confié l’enfant
+* mɛre
 > *Exemple :* denbajugu\
-> | mère qui néduque pas bien ses enfants, qui refuse de s’occuper de ceux des autres
+> | mɛre qui néduque pas bien ses enfants, qui refuse de s’occuper de ceux des autres
 
 > *Exemple :* denbaya\
 > | famille (enfants compris)
@@ -1677,6 +1691,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* denbo\
 > | vaurien
+* tante paternelle à qui est confié l’enfant
 
 ### denbafura
 * médicament
@@ -1690,7 +1705,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** maladie du vent, se transmet d’un enfant à l’autrevariole
 
 ### denbatigi
-* mère d’une famille nombreuse
+* mɛre d’une famille nombreuse
 
 ### denbilenin
 * bébé
@@ -1707,7 +1722,7 @@ tags: [dictionary, vocabulary, automated-export]
 * fillette
 
 ### denjɔbaliya
-* toutes les causes de mortalité infantile et juvénile survenant chez les enfants d’une même mère
+* toutes les causes de mortalité infantile et juvénile survenant chez les enfants d’une même mɛre
  - **Symptômes :** mortalité infantile répétée
 
 ### denjugu
@@ -1731,6 +1746,10 @@ tags: [dictionary, vocabulary, automated-export]
 ### denkuranin
 * bébé, nouveau-né, nourrisson
  - *cf. syn.* denɲɛrɛnin = denɲɛnin
+
+### denmisennuka
+* énurésie
+ - maladie de l’enfant
 
 ### denmisɛn
 * enfant, garçon
@@ -1875,7 +1894,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* dimi don\
 > | éprouver de la rancœur
-* autres sens : rancœur, amertume...
+* rancœur, amertume...
 
 ### dimibaatɔ | dimibagatɔ
 * malade
@@ -1992,7 +2011,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### dɔgɔya | dwaya - i dɔgɔni | ta cadette
 *[morphèmes: dɔgɔ:petit; ya:action]*
 * petitesse, étroitesse, diminution
- - autres sens : amoindrir, humilier
+* amoindrir, humilier
 
 ### dɔgɔyalen
 * minimum
@@ -2050,6 +2069,10 @@ tags: [dictionary, vocabulary, automated-export]
  - maladie de l’enfant
  - **Symptômes :** ulcération au niveau des amygdales, l’enfant pleure et ne peut pas téter
 
+### dulokoto | dolokoto
+* ampoule, phlyctène
+ - yeux
+
 ### dulon
 * provoquer des ampoules
 > *Exemple :* ji goni y’a bolo dulon\
@@ -2099,11 +2122,11 @@ tags: [dictionary, vocabulary, automated-export]
 ### dusu
 * âme
  - principe des passions
-> *Exemple :* dusu kasi\
-> | dusu tiɲɛ = vif mécontentement
+> *Exemple :* dusu kasi = dusu tiɲɛ\
+> | vif mécontentement
 
-> *Exemple :* dusu suma\
-> | dusu salo = consolation
+> *Exemple :* dusu suma = dusu salo\
+> | consolation
 
 > *Exemple :* a dusu bɔra\
 > | il s’est emporté
@@ -2126,7 +2149,8 @@ tags: [dictionary, vocabulary, automated-export]
 * pyrosis, aigreur d’estomac
 
 ### dusukun
-* cœur ; autres sens : courage, cœur, ardeur...
+*[morphèmes: dusu:cœur]*
+* cœur
  - organe
 > *Exemple :* dusukundimi\
 > | maux de cœur
@@ -2139,7 +2163,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* dusukuɲɛrɛyɛrɛ\
 > | palpitations cardiaques, grande perplexité
-* ORIGINE dusu = cœur
+* courage, cœur, ardeur...
 
 ### dusukundimi
 * mal de cœur
@@ -2185,16 +2209,16 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* fa nincinin\
 > | oncle paternel (plus jeune que le père)
-* autres sens = père et tous les oncles paternels
+* père et tous les oncles paternels
 
 ### faa | faga
 * tuer, éteindre
- - autres sens : grande jarre
+* grande jarre
 
 ### faamu | famu
 * Comprendre
-> *Exemple :* aamuya\
-> | compréhension, intelligence vive - y’a famu = j’ai compris
+> *Exemple :* aamuya = compréhension, intelligence vive - y’a famu\
+> | j’ai compris
 
 ### faantan
 * pauvre
@@ -2210,10 +2234,10 @@ tags: [dictionary, vocabulary, automated-export]
  - **Symptômes :** agitation avec état d’agressivité ; folie agressive (envoyée par les mauvais diables (kafre))
 
 ### fabolo
-* génération des pères
+* génération des pɛres
 
 ### fadenw
-* enfants du même père mais de mère différente
+* enfants du même père mais de mɛre différente
 > *Exemple :* fadenya\
 > | rivalité (entre demi-frères)
 
@@ -2254,7 +2278,7 @@ tags: [dictionary, vocabulary, automated-export]
 > | dénonciateur, rapporteur
 * donner l’hospitalité, nourrir , le gratifier d’un cadeau
  - un hôte
-* autres sens : rapporteur, menteur, mouchard
+* rapporteur, menteur, mouchard
 
 ### fanaya
 * Mensonge
@@ -2442,7 +2466,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* fasalen\
 > | maigri
-* autres sens : dur, coriace, louange, faire maigrir
+* dur, coriace, louange, faire maigrir
 
 ### fasabana
 * marasme
@@ -2487,8 +2511,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* fatɔmuso\
 > | une folle
 
-> *Exemple :* fatɔya\
-> | la folie a bi fatɔya kɛ = il commet une folie
+> *Exemple :* fatɔya = la folie a bi fatɔya kɛ\
+> | il commet une folie
 
 ### fenmisɛnni
 * rougeole
@@ -2532,8 +2556,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* filanfilan\
 > | indécision, perplexité, hésitation
-* 
- - autres sens : camarade du même âge, de même promotion
+* camarade du même âge, de même promotion
 
 ### filanin
 * jumeaux, jumelles
@@ -2567,8 +2590,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* i fili la\
 > | tu t’es trompé ;
 
-> *Exemple :* a ye fili\
-> | a ye don fili la = il m’a trompé
+> *Exemple :* a ye fili = a ye don fili la\
+> | il m’a trompé
 * tromper, égarer, illusionner, erreur.
 
 ### filibaliya
@@ -2682,7 +2705,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### fiyɛrɛ
 * nouvelle peau après une blessure
- - autres sens : éclat, fragment..
+* éclat, fragment..
 
 ### fo
 * dire, affirmer, prononcer, parler, avouer.
@@ -2782,8 +2805,8 @@ tags: [dictionary, vocabulary, automated-export]
 * vomir
  - **Symptômes :** expulsion de tout ou partie du contenu de l’estomac “kɔnɔfen”
  - **Causes :** fait partie du tableau d’une maladie donnée tel que le paludisme “sumaya”
-> *Exemple :* fɔonɔni\
-> | action de vomirbanabatɔ fɔonɔna = le malade a vomi
+> *Exemple :* fɔonɔni = action de vomirbanabatɔ fɔonɔna\
+> | le malade a vomi
 
 > *Exemple :* a fɔonɔ ye nɛrɛmuguma ye\
 > | son vomissement est jaune
@@ -2854,6 +2877,8 @@ tags: [dictionary, vocabulary, automated-export]
 * œdèmes
  - **Symptômes :** augmentation de volume localisée (inflammation, œdème) avec douleur et picotement ou non ; ou de tout le corps (œdème généralisé)
  - **Causes :** naturelle, accidentelle (brûlure, luxation) ; mais aussi de main d’- homme (la vue de certains fétiches) ou le passage sur la trace de jinné
+> *Exemple :* fari bɛɛfunun\
+> | 
 * abcès
  - *cf. syn.* funun = farilafa = gonglé
 
@@ -2924,12 +2949,12 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* furusiri\
 > | mariage officiel devant les autorités religieuses ou civiles
 
-> *Exemple :* furu nafolo\
-> | furu fen = dot
+> *Exemple :* furu nafolo = furu fen\
+> | dot
 
 > *Exemple :* furu kɛbali\
 > | célibat
-* autres sens : mariage.
+* mariage.
 
 ### furudimi
 * ulcère à l’estomac
@@ -2960,6 +2985,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### galaka
 * Côte
+> *Exemple :* galakakolo\
+> | 
 
 ### galama
 * petite calebasse servant de cuiller de mesure
@@ -2998,7 +3025,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### gankekɔnɔdimi
 * règles douloureuses
  - **Symptômes :** - douleurs pelviennes et sacrées à l’approche des règles ; tant que la malade n’est guérie elle n’aura aucun enfant ou si elle conçoit l’avortement est inéluctable
- - **Causes :** toute fillette ayant connu des rapports sexuels avec un homme avant la puberté sera atteinte par la maladie ; − la transmission se fait entre les femmes par l’intermédiaire de l’éponge de toilette “fu” (fibres de rameau de rônier) et le mari entre deux co-épouses ; − toute femme infidèle à son mari est exposée à la maladie ; − de mère à la fille
+ - **Causes :** toute fillette ayant connu des rapports sexuels avec un homme avant la puberté sera atteinte par la maladie ; − la transmission se fait entre les femmes par l’intermédiaire de l’éponge de toilette “fu” (fibres de rameau de rônier) et le mari entre deux co-épouses ; − toute femme infidèle à son mari est exposée à la maladie ; − de mɛre à la fille
 * dysménorrhée
 * tranchées utérines
  - traduction voilée de la stérilité
@@ -3135,7 +3162,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### gɔrɔntɔ
 * ronfler
- - autres sens : rugir, gronder
+* rugir, gronder
 
 ### guna | ngunan
 * fontanelle des enfants
@@ -3202,14 +3229,14 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### hakili
 * esprit, intelligence, mémoire, sagesse
-> *Exemple :* hakilijakabɔ\
-> | réflexion - hakilima = intelligence - hakilimaya = sagesse, prudence
+> *Exemple :* hakilijakabɔ = réflexion - hakilima = intelligence - hakilimaya\
+> | sagesse, prudence
 
-> *Exemple :* hakili wuli\
-> | s’affoler ; - hakili sigi = rassurer, tranquilliser
+> *Exemple :* hakili wuli = s’affoler ; - hakili sigi\
+> | rassurer, tranquilliser
 
-> *Exemple :* a hakili ka di\
-> | il est intelligent ; - a hakili bɔra = il a oublié
+> *Exemple :* a hakili ka di = il est intelligent ; - a hakili bɔra\
+> | il a oublié
 
 > *Exemple :* a ye hakili sɔrɔ\
 > | il est devenu sage
@@ -3332,6 +3359,10 @@ tags: [dictionary, vocabulary, automated-export]
 ### jalaminɛ
 * urine
  - discret
+
+### jalaminɛ tigɛ
+* uriner
+ - discret
 > *Exemple :* n’bɛ taa jalaminɛ tigɛ\
 > | je vais uriner
 
@@ -3412,7 +3443,7 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** transport sur la tête de colis lourds
 
 ### jemon
-* toutes les causes de mortalité infanto-juvénile survenant chez les enfants d’une même mère.
+* toutes les causes de mortalité infanto-juvénile survenant chez les enfants d’une même mɛre.
  - maladie de femme
  - **Symptômes :** mortalité infantile répétée
 
@@ -3443,9 +3474,9 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* ji suma\
 > | eau fraîche ;
 
-> *Exemple :* ji goni\
-> | eau chaude ; latikɔlɔ = eau de cologne
-* autres sens : hydramnios
+> *Exemple :* ji goni = eau chaude ; latikɔlɔ\
+> | eau de cologne
+* hydramnios
  - *cf. syn.* jidani
 
 ### jibafunun
@@ -3467,8 +3498,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### jigi
 * espoir, personne sur laquelle on compte
-> *Exemple :* jigi kari\
-> | jigi waari = jigi tikɛ = jigi tiyɛn = briser l’espoir
+> *Exemple :* jigi kari = jigi waari = jigi tikɛ = jigi tiyɛn\
+> | briser l’espoir
 
 > *Exemple :* ne jigi tun tɛ i nali kan\
 > | je ne m’attendais pas à ta venue
@@ -3560,9 +3591,10 @@ tags: [dictionary, vocabulary, automated-export]
 * Poltronnerie
 
 ### jo
-* Guérir ; autres sens : sorte de fétiche personnel, sans société d’initiation)
+* Guérir
 > *Exemple :* a fari jora\
 > | il est guéri
+* sorte de fétiche personnel, sans société d’initiation
 
 ### jobaatɔ
 * nouvelle accouchée
@@ -3592,7 +3624,6 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* ne yɛrɛ joli don\
 > | c’est mon propre fils
-* autres sens :
 
 ### jolibana
 * maladies du sang
@@ -3635,6 +3666,9 @@ tags: [dictionary, vocabulary, automated-export]
 * Hématémèse
  - **Symptômes :** présence de sang dans les vomis en quantité variable
  - **Causes :** il s’agit soit d’une victime des sorciers ou d’un sorcier sous l’emprise des fétiches
+
+### jolifura | pudurumugu
+* antibiotiques en poudre
 
 ### jolijiginkɔnɔ | jolijiginakɔnɔ
 * hémorragie interne
@@ -3679,7 +3713,7 @@ tags: [dictionary, vocabulary, automated-export]
 * Vomissement
  - **Symptômes :** fièvre, céphalée, frissons, douleurs articulaires, vomissement jaune œuf souvent
  - **Causes :** consommation de lait et favorisé par les pluies)
-* autres sens : paludisme
+* paludisme
 
 ### jɔkolofɛdimi
 * point de côté
@@ -3720,17 +3754,17 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### jugu
 * Placenta
-* autres sens : ennemi
+* ennemi
 
 ### juguya | jugu | méchant | ennemi
-* aggraver, faire empirer ; autres sens : rendre méchant, sévère...
+* aggraver, faire empirer
  - maladie...
 > *Exemple :* tuma dɔ la, i ka jugu ; tuma dɔ la, i ka ɲi\
 > | à certains moments tu es méchant ; à certains moments tu es gentil
 
 > *Exemple :* mɔgɔ min bɛ i juguya, i ka o sɔn\
 > | celui qui te fait du mal, fais-lui du bien
-* faire du tort à quelqu'un...
+* rendre méchant, sévère... faire du tort à quelqu'un...
 
 ### jukɛ
 * forniquer
@@ -3842,14 +3876,14 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* kalan kɛ\
 > | faire une lecture, une étude, s’instruire, professer
 
-### kaliya
+### kaliya | keliya | keua | jiginnin kaliya | kaliya kɔdimi
 * se dit de nombreuses maladies, spécialement celles des organes génitaux : hydrocèle, hernies... ; toute maladie
  - douleur interne aigue
  - **Symptômes :** douleurs aiguës migratoires d’apparition brusque et siégeant dans la sphère génito-abdominale, parfois thoracique ; extérioration anormale d’un organe interne (viscéral ou génital), ou son infiltration progressive
- - **Causes :** selon la variété de la maladie. SYNONYME = kaya, musokaya ;
+ - **Causes :** selon la variété de la maladie
 * chronique autour d’une articulation, viscère ou muscle ; sensation d’avoir une tuméfaction interne ; manifestation d’angoisse ; − hernies ; - cystocèle ; - hydrocèle.
  - boule dans la gorge
-* VARIANTE(S) = keliya, keua, jiginnin kaliya, kaliya kɔdimi...
+ - *cf. syn.* kaya, musokaya
 
 ### kaliyabonbon
 * gros bouton qui démange
@@ -3895,20 +3929,21 @@ tags: [dictionary, vocabulary, automated-export]
  - **Causes :** phénomène physiologique normal chez la femme sinon elle n’aura pas d’enfant
 
 ### kalosabanin
-* Coqueluche SYNONYME = keteketenin
+* Coqueluche
+ - *cf. syn.* keteketenin
 
 ### kamalen
 * jeune homme
  - vigoureux, actif
-> *Exemple :* kamalenba\
-> | galant, coquet, coureur, don juankamalenkɔrɔ = homme en pleine force de l’âge (+ ou - 25 à 40 ans)
+> *Exemple :* kamalenba = galant, coquet, coureur, don juankamalenkɔrɔ\
+> | homme en pleine force de l’âge (+ ou - 25 à 40 ans)
 
 > *Exemple :* kamalennin\
 > | adolescent ou jeune homme (+ ou - 15 à 25 ans)
 
 > *Exemple :* kamalenya\
 > | condition de jeune homme, bravoure : impudicité
-* autres sens : amant
+* amant
 
 ### kaman
 * aile
@@ -3927,7 +3962,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kan
 * Cou
-* autres sens : langage
+* langage
 
 ### kana | kanta | kanda
 * garde, protection, défense
@@ -3946,7 +3981,7 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* i kana kasi\
 > | ne pleure pas
 * garder, surveiller, protéger, maintenir.
- - autres sens : craindre, défendre
+* craindre, défendre
 
 ### kandimi
 * torticolis
@@ -4187,7 +4222,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kɛtɛkɛtɛ
 * tousser d’une manière longue et continuelle
-* autre sens : coqueluche
+* coqueluche
 
 ### kibaru
 * nouvelle, histoire
@@ -4306,7 +4341,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* a bɛ dɔlɔ min kojugu\
 > | il boit trop de bière de mil
-* autres sens : affaire grave, évènement fâcheux...
+* affaire grave, évènement fâcheux...
 
 ### kokuru | kɔkuruni
 * bosse
@@ -4331,9 +4366,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kolo
 * os
- - autres sens : noyau, essentiel, texture
 > *Exemple :* karisa kolo ka misɛn\
 > | un tel est de faible constitution
+* noyau, essentiel, texture
 
 ### kolobɔ | kolobɔbana
 * apparition des premières dents des enfants
@@ -4442,7 +4477,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### kɔ | kwɔ
 * dos
 > *Exemple :* ba bɛ den bamu a kɔ la\
-> | la mère porte son enfant sur le dos
+> | la mɛre porte son enfant sur le dos
 
 > *Exemple :* a kɔ b’a dimi\
 > | il a mal au dos
@@ -4566,16 +4601,21 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* n’kɔnɔ bɛ n’dimi\
 > | j’ai mal au ventre
 
-> *Exemple :* a kɔnɔ kari la\
-> | a kɔnɔ boli la = il a eu la diarrhée
+> *Exemple :* a kɔnɔ kari la = a kɔnɔ boli la\
+> | il a eu la diarrhée
 
 > *Exemple :* n’kɔnɔ jara\
 > | je suis constipé
 
 > *Exemple :* kɔnɔmaya\
-> | grossesse sesse (autres sens : grener)
+> | grossesse
 * intérieur de l’homme, esprit, cœur, conscience, volonté
- - autres sens : grossesse
+* grossesse
+
+### kɔnɔ ta
+* concevoir, devenir pleine
+* tomber en grossesse
+* grener
 
 ### kɔnɔbara
 *[morphèmes: bara:sphère]*
@@ -4751,7 +4791,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kɔsegin
 * mourir
- - autres sens : revenir
+* revenir
 
 ### kɔsɔn | kɔson
 * rester petit, chétif
@@ -4863,12 +4903,11 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* futeni bɛ nɔnɔ ni sogo kumu\
 > | la chaleur fait aigrir le lait et gâter la viande ;
 
-> *Exemple :* kumuya\
-> | kumuleya = aigreur ;
+> *Exemple :* kumuya = kumuleya\
+> | aigreur ;
 
 ### kun
 * tête
- - autres sens : bout
 > *Exemple :* kun/ munumunu\
 > | tourner la tête
 
@@ -4883,6 +4922,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* diyɛn kun tan ni nani\
 > | les 4 points cardinaux
+* bout
 
 ### kuna
 * lèpre amputante
@@ -4916,8 +4956,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### kunba
 * Gros
-> *Exemple :* kunbaya\
-> | grosseur, faire grossira ka kunba = il est gros
+> *Exemple :* kunbaya = grosseur, faire grossira ka kunba\
+> | il est gros
 
 ### kunbere
 * genou
@@ -5000,8 +5040,11 @@ tags: [dictionary, vocabulary, automated-export]
  - *cf. syn.* fa
 
 ### kunkoloyɛlɛma
-*[morphèmes: - kunmabin:maux de tête; - ɲɛdimi:affection oculaire]*
 * folie
+
+### kunmabinɲɛdimi
+*[morphèmes: - kunmabin:maux de tête; - ɲɛdimi:affection oculaire]*
+* maladie des yeux liée aux maux de tête
 
 ### kunnabana
 * folie
@@ -5094,7 +5137,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### laada | lada
 * règles de la femme, menstrues
- - autres sens : coutumes, usages, règlement
+* coutumes, usages, règlement
 
 ### laadabanbali | laadabanbeli
 * polyménorrhée
@@ -5150,8 +5193,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* suma laben\
 > | préparer la repas ;
 
-> *Exemple :* laben tiyoko\
-> | labèni = préparation, disposition
+> *Exemple :* laben tiyoko = labɛni\
+> | préparation, disposition
 * aller à la rencontre de, recevoir.
 
 ### labitani
@@ -5173,8 +5216,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### lafiɲɛ | lafiyɛn
 * se reposer
-> *Exemple :* i sɛgɛn lafiyɛn !\
-> | repose-toi ! lafiɲɛbo = repos
+> *Exemple :* i sɛgɛn lafiyɛn ! = repose-toi ! lafiɲɛbo\
+> | repos
 
 ### lafiya
 * repos
@@ -5198,8 +5241,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* lahidu tiɲen\
 > | manquer à ses engagements ;
 
-> *Exemple :* lahidu kɛ\
-> | lahidu tinè = accomplir un vœu, une promesse
+> *Exemple :* lahidu kɛ = lahidu tinɛ\
+> | accomplir un vœu, une promesse
 
 ### lajaba
 * blesser, maltraiter physiquement et moralement
@@ -5263,8 +5306,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### lasɛgin | sɛgin
 * restituer, faire restituer
-> *Exemple :* lasɛginli\
-> | sèginli = restitution
+> *Exemple :* lasɛginli = sɛginli\
+> | restitution
 
 ### lasigi
 * faire asseoir
@@ -5326,7 +5369,8 @@ tags: [dictionary, vocabulary, automated-export]
 * phlyctène, ampoules
 > *Exemple :* a bologɛni logologolen don\
 > | son doigt porte des ampoules
-* lésion bulleuse SYNONYME = foroforo, dulokoto
+* lésion bulleuse
+ - *cf. syn.* foroforo, dulokoto
 
 ### logoma
 * boulette, bouchée
@@ -5429,8 +5473,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* malo zamɛ\
 > | riz préparé au beurre et au poisson sec
-* 
- - autre sens : honte
+* honte
 
 ### maloya
 *[morphèmes: malo:honte (en terme simple)]*
@@ -5516,10 +5559,6 @@ tags: [dictionary, vocabulary, automated-export]
 * petit ange
  - qualificatif donné aux bébés
 
-### mɛnenfɛ
-* Description symptomatique
- - **Symptômes :** discordance de direction des yeux lorsque le sujet regarde un objet
-
 ### mimi | mimini
 * angine blanche.
  - **Symptômes :** chez l’enfant les signes précurseurs sont faits de pâleur progressive du corps conjonctive, langue et muqueuse buccale recouvertes d’un enduit blanchâtre : l’enfant ne peut pas téter. Si la fontanelle s’effondre les amygdales font saillie dans la bouche, ceci annonce la survenue prochaine d’une maladie
@@ -5540,8 +5579,16 @@ tags: [dictionary, vocabulary, automated-export]
 > | il a soif
 
 ### miri
-* pensée, réflexion ; penser, réfléchir FORME(S)
-* USUELLE(S). : • i bɛ mu miri ? = à quoi pense-tu? ; • ne mirila là = j’y ai pensé, réfléchi ; • miribaliya = irréflexion, étourderie
+* pensée, réflexion
+> *Exemple :* i bɛ mu miri ?\
+> | à quoi pense-tu? ;
+
+> *Exemple :* ne mirila là\
+> | j’y ai pensé, réfléchi ;
+
+> *Exemple :* miribaliya\
+> | irréflexion, étourderie
+* penser, réfléchir
 
 ### misɛli
 * aiguille
@@ -5666,19 +5713,18 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### muso
 * femme
-> *Exemple :* musoba\
-> | brave femme (sens noble) = maîtresse (sens péjoratif)
+> *Exemple :* musoba = brave femme (sens noble)\
+> | maîtresse (sens péjoratif)
 
 > *Exemple :* musobakɔrɔ\
 > | jeune femme qui a accompli toutes les coutumes spécialement celles qui suivent l’excision
 
-> *Exemple :* musocɛ\
-> | mari ; muso cɛ/ salen = veuve
+> *Exemple :* musocɛ = mari ; muso cɛ/ salen\
+> | veuve
 
 > *Exemple :* musokɛlɛ\
-> | accouchement difficile avec mort de la mère
-* 
- - autres sens : épouse
+> | accouchement difficile avec mort de la mɛre
+* épouse
 
 ### musokaya
 * prolapsus utérin
@@ -5696,6 +5742,9 @@ tags: [dictionary, vocabulary, automated-export]
 ### musoko
 * amour charnel
  - en parlant d’un homme
+
+### musoko kɛ
+* forniquer
 
 ### musokɔrɔba | musokɔrɔ
 * vieille femme
@@ -5739,22 +5788,21 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* na nogola\
 > | sauce gluante (aux feuilles de haricots, etc...)
 
-> *Exemple :* na yan\
-> | vient ici ; - k’i ka na = on te dit de venir ;
+> *Exemple :* na yan = vient ici ; - k’i ka na\
+> | on te dit de venir ;
 
 > *Exemple :* fiyen bɛ sanji na\
 > | le vent amène la pluie ;
 
-> *Exemple :* nabà\
-> | nabaga = venant, qui arrive ;
+> *Exemple :* nabà = nabaga\
+> | venant, qui arrive ;
 
 > *Exemple :* nali\
 > | venue, arrivée ;
 
 > *Exemple :* nabaliya\
 > | le fait de ne pas venir ;
-* 
- - autres sens : venir, arriver, faire venir, occasionner...
+* venir, arriver, faire venir, occasionner...
 
 ### nabara | nambara
 * paralysie des jambes, paralytique
@@ -5769,7 +5817,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### naga | naa
 * Bas-ventre
-* autre sens : tronc
+* tronc
 
 ### nagalo | nàlo | nagalon
 * voile du palais de la bouche.
@@ -5816,13 +5864,13 @@ tags: [dictionary, vocabulary, automated-export]
 ### nani | nɛnɛ
 * caresser, cajoler, gouverner avec douceur
 > *Exemple :* ba b’a den nani\
-> | la mère caresse son enfant ;
+> | la mɛre caresse son enfant ;
 
 > *Exemple :* a ye n’nani\
 > | il m’a berné ;
 
-> *Exemple :* nanibà\
-> | nanili kɛla = qui caresse, séducteur ;
+> *Exemple :* nanibà = nanili kɛla\
+> | qui caresse, séducteur ;
 
 > *Exemple :* nanili\
 > | caresse, séduction ;
@@ -5857,16 +5905,15 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### nenili
 * injure, insulte, affront
-> *Exemple :* neni\
-> | injurier, insulter.- nenili kɛla = nenili bà = insulteur ;
+> *Exemple :* neni = injurier, insulter.- nenili kɛla = nenili bà\
+> | insulteur ;
 
 > *Exemple :* a ye n’neni\
 > | il m’a injurié
 
 ### nɛn | nɛ
 * langue
-* 
- - autres sens : pus
+* pus
 
 ### nɛnɛ
 * froid
@@ -5962,11 +6009,11 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* a ni binna\
 > | il est mort
 
-> *Exemple :* ni b’a la\
-> | a bɛ ni na = il est en vie ;
+> *Exemple :* ni b’a la = a bɛ ni na\
+> | il est en vie ;
 
-> *Exemple :* a ni bɔra\
-> | ni ta la tun = il est mort
+> *Exemple :* a ni bɔra = ni ta la tun\
+> | il est mort
 
 > *Exemple :* ni makara\
 > | agonie ;
@@ -5974,8 +6021,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* ni songɔ\
 > | impôt ;
 
-> *Exemple :* nima\
-> | ninama = nilama = ɲɛnɛma = vivant, animé
+> *Exemple :* nima = ninama = nilama = ɲɛnɛma\
+> | vivant, animé
 * principe vital
 
 ### nigisinɔgɔsɔ
@@ -6055,8 +6102,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### nisɔngoya
 * mauvaise humeur
-> *Exemple :* nisɔngo\
-> | nisɔnko = de mauvaise humeur
+> *Exemple :* nisɔngo = nisɔnko\
+> | de mauvaise humeur
 
 ### nisɔngɔ
 * impôt
@@ -6080,7 +6127,7 @@ tags: [dictionary, vocabulary, automated-export]
 * infirmités motrices,cérébrales, encéphalopathies
  - maladie de l’enfant
  - **Symptômes :** le corps est tout flasque, mou, en prenant l’enfant on a l’impression qu’il est mort alors qu’il n’en rien. Elle rend l’enfant idiot
- - **Causes :** la promenade de la mère au crépuscule et le fait de se laver la nuit
+ - **Causes :** la promenade de la mɛre au crépuscule et le fait de se laver la nuit
 
 ### nkara
 * maladie
@@ -6130,7 +6177,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### nɔgɔ
 * salir, tacher
- - autres sens : saleté, “fumier”
+* saleté, “fumier”
 
 ### nɔgɔjɛmanbɔ
 * leucorrhée
@@ -6159,8 +6206,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* ka bana nɔgɔya\
 > | meilleure santé
-* 
- - autres sens = facilité, bon marché (faire un bon prix.
+* facilité, bon marché (faire un bon prix.)
 
 ### nɔgɔyalan
 * sédatif, calmant
@@ -6192,7 +6238,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* nɔnɔ simine\
 > | lait caillé 
-* autres sens : lait d’animal
+* lait d’animal
 
 ### nɔɔnɔ
 * glaire
@@ -6315,7 +6361,10 @@ tags: [dictionary, vocabulary, automated-export]
 ### nugu
 * Intestin
 > *Exemple :* nuguba\
-> | côlon nugulantumu = ver intestinal
+> | côlon
+
+> *Exemple :* nugulantumu\
+> | ver intestinal
 
 ### nugubaju | nogobaju
 * Rectum
@@ -6342,8 +6391,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* numanbolo\
 > | main gauche
 
-> *Exemple :* numankuru\
-> | numanbolo = main gauche ;
+> *Exemple :* numankuru = numanbolo\
+> | main gauche ;
 
 > *Exemple :* numama\
 > | gaucher
@@ -6487,8 +6536,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* ɲɛcɔnkɔ\
 > | frottement des yeux
 
-> *Exemple :* ɲɛcoron\
-> | braquer les yeux sur... = regarder fixement quelque chose
+> *Exemple :* ɲɛcoron = braquer les yeux sur...\
+> | regarder fixement quelque chose
 
 ### ɲɛbɛrɛɲɛbɛrɛ
 * dermatose du cuir chevelu
@@ -6572,8 +6621,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### ɲɛgɛnɛ | ɲɛkɛnɛ
 * Urine
-> *Exemple :* ɲɛgɛnɛ kɛ\
-> | ɲɛkɛnɛ kɛ = uriner
+> *Exemple :* ɲɛgɛnɛ kɛ = ɲɛkɛnɛ kɛ\
+> | uriner
 
 ### ɲɛgɛnɛbara
 * vessie
@@ -6606,6 +6655,9 @@ tags: [dictionary, vocabulary, automated-export]
 *[morphèmes: - ɲɛji:larme; bɔrɛ:sac]*
 * Vitré
  - corps
+
+### Ɲɛjibɔrɛ | finanmaɲɔrɔ
+* rétine
 
 ### ɲɛjira
 * enseigner, expliquer
@@ -6733,6 +6785,10 @@ tags: [dictionary, vocabulary, automated-export]
 ### ɲɛsurutigi
 * myope
 
+### Ɲɛtaa | kalamamɛnenfɛ
+* Strabisme
+ - **Symptômes :** discordance de direction des yeux lorsque le sujet regarde un objet
+
 ### ɲɛwo
 *[morphèmes: - ɲɛ:œil; wo:trou]*
 * cavité de l’œil, orbite
@@ -6797,8 +6853,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* ɲɔminɛn\
 > | suffocation
 
-> *Exemple :* ɲɔminɛni\
-> | étouffementa ɲɔninɛnen don = il a la respiration coupée
+> *Exemple :* ɲɔminɛni = étouffementa ɲɔninɛnen don\
+> | il a la respiration coupée
 
 ### ɲɔmɔkɔrɔbiri
 * douleur de la paroi abdominale
@@ -6862,7 +6918,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* bana y’a pasa\
 > | la maladie l’a fait maigrir
-* autres sens : maigrir
+* maigrir
 
 ### pasadimi | fasadimi
 * Névralgie
@@ -6888,9 +6944,12 @@ tags: [dictionary, vocabulary, automated-export]
 * pénicilline
 
 ### pentelu | pendelu
-*[morphèmes: pikiri:piqûre; - kɛ:faire]*
 * petit pagne de dessous
 * sorte de jupe
+
+### pikiri kɛ
+*[morphèmes: pikiri:piqûre; - kɛ:faire]*
+* piquer, faire une piqûre
 
 ### ponponpogolo
 * éléphantiasis
@@ -7006,9 +7065,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### san | sanji
 * pluie
- - autres sens = haut, ciel...
 > *Exemple :* san bɛ na\
 > | la pluie vient
+* haut, ciel...
 
 ### sanfɛdawolo
 * lèvre supérieure
@@ -7041,6 +7100,10 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sannakolo | saankolo
 * Tibia
+
+### saɲamakɔnɔdimi
+* gastro-entérite
+ - maladie de l’enfant
  - **Symptômes :** pâleur, ballonnement, indigestion avec selles blanchâtres comme le lait frais ; parfois le malade a l’impression qu’un serpent se déplace dans son ventre
 
 ### sara
@@ -7230,7 +7293,6 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sɛbɛn
 * écrit, lettre
- - autres sens = amulette, gri-gri
 > *Exemple :* a bɛ sɛbɛn dɔn\
 > | il sait lire et écrire
 
@@ -7239,13 +7301,13 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* sɛbɛnniden\
 > | lettre de l’alphabet
+* amulette, gri-gri
 
 ### sɛgɛlen
 * vers de guinée
 
 ### sɛgɛn | sɛngɛn
 * fatigue
- - autres sens = pauvreté, la misère
 > *Exemple :* a sɛgɛn ne don\
 > | il est fatigué
 
@@ -7258,8 +7320,9 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* i ni sɛngɛn !\
 > | salut ! ;
 
-> *Exemple :* sɛngɛn bɛ n’na\
-> | n’sèngènna = je suis fatigué, malheureux
+> *Exemple :* sɛngɛn bɛ n’na = n’sɛngɛnna\
+> | je suis fatigué, malheureux
+* pauvreté, la misère
 
 ### sɛgɛsɛgɛ
 * examiner, bien vérifier
@@ -7372,7 +7435,7 @@ tags: [dictionary, vocabulary, automated-export]
 ### sinjisira
 * Parenté
 > *Exemple :* sinjiya\
-> | parenté (entente entre enfants de la même mère)
+> | parenté (entente entre enfants de la même mɛre)
 
 ### sinkelendimi
 * affection unilatérale de sein
@@ -7391,11 +7454,15 @@ tags: [dictionary, vocabulary, automated-export]
 * Auriculaire
  - *cf. syn.* silaba
 
+### sinlaban | kɛrɛfɛta
+*[morphèmes: - sinlaban:auriculaire; - kɛrɛfɛta:qui est à côté]*
+* Annulaire
+
 ### sinminden
 * nourrisson
 
 ### sinnaban | sinlaban
-* dernier enfant d’une mère
+* dernier enfant d’une mɛre
 * benjamin
 
 ### sinnungun
@@ -7417,9 +7484,9 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sira
 * tabac
- - autres sens : route, le chemin
 > *Exemple :* sirabara\
 > | tabatière
+* route, le chemin
 
 ### siran
 * peur, crainte
@@ -7445,8 +7512,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sisi
 * fumée, vapeur, enrouement
-> *Exemple :* sisikulu\
-> | volcan (= chemin de fer)
+> *Exemple :* sisikulu = volcan (\
+> | chemin de fer)
 * brûler, trop cuire, griller, torréfier
 
 ### sitanɛ
@@ -7568,6 +7635,9 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* i ni sɔgɔma\
 > | bonjour (une seule personne)
 
+> *Exemple :* a ni sɔgɔma (à plusieurs personne)\
+> | 
+
 ### sɔgɔsɔgɔ | swaswa | - sɔkɔsɔkɔ | suwasuwa
 * tousser
  - **Symptômes :** la respiration est gênée par les secousses
@@ -7642,7 +7712,6 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### su
 * cadavre
- - autres sens : soir, la nuit
 > *Exemple :* su/don\
 > | enterrer
 
@@ -7657,11 +7726,12 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* n’bɛ taa sudonna\
 > | je vais à l’enterrement
+* soir, la nuit
 
 ### subaga | subaa
 * sorcier malfaisant
-> *Exemple :* subaaya\
-> | sorcellerie = qualité de sorcier
+> *Exemple :* subaaya = sorcellerie\
+> | qualité de sorcier
 * sorcière
 
 ### subagadaji
@@ -7749,11 +7819,11 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sumaya | suma | suman
 * fièvre paludéenne
- - autres sens = fraîcheur, humidité, rafraîchir, refroidir
  - **Symptômes :** le depuis est marqué par de la fièvre avec frisson, une courbature générale, de l’anorexie. Puis apparaissent des vomissements avec coloration jaune œuf des vomis, des urines et des yeux ; souvent une hypersomnie
  - **Causes :** consommation de fruits comme la mangue, de mets sucrés ; piqûre des moustiques
 * syndromes fébriles .
  - paludisme, grippe...
+* fraîcheur, humidité, rafraîchir, refroidir
  - *cf. syn.* bagira, ɲunabi, farigan
 
 ### sumayaba
@@ -7767,8 +7837,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### sumu
 * maladie des dents, carie dentaire
- - autres sens : acte sexuel de l’homme, Causerie nocturne
  - **Symptômes :** inflammation, douleur vive anorexie, mauvaise haleine
+* acte sexuel de l’homme, Causerie nocturne
  - *cf. syn.* ɲindimi
 
 ### sumuni | sumuniba | ɲɔkisɛsumuni
@@ -7842,12 +7912,12 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### surunya
 * petit de taille, courte de taille
- - autres sens : brève durée, proximité...
 > *Exemple :* a ka surun\
 > | il est court de taille
 
 > *Exemple :* a ka surun Segu la\
 > | c’est près de Segou
+* brève durée, proximité...
 
 ### suso | susoni
 *[morphèmes: su:cadavre; so:maison]*
@@ -7858,17 +7928,13 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* susuli\
 > | bégaiement
 
-> *Exemple :* susubagatɔ\
-> | susubaatɔ = bègue
+> *Exemple :* susubagatɔ= susubaatɔ\
+> | bègue
 
 ### sutura
 * cabinets, WC, toilette
 
 ## T
-
-### ta
-*[morphèmes: - sinlaban:auriculaire; - kɛrɛfɛta:qui est à côté]*
-* Voir métadonnées
 
 ### ta
 * possession, propriété, part...
@@ -7881,8 +7947,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* nin sira bi ta mini\
 > | où va ce chemin
 
-> *Exemple :* taba\
-> | tabaga = partant
+> *Exemple :* taba = tabaga\
+> | partant
 
 > *Exemple :* jon y’a ta\
 > | qui l’a pris ;
@@ -8162,8 +8228,7 @@ tags: [dictionary, vocabulary, automated-export]
  - sucré ou salé
 > *Exemple :* timiya\
 > | douceur (au goût)
-* 
- - autres sens : gencive
+* gencive
 
 ### timinandi
 * assidu
@@ -8214,11 +8279,11 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### tiyan
 * gâter, abîmer, détériorer, endommager
-> *Exemple :* den tiyan\
-> | kɔnɔ tiyan= faire avorter, avorter ;
+> *Exemple :* den tiyan = kɔnɔ tiyan\
+> | faire avorter, avorter ;
 
-> *Exemple :* tiyan nikɛla\
-> | tiyan ba = qui gâte ;
+> *Exemple :* tiyan nikɛla = tiyan ba\
+> | qui gâte ;
 
 > *Exemple :* tiyanbali\
 > | indestructible ;
@@ -8229,15 +8294,14 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* tiyanli\
 > | dommage
 
-### tiyɛn
+### tiyɛn | tiɲɛ | cɛn
 * vérité
 > *Exemple :* tiyɛn don !\
 > | c’est vrai !
 
 > *Exemple :* tiyɛn t’i bolo\
 > | tu n’as pas raison
-* raison VARIANTE(S)
-* : tiɲɛ, cɛn
+* raison
 
 ### tobi
 * cuire
@@ -8280,7 +8344,6 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### tɔgɔ | twa
 * hanche
- - autres sens : nom, appellation, prénom, réputation
 > *Exemple :* u y’a den tɔgɔ da ko...\
 > | ils ont appelé l’enfant 
 
@@ -8292,6 +8355,7 @@ tags: [dictionary, vocabulary, automated-export]
 
 > *Exemple :* tɔgɔ tan\
 > | sans nom
+* nom, appellation, prénom, réputation
 
 ### tɔgɔdimi
 * douleur de la hanche
@@ -8360,10 +8424,11 @@ tags: [dictionary, vocabulary, automated-export]
 > | europe
 
 ### tugu
-* bras (autres sens : fermer, faire exprès, faire semblant de...)
+* bras
  - partie supérieure
 > *Exemple :* a b’a tugu ka kasi\
 > | elle fait semblant de pleurer
+* fermer, faire exprès, faire semblant de...
 
 ### tuguci
 * vaccination
@@ -8479,14 +8544,14 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### wa | waga
 * ouvrir en écartant
-> *Exemple :* i da wa\
-> | i da waga = ouvre la bouche ;
+> *Exemple :* i da wa = i da waga\
+> | ouvre la bouche ;
 
 > *Exemple :* sen wa\
 > | écarter les jambes ;
 
-> *Exemple :* wale\
-> | waganin = ouvert, écarté
+> *Exemple :* wale = waganin\
+> | ouvert, écarté
 
 ### waajibiya
 * obliger, contraindre
@@ -8495,8 +8560,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### waaju | waju
 * exhortation morale
-> *Exemple :* waju bà\
-> | wajuli kɛla = prédicateur ;
+> *Exemple :* waju bà = wajuli kɛla\
+> | prédicateur ;
 
 > *Exemple :* wajuli\
 > | sermon, exhortation religieuse
@@ -8521,8 +8586,8 @@ tags: [dictionary, vocabulary, automated-export]
 > *Exemple :* wajibiya\
 > | obligation rigoureuse ;
 
-> *Exemple :* i na nin bara kɛ wajibi la\
-> | wajibi do i na ca nin kɛ = tu seras forcé de faire ce travail
+> *Exemple :* i na nin bara kɛ wajibi la = wajibi do i na ca nin kɛ\
+> | tu seras forcé de faire ce travail
 
 ### walaki
 * écorcer, dépouiller, érafler
@@ -8607,7 +8672,7 @@ tags: [dictionary, vocabulary, automated-export]
  - autes sens : naître
 
 ### woloba
-* propre mère
+* propre mɛre
  - celle qui a mis au monde
 
 ### wolobana
@@ -8663,8 +8728,8 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### wɔgɔ
 * Vomir
-> *Exemple :* wɔgɔnbɛ\
-> | wɔgɔmɛ = fouiller
+> *Exemple :* wɔgɔnbɛ = wɔgɔmɛ\
+> | fouiller
 
 > *Exemple :* wɔgɔli\
 > | vomissement
@@ -8753,13 +8818,13 @@ tags: [dictionary, vocabulary, automated-export]
 
 ### wusu | wusi
 * mijoter à la vapeur
- - autres sens : ouvrir grands les yeux
 > *Exemple :* disi wusu\
 > | faire des inhalations
 
-> *Exemple :* wusule\
-> | wusile = amputé
+> *Exemple :* wusule = wusile\
+> | amputé
 * amputer
+* ouvrir grands les yeux
 
 ### wuya
 * mensonge

@@ -4,7 +4,7 @@ title: "wa — wa, waga, wà"
 description: "Forme écrite wa : wa, waga, wà (julakan, youssouf, coulibaly, sante, bamadaba ; 7 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -47,12 +47,12 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - ouvrir en écartant
-    - *ex.* i da wa
-      — *i da waga = ouvre la bouche ;*
+    - *ex.* i da wa = i da waga
+      — *ouvre la bouche ;*
     - *ex.* sen wa
       — *écarter les jambes ;*
-    - *ex.* wale
-      — *waganin = ouvert, écarté*
+    - *ex.* wale = waganin
+      — *ouvert, écarté*
 
 ## wà
 

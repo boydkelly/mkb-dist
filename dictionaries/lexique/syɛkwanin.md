@@ -4,7 +4,7 @@ title: "syɛkwanin — shyɛ̀ kwà nin, shɛ̀ kwà nin, syɛ̀kwànin, sɛ̀ k
 description: "Forme écrite syɛkwanin : shyɛ̀ kwà nin, shɛ̀ kwà nin, syɛ̀kwànin, sɛ̀ kwà nin (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 1 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -156,7 +156,7 @@ Il s’agit ici des éléments que nous pouvons fabriquer, reconstituer, gérer 
 | --- | --- | --- | --- | --- |
 | N | ya | mobili | n ya mobili | ma voiture |
 | A | ya | samara | à ya samara | sa chaussure |
-| Penda | ya | dereke | Coulibali ya dereke | la chemise de Coulibaly |
+| Penda | ya | dereke | Coulibaly ya dereke | la chemise de Coulibaly |
 
 - La possession inaliénable
 
@@ -171,7 +171,7 @@ Dans ce cas de figure, la marque de possession aliénable (ya) n’est pas réal
 | --- | --- | --- | --- | --- |
 | n | - | bolo | n bolo | ma main |
 | a | - | muso | à muso | sa femme |
-| Coulibali | - | terimuso | Coulibaly terimuso | l’amie de Coulibaly |
+| Coulibaly | - | terimuso | Coulibaly terimuso | l’amie de Coulibaly |
 
 ### Exercice: Construire des groupes de mots
 
@@ -191,7 +191,7 @@ Dans ce cas de figure, la marque de possession aliénable (ya) n’est pas réal
 8. Les oreilles du lapin
 9. La queue du mouton
 10. La maison du professeur
-11. Les amis de Coulibali
+11. Les amis de Coulibaly
 12. Les amis de la sœur de Youssouf
 13. Les voitures du mari de ma soeur
 14. L’imam de la mosqué de Daresalam

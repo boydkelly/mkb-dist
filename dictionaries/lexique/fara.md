@@ -4,7 +4,7 @@ title: "fara — fara, faran, fàra, fára"
 description: "Forme écrite fara : fara, faran, fàra, fára (julakan, youssouf, coulibaly, sante, bamadaba ; 14 entrées, 16 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

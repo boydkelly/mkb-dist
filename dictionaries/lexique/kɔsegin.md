@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kɔsegin — kɔsegin, kɔ́sègin"
-description: "Forme écrite kɔsegin : kɔsegin, kɔ́sègin (sante, bamadaba ; 2 entrées, 2 sens)."
+description: "Forme écrite kɔsegin : kɔsegin, kɔ́sègin (sante, bamadaba ; 2 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - mourir
+- revenir
 
 ## kɔ́sègin
 

@@ -4,7 +4,7 @@ title: "logologo — logologo, lògologo"
 description: "Forme écrite logologo : logologo, lògologo (sante, bamadaba ; 3 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,8 @@ x-dicts: [sante, bamadaba]
 - phlyctène, ampoules
     - *ex.* a bologɛni logologolen don
       — *son doigt porte des ampoules*
-- lésion bulleuse SYNONYME = foroforo, dulokoto
+- lésion bulleuse
+    - *cf. syn.* foroforo, dulokoto
 
 ## lògologo
 

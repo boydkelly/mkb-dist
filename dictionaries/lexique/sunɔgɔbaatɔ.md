@@ -4,7 +4,7 @@ title: "sunɔgɔbaatɔ — sùnaa baa tɔ, sùnɔgɔ baga tɔ, sùnɔgɔbaatɔ"
 description: "Forme écrite sunɔgɔbaatɔ : sùnaa baa tɔ, sùnɔgɔ baga tɔ, sùnɔgɔbaatɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

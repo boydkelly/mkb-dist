@@ -4,7 +4,7 @@ title: "sɔgɔma — sàgoma, sɔgɔma, sɔ̀gɔma"
 description: "Forme écrite sɔgɔma : sàgoma, sɔgɔma, sɔ̀gɔma (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -62,6 +62,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 - Matin
     - *ex.* i ni sɔgɔma
       — *bonjour (une seule personne)*
+    - *ex.* a ni sɔgɔma (à plusieurs personne)
 
 ## sɔ̀gɔma
 

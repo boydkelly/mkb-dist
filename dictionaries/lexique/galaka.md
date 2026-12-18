@@ -4,7 +4,7 @@ title: "galaka — galaka, gwálaka, gálaka"
 description: "Forme écrite galaka : galaka, gwálaka, gálaka (sante, bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -23,6 +23,7 @@ x-dicts: [sante, bamadaba]
 *sante (bm)*
 
 - Côte
+    - *ex.* galakakolo
 
 ## gálaka
 

@@ -4,7 +4,7 @@ title: "sakɛnɛsyɔ — sàkɛnɛ shyɔ, sàkɛnɛsyɔ"
 description: "Forme écrite sakɛnɛsyɔ : sàkɛnɛ shyɔ, sàkɛnɛsyɔ (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

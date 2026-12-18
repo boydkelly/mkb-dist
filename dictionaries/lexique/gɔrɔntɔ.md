@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "gɔrɔntɔ — gɔrɔntɔ, gɔ̀rɔndɔ, gɔ̀rɔntɔ, kɔ̀rɔntɔ"
-description: "Forme écrite gɔrɔntɔ : gɔrɔntɔ, gɔ̀rɔndɔ, gɔ̀rɔntɔ, kɔ̀rɔntɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
+description: "Forme écrite gɔrɔntɔ : gɔrɔntɔ, gɔ̀rɔndɔ, gɔ̀rɔntɔ, kɔ̀rɔntɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -43,6 +43,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - ronfler
+- rugir, gronder
 
 ## gɔ̀rɔntɔ
 

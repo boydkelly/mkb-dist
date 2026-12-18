@@ -4,7 +4,7 @@ title: "siri — siri, sìri, síi, síri"
 description: "Forme écrite siri : siri, sìri, síi, síri (julakan, youssouf, coulibaly, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "nɔgɔ — nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ"
-description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 11 sens)."
+description: "Forme écrite nɔgɔ : nwá, nɔgɔ, nɔ̀gɔ, nɔ̀gɔn, nɔ́gɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 12 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -81,6 +81,7 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - salir, tacher
+- saleté, “fumier”
 
 ## nɔ̀gɔ
 

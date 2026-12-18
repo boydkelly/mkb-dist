@@ -4,7 +4,7 @@ title: "gɛlɛya — gwɛ̀lɛ ya, gɛ̀lɛya"
 description: "Forme écrite gɛlɛya : gwɛ̀lɛ ya, gɛ̀lɛya (bamadaba ; 2 entrées, 2 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

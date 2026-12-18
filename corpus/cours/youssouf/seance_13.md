@@ -9,7 +9,7 @@ tags: []
 description: "SÉANCE 13 COURS DE DIOULA"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 x-term: ["comparative-superiority","comparative-equality"]
@@ -34,7 +34,7 @@ Les rapports de supériorité traduits par « katimi… kan » ou « ni… ye »
 - **Penda ka bon katimi Diarra kan** :: Penda est grosse que Diarra.
 - **Madu ka jan katimi Musa kan** :: Madou est grand que Moussa
 - **Wari bε Siriki boro katimi Amadu kan** :: Siriki a l’argent (est riche) qu’Amadou
-- **Coulibali ka jan katimi Yusuf kan** :: Coulibali est grand que Youssouf
+- **Coulibaly ka jan katimi Yusuf kan** :: Coulibaly est grand que Youssouf
 - **Buakekaw ka ɲi katimi Abidjankaw kan** :: Les habitants de Bouaké sont plus gentils que les Abidjanais
 
 ### Exemples avec « ni… ye »
@@ -64,7 +64,7 @@ Les relations d’égalité traduites par « fila bɛɛ » ou « ye kelen ye »
 - **Penda ni Diarra fila bɛɛ ka bon** :: Penda et Diarra sont tous deux gros
 - **Madu ni musa fila bɛɛ ka jan.** :: Madou et moussa sont tous deux grands
 - **Wari bε Siriki ni Amadou fila bɛɛ boro/fɛ.** :: Siriki et amadou sont tous deux riches
-- **Coulibali ni Youssouf fila bɛɛ hakili ka di** :: Coulibali et Youssouf sont tous deux intelligents
+- **Coulibaly ni Youssouf fila bɛɛ hakili ka di** :: Coulibaly et Youssouf sont tous deux intelligents
 - **Cɛ nin ni a muso fila bɛɛ ka jugu** :: Ce monsieur et sa femme sont tous deux méchants
 - **O fila bɛɛ ka nyi** :: Ils sont tous deux gentils
 
@@ -123,7 +123,7 @@ En dioula de Côte d’Ivoire, ces phrases se présentent sous les formes suivan
 
 Mettre ces phrases à la forme directe et non reporté
 
-1. Coulibali ko: Youssouf, an bena kalan kɛ lon jumɛn?
+1. Coulibaly ko: Youssouf, an bena kalan kɛ lon jumɛn?
 2. Youssouf ko: an ka kan ka taga Bouaké
 3. Alimata ko : kunu n tun ma kɛnɛ
 4. A dɔgɔcɛ ko: sanji ben na Abidjan bi

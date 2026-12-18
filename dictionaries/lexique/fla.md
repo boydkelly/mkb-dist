@@ -4,7 +4,7 @@ title: "fla — fila, fla, flà, flá, fula, fura, fúla"
 description: "Forme écrite fla : fila, fla, flà, flá, fula, fura, fúla (julakan, youssouf, coulibaly ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

@@ -4,7 +4,7 @@ title: "fatɔ — fatɔ, fàtɔ"
 description: "Forme écrite fatɔ : fatɔ, fàtɔ (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 5 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -49,8 +49,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *un fou*
     - *ex.* fatɔmuso
       — *une folle*
-    - *ex.* fatɔya
-      — *la folie a bi fatɔya kɛ = il commet une folie*
+    - *ex.* fatɔya = la folie a bi fatɔya kɛ
+      — *il commet une folie*
 
 ## fàtɔ
 

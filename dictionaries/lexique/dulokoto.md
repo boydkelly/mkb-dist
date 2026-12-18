@@ -1,10 +1,10 @@
 ---
 type: Lexeme
-title: "dulokoto — bòlokoto, dlòkoto, dòlokoto, dùlokoto"
-description: "Forme écrite dulokoto : bòlokoto, dlòkoto, dòlokoto, dùlokoto (bamadaba ; 2 entrées, 2 sens)."
+title: "dulokoto — bòlokoto, dlòkoto, dolokoto, dulokoto, dòlokoto, dùlokoto"
+description: "Forme écrite dulokoto : bòlokoto, dlòkoto, dolokoto, dulokoto, dòlokoto, dùlokoto (sante, bamadaba ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -14,10 +14,18 @@ x-form: "dulokoto"
 x-surfaces:
   - "bòlokoto"
   - "dlòkoto"
+  - "dolokoto"
+  - "dulokoto"
   - "dòlokoto"
   - "dùlokoto"
-x-dicts: [bamadaba]
+x-dicts: [sante, bamadaba]
 ---
+
+## dulokoto
+
+*sante (bm)*
+
+- ampoule, phlyctène
 
 ## dùlokoto
 

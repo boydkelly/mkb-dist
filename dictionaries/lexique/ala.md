@@ -4,7 +4,7 @@ title: "ala — Ala, ala, ngala, Ála, ála"
 description: "Forme écrite ala : Ala, ala, ngala, Ála, ála (julakan, youssouf, coulibaly, sante, bamadaba ; 5 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -49,10 +49,12 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - Dieu (bénédictions....
-    - *ex.* Ala k’i / dɛmɛ !
-      — *Ala maa i dèmèna ! = que Dieu t’aide !*
+    - *ex.* Ala k’i / dɛmɛ ! = Ala maa i dɛmɛna !
+      — *que Dieu t’aide !*
     - *ex.* ni Ala sɔnna...
       — *si Dieu veut !*
+    - *ex.* ne ni Ala cɛ !
+      — *je le jure devant Dieu (entre moi et Dieu)*
     - *ex.* Ala sago, aw sago !
       — *(volonté de Dieu... votre volonté) paroles de conclusion ou d’introduction dans les palabres... l’orateur s’en remet à l’auditoire*
 - expressions...)

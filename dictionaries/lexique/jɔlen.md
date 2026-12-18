@@ -4,7 +4,7 @@ title: "jɔlen — dɔ̀len, jɔ̀len"
 description: "Forme écrite jɔlen : dɔ̀len, jɔ̀len (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "sisi — sisi, sìsi"
 description: "Forme écrite sisi : sisi, sìsi (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 7 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -57,8 +57,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - fumée, vapeur, enrouement
-    - *ex.* sisikulu
-      — *volcan (= chemin de fer)*
+    - *ex.* sisikulu = volcan (
+      — *chemin de fer)*
 - brûler, trop cuire, griller, torréfier
 
 ## sìsi

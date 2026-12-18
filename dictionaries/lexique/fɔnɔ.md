@@ -4,7 +4,7 @@ title: "fɔnɔ — fɔnɔ, fɔɔnɔ, fɔɔnɔn, fɔ́nɔ, fɔ́ɔnɔn"
 description: "Forme écrite fɔnɔ : fɔnɔ, fɔɔnɔ, fɔɔnɔn, fɔ́nɔ, fɔ́ɔnɔn (julakan, youssouf, coulibaly ; 3 entrées, 3 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - dyu

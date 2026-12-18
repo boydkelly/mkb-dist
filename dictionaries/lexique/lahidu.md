@@ -4,7 +4,7 @@ title: "lahidu"
 description: "Entrée du lexique (sante) : lahidu, 1 sens."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -24,7 +24,7 @@ x-dicts: [sante]
       — *faire une promesse*
     - *ex.* lahidu tiɲen
       — *manquer à ses engagements ;*
-    - *ex.* lahidu kɛ
-      — *lahidu tinè = accomplir un vœu, une promesse*
+    - *ex.* lahidu kɛ = lahidu tinɛ
+      — *accomplir un vœu, une promesse*
 
 *Occurrences dans le corpus : voir le [guide des attestations](../../reference/attestations.md) (outil `lexique`).*

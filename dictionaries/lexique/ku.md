@@ -4,7 +4,7 @@ title: "ku — ku, kun, kù, kùn, kú"
 description: "Forme écrite ku : ku, kun, kù, kùn, kú (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 10 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "kali-ka-syɛn — kàli-kà-shyɛ́n, kàli-kà-syɛ́n"
 description: "Forme écrite kali-ka-syɛn : kàli-kà-shyɛ́n, kàli-kà-syɛ́n (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

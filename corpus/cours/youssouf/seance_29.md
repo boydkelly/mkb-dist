@@ -9,7 +9,7 @@ tags: []
 description: "Explications de quelques notions grammaticales"
 generated:
   by: process:scripts/cours_convert.mjs
-  at: "2026-12-15T14:22:45Z"
+  at: "2026-12-18T16:49:18Z"
 x-lang: "fr"
 x-category: "cours"
 ---
@@ -76,7 +76,7 @@ contenir queluqe chose» n’est pas volontaire ou provoqué
 
 - **A hakili ka di** :: mɔgɔ hakiliman le
 - **Malo ka ca bon kɔnɔ** :: Malo caman bɛ bon kɔnɔ
-- **Domuni ka kala** :: Domuni kalaman ka di Coulibali ye
+- **Domuni ka kala** :: Domuni kalaman ka di Coulibaly ye
 - **Kanu le ka n nalo** :: Cɛ nalonman dɔ nan na yan bi
 - **Doni nin ka gbili** :: Doni gbiliman bɛ mɔgɔ banan
 

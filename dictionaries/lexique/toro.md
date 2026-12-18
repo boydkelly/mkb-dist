@@ -4,7 +4,7 @@ title: "toro — tolo, toro, tulo, tòro, tòto, tóro"
 description: "Forme écrite toro : tolo, toro, tulo, tòro, tòto, tóro (julakan, bamadaba ; 4 entrées, 4 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

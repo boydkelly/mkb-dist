@@ -4,7 +4,7 @@ title: "fɛɛrɛn — fyɛ́rɛn, fyɛ́tɛrɛn, fɛ́rɛlɛn, fɛ́rɛn, fɛ́�
 description: "Forme écrite fɛɛrɛn : fyɛ́rɛn, fyɛ́tɛrɛn, fɛ́rɛlɛn, fɛ́rɛn, fɛ́ɛrɛn, pɛ́ɛrɛn (bamadaba ; 1 entrées, 1 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

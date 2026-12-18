@@ -4,7 +4,7 @@ title: "sibiri — sibiri, sibiridon, síbiri"
 description: "Forme écrite sibiri : sibiri, sibiridon, síbiri (julakan, youssouf, coulibaly, sante, bamadaba ; 6 entrées, 6 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -4,7 +4,7 @@ title: "jigi — jigi, jìgi, jígi"
 description: "Forme écrite jigi : jigi, jìgi, jígi (julakan, youssouf, coulibaly, sante, bamadaba ; 10 entrées, 11 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -104,8 +104,8 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
 *sante (bm)*
 
 - espoir, personne sur laquelle on compte
-    - *ex.* jigi kari
-      — *jigi waari = jigi tikɛ = jigi tiyɛn = briser l’espoir*
+    - *ex.* jigi kari = jigi waari = jigi tikɛ = jigi tiyɛn
+      — *briser l’espoir*
     - *ex.* ne jigi tun tɛ i nali kan
       — *je ne m’attendais pas à ta venue*
     - *ex.* jigintanya

@@ -4,7 +4,7 @@ title: "sa — sa, syɛn, syɛ̀n, sà, sá"
 description: "Forme écrite sa : sa, syɛn, syɛ̀n, sà, sá (julakan, youssouf, coulibaly, sante, bamadaba ; 12 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm

@@ -1,10 +1,10 @@
 ---
 type: Lexeme
 title: "kana — kana, kanda, kanta, kàn', kàna, kána"
-description: "Forme écrite kana : kana, kanda, kanta, kàn', kàna, kána (youssouf, coulibaly, sante, bamadaba ; 7 entrées, 8 sens)."
+description: "Forme écrite kana : kana, kanda, kanta, kàn', kàna, kána (youssouf, coulibaly, sante, bamadaba ; 7 entrées, 9 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -57,6 +57,7 @@ x-dicts: [youssouf, coulibaly, sante, bamadaba]
     - *ex.* i kana kasi
       — *ne pleure pas*
 - garder, surveiller, protéger, maintenir.
+- craindre, défendre
 
 ## kàna
 

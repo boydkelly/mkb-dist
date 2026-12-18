@@ -4,7 +4,7 @@ title: "furu — furu, furuba, fùru, fúru"
 description: "Forme écrite furu : furu, furuba, fùru, fúru (julakan, youssouf, coulibaly, sante, bamadaba ; 11 entrées, 13 sens)."
 generated:
   by: process:cmd/lexique-build
-  at: "2026-12-17T18:33:42Z"
+  at: "2026-12-18T16:53:56Z"
 tags:
   - lexique
   - bm
@@ -119,11 +119,11 @@ x-dicts: [julakan, youssouf, coulibaly, sante, bamadaba]
       — *acte de mariage*
     - *ex.* furusiri
       — *mariage officiel devant les autorités religieuses ou civiles*
-    - *ex.* furu nafolo
-      — *furu fen = dot*
+    - *ex.* furu nafolo = furu fen
+      — *dot*
     - *ex.* furu kɛbali
       — *célibat*
-- autres sens : mariage.
+- mariage.
 
 ## fùru
 
